@@ -1,0 +1,63 @@
+name: Refresh stream subscriptions
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: refresh-stream-subscriptions
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - uses: actions/cache@v6.1.0
+        with:
+          path: .state/feed-cache-v2.json
+          key: feeds-${{ hashFiles('sources.json') }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: feeds-${{ hashFiles('sources.json') }}-
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Refresh and validate subscriptions
+        shell: pwsh
+        run: |
+          $previous = Get-Content catalog.json -Raw -Encoding utf8 | ConvertFrom-Json
+          python -X utf8 refresh.py
+          $result = $LASTEXITCODE
+          $report = Get-Content .state/latest.json -Raw -Encoding utf8 | ConvertFrom-Json
+          $report.counts | ConvertTo-Json -Depth 4
+          $report.feed_errors | Format-Table source, used_cache, error -Wrap
+          @(
+            "## Subscription check"
+            ""
+            "- Previously published channels: $(@($previous.live.name | Sort-Object -Unique).Count)"
+            "- Previously published routes: $($previous.live.Count)"
+            "- Previously published VOD entries: $($previous.vod.Count)"
+            "- Verified channels: $($report.live_channel_count)"
+            "- Verified live routes: $($report.published_counts.live)"
+            "- Verified VOD entries: $($report.published_counts.vod)"
+          ) | Tee-Object -FilePath $env:GITHUB_STEP_SUMMARY
+          if ($result -ne 0 -or $report.published_counts.live -lt 1 -or $report.published_counts.vod -lt 1) {
+            throw 'The refresh must produce both live and VOD entries.'
+          }
+          $tvbox = Get-Content tvbox.json -Raw -Encoding utf8 | ConvertFrom-Json
+          $vod = Get-Content tvbox-vod/vod.json -Raw -Encoding utf8 | ConvertFrom-Json
+          if ($tvbox.lives.Count -lt 1 -or $tvbox.sites.Count -lt 1 -or $vod.list.Count -lt 1) {
+            throw 'The TVBox subscription must contain usable live and VOD lists.'
+          }
+          "- TVBox VOD entries: $($vod.list.Count)" | Tee-Object -FilePath $env:GITHUB_STEP_SUMMARY -Append
