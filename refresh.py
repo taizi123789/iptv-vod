@@ -3,7 +3,8 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager
 from dataclasses import asdict, dataclass, replace
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
+from hashlib import sha256
 import ipaddress
 import json
 import msvcrt
@@ -24,7 +25,9 @@ from imageio_ffmpeg import get_ffmpeg_exe
 ROOT = Path(__file__).resolve().parent
 STATE = ROOT / ".state"
 KINDS = ("live", "vod")
-OUTPUTS = ("live.m3u", "live.txt", "vod.m3u", "catalog.json")
+OUTPUTS = ("live.m3u", "live.txt", "vod.m3u", "catalog.json", "README.md", "tvbox.json", "tvbox-vod")
+BEIJING_TIME = timezone(timedelta(hours=8))
+SUBSCRIPTION_BASE = "https://raw.githubusercontent.com/taizi123789/iptv-vod/refs/heads/main/"
 MAX_FEED_BYTES = 4 * 1024 * 1024
 FEED_CACHE_MAX_AGE = timedelta(days=7)
 PRIVATE_QUERY_KEYS = {
@@ -265,6 +268,21 @@ def json_text(value):
     return json.dumps(value, ensure_ascii=False, indent=2) + "\n"
 
 
+def update_readme(finished_at):
+    path = ROOT / "README.md"
+    original = path.read_text(encoding="utf-8")
+    timestamp = finished_at.astimezone(BEIJING_TIME).strftime("%Y-%m-%d %H:%M:%S")
+    updated, count = re.subn(
+        r"(?m)^\*\*更新时间\*\* [^\n]*$",
+        f"**更新时间** {timestamp}（北京时间）",
+        original,
+    )
+    if count != 1:
+        raise ValueError("README.md must contain one '更新时间' line")
+    if updated != original:
+        write_atomic(path, updated)
+
+
 def write_catalogue(catalogue):
     for kind in KINDS:
         lines = ["#EXTM3U"]
@@ -287,6 +305,60 @@ def write_catalogue(catalogue):
         ROOT / "catalog.json",
         json_text({kind: [asdict(stream) for stream in catalogue[kind]] for kind in KINDS}),
     )
+
+
+def write_tvbox(catalogue):
+    directory = ROOT / "tvbox-vod"
+    directory.mkdir(exist_ok=True)
+    videos = []
+    active = {directory / "vod.json"}
+    for stream in catalogue["vod"]:
+        if not urlsplit(stream.url).path.lower().endswith((".mp4", ".m3u8")):
+            continue
+        vod_id = sha256(stream.url.encode("utf-8")).hexdigest()[:16]
+        video = {
+            "vod_id": vod_id,
+            "vod_name": stream.name,
+            "type_id": 1,
+            "type_name": "公开电影",
+            "vod_remarks": stream.source,
+        }
+        videos.append(video)
+        detail = {
+            **video,
+            "vod_content": f"来源：{stream.source}",
+            "vod_play_from": "IPTV VOD",
+            "vod_play_url": f"正片${stream.url}",
+        }
+        path = directory / f"vod{vod_id}.json"
+        write_atomic(path, json_text({"code": 1, "list": [detail]}))
+        active.add(path)
+
+    index = {
+        "code": 1,
+        "pagecount": 1,
+        "class": [{"type_id": 1, "type_name": "公开电影"}] if videos else [],
+        "list": videos,
+    }
+    write_atomic(directory / "vod.json", json_text(index))
+    for path in directory.glob("vod*.json"):
+        if path not in active and re.fullmatch(r"vod[0-9a-f]{16}\.json", path.name):
+            path.unlink()
+
+    subscription = {"name": "IPTV VOD", "sites": [], "lives": []}
+    if catalogue["live"]:
+        subscription["lives"].append({"name": "IPTV VOD 直播", "type": 0, "url": SUBSCRIPTION_BASE + "live.m3u"})
+    if videos:
+        subscription["sites"].append({
+            "key": "iptv-vod-public",
+            "name": "IPTV VOD 公开点播",
+            "type": 3,
+            "api": SUBSCRIPTION_BASE + "tvbox-vod/vod{ids}.json",
+            "searchable": 0,
+            "quickSearch": 0,
+            "filterable": 1,
+        })
+    write_atomic(ROOT / "tvbox.json", json_text(subscription))
 
 
 def refresh():
@@ -351,8 +423,12 @@ def refresh():
     ready = any(catalogue.values())
     if ready:
         write_catalogue(catalogue)
+        write_tvbox(catalogue)
+    finished_at = datetime.now().astimezone()
+    if ready:
+        update_readme(finished_at)
     report = {
-        "finished_at": datetime.now().astimezone().isoformat(timespec="seconds"),
+        "finished_at": finished_at.isoformat(timespec="seconds"),
         "outputs_updated": ready,
         "feed_errors": feed_errors,
         "published_counts": {kind: len(catalogue[kind]) for kind in KINDS},
@@ -384,7 +460,7 @@ def publish():
     git("remote", "get-url", "origin", check=True, capture_output=True)
     branch = git("symbolic-ref", "--short", "HEAD", check=True, capture_output=True).stdout.strip()
     git("rev-parse", "--verify", "HEAD", check=True, capture_output=True)
-    git("add", "--", *OUTPUTS, check=True)
+    git("add", "-A", "--", *OUTPUTS, check=True)
     diff = git("diff", "--cached", "--quiet", "--", *OUTPUTS)
     if diff.returncode == 1:
         git("commit", "--only", "-m", "Update verified stream playlists", "--", *OUTPUTS, check=True)
