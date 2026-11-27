@@ -1,0 +1,29 @@
+#EXTM3U
+#EXTINF:-1 group-title="开源电影｜AndroidX Media3",Clear DASH / HD (MP4, H264)
+https://storage.googleapis.com/wvmedia/clear/h264/tears/tears.mpd
+#EXTINF:-1 group-title="开源影片与预告｜Mux、W3C",Big Buck Bunny（HLS）
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 group-title="开源影片与预告｜Mux、W3C",Big Buck Bunny 预告片（W3C）
+https://media.w3.org/2010/05/bunny/trailer.mp4
+#EXTINF:-1 group-title="开源影片与预告｜Mux、W3C",Sintel 预告片（W3C）
+https://media.w3.org/2010/05/sintel/trailer.mp4
+#EXTINF:-1 group-title="Blender 开源影片",Spring（春）
+https://video.blender.org/object-storage/web_videos/3d95fb3d-c866-42c8-9db1-fe82f48ccb95-720.mp4
+#EXTINF:-1 group-title="Blender 开源影片",Coffee Run
+https://video.blender.org/object-storage/web_videos/ff8fe61b-026f-4f07-b66b-2a790d6f6ab1-480.mp4
+#EXTINF:-1 group-title="Blender 开源影片",WING IT!
+https://video.blender.org/object-storage/web_videos/1be4c93c-1fd2-498d-adc7-50126823033e-480.mp4
+#EXTINF:-1 group-title="Blender 开源影片",Caminandes 3: Llamigos
+https://video.blender.org/object-storage/web_videos/23f3ef79-15dc-44c5-aa45-cf92e78a4509-720.mp4
+#EXTINF:-1 group-title="Blender 开源影片",Glass Half
+https://video.blender.org/object-storage/web_videos/64222c8a-c4c7-4b3b-9850-7fb2078edcf6-720.mp4
+#EXTINF:-1 group-title="Blender 开源影片",Agent 327: Operation Barbershop
+https://video.blender.org/object-storage/web_videos/264ff760-803e-430e-8d81-15648e904183-720.mp4
+#EXTINF:-1 group-title="NASA 太空与科普影像",从国际空间站看地球
+https://images-assets.nasa.gov/video/Earth%20Views%20from%20the%20International%20Space%20Station/Earth%20Views%20from%20the%20International%20Space%20Station~medium.mp4
+#EXTINF:-1 group-title="NASA 太空与科普影像",毅力号登陆火星
+https://images-assets.nasa.gov/video/JPL-20210305-M2020f-0001Perseverance%20Lands%20on%20Mars%20UHD%20Master/JPL-20210305-M2020f-0001Perseverance%20Lands%20on%20Mars%20UHD%20Master~medium.mp4
+#EXTINF:-1 group-title="NASA 太空与科普影像",阿波罗 11 号登月对照影像
+https://images-assets.nasa.gov/video/Buzz_Descends_Comparison__720p/Buzz_Descends_Comparison__720p~medium.mp4
+#EXTINF:-1 group-title="NASA 太空与科普影像",Landsat 地球观测历史
+https://images-assets.nasa.gov/video/GSFC_20210930_NSL_Ep38_Landsat/GSFC_20210930_NSL_Ep38_Landsat~small.mp4
