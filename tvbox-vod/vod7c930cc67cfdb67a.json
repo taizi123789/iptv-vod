@@ -1,0 +1,15 @@
+{
+  "code": 1,
+  "list": [
+    {
+      "vod_id": "7c930cc67cfdb67a",
+      "vod_name": "Glass Half",
+      "type_id": 1,
+      "type_name": "公开电影",
+      "vod_remarks": "Blender 开源影片",
+      "vod_content": "来源：Blender 开源影片",
+      "vod_play_from": "IPTV VOD",
+      "vod_play_url": "正片$https://video.blender.org/object-storage/web_videos/64222c8a-c4c7-4b3b-9850-7fb2078edcf6-720.mp4"
+    }
+  ]
+}

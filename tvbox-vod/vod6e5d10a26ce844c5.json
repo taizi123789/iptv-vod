@@ -1,0 +1,15 @@
+{
+  "code": 1,
+  "list": [
+    {
+      "vod_id": "6e5d10a26ce844c5",
+      "vod_name": "从国际空间站看地球",
+      "type_id": 1,
+      "type_name": "公开电影",
+      "vod_remarks": "NASA 太空与科普影像",
+      "vod_content": "来源：NASA 太空与科普影像",
+      "vod_play_from": "IPTV VOD",
+      "vod_play_url": "正片$https://images-assets.nasa.gov/video/Earth%20Views%20from%20the%20International%20Space%20Station/Earth%20Views%20from%20the%20International%20Space%20Station~medium.mp4"
+    }
+  ]
+}

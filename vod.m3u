@@ -7,12 +7,12 @@ https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
 https://media.w3.org/2010/05/bunny/trailer.mp4
 #EXTINF:-1 group-title="开源影片与预告｜Mux、W3C",Sintel 预告片（W3C）
 https://media.w3.org/2010/05/sintel/trailer.mp4
+#EXTINF:-1 group-title="Blender 开源影片",Spring（春）
+https://video.blender.org/object-storage/web_videos/3d95fb3d-c866-42c8-9db1-fe82f48ccb95-720.mp4
 #EXTINF:-1 group-title="Blender 开源影片",Coffee Run
 https://video.blender.org/object-storage/web_videos/ff8fe61b-026f-4f07-b66b-2a790d6f6ab1-480.mp4
 #EXTINF:-1 group-title="Blender 开源影片",WING IT!
 https://video.blender.org/object-storage/web_videos/1be4c93c-1fd2-498d-adc7-50126823033e-480.mp4
-#EXTINF:-1 group-title="Blender 开源影片",Caminandes 3: Llamigos
-https://video.blender.org/object-storage/web_videos/23f3ef79-15dc-44c5-aa45-cf92e78a4509-720.mp4
 #EXTINF:-1 group-title="Blender 开源影片",Glass Half
 https://video.blender.org/object-storage/web_videos/64222c8a-c4c7-4b3b-9850-7fb2078edcf6-720.mp4
 #EXTINF:-1 group-title="NASA 太空与科普影像",从国际空间站看地球

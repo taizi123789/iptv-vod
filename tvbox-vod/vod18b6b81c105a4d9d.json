@@ -1,0 +1,15 @@
+{
+  "code": 1,
+  "list": [
+    {
+      "vod_id": "18b6b81c105a4d9d",
+      "vod_name": "Big Buck Bunny 预告片（W3C）",
+      "type_id": 1,
+      "type_name": "公开电影",
+      "vod_remarks": "开源影片与预告｜Mux、W3C",
+      "vod_content": "来源：开源影片与预告｜Mux、W3C",
+      "vod_play_from": "IPTV VOD",
+      "vod_play_url": "正片$https://media.w3.org/2010/05/bunny/trailer.mp4"
+    }
+  ]
+}
