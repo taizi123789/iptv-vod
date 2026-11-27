@@ -275,7 +275,14 @@ def publish():
         git("commit", "--only", "-m", "Update verified stream playlists", "--", *OUTPUTS, check=True)
     else:
         diff.check_returncode()
-    git("push", "origin", f"HEAD:refs/heads/{branch}", check=True)
+    for attempt in range(3):
+        try:
+            git("-c", "http.version=HTTP/1.1", "push", "origin", f"HEAD:refs/heads/{branch}", check=True)
+            break
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
+            if attempt == 2:
+                raise
+            sleep(5 * (attempt + 1))
 
 
 @contextmanager
