@@ -114,13 +114,6 @@
     },
     {
       "kind": "live",
-      "name": "Qinghai TV",
-      "url": "https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "QinghaiTV.cn@SD"
-    },
-    {
-      "kind": "live",
       "name": "Xinjiang TV 2",
       "url": "https://hls.quklive.com/live/play-sh-21.quklive.com/1777511615189085.m3u8?auth_key=2092871636-a39d8614688744d0b170b856b086ba80-0-33900446b83fa0b5befeb6bedbcd51a0",
       "source": "中国大陆｜公共与地方频道",
@@ -156,13 +149,6 @@
     },
     {
       "kind": "live",
-      "name": "Beautiful Life TV (720p)",
-      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8",
-      "source": "台湾｜新闻与公共频道",
-      "tvg_id": "BeautifulLifeTV.tw@SD"
-    },
-    {
-      "kind": "live",
       "name": "PBS Kids (720p)",
       "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8",
       "source": "美国｜公共与社区频道",
@@ -184,17 +170,17 @@
     },
     {
       "kind": "live",
-      "name": "BBC News Europe (576p)",
-      "url": "https://stream8.cinerama.uz/1251/tracks-v1a1/mono.m3u8",
-      "source": "英国与欧洲｜国际新闻",
-      "tvg_id": "BBCNews.uk@Europe"
-    },
-    {
-      "kind": "live",
       "name": "BBC News North America (576p)",
       "url": "https://tvsen1.aynaott.com/shn6jGTk/index.m3u8",
       "source": "英国与欧洲｜国际新闻",
       "tvg_id": "BBCNews.uk@NorthAmerica"
+    },
+    {
+      "kind": "live",
+      "name": "BBC News South Asia (720p)",
+      "url": "https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8",
+      "source": "英国与欧洲｜国际新闻",
+      "tvg_id": "BBCNews.uk@SouthAsia"
     },
     {
       "kind": "live",
@@ -212,17 +198,199 @@
     },
     {
       "kind": "live",
-      "name": "WeatherNation",
-      "url": "https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8",
-      "source": "Free-TV｜国际新闻与公共频道",
-      "tvg_id": "WeatherNation.us"
-    },
-    {
-      "kind": "live",
       "name": "France 24 Español",
       "url": "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8",
       "source": "Free-TV｜国际新闻与公共频道",
       "tvg_id": "France24Espanol.fr"
+    },
+    {
+      "kind": "live",
+      "name": "CGTN",
+      "url": "http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "CGTN法语",
+      "url": "http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "CGTN西语",
+      "url": "https://0472.org/hls/cgtnx.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "CGTN阿语",
+      "url": "https://0472.org/hls/cgtna.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "东方卫视",
+      "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "东方卫视",
+      "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "东南卫视",
+      "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "广东卫视",
+      "url": "https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "湖南卫视",
+      "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "山西卫视",
+      "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "山西卫视",
+      "url": "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "新疆卫视",
+      "url": "http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "延边卫视",
+      "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "延边卫视",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "延边卫视",
+      "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江卫视",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江卫视",
+      "url": "http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江卫视",
+      "url": "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江卫视",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "安多卫视",
+      "url": "https://liveout.xntv.tv/a65jur/96iln2.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "内蒙古卫视",
+      "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "人间卫视",
+      "url": "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "东方卫视4K",
+      "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "七台河新闻综合",
+      "url": "http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "上虞新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "东莞新闻综合",
+      "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "中国蓝新闻",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
     }
   ],
   "vod": [
