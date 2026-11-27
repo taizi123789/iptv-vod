@@ -14,7 +14,7 @@
 
 ## 来源
 
-- 直播主要取自 IPTV-org 的地区清单和 Free-TV 的全球清单。两者的订阅和用法文档也作为本页的结构参考。[IPTV-org](https://github.com/iptv-org/iptv) · [Free-TV](https://github.com/Free-TV/IPTV)
+- 直播取自 IPTV-org 的地区清单、Free-TV 的全球清单和 TVBox Desktop 预设中的公开 IPv4 清单。本页的订阅和用法参考前两个项目。[IPTV-org](https://github.com/iptv-org/iptv) · [Free-TV](https://github.com/Free-TV/IPTV)
 - 点播候选包括 Blender 开源动画、NASA 太空影像、AndroidX Media3 的演示资源，以及 PublicDomainM3U 收集的经典影视。[Blender](https://video.blender.org/c/blender_open_movies/videos) · [NASA](https://images.nasa.gov/) · [AndroidX Media3](https://github.com/androidx/media) · [PublicDomainM3U](https://github.com/OnlineM3U/publicdomainm3u)
 - 每条媒体从上游地址播放。完整来源、分组选取条件和检测参数见 [sources.json](sources.json)。
 
@@ -33,7 +33,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -X utf8 refresh.py
 ```
 
-在 `sources.json` 中添加 `m3u` 清单、`direct` 媒体地址或 `media3` 测试目录。可用 `match`、`exclude` 和 `limit` 调整每个上游的候选范围。
+在 `sources.json` 中添加 `m3u` 或 `iptv-txt` 清单、`direct` 媒体地址或 `media3` 测试目录。可用 `match`、`exclude` 和 `limit` 调整每个上游的候选范围。
 
 要在另一台 Windows 电脑发布到自己的仓库，先更新上方订阅链接，配置 Git 的 `origin` 和当前 Windows 用户的 GitHub 凭据，再安装任务。
 

@@ -104,6 +104,14 @@ def parse_m3u(content):
             entry = None
 
 
+def parse_iptv_txt(content):
+    for line in content.splitlines():
+        title, separator, url = line.partition(",")
+        url = url.strip()
+        if separator and url and url != "#genre#":
+            yield title.strip(), "", url
+
+
 def collect(source):
     name, kind, url = (source[key] for key in ("name", "kind", "url"))
     format_name = source["format"]
@@ -117,6 +125,8 @@ def collect(source):
     base, content = read_feed(url)
     if format_name == "m3u":
         entries = parse_m3u(content)
+    elif format_name == "iptv-txt":
+        entries = parse_iptv_txt(content)
     elif format_name == "media3":
         entries = (
             (f'{group["name"]} / {sample["name"]}', "", sample["uri"])
