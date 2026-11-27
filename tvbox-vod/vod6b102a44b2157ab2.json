@@ -1,0 +1,15 @@
+{
+  "code": 1,
+  "list": [
+    {
+      "vod_id": "6b102a44b2157ab2",
+      "vod_name": "Charlie Chaplin's 'The Pawnshop' (1916)",
+      "type_id": 1,
+      "type_name": "公开电影",
+      "vod_remarks": "经典电影｜PublicDomainM3U",
+      "vod_content": "来源：经典电影｜PublicDomainM3U",
+      "vod_play_from": "IPTV VOD",
+      "vod_play_url": "正片$https://archive.org/download/CC_1916_10_02_ThePawnshop/CC_1916_10_02_ThePawnshop_512kb.mp4"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "code": 1,
+  "list": [
+    {
+      "vod_id": "2fc5111278792a6b",
+      "vod_name": "Agent 327: Operation Barbershop",
+      "type_id": 1,
+      "type_name": "公开电影",
+      "vod_remarks": "Blender 开源影片",
+      "vod_content": "来源：Blender 开源影片",
+      "vod_play_from": "IPTV VOD",
+      "vod_play_url": "正片$https://video.blender.org/object-storage/web_videos/264ff760-803e-430e-8d81-15648e904183-720.mp4"
+    }
+  ]
+}
