@@ -156,8 +156,26 @@
     {
       "kind": "live",
       "name": "CCTV-9",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-9",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-9",
       "url": "http://192.151.150.154/live/cctv9hd.m3u8",
       "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-9",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-9",
+      "url": "https://xykt-fix.github.io/Y77.m3u8",
+      "source": "Guovin｜IPv6",
       "tvg_id": "CCTV-9",
       "group": "央视频道",
       "tvg_name": ""
@@ -176,6 +194,15 @@
       "name": "CCTV-11",
       "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
       "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-11",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-11",
+      "url": "http://112.46.105.20:8009/hls/11/index.m3u8",
+      "source": "imDazui｜国内电视台",
       "tvg_id": "CCTV-11",
       "group": "央视频道",
       "tvg_name": ""
@@ -312,6 +339,15 @@
       "url": "http://112.46.105.20:8009/hls/15/index.m3u8",
       "source": "imDazui｜国内电视台",
       "tvg_id": "CCTV-15",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-16",
+      "url": "http://gmxw.7766.org:808/hls/169/index.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "CCTV-16",
       "group": "央视频道",
       "tvg_name": ""
     },
@@ -507,54 +543,9 @@
     {
       "kind": "live",
       "name": "内蒙古卫视",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "内蒙古卫视",
-      "group": "卫视频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
-      "name": "内蒙古卫视",
       "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "内蒙古卫视",
-      "group": "卫视频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
-      "name": "辽宁卫视",
-      "url": "http://204.12.221.218:8181/3m1080p/lnws.m3u8",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "辽宁卫视",
-      "group": "卫视频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
-      "name": "辽宁卫视",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "辽宁卫视",
-      "group": "卫视频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
-      "name": "辽宁卫视",
-      "url": "http://107.150.60.122/live/lnwshd.m3u8",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "辽宁卫视",
-      "group": "卫视频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
-      "name": "吉林卫视",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "吉林卫视",
       "group": "卫视频道",
       "tvg_name": ""
     },
@@ -615,16 +606,7 @@
     {
       "kind": "live",
       "name": "江苏卫视",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "江苏卫视",
-      "group": "卫视频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
-      "name": "江苏卫视",
-      "url": "http://204.12.221.218:8181/3m1080p/jsws.m3u8",
+      "url": "http://107.150.60.122/live/jswshd.m3u8",
       "source": "Guovin｜IPv4",
       "tvg_id": "江苏卫视",
       "group": "卫视频道",
@@ -686,15 +668,6 @@
     },
     {
       "kind": "live",
-      "name": "江西卫视",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "江西卫视",
-      "group": "卫视频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
       "name": "山东卫视",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd",
       "source": "Guovin｜IPv4",
@@ -717,15 +690,6 @@
       "url": "http://107.150.60.122/live/sdwshd.m3u8",
       "source": "Guovin｜IPv4",
       "tvg_id": "山东卫视",
-      "group": "卫视频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
-      "name": "河南卫视",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "河南卫视",
       "group": "卫视频道",
       "tvg_name": ""
     },
@@ -794,15 +758,6 @@
     },
     {
       "kind": "live",
-      "name": "广西卫视",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "广西卫视",
-      "group": "卫视频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
       "name": "重庆卫视",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd",
       "source": "Guovin｜IPv4",
@@ -825,24 +780,6 @@
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd",
       "source": "Guovin｜IPv4",
       "tvg_id": "四川卫视",
-      "group": "卫视频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
-      "name": "贵州卫视",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "贵州卫视",
-      "group": "卫视频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
-      "name": "贵州卫视",
-      "url": "http://204.12.221.218:8181/3m1080p/gzws.m3u8",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "贵州卫视",
       "group": "卫视频道",
       "tvg_name": ""
     },
@@ -875,15 +812,6 @@
     },
     {
       "kind": "live",
-      "name": "甘肃卫视",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "甘肃卫视",
-      "group": "卫视频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
       "name": "青海卫视",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws",
       "source": "Guovin｜IPv4",
@@ -896,6 +824,15 @@
       "name": "青海卫视",
       "url": "http://107.150.60.122/live/qhws.m3u8",
       "source": "Guovin｜IPv4",
+      "tvg_id": "青海卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "青海卫视",
+      "url": "https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8",
+      "source": "Guovin｜IPv6",
       "tvg_id": "青海卫视",
       "group": "卫视频道",
       "tvg_name": ""
@@ -1551,6 +1488,15 @@
     {
       "kind": "live",
       "name": "人间卫视",
+      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "人间卫视",
+      "group": "港澳台频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "人间卫视",
       "url": "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "人间卫视",
@@ -1559,10 +1505,10 @@
     },
     {
       "kind": "live",
-      "name": "BBC News Europe",
-      "url": "https://stream8.cinerama.uz/1251/tracks-v1a1/mono.m3u8",
-      "source": "英国与欧洲｜国际新闻",
-      "tvg_id": "BBC News Europe",
+      "name": "France 24 Español",
+      "url": "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8",
+      "source": "Free-TV｜国际新闻与公共频道",
+      "tvg_id": "France 24 Español",
       "group": "国际频道",
       "tvg_name": ""
     },
@@ -1572,6 +1518,15 @@
       "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8",
       "source": "美国｜公共与社区频道",
       "tvg_id": "PBS Kids",
+      "group": "国际频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "TVSA Government Channel",
+      "url": "https://edge-f.swagit.com/live/sanantoniotx/live-1-a/playlist.m3u8",
+      "source": "美国｜公共与社区频道",
+      "tvg_id": "TVSA Government Channel",
       "group": "国际频道",
       "tvg_name": ""
     },
@@ -1624,15 +1579,6 @@
     },
     {
       "kind": "vod",
-      "name": "Spring（春）",
-      "url": "https://video.blender.org/object-storage/web_videos/3d95fb3d-c866-42c8-9db1-fe82f48ccb95-720.mp4",
-      "source": "Blender 开源影片",
-      "tvg_id": "",
-      "group": "",
-      "tvg_name": ""
-    },
-    {
-      "kind": "vod",
       "name": "Coffee Run",
       "url": "https://video.blender.org/object-storage/web_videos/ff8fe61b-026f-4f07-b66b-2a790d6f6ab1-480.mp4",
       "source": "Blender 开源影片",
@@ -1644,6 +1590,15 @@
       "kind": "vod",
       "name": "WING IT!",
       "url": "https://video.blender.org/object-storage/web_videos/1be4c93c-1fd2-498d-adc7-50126823033e-480.mp4",
+      "source": "Blender 开源影片",
+      "tvg_id": "",
+      "group": "",
+      "tvg_name": ""
+    },
+    {
+      "kind": "vod",
+      "name": "Caminandes 3: Llamigos",
+      "url": "https://video.blender.org/object-storage/web_videos/23f3ef79-15dc-44c5-aa45-cf92e78a4509-720.mp4",
       "source": "Blender 开源影片",
       "tvg_id": "",
       "group": "",

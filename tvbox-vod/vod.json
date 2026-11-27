@@ -30,13 +30,6 @@
       "vod_remarks": "开源影片与预告｜Mux、W3C"
     },
     {
-      "vod_id": "2c2874b7a8309a61",
-      "vod_name": "Spring（春）",
-      "type_id": 1,
-      "type_name": "公开电影",
-      "vod_remarks": "Blender 开源影片"
-    },
-    {
       "vod_id": "60c25061db6ad39b",
       "vod_name": "Coffee Run",
       "type_id": 1,
@@ -46,6 +39,13 @@
     {
       "vod_id": "02d12856a5ef0aa3",
       "vod_name": "WING IT!",
+      "type_id": 1,
+      "type_name": "公开电影",
+      "vod_remarks": "Blender 开源影片"
+    },
+    {
+      "vod_id": "3b1a3b71822e3bb7",
+      "vod_name": "Caminandes 3: Llamigos",
       "type_id": 1,
       "type_name": "公开电影",
       "vod_remarks": "Blender 开源影片"
