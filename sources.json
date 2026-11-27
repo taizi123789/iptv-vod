@@ -1,0 +1,286 @@
+{
+  "workers": 16,
+  "timeout_seconds": 24,
+  "sources": [
+    {
+      "name": "中国大陆｜公共与地方频道",
+      "kind": "live",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
+      "match": [
+        "AndoTV.cn",
+        "AnhuiTV.cn",
+        "Anshun",
+        "BreadTV.cn",
+        "BRTV",
+        "CCTV4.",
+        "CCTV13.",
+        "CGTN",
+        "Chongqing",
+        "Fujian",
+        "Guangdong",
+        "Guangxi",
+        "Guizhou",
+        "Hainan",
+        "Hangzhou",
+        "Hubei",
+        "Hunan",
+        "Jiangsu",
+        "Jiangxi",
+        "Jilin",
+        "Liaoning",
+        "Ningxia",
+        "Qinghai",
+        "Shandong",
+        "Shanghai",
+        "Shanxi",
+        "Shenzhen",
+        "Sichuan",
+        "Tianjin",
+        "Xinjiang",
+        "Yunnan",
+        "Zhejiang"
+      ],
+      "exclude": [
+        "[Geo-blocked]"
+      ],
+      "limit": 72
+    },
+    {
+      "name": "台湾｜新闻与公共频道",
+      "kind": "live",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u",
+      "match": [
+        "DaAi",
+        "PTS",
+        "Hakka",
+        "TaiwanPlus",
+        "Taiwan Indigenous",
+        "TTV News",
+        "TVBS News",
+        "Formosa TV News",
+        "FTV News",
+        "CTS News",
+        "CGNTV",
+        "GOOD TV",
+        "Beautiful Life"
+      ],
+      "exclude": [
+        "[Geo-blocked]"
+      ],
+      "limit": 28
+    },
+    {
+      "name": "香港｜新闻与公共频道",
+      "kind": "live",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/hk.m3u",
+      "match": [
+        "RTHK",
+        "Phoenix",
+        "Bloomberg"
+      ],
+      "exclude": [
+        "[Geo-blocked]"
+      ],
+      "limit": 18
+    },
+    {
+      "name": "美国｜公共与社区频道",
+      "kind": "live",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us.m3u",
+      "match": [
+        "PBSKids.us",
+        "HCTV",
+        "NatickGovernment",
+        "TVSAGovernment",
+        "CityofMonroeGovernment",
+        "GovernmentTV16",
+        "Government Channel",
+        "Public Access",
+        "Public Media",
+        "NASA",
+        "Smithsonian",
+        "FNX",
+        "WORLD Channel",
+        "C-SPAN",
+        "CSPAN",
+        "Seattle Channel",
+        "UN Web TV"
+      ],
+      "exclude": [
+        "[Geo-blocked]"
+      ],
+      "limit": 34
+    },
+    {
+      "name": "英国与欧洲｜国际新闻",
+      "kind": "live",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk.m3u",
+      "match": [
+        "BBCNews",
+        "Bloomberg",
+        "GBNews",
+        "SkyNews",
+        "Reuters",
+        "France24",
+        "Euronews",
+        "DWEnglish",
+        "TRTWorld"
+      ],
+      "exclude": [
+        "[Geo-blocked]"
+      ],
+      "limit": 22
+    },
+    {
+      "name": "Free-TV｜国际新闻与公共频道",
+      "kind": "live",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+      "match": [
+        "Euronews",
+        "Al Jazeera",
+        "AlJazeera",
+        "France 24",
+        "France24",
+        "DW Deutsch",
+        "DW English",
+        "NHK World",
+        "NHKWorld",
+        "CNA",
+        "ABC News Australia",
+        "ABCNewsAustralia",
+        "PBS Kids",
+        "PBSKids",
+        "NASA",
+        "WeatherNation",
+        "TV5 Monde",
+        "TRT World"
+      ],
+      "exclude": [
+        "Ⓨ",
+        "Ⓣ",
+        "[Geo-blocked]"
+      ],
+      "limit": 33
+    },
+    {
+      "name": "经典电影｜PublicDomainM3U",
+      "kind": "vod",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/OnlineM3U/publicdomainm3u/main/movies.m3u",
+      "limit": 34
+    },
+    {
+      "name": "经典剧集｜PublicDomainM3U",
+      "kind": "vod",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/OnlineM3U/publicdomainm3u/main/series.m3u",
+      "limit": 12
+    },
+    {
+      "name": "开源电影｜AndroidX Media3",
+      "kind": "vod",
+      "format": "media3",
+      "url": "https://raw.githubusercontent.com/androidx/media/release/demos/main/src/main/assets/media.exolist.json",
+      "match": [
+        "Clear DASH / HD (MP4, H264)"
+      ]
+    },
+    {
+      "name": "Big Buck Bunny（HLS）",
+      "kind": "vod",
+      "format": "direct",
+      "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "group": "开源影片与预告｜Mux、W3C"
+    },
+    {
+      "name": "Big Buck Bunny 预告片（W3C）",
+      "kind": "vod",
+      "format": "direct",
+      "url": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+      "group": "开源影片与预告｜Mux、W3C"
+    },
+    {
+      "name": "Sintel 预告片（W3C）",
+      "kind": "vod",
+      "format": "direct",
+      "url": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+      "group": "开源影片与预告｜Mux、W3C"
+    },
+    {
+      "name": "Spring（春）",
+      "kind": "vod",
+      "format": "direct",
+      "group": "Blender 开源影片",
+      "url": "https://video.blender.org/object-storage/web_videos/3d95fb3d-c866-42c8-9db1-fe82f48ccb95-720.mp4"
+    },
+    {
+      "name": "Coffee Run",
+      "kind": "vod",
+      "format": "direct",
+      "group": "Blender 开源影片",
+      "url": "https://video.blender.org/object-storage/web_videos/ff8fe61b-026f-4f07-b66b-2a790d6f6ab1-480.mp4"
+    },
+    {
+      "name": "WING IT!",
+      "kind": "vod",
+      "format": "direct",
+      "group": "Blender 开源影片",
+      "url": "https://video.blender.org/object-storage/web_videos/1be4c93c-1fd2-498d-adc7-50126823033e-480.mp4"
+    },
+    {
+      "name": "Caminandes 3: Llamigos",
+      "kind": "vod",
+      "format": "direct",
+      "group": "Blender 开源影片",
+      "url": "https://video.blender.org/object-storage/web_videos/23f3ef79-15dc-44c5-aa45-cf92e78a4509-720.mp4"
+    },
+    {
+      "name": "Glass Half",
+      "kind": "vod",
+      "format": "direct",
+      "group": "Blender 开源影片",
+      "url": "https://video.blender.org/object-storage/web_videos/64222c8a-c4c7-4b3b-9850-7fb2078edcf6-720.mp4"
+    },
+    {
+      "name": "Agent 327: Operation Barbershop",
+      "kind": "vod",
+      "format": "direct",
+      "group": "Blender 开源影片",
+      "url": "https://video.blender.org/object-storage/web_videos/264ff760-803e-430e-8d81-15648e904183-720.mp4"
+    },
+    {
+      "name": "从国际空间站看地球",
+      "kind": "vod",
+      "format": "direct",
+      "group": "NASA 太空与科普影像",
+      "url": "https://images-assets.nasa.gov/video/Earth%20Views%20from%20the%20International%20Space%20Station/Earth%20Views%20from%20the%20International%20Space%20Station~medium.mp4"
+    },
+    {
+      "name": "毅力号登陆火星",
+      "kind": "vod",
+      "format": "direct",
+      "group": "NASA 太空与科普影像",
+      "url": "https://images-assets.nasa.gov/video/JPL-20210305-M2020f-0001Perseverance%20Lands%20on%20Mars%20UHD%20Master/JPL-20210305-M2020f-0001Perseverance%20Lands%20on%20Mars%20UHD%20Master~medium.mp4"
+    },
+    {
+      "name": "阿波罗 11 号登月对照影像",
+      "kind": "vod",
+      "format": "direct",
+      "group": "NASA 太空与科普影像",
+      "url": "https://images-assets.nasa.gov/video/Buzz_Descends_Comparison__720p/Buzz_Descends_Comparison__720p~medium.mp4"
+    },
+    {
+      "name": "Landsat 地球观测历史",
+      "kind": "vod",
+      "format": "direct",
+      "group": "NASA 太空与科普影像",
+      "url": "https://images-assets.nasa.gov/video/GSFC_20210930_NSL_Ep38_Landsat/GSFC_20210930_NSL_Ep38_Landsat~small.mp4"
+    }
+  ]
+}
