@@ -6,9 +6,9 @@
 
 | 内容 | 直接使用 | 内容范围 |
 | --- | --- | --- |
-| 直播 | [live.m3u](https://raw.githubusercontent.com/taizi123789/iptv-vod/main/live.m3u) | 中文频道、地方公共频道、国际新闻等 |
-| 点播 | [vod.m3u](https://raw.githubusercontent.com/taizi123789/iptv-vod/main/vod.m3u) | 开源动画、太空科普及通过检测的经典影视 |
-| 程序调用 | [catalog.json](https://raw.githubusercontent.com/taizi123789/iptv-vod/main/catalog.json) | `live` 和 `vod` 两个数组，每条包含标题、URL、来源和频道 ID |
+| 直播 | [live.m3u](https://raw.githubusercontent.com/taizi123789/iptv-vod/refs/heads/main/live.m3u) | 中文频道、地方公共频道、国际新闻等 |
+| 点播 | [vod.m3u](https://raw.githubusercontent.com/taizi123789/iptv-vod/refs/heads/main/vod.m3u) | 开源动画、太空科普及通过检测的经典影视 |
+| 程序调用 | [catalog.json](https://raw.githubusercontent.com/taizi123789/iptv-vod/refs/heads/main/catalog.json) | `live` 和 `vod` 两个数组，每条包含标题、URL、来源和频道 ID |
 
 在 VLC 中选择「媒体 → 打开网络串流」并粘贴链接。M3U 条目按来源分组。HLS、DASH、MP4 等媒体的实际播放取决于播放器支持和所在网络。
 
