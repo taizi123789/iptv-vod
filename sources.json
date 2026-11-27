@@ -220,33 +220,58 @@
       "per_channel": 3
     },
     {
+      "name": "电影天堂资源",
+      "kind": "vod",
+      "format": "apple-cms",
+      "url": "https://caiji.dyttzyapi.com/api.php/provide/vod",
+      "pages": 2,
+      "limit": 120
+    },
+    {
+      "name": "非凡资源",
+      "kind": "vod",
+      "format": "apple-cms",
+      "url": "https://api.ffzyapi.com/api.php/provide/vod",
+      "pages": 2,
+      "limit": 120
+    },
+    {
+      "name": "光速资源",
+      "kind": "vod",
+      "format": "apple-cms",
+      "url": "https://api.guangsuapi.com/api.php/provide/vod",
+      "pages": 2,
+      "limit": 120
+    },
+    {
+      "name": "量子资源",
+      "kind": "vod",
+      "format": "apple-cms",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "pages": 2,
+      "limit": 120
+    },
+    {
+      "name": "素博资源",
+      "kind": "vod",
+      "format": "apple-cms",
+      "url": "https://subocaiji.com/api.php/provide/vod",
+      "pages": 2,
+      "limit": 120
+    },
+    {
       "name": "经典电影｜PublicDomainM3U",
       "kind": "vod",
       "format": "m3u",
       "url": "https://raw.githubusercontent.com/OnlineM3U/publicdomainm3u/main/movies.m3u",
-      "limit": 34,
-      "allowed_titles": [
-        "Popeye the Sailor meets Sinbad the Sailor (1936)",
-        "Charlie Chaplin's 'The Vagabond' (1916)",
-        "Charlie Chaplin's 'The Pawnshop' (1916)",
-        "Charlie Chaplin's 'The Rink' (1916)",
-        "Charlie Chaplin's 'The Floorwalker' (1916)",
-        "Charlie Chaplin's 'The Cure' (1917)",
-        "Charlie Chaplin's 'The Count' (1916)",
-        "Charlie Chaplin's 'One A.M.' (1916)",
-        "Charlie Chaplin's 'Kids Auto Race At Venice' (1914)",
-        "Mr. Robinson Crusoe (1932)"
-      ]
+      "limit": 34
     },
     {
       "name": "经典剧集｜PublicDomainM3U",
       "kind": "vod",
       "format": "m3u",
       "url": "https://raw.githubusercontent.com/OnlineM3U/publicdomainm3u/main/series.m3u",
-      "limit": 12,
-      "allowed_titles": [
-        "The Beverly Hillbillies - S01E01: The Clampetts Strike Oil (1962)"
-      ]
+      "limit": 12
     },
     {
       "name": "开源电影｜AndroidX Media3",
@@ -254,9 +279,6 @@
       "format": "media3",
       "url": "https://raw.githubusercontent.com/androidx/media/release/demos/main/src/main/assets/media.exolist.json",
       "match": [
-        "Clear DASH / HD (MP4, H264)"
-      ],
-      "allowed_titles": [
         "Clear DASH / HD (MP4, H264)"
       ]
     },

@@ -63,12 +63,8 @@ jobs:
           if ($result -ne 0 -or $report.published_counts.live -lt 1 -or $report.published_counts.vod -lt 1) {
             throw 'The refresh must produce both live and VOD entries.'
           }
-          $tvbox = Get-Content tvbox.json -Raw -Encoding utf8 | ConvertFrom-Json
-          $vod = Get-Content tvbox-vod/vod.json -Raw -Encoding utf8 | ConvertFrom-Json
-          if ($tvbox.lives.Count -lt 1 -or $tvbox.sites.Count -lt 1 -or $vod.list.Count -lt 1) {
-            throw 'The TVBox subscription must contain usable live and VOD lists.'
-          }
-          "- TVBox VOD entries: $($vod.list.Count)" | Tee-Object -FilePath $env:GITHUB_STEP_SUMMARY -Append
+          $catalogue = Get-Content catalog.json -Raw -Encoding utf8 | ConvertFrom-Json
+          $catalogue.vod | Group-Object source | Format-Table Count, Name
 
       - name: Publish verified subscriptions
         if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'schedule' || inputs.publish)

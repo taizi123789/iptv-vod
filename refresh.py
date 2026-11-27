@@ -4,8 +4,9 @@ from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager
 from dataclasses import asdict, dataclass, replace
 from datetime import datetime, timedelta, timezone
-from hashlib import sha256
+from html import unescape
 import ipaddress
+from itertools import zip_longest
 import json
 import msvcrt
 import os
@@ -16,7 +17,7 @@ import sys
 from time import sleep
 import unicodedata
 from urllib.error import HTTPError
-from urllib.parse import parse_qsl, quote, unquote, urljoin, urlsplit
+from urllib.parse import parse_qsl, quote, unquote, urlencode, urljoin, urlsplit
 from urllib.request import Request, urlopen
 
 from imageio_ffmpeg import get_ffmpeg_exe
@@ -25,9 +26,8 @@ from imageio_ffmpeg import get_ffmpeg_exe
 ROOT = Path(__file__).resolve().parent
 STATE = ROOT / ".state"
 KINDS = ("live", "vod")
-OUTPUTS = ("live.m3u", "live.txt", "vod.m3u", "catalog.json", "README.md", "tvbox.json", "tvbox-vod")
+OUTPUTS = ("live.m3u", "live.txt", "vod.m3u", "catalog.json", "README.md")
 BEIJING_TIME = timezone(timedelta(hours=8))
-SUBSCRIPTION_BASE = "https://raw.githubusercontent.com/taizi123789/iptv-vod/refs/heads/main/"
 MAX_FEED_BYTES = 4 * 1024 * 1024
 FEED_CACHE_MAX_AGE = timedelta(days=7)
 PRIVATE_QUERY_KEYS = {
@@ -35,8 +35,8 @@ PRIVATE_QUERY_KEYS = {
     "signature", "sig", "token",
 }
 ADULT_METADATA = re.compile(
-    r"成人|色情|情色|限制級|限制级|深夜福利|"
-    r"(?<![a-z0-9])(?:adult|adults|nsfw|xxx|porn\w*|erotic\w*|sex|18\s*\+|r18|jav|"
+    r"成人|色情|情色|限制級|限制级|深夜福利|伦理片|倫理片|里番|裏番|无码|無碼|"
+    r"(?<![a-z0-9])(?:adult|adults|nsfw|xxx|porn\w*|erotic\w*|hentai|18\s*\+|r18|jav|"
     r"playboy|penthouse|hustler|brazzers|red[\W_]*light)(?![a-z0-9])",
     re.IGNORECASE,
 )
@@ -54,7 +54,7 @@ class Stream:
 
 
 def is_adult(*fields):
-    return any(ADULT_METADATA.search(unicodedata.normalize("NFKC", unquote(field))) for field in fields)
+    return any(ADULT_METADATA.search(unicodedata.normalize("NFKC", unescape(unquote(field)))) for field in fields)
 
 
 def channel_key(label):
@@ -195,6 +195,56 @@ def listed_url(source):
     return max(links)
 
 
+def cms_streams(item, source):
+    title = str(item.get("vod_name") or "").strip()
+    group = str(item.get("type_name") or "").strip()
+    labels = [str(item.get(key) or "") for key in (
+        "vod_sub", "vod_class", "vod_tag", "vod_remarks", "vod_play_from", "vod_play_note",
+    )]
+    if not title or group in {"伦理", "倫理", "福利", "写真", "福利片", "伦理片", "倫理片"}:
+        return []
+    if is_adult(title, group, *labels):
+        return []
+
+    streams = []
+    for line in str(item.get("vod_play_url") or "").split("$$$"):
+        for entry in line.split("#"):
+            episode, delimiter, url = entry.partition("$")
+            if not delimiter:
+                url, episode = episode, ""
+            url = unescape(url.strip())
+            episode = episode.strip()
+            if not public_http_url(url) or is_adult(episode, url):
+                continue
+            name = f"{title} {episode}" if episode and episode != "正片" else title
+            streams.append(Stream("vod", name, url, source, group=group))
+    streams.sort(key=lambda stream: not urlsplit(stream.url).path.lower().endswith((".m3u8", ".mp4", ".mpd")))
+    return streams
+
+
+def collect_cms(source, url):
+    shows = []
+    for page in range(1, source["pages"] + 1):
+        query = urlencode({"ac": "detail", "pg": page})
+        separator = "&" if "?" in url else "?"
+        _, body = read_feed(f"{url}{separator}{query}")
+        data = json.loads(body)
+        entries = data.get("list") if isinstance(data, dict) else None
+        if not isinstance(entries, list):
+            raise ValueError("invalid Apple CMS response")
+        if not entries:
+            break
+        for entry in entries:
+            if isinstance(entry, dict):
+                streams = cms_streams(entry, source["name"])
+                if streams:
+                    shows.append(streams)
+    if not shows:
+        raise ValueError("no matching public streams in Apple CMS feed")
+    # Give each show a chance before longer series fill the source's probe allowance.
+    return [stream for batch in zip_longest(*shows) for stream in batch if stream is not None]
+
+
 def collect(source):
     name, kind = (source[key] for key in ("name", "kind"))
     url = listed_url(source)
@@ -205,6 +255,8 @@ def collect(source):
         raise ValueError("invalid category or source URL")
     if format_name == "direct":
         return [Stream(kind, name, url, source.get("group", name))]
+    if format_name == "apple-cms" and kind == "vod":
+        return collect_cms(source, url)
 
     base, content = read_feed(url)
     if format_name == "m3u":
@@ -222,10 +274,7 @@ def collect(source):
         raise ValueError(f"unsupported source format {format_name}")
 
     candidates = []
-    allowed_titles = set(source.get("allowed_titles", []))
     for title, tvg_id, group, tvg_name, entry_url in entries:
-        if kind == "vod" and title not in allowed_titles:
-            continue
         label = f"{title} {tvg_id}".casefold()
         if selectors and not any(value in label for value in selectors):
             continue
@@ -307,60 +356,6 @@ def write_catalogue(catalogue):
     )
 
 
-def write_tvbox(catalogue):
-    directory = ROOT / "tvbox-vod"
-    directory.mkdir(exist_ok=True)
-    videos = []
-    active = {directory / "vod.json"}
-    for stream in catalogue["vod"]:
-        if not urlsplit(stream.url).path.lower().endswith((".mp4", ".m3u8")):
-            continue
-        vod_id = sha256(stream.url.encode("utf-8")).hexdigest()[:16]
-        video = {
-            "vod_id": vod_id,
-            "vod_name": stream.name,
-            "type_id": 1,
-            "type_name": "公开电影",
-            "vod_remarks": stream.source,
-        }
-        videos.append(video)
-        detail = {
-            **video,
-            "vod_content": f"来源：{stream.source}",
-            "vod_play_from": "IPTV VOD",
-            "vod_play_url": f"正片${stream.url}",
-        }
-        path = directory / f"vod{vod_id}.json"
-        write_atomic(path, json_text({"code": 1, "list": [detail]}))
-        active.add(path)
-
-    index = {
-        "code": 1,
-        "pagecount": 1,
-        "class": [{"type_id": 1, "type_name": "公开电影"}] if videos else [],
-        "list": videos,
-    }
-    write_atomic(directory / "vod.json", json_text(index))
-    for path in directory.glob("vod*.json"):
-        if path not in active and re.fullmatch(r"vod[0-9a-f]{16}\.json", path.name):
-            path.unlink()
-
-    subscription = {"name": "IPTV VOD", "sites": [], "lives": []}
-    if catalogue["live"]:
-        subscription["lives"].append({"name": "IPTV VOD 直播", "type": 0, "url": SUBSCRIPTION_BASE + "live.m3u"})
-    if videos:
-        subscription["sites"].append({
-            "key": "iptv-vod-public",
-            "name": "IPTV VOD 公开点播",
-            "type": 3,
-            "api": SUBSCRIPTION_BASE + "tvbox-vod/vod{ids}.json",
-            "searchable": 0,
-            "quickSearch": 0,
-            "filterable": 1,
-        })
-    write_atomic(ROOT / "tvbox.json", json_text(subscription))
-
-
 def refresh():
     config = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
     ffmpeg = get_ffmpeg_exe()
@@ -423,7 +418,6 @@ def refresh():
     ready = any(catalogue.values())
     if ready:
         write_catalogue(catalogue)
-        write_tvbox(catalogue)
     finished_at = datetime.now().astimezone()
     if ready:
         update_readme(finished_at)
