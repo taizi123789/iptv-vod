@@ -9,6 +9,13 @@
     },
     {
       "kind": "live",
+      "name": "Anhui TV (1080p)",
+      "url": "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8",
+      "source": "中国大陆｜公共与地方频道",
+      "tvg_id": "AnhuiTV.cn@SD"
+    },
+    {
+      "kind": "live",
       "name": "Bread TV面包台 (720p)",
       "url": "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8",
       "source": "中国大陆｜公共与地方频道",
@@ -149,6 +156,13 @@
     },
     {
       "kind": "live",
+      "name": "Beautiful Life TV (720p)",
+      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8",
+      "source": "台湾｜新闻与公共频道",
+      "tvg_id": "BeautifulLifeTV.tw@SD"
+    },
+    {
+      "kind": "live",
       "name": "PBS Kids (720p)",
       "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8",
       "source": "美国｜公共与社区频道",
@@ -170,31 +184,17 @@
     },
     {
       "kind": "live",
-      "name": "BBC News North America (576p)",
-      "url": "https://tvsen1.aynaott.com/shn6jGTk/index.m3u8",
-      "source": "英国与欧洲｜国际新闻",
-      "tvg_id": "BBCNews.uk@NorthAmerica"
-    },
-    {
-      "kind": "live",
-      "name": "BBC News South Asia (720p)",
-      "url": "https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8",
-      "source": "英国与欧洲｜国际新闻",
-      "tvg_id": "BBCNews.uk@SouthAsia"
-    },
-    {
-      "kind": "live",
-      "name": "BBC News UK HD (720p)",
-      "url": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8",
-      "source": "英国与欧洲｜国际新闻",
-      "tvg_id": "BBCNews.uk@UKHD"
-    },
-    {
-      "kind": "live",
       "name": "TRT World",
       "url": "https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8",
       "source": "Free-TV｜国际新闻与公共频道",
       "tvg_id": "TRTWorld.tr"
+    },
+    {
+      "kind": "live",
+      "name": "WeatherNation",
+      "url": "https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8",
+      "source": "Free-TV｜国际新闻与公共频道",
+      "tvg_id": "WeatherNation.us"
     },
     {
       "kind": "live",
@@ -347,6 +347,13 @@
       "kind": "live",
       "name": "内蒙古卫视",
       "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": ""
+    },
+    {
+      "kind": "live",
+      "name": "人间卫视",
+      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": ""
     },
