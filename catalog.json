@@ -2,402 +2,1605 @@
   "live": [
     {
       "kind": "live",
-      "name": "Ando TV (1080p)",
-      "url": "http://play.kankanlive.com/live/1711956137852982.m3u8",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "AndoTV.cn@SD"
+      "name": "CCTV-1",
+      "url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-1",
+      "group": "央视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
-      "name": "Anhui TV (1080p)",
-      "url": "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "AnhuiTV.cn@SD"
+      "name": "CCTV-1",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv1.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-1",
+      "group": "央视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
-      "name": "Bread TV面包台 (720p)",
-      "url": "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "BreadTV.cn@SD"
+      "name": "CCTV-1",
+      "url": "http://173.208.212.130:8181/720p/cctv1.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-1",
+      "group": "央视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
-      "name": "CCTV-13 (720p)",
+      "name": "CCTV-2",
+      "url": "http://107.150.60.122/live/cctv2hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-2",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-3",
+      "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-3",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-3",
+      "url": "http://107.150.60.122/live/cctv3hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-3",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-3",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-3",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-4",
+      "url": "http://74.91.26.218:82/live/cctv4hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-4",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-4",
+      "url": "http://107.150.60.122/live/cctv4hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-4",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-5",
+      "url": "http://107.150.60.122/live/cctv5hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-5",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-5",
+      "url": "http://112.46.105.20:8009/hls/503/index.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "CCTV-5",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-6",
+      "url": "http://74.91.26.218:82/live/cctv6hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-6",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-7",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-7",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-7",
+      "url": "http://107.150.60.122/live/cctv7hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-7",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-7",
+      "url": "http://183.11.239.36:808/hls/25/index.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "CCTV-7",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-8",
+      "url": "http://173.208.212.130:8181/720p/cctv8.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-8",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-9",
+      "url": "http://74.91.26.218:82/live/cctv9hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-9",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-9",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-9",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-9",
+      "url": "http://192.151.150.154/live/cctv9hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-9",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-9",
+      "url": "https://xykt-fix.github.io/Y77.m3u8",
+      "source": "Guovin｜IPv6",
+      "tvg_id": "CCTV-9",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-10",
+      "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-10",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-11",
+      "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-11",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-11",
+      "url": "http://112.46.105.20:8009/hls/11/index.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "CCTV-11",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-12",
+      "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-12",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-13",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-13",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-13",
       "url": "http://74.91.26.218:82/live/cctv13hd.m3u8",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "CCTV13.cn@SD"
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-13",
+      "group": "央视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
-      "name": "CGTN (1080p)",
+      "name": "CCTV-13",
+      "url": "http://112.46.105.20:8009/hls/13/index.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "CCTV-13",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-13",
+      "url": "https://event.pull.hebtv.com/jishi/cp1.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "CCTV-13",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-13",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "CCTV-13",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-14",
+      "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-14",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-14",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-14",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-14",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv14.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-14",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-14",
+      "url": "http://112.46.105.20:8009/hls/14/index.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "CCTV-14",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-14",
+      "url": "https://event.pull.hebtv.com/jishi/cp2.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "CCTV-14",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-15",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-15",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-15",
+      "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-15",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-15",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv15.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-15",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-15",
+      "url": "http://112.46.105.20:8009/hls/15/index.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "CCTV-15",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-17",
+      "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-17",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CGTN",
       "url": "https://english-livebkali.cgtn.com/live/encgtn.m3u8",
       "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "CGTN.cn@SD"
+      "tvg_id": "CGTN",
+      "group": "央视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
-      "name": "CGTN (720p)",
+      "name": "CGTN",
       "url": "https://0472.org/hls/cgtn.m3u8",
       "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "CGTN.cn@SD"
-    },
-    {
-      "kind": "live",
-      "name": "CGTN Arabic (1080p)",
-      "url": "https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "CGTNArabic.cn@SD"
-    },
-    {
-      "kind": "live",
-      "name": "CGTN French (1080p)",
-      "url": "https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "CGTNFrench.cn@SD"
-    },
-    {
-      "kind": "live",
-      "name": "CGTN Russian (1080p)",
-      "url": "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "CGTNRussian.cn@SD"
-    },
-    {
-      "kind": "live",
-      "name": "CGTN Spanish (1080p)",
-      "url": "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "CGTNSpanish.cn@SD"
-    },
-    {
-      "kind": "live",
-      "name": "Hunan Economy Channel",
-      "url": "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "HunanEconomyChannel.cn@SD"
-    },
-    {
-      "kind": "live",
-      "name": "Hunan TV (2160p)",
-      "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "HunanTV.cn@SD"
-    },
-    {
-      "kind": "live",
-      "name": "Jiangsu Public & News Channel",
-      "url": "https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "JiangsuPublicNewsChannel.cn@SD"
-    },
-    {
-      "kind": "live",
-      "name": "Jilin City Channel",
-      "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "JilinCityChannel.cn@SD"
-    },
-    {
-      "kind": "live",
-      "name": "Jilin Lifestyle Channel",
-      "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "JilinLifestyleChannel.cn@SD"
-    },
-    {
-      "kind": "live",
-      "name": "Jilin Movie Channel",
-      "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "JilinMovieChannel.cn@SD"
-    },
-    {
-      "kind": "live",
-      "name": "Jilin Rural Channel",
-      "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "JilinRuralChannel.cn@SD"
-    },
-    {
-      "kind": "live",
-      "name": "Xinjiang TV 2",
-      "url": "https://hls.quklive.com/live/play-sh-21.quklive.com/1777511615189085.m3u8?auth_key=2092871636-a39d8614688744d0b170b856b086ba80-0-33900446b83fa0b5befeb6bedbcd51a0",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "XinjiangTV2.cn@SD"
-    },
-    {
-      "kind": "live",
-      "name": "Xinjiang TV 2",
-      "url": "https://infolive.hongshannet.cn/RedHillEye/1781077833267957853648adb1cc9957853648adb1cc9.m3u8?auth_key=1812613833-0-0-4dabcc60fbe41e40712b37dbf24dc877",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "XinjiangTV2.cn@SD"
-    },
-    {
-      "kind": "live",
-      "name": "Xinjiang TV 3",
-      "url": "http://218.84.35.38:3000/m3u8/live/tctv-2/index.m3u8",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "XinjiangTV3.cn@SD"
-    },
-    {
-      "kind": "live",
-      "name": "Xinjiang TV 3",
-      "url": "https://st-video.xjmty.com/fs/livedit/e55abfa37af26e19/8ce9971c2177b3dd.m3u8",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "XinjiangTV3.cn@SD"
-    },
-    {
-      "kind": "live",
-      "name": "Zhejiang TV International",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
-      "source": "中国大陆｜公共与地方频道",
-      "tvg_id": "ZhejiangInternationalChannel.cn@SD"
-    },
-    {
-      "kind": "live",
-      "name": "Beautiful Life TV (720p)",
-      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8",
-      "source": "台湾｜新闻与公共频道",
-      "tvg_id": "BeautifulLifeTV.tw@SD"
-    },
-    {
-      "kind": "live",
-      "name": "PBS Kids (720p)",
-      "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8",
-      "source": "美国｜公共与社区频道",
-      "tvg_id": "PBSKids.us@SD"
-    },
-    {
-      "kind": "live",
-      "name": "TVSA Government Channel (720p)",
-      "url": "https://edge-f.swagit.com/live/sanantoniotx/live-1-a/playlist.m3u8",
-      "source": "美国｜公共与社区频道",
-      "tvg_id": "TVSAGovernmentChannel.us@SD"
-    },
-    {
-      "kind": "live",
-      "name": "UN Web TV (540p)",
-      "url": "https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8",
-      "source": "美国｜公共与社区频道",
-      "tvg_id": "UNWebTV.us@SD"
-    },
-    {
-      "kind": "live",
-      "name": "TRT World",
-      "url": "https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8",
-      "source": "Free-TV｜国际新闻与公共频道",
-      "tvg_id": "TRTWorld.tr"
-    },
-    {
-      "kind": "live",
-      "name": "WeatherNation",
-      "url": "https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8",
-      "source": "Free-TV｜国际新闻与公共频道",
-      "tvg_id": "WeatherNation.us"
-    },
-    {
-      "kind": "live",
-      "name": "France 24 Español",
-      "url": "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8",
-      "source": "Free-TV｜国际新闻与公共频道",
-      "tvg_id": "France24Espanol.fr"
+      "tvg_id": "CGTN",
+      "group": "央视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
       "name": "CGTN",
       "url": "http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
+      "tvg_id": "CGTN",
+      "group": "央视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
-      "name": "CGTN法语",
+      "name": "CGTN 纪录",
+      "url": "https://0472.org/hls/cgtnd.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "CGTN 纪录",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CGTN 纪录",
+      "url": "https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "CGTN 纪录",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CGTN 法语",
+      "url": "https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8",
+      "source": "中国大陆｜公共与地方频道",
+      "tvg_id": "CGTN 法语",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CGTN 法语",
       "url": "http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
+      "tvg_id": "CGTN 法语",
+      "group": "央视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
-      "name": "CGTN西语",
+      "name": "CGTN 西语",
+      "url": "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8",
+      "source": "中国大陆｜公共与地方频道",
+      "tvg_id": "CGTN 西语",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CGTN 西语",
       "url": "https://0472.org/hls/cgtnx.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
+      "tvg_id": "CGTN 西语",
+      "group": "央视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
-      "name": "CGTN阿语",
+      "name": "CGTN 阿语",
+      "url": "https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8",
+      "source": "中国大陆｜公共与地方频道",
+      "tvg_id": "CGTN 阿语",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CGTN 阿语",
       "url": "https://0472.org/hls/cgtna.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
+      "tvg_id": "CGTN 阿语",
+      "group": "央视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
-      "name": "东方卫视",
-      "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
+      "name": "CGTN 俄语",
+      "url": "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8",
+      "source": "中国大陆｜公共与地方频道",
+      "tvg_id": "CGTN 俄语",
+      "group": "央视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
-      "name": "东方卫视",
-      "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
+      "name": "北京卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "北京卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
-      "name": "东南卫视",
-      "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
+      "name": "天津卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "天津卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
-      "name": "广东卫视",
-      "url": "https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
+      "name": "天津卫视",
+      "url": "http://107.150.60.122/live/tjwshd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "天津卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
-      "name": "湖南卫视",
-      "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
+      "name": "河北卫视",
+      "url": "https://event.pull.hebtv.com/live/live101.m3u8",
+      "source": "Guovin｜IPv6",
+      "tvg_id": "河北卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "河北卫视",
+      "url": "http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8",
+      "source": "Guovin｜IPv6",
+      "tvg_id": "河北卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "山西卫视",
+      "url": "http://107.150.60.122/live/sxwshd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "山西卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
       "name": "山西卫视",
       "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
+      "tvg_id": "山西卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
       "name": "山西卫视",
       "url": "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
+      "tvg_id": "山西卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
-      "name": "新疆卫视",
-      "url": "http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
-    },
-    {
-      "kind": "live",
-      "name": "延边卫视",
-      "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
-    },
-    {
-      "kind": "live",
-      "name": "延边卫视",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
-    },
-    {
-      "kind": "live",
-      "name": "延边卫视",
-      "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
-    },
-    {
-      "kind": "live",
-      "name": "浙江卫视",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
-    },
-    {
-      "kind": "live",
-      "name": "浙江卫视",
-      "url": "http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
-    },
-    {
-      "kind": "live",
-      "name": "浙江卫视",
-      "url": "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
-    },
-    {
-      "kind": "live",
-      "name": "浙江卫视",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
-    },
-    {
-      "kind": "live",
-      "name": "安多卫视",
-      "url": "https://liveout.xntv.tv/a65jur/96iln2.m3u8",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
+      "name": "内蒙古卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "内蒙古卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
       "name": "内蒙古卫视",
       "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
+      "tvg_id": "内蒙古卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
-      "name": "人间卫视",
-      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
+      "name": "辽宁卫视",
+      "url": "http://204.12.221.218:8181/3m1080p/lnws.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "辽宁卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "辽宁卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "辽宁卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "辽宁卫视",
+      "url": "http://107.150.60.122/live/lnwshd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "辽宁卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "吉林卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "吉林卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "黑龙江卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "黑龙江卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "东方卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "东方卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "东方卫视",
+      "url": "http://107.150.60.122/live/dfwshd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "东方卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "东方卫视",
+      "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
+      "tvg_id": "东方卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
-      "name": "人间卫视",
-      "url": "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u",
+      "name": "东方卫视",
+      "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
+      "tvg_id": "东方卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
-      "name": "东方卫视4K",
+      "name": "东方卫视",
       "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
+      "tvg_id": "东方卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
-      "name": "七台河新闻综合",
-      "url": "http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8",
+      "name": "江苏卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "江苏卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "江苏卫视",
+      "url": "http://204.12.221.218:8181/3m1080p/jsws.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "江苏卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "江苏卫视",
+      "url": "http://107.150.60.122/live/jswshd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "江苏卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江卫视",
+      "url": "http://107.150.60.122/live/zjwshd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "浙江卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "浙江卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江卫视",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "浙江卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江卫视",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+      "source": "ngo5 目录｜iptv_alive",
+      "tvg_id": "浙江卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江卫视",
+      "url": "http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
+      "tvg_id": "浙江卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "安徽卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "安徽卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "江西卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "江西卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "山东卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "山东卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "山东卫视",
+      "url": "http://198.204.228.26/live/sdwshd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "山东卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "山东卫视",
+      "url": "http://107.150.60.122/live/sdwshd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "山东卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "河南卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "河南卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "湖北卫视",
+      "url": "http://107.150.60.122/live/hbwshd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "湖北卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "湖北卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "湖北卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "湖南卫视",
+      "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "湖南卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "湖南卫视",
+      "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "湖南卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "湖南卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "湖南卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "广东卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "广东卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "广东卫视",
+      "url": "https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "广东卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "广西卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "广西卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "重庆卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "重庆卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "重庆卫视",
+      "url": "http://107.150.60.122/live/cqwshd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "重庆卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "四川卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "四川卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "贵州卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "贵州卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "贵州卫视",
+      "url": "http://204.12.221.218:8181/3m1080p/gzws.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "贵州卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "云南卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "云南卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "陕西卫视",
+      "url": "http://107.150.60.122/live/snwshd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "陕西卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "甘肃卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "甘肃卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "青海卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "青海卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "青海卫视",
+      "url": "http://107.150.60.122/live/qhws.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "青海卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "青海卫视",
+      "url": "https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8",
+      "source": "Guovin｜IPv6",
+      "tvg_id": "青海卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "新疆卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xjws",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "新疆卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "新疆卫视",
+      "url": "http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "新疆卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "深圳卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "深圳卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "深圳卫视",
+      "url": "http://107.150.60.122/live/szwshd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "深圳卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "东南卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "东南卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "东南卫视",
+      "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "东南卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "厦门卫视",
+      "url": "http://198.204.228.26/live/xmws.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "厦门卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "延边卫视",
+      "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "延边卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "延边卫视",
+      "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "延边卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "延边卫视",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "延边卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "安多卫视",
+      "url": "http://play.kankanlive.com/live/1711956137852982.m3u8",
+      "source": "中国大陆｜公共与地方频道",
+      "tvg_id": "安多卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "安多卫视",
+      "url": "https://liveout.xntv.tv/a65jur/96iln2.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "安多卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江新闻",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "浙江新闻",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江新闻",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "浙江新闻",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江新闻",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "浙江新闻",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江新闻",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+      "source": "ngo5 目录｜iptv_alive",
+      "tvg_id": "浙江新闻",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江新闻",
+      "url": "http://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "浙江新闻",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江少儿",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "浙江少儿",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江少儿",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
+      "source": "ngo5 目录｜iptv_alive",
+      "tvg_id": "浙江少儿",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江少儿",
+      "url": "http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "浙江少儿",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江国际",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "浙江国际",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江国际",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+      "source": "ngo5 目录｜iptv_alive",
+      "tvg_id": "浙江国际",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江国际",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
+      "source": "中国大陆｜公共与地方频道",
+      "tvg_id": "浙江国际",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江国际",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "浙江国际",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江国际",
+      "url": "http://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "浙江国际",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江钱江都市",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
+      "source": "ngo5 目录｜iptv_alive",
+      "tvg_id": "浙江钱江都市",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江钱江都市",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "浙江钱江都市",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江钱江都市",
+      "url": "http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "浙江钱江都市",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江钱江都市",
+      "url": "http://ali-xwl.cztv.com/live/channel02720Plxw.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "浙江钱江都市",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江经济生活",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+      "source": "ngo5 目录｜iptv_alive",
+      "tvg_id": "浙江经济生活",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江经济生活",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "浙江经济生活",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江经济生活",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "浙江经济生活",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江经济生活",
+      "url": "http://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "浙江经济生活",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江教科影院",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "浙江教科影院",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江民生休闲",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
+      "source": "ngo5 目录｜iptv_alive",
+      "tvg_id": "浙江民生休闲",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江民生休闲",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "浙江民生休闲",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江民生休闲",
+      "url": "http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "浙江民生休闲",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "中国蓝新闻",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "中国蓝新闻",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "中国蓝新闻",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8",
+      "source": "ngo5 目录｜iptv_alive",
+      "tvg_id": "中国蓝新闻",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "上虞新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "上虞新闻综合",
+      "group": "地方频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
       "name": "上虞新闻综合",
       "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "上虞新闻综合",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "萧山新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "萧山新闻综合",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "萧山新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "萧山新闻综合",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "萧山新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "萧山新闻综合",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "嘉兴新闻综合",
+      "url": "http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
+      "tvg_id": "嘉兴新闻综合",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "嘉兴新闻综合",
+      "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "嘉兴新闻综合",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "诸暨新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "诸暨新闻综合",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "诸暨新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "诸暨新闻综合",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "嵊州新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "嵊州新闻综合",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "嵊州新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "嵊州新闻综合",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "嵊州新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "嵊州新闻综合",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "七台河新闻综合",
+      "url": "http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "七台河新闻综合",
+      "group": "地方频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
       "name": "东莞新闻综合",
       "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
+      "tvg_id": "东莞新闻综合",
+      "group": "地方频道",
+      "tvg_name": ""
     },
     {
       "kind": "live",
-      "name": "中国蓝新闻",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8",
+      "name": "广东新闻",
+      "url": "http://173.208.234.146/live/gdxw.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "广东新闻",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "广东新闻",
+      "url": "http://74.91.26.218:82/live/gdxw.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "广东新闻",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "广东珠江",
+      "url": "http://173.208.234.146/live/gdzj.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "广东珠江",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "广东珠江",
+      "url": "http://74.91.26.218:82/live/gdzj.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "广东珠江",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "广东体育",
+      "url": "http://173.208.234.146/live/gdty.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "广东体育",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "广州新闻",
+      "url": "http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3",
       "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": ""
+      "tvg_id": "广州新闻",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "苏州新闻综合",
+      "url": "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "苏州新闻综合",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "南京新闻综合",
+      "url": "http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "南京新闻综合",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "湖南经视",
+      "url": "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8",
+      "source": "中国大陆｜公共与地方频道",
+      "tvg_id": "湖南经视",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "吉林都市",
+      "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8",
+      "source": "中国大陆｜公共与地方频道",
+      "tvg_id": "吉林都市",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "吉林生活",
+      "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8",
+      "source": "中国大陆｜公共与地方频道",
+      "tvg_id": "吉林生活",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "吉林乡村",
+      "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8",
+      "source": "中国大陆｜公共与地方频道",
+      "tvg_id": "吉林乡村",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "重庆新闻",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqxw",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "重庆新闻",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "新疆维语综合",
+      "url": "https://hls.quklive.com/live/play-sh-21.quklive.com/1777511615189085.m3u8?auth_key=2092871636-a39d8614688744d0b170b856b086ba80-0-33900446b83fa0b5befeb6bedbcd51a0",
+      "source": "中国大陆｜公共与地方频道",
+      "tvg_id": "新疆维语综合",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "新疆维语综合",
+      "url": "https://infolive.hongshannet.cn/RedHillEye/1781077833267957853648adb1cc9957853648adb1cc9.m3u8?auth_key=1812613833-0-0-4dabcc60fbe41e40712b37dbf24dc877",
+      "source": "中国大陆｜公共与地方频道",
+      "tvg_id": "新疆维语综合",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "江苏公共新闻",
+      "url": "https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8",
+      "source": "中国大陆｜公共与地方频道",
+      "tvg_id": "江苏公共新闻",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "凤凰中文",
+      "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "凤凰中文",
+      "group": "港澳台频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "人间卫视",
+      "url": "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "人间卫视",
+      "group": "港澳台频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "France 24 Español",
+      "url": "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8",
+      "source": "Free-TV｜国际新闻与公共频道",
+      "tvg_id": "France 24 Español",
+      "group": "国际频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "PBS Kids",
+      "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8",
+      "source": "美国｜公共与社区频道",
+      "tvg_id": "PBS Kids",
+      "group": "国际频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "UN Web TV",
+      "url": "https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8",
+      "source": "美国｜公共与社区频道",
+      "tvg_id": "UN Web TV",
+      "group": "国际频道",
+      "tvg_name": ""
     }
   ],
   "vod": [
@@ -406,98 +1609,108 @@
       "name": "Clear DASH / HD (MP4, H264)",
       "url": "https://storage.googleapis.com/wvmedia/clear/h264/tears/tears.mpd",
       "source": "开源电影｜AndroidX Media3",
-      "tvg_id": ""
+      "tvg_id": "",
+      "group": "Clear DASH",
+      "tvg_name": ""
     },
     {
       "kind": "vod",
       "name": "Big Buck Bunny（HLS）",
       "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
       "source": "开源影片与预告｜Mux、W3C",
-      "tvg_id": ""
+      "tvg_id": "",
+      "group": "",
+      "tvg_name": ""
     },
     {
       "kind": "vod",
       "name": "Big Buck Bunny 预告片（W3C）",
       "url": "https://media.w3.org/2010/05/bunny/trailer.mp4",
       "source": "开源影片与预告｜Mux、W3C",
-      "tvg_id": ""
+      "tvg_id": "",
+      "group": "",
+      "tvg_name": ""
     },
     {
       "kind": "vod",
       "name": "Sintel 预告片（W3C）",
       "url": "https://media.w3.org/2010/05/sintel/trailer.mp4",
       "source": "开源影片与预告｜Mux、W3C",
-      "tvg_id": ""
-    },
-    {
-      "kind": "vod",
-      "name": "Spring（春）",
-      "url": "https://video.blender.org/object-storage/web_videos/3d95fb3d-c866-42c8-9db1-fe82f48ccb95-720.mp4",
-      "source": "Blender 开源影片",
-      "tvg_id": ""
+      "tvg_id": "",
+      "group": "",
+      "tvg_name": ""
     },
     {
       "kind": "vod",
       "name": "Coffee Run",
       "url": "https://video.blender.org/object-storage/web_videos/ff8fe61b-026f-4f07-b66b-2a790d6f6ab1-480.mp4",
       "source": "Blender 开源影片",
-      "tvg_id": ""
+      "tvg_id": "",
+      "group": "",
+      "tvg_name": ""
     },
     {
       "kind": "vod",
       "name": "WING IT!",
       "url": "https://video.blender.org/object-storage/web_videos/1be4c93c-1fd2-498d-adc7-50126823033e-480.mp4",
       "source": "Blender 开源影片",
-      "tvg_id": ""
+      "tvg_id": "",
+      "group": "",
+      "tvg_name": ""
     },
     {
       "kind": "vod",
       "name": "Caminandes 3: Llamigos",
       "url": "https://video.blender.org/object-storage/web_videos/23f3ef79-15dc-44c5-aa45-cf92e78a4509-720.mp4",
       "source": "Blender 开源影片",
-      "tvg_id": ""
+      "tvg_id": "",
+      "group": "",
+      "tvg_name": ""
     },
     {
       "kind": "vod",
       "name": "Glass Half",
       "url": "https://video.blender.org/object-storage/web_videos/64222c8a-c4c7-4b3b-9850-7fb2078edcf6-720.mp4",
       "source": "Blender 开源影片",
-      "tvg_id": ""
-    },
-    {
-      "kind": "vod",
-      "name": "Agent 327: Operation Barbershop",
-      "url": "https://video.blender.org/object-storage/web_videos/264ff760-803e-430e-8d81-15648e904183-720.mp4",
-      "source": "Blender 开源影片",
-      "tvg_id": ""
+      "tvg_id": "",
+      "group": "",
+      "tvg_name": ""
     },
     {
       "kind": "vod",
       "name": "从国际空间站看地球",
       "url": "https://images-assets.nasa.gov/video/Earth%20Views%20from%20the%20International%20Space%20Station/Earth%20Views%20from%20the%20International%20Space%20Station~medium.mp4",
       "source": "NASA 太空与科普影像",
-      "tvg_id": ""
+      "tvg_id": "",
+      "group": "",
+      "tvg_name": ""
     },
     {
       "kind": "vod",
       "name": "毅力号登陆火星",
       "url": "https://images-assets.nasa.gov/video/JPL-20210305-M2020f-0001Perseverance%20Lands%20on%20Mars%20UHD%20Master/JPL-20210305-M2020f-0001Perseverance%20Lands%20on%20Mars%20UHD%20Master~medium.mp4",
       "source": "NASA 太空与科普影像",
-      "tvg_id": ""
+      "tvg_id": "",
+      "group": "",
+      "tvg_name": ""
     },
     {
       "kind": "vod",
       "name": "阿波罗 11 号登月对照影像",
       "url": "https://images-assets.nasa.gov/video/Buzz_Descends_Comparison__720p/Buzz_Descends_Comparison__720p~medium.mp4",
       "source": "NASA 太空与科普影像",
-      "tvg_id": ""
+      "tvg_id": "",
+      "group": "",
+      "tvg_name": ""
     },
     {
       "kind": "vod",
       "name": "Landsat 地球观测历史",
       "url": "https://images-assets.nasa.gov/video/GSFC_20210930_NSL_Ep38_Landsat/GSFC_20210930_NSL_Ep38_Landsat~small.mp4",
       "source": "NASA 太空与科普影像",
-      "tvg_id": ""
+      "tvg_id": "",
+      "group": "",
+      "tvg_name": ""
     }
   ]
 }

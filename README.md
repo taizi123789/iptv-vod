@@ -1,31 +1,33 @@
-# 直播与点播订阅
+# IPTV VOD
 
-汇总公开媒体地址，在 Windows 本机定时实测并更新。把对应的 Raw 地址添加到支持网络 M3U 的播放器，或通过 JSON 读取目录。
+按频道分类的直播订阅和点播目录。把 M3U 或 TXT 链接添加到支持相应格式的播放器。同一频道的备用线路紧挨排列，使用相同的频道名称。
 
-## 订阅地址
+## 订阅
 
-| 内容 | 直接使用 | 内容范围 |
+| 格式 | 订阅地址 | 内容 |
 | --- | --- | --- |
-| 直播 | [live.m3u](https://raw.githubusercontent.com/taizi123789/iptv-vod/refs/heads/main/live.m3u) | 中文频道、地方公共频道、国际新闻等 |
-| 点播 | [vod.m3u](https://raw.githubusercontent.com/taizi123789/iptv-vod/refs/heads/main/vod.m3u) | 开源动画、太空科普及通过检测的经典影视 |
-| 程序调用 | [catalog.json](https://raw.githubusercontent.com/taizi123789/iptv-vod/refs/heads/main/catalog.json) | `live` 和 `vod` 两个数组，每条包含标题、URL、来源和频道 ID |
+| 直播 M3U | [live.m3u](https://raw.githubusercontent.com/taizi123789/iptv-vod/refs/heads/main/live.m3u) | 央视、卫视、地方、港澳台和国际频道 |
+| 直播 TXT | [live.txt](https://raw.githubusercontent.com/taizi123789/iptv-vod/refs/heads/main/live.txt) | 与直播 M3U 相同的频道和线路，使用 `#genre#` 分组 |
+| 点播 M3U | [vod.m3u](https://raw.githubusercontent.com/taizi123789/iptv-vod/refs/heads/main/vod.m3u) | 经筛选的公开影片、动画和科普 |
+| JSON | [catalog.json](https://raw.githubusercontent.com/taizi123789/iptv-vod/refs/heads/main/catalog.json) | `live` 和 `vod` 两个数组，包含频道名称、分组、来源和地址 |
 
-在 VLC 中选择「媒体 → 打开网络串流」并粘贴链接。M3U 条目按来源分组。HLS、DASH、MP4 等媒体的实际播放取决于播放器支持和所在网络。
+VLC 可通过「媒体 → 打开网络串流」导入 M3U。订阅中的地址由上游提供，实际播放受播放器、运营商和所在地区影响。
 
-## 来源
+## 跟踪的上游
 
-- 直播取自 IPTV-org 的地区清单、Free-TV 的全球清单和 TVBox Desktop 预设中的公开 IPv4 清单。本页的订阅和用法参考前两个项目。[IPTV-org](https://github.com/iptv-org/iptv) · [Free-TV](https://github.com/Free-TV/IPTV)
-- 点播候选包括 Blender 开源动画、NASA 太空影像、AndroidX Media3 的演示资源，以及 PublicDomainM3U 收集的经典影视。[Blender](https://video.blender.org/c/blender_open_movies/videos) · [NASA](https://images.nasa.gov/) · [AndroidX Media3](https://github.com/androidx/media) · [PublicDomainM3U](https://github.com/OnlineM3U/publicdomainm3u)
-- 每条媒体从上游地址播放。完整来源、分组选取条件和检测参数见 [sources.json](sources.json)。
+- 每轮读取 Guovin 发布的 IPv4 和 IPv6 M3U。[Guovin/iptv-api](https://github.com/Guovin/iptv-api)
+- 每轮读取 imDazui 的目录并从匹配的国内电视台清单中选择日期最新的一份。[imDazui/Tvlist-awesome-m3u-m3u8](https://github.com/imDazui/Tvlist-awesome-m3u-m3u8)
+- 每轮读取 ngo5 的目录并核对其中的 YueChan 和 iptv_alive 订阅入口。[ngo5/IPTV](https://github.com/ngo5/IPTV)
+- IPTV-org、Free-TV 和公开 IPv4 清单补充直播线路。点播选自逐项配置的公开片库。完整入口见 [sources.json](sources.json)。
 
-## 检测与更新
+## 过滤与更新
 
-- 按分类和 URL 去重，使用 FFmpeg 实际解码 12 帧视频。超时、解码失败或无法访问的地址会从本轮订阅排除。
-- 上游清单临时失联时，使用七天以内的候选缓存重新检测。如果没有可用缓存，或整类媒体没有通过检测，则沿用上一版订阅。
-- Windows 计划任务 `GitHub Stream Catalogue` 每天北京时间 02:15、08:15、14:15、20:15 执行。任务使用已登录的 Windows 账户，锁屏可运行。Git 仅在订阅内容有变化时创建更新提交。
-- 最近一轮检测结果保存在维护电脑的 `.state/latest.json`。
+- 直播先匹配 [频道白名单](channels.json)。点播按单片配置或按片名白名单筛选。成人标记会从标题、分组、频道元数据和地址中拦截。
+- 同名频道归并，多来源的相同地址去重。超时和解码失败会剔除。通过 FFmpeg 解码约两秒的候选地址，每频道最多发布五条。
+- 上游清单暂不可读时，可用七天内的候选缓存重新探测。其他上游继续刷新。检测结果保存在维护电脑的 `.state/latest.json`。
+- Windows 计划任务 `GitHub Stream Catalogue` 每天北京时间 02:15、08:15、14:15、20:15 检查并推送。任务使用已登录的 Windows 账户，锁屏可运行。任务直接调用本机 Python 和 FFmpeg。
 
-## 本地运行
+## 本地维护
 
 ```powershell
 python -m venv .venv
@@ -33,9 +35,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -X utf8 refresh.py
 ```
 
-在 `sources.json` 中添加 `m3u` 或 `iptv-txt` 清单、`direct` 媒体地址或 `media3` 测试目录。可用 `match`、`exclude` 和 `limit` 调整每个上游的候选范围。
-
-要在另一台 Windows 电脑发布到自己的仓库，先更新上方订阅链接，配置 Git 的 `origin` 和当前 Windows 用户的 GitHub 凭据，再安装任务。
+配置 Git 的 `origin` 和当前 Windows 用户的 GitHub 凭据后，可以验证推送并注册计划任务。
 
 ```powershell
 .\.venv\Scripts\python.exe -X utf8 refresh.py --publish

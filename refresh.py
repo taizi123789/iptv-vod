@@ -2,7 +2,7 @@ import argparse
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, replace
 from datetime import datetime, timedelta
 import ipaddress
 import json
@@ -13,8 +13,9 @@ import re
 import subprocess
 import sys
 from time import sleep
+import unicodedata
 from urllib.error import HTTPError
-from urllib.parse import parse_qsl, urljoin, urlsplit
+from urllib.parse import parse_qsl, quote, unquote, urljoin, urlsplit
 from urllib.request import Request, urlopen
 
 from imageio_ffmpeg import get_ffmpeg_exe
@@ -23,13 +24,19 @@ from imageio_ffmpeg import get_ffmpeg_exe
 ROOT = Path(__file__).resolve().parent
 STATE = ROOT / ".state"
 KINDS = ("live", "vod")
-OUTPUTS = ("live.m3u", "vod.m3u", "catalog.json")
+OUTPUTS = ("live.m3u", "live.txt", "vod.m3u", "catalog.json")
 MAX_FEED_BYTES = 4 * 1024 * 1024
 FEED_CACHE_MAX_AGE = timedelta(days=7)
 PRIVATE_QUERY_KEYS = {
     "access_token", "auth", "authorization", "expires", "key", "password",
     "signature", "sig", "token",
 }
+ADULT_METADATA = re.compile(
+    r"成人|色情|情色|限制級|限制级|深夜福利|"
+    r"(?<![a-z0-9])(?:adult|adults|nsfw|xxx|porn\w*|erotic\w*|sex|18\s*\+|r18|jav|"
+    r"playboy|penthouse|hustler|brazzers|red[\W_]*light)(?![a-z0-9])",
+    re.IGNORECASE,
+)
 
 
 @dataclass(frozen=True)
@@ -39,6 +46,48 @@ class Stream:
     url: str
     source: str
     tvg_id: str = ""
+    group: str = ""
+    tvg_name: str = ""
+
+
+def is_adult(*fields):
+    return any(ADULT_METADATA.search(unicodedata.normalize("NFKC", unquote(field))) for field in fields)
+
+
+def channel_key(label):
+    label = unicodedata.normalize("NFKC", label).casefold().strip()
+    label = re.sub(r"\[[^]]*\]|\((?:\d{3,4}p|4k|8k|hd|sd)\)", "", label)
+    if re.fullmatch(r"cctv[\s_-]*4k", label):
+        return "cctv4k"
+    label = re.sub(r"[\s_-]*(?:\d{3,4}p|4k|8k|hd|sd|高清|超清|标清)$", "", label.strip())
+    return re.sub(r"[\s_\-‐–]+", "", label)
+
+
+def channel_rules():
+    groups = json.loads((ROOT / "channels.json").read_text(encoding="utf-8"))
+    aliases = {}
+    order = {}
+    for group, channels in groups.items():
+        for name, other_names in channels.items():
+            order[name] = len(order)
+            for alias in (name, *other_names):
+                key = channel_key(alias)
+                if key in aliases and aliases[key] != (group, name):
+                    raise ValueError(f"ambiguous channel alias: {alias}")
+                aliases[key] = (group, name)
+    return aliases, order
+
+
+def approved_stream(stream, aliases):
+    if is_adult(stream.name, stream.tvg_id, stream.tvg_name, stream.group, stream.source, stream.url):
+        return None
+    if stream.kind == "vod":
+        return stream
+    match = aliases.get(channel_key(stream.name))
+    if match is None:
+        return None
+    group, name = match
+    return replace(stream, name=name, group=group, tvg_id=name, tvg_name="")
 
 
 def public_http_url(url):
@@ -84,7 +133,7 @@ def read_feed(url):
 
 
 def parse_m3u(content):
-    lines = content.splitlines()
+    lines = content.lstrip().splitlines()
     if not lines or not lines[0].startswith("#EXTM3U"):
         raise ValueError("missing M3U header")
     entry = None
@@ -97,23 +146,55 @@ def parse_m3u(content):
             )
             entry = None
             if separator is not None:
-                tvg_id = re.search(r'\btvg-id="([^"]*)"', line[:separator])
-                entry = (line[separator + 1:].strip(), tvg_id[1] if tvg_id else "")
+                attributes = {
+                    item[1]: item[2] if item[2] is not None else item[3].strip()
+                    for item in re.finditer(
+                        r'([\w-]+)=(?:"([^"]*)"|([^"]*?)(?=\s+[\w-]+=|$))',
+                        line[:separator],
+                    )
+                }
+                entry = (
+                    line[separator + 1:].strip(),
+                    attributes.get("tvg-id", ""),
+                    attributes.get("group-title", ""),
+                    attributes.get("tvg-name", ""),
+                )
+        elif line.startswith("#EXTGRP:") and entry is not None:
+            title, tvg_id, group, tvg_name = entry
+            entry = (title, tvg_id, f"{group} {line[8:]}", tvg_name)
         elif line and not line.startswith("#") and entry is not None:
             yield *entry, line
             entry = None
 
 
 def parse_iptv_txt(content):
+    group = ""
     for line in content.splitlines():
         title, separator, url = line.partition(",")
         url = url.strip()
-        if separator and url and url != "#genre#":
-            yield title.strip(), "", url
+        if url.casefold() == "#genre#":
+            group = title.strip()
+        elif separator and url:
+            yield title.strip(), "", group, "", url
+
+
+def listed_url(source):
+    if "index_url" not in source:
+        return source["url"]
+    _, index = read_feed(source["index_url"])
+    links = {
+        quote(unquote(link), safe=":/@+")
+        for link in re.findall(r'https://[^\s<>"\]\[|)]+', index)
+        if re.fullmatch(source["index_link"], unquote(link))
+    }
+    if not links:
+        raise ValueError("no approved subscription link in upstream index")
+    return max(links)
 
 
 def collect(source):
-    name, kind, url = (source[key] for key in ("name", "kind", "url"))
+    name, kind = (source[key] for key in ("name", "kind"))
+    url = listed_url(source)
     format_name = source["format"]
     selectors = [value.casefold() for value in source.get("match", [])]
     excluded = [value.casefold() for value in source.get("exclude", [])]
@@ -129,7 +210,7 @@ def collect(source):
         entries = parse_iptv_txt(content)
     elif format_name == "media3":
         entries = (
-            (f'{group["name"]} / {sample["name"]}', "", sample["uri"])
+            (f'{group["name"]} / {sample["name"]}', "", group["name"], "", sample["uri"])
             for group in json.loads(content)
             for sample in group.get("samples", [])
             if "uri" in sample and "drm_scheme" not in sample
@@ -138,18 +219,21 @@ def collect(source):
         raise ValueError(f"unsupported source format {format_name}")
 
     candidates = []
-    for title, tvg_id, entry_url in entries:
+    allowed_titles = set(source.get("allowed_titles", []))
+    for title, tvg_id, group, tvg_name, entry_url in entries:
+        if kind == "vod" and title not in allowed_titles:
+            continue
         label = f"{title} {tvg_id}".casefold()
         if selectors and not any(value in label for value in selectors):
             continue
         if any(value in label for value in excluded):
             continue
         entry_url = urljoin(base, entry_url)
-        if title and public_http_url(entry_url):
-            candidates.append(Stream(kind, title, entry_url, name, tvg_id))
+        if title and public_http_url(entry_url) and not is_adult(title, tvg_id, group, tvg_name, entry_url):
+            candidates.append(Stream(kind, title, entry_url, name, tvg_id, group, tvg_name))
     if not candidates:
         raise ValueError("no matching public streams in feed")
-    return candidates[:source.get("limit")]
+    return candidates
 
 
 def probe(stream, ffmpeg, timeout):
@@ -157,7 +241,7 @@ def probe(stream, ffmpeg, timeout):
         ffmpeg, "-hide_banner", "-loglevel", "error", "-nostdin",
         "-protocol_whitelist", "http,https,tcp,tls,crypto",
         "-rw_timeout", "7000000", "-i", stream.url,
-        "-map", "0:v:0", "-an", "-sn", "-dn", "-frames:v", "12",
+        "-map", "0:v:0", "-an", "-sn", "-dn", "-t", "2",
         "-progress", "pipe:1", "-f", "null", "-",
     ]
     try:
@@ -165,7 +249,8 @@ def probe(stream, ffmpeg, timeout):
     except subprocess.TimeoutExpired:
         return "timeout"
     frames = re.findall(rb"(?m)^frame=\s*(\d+)", result.stdout)
-    if result.returncode == 0 and frames and int(frames[-1]) >= 12:
+    elapsed = re.findall(rb"(?m)^out_time_us=(\d+)", result.stdout)
+    if result.returncode == 0 and frames and elapsed and int(frames[-1]) >= 12 and int(elapsed[-1]) >= 1_800_000:
         return "ok"
     return "decode_failed"
 
@@ -187,9 +272,17 @@ def write_catalogue(catalogue):
             title = " ".join(stream.name.split())
             tvg_id = stream.tvg_id.replace('"', "").replace("\r", "").replace("\n", "")
             attribute = f' tvg-id="{tvg_id}"' if tvg_id else ""
-            group = " ".join(stream.source.replace('"', "").split())
+            group = " ".join((stream.group or stream.source).replace('"', "").split())
             lines.extend((f'#EXTINF:-1{attribute} group-title="{group}",{title}', stream.url))
         write_atomic(ROOT / f"{kind}.m3u", "\n".join(lines) + "\n")
+    lines = []
+    group = None
+    for stream in catalogue["live"]:
+        if stream.group != group:
+            group = stream.group
+            lines.append(f"{group},#genre#")
+        lines.append(f"{stream.name},{stream.url}")
+    write_atomic(ROOT / "live.txt", "\n".join(lines) + "\n" if lines else "")
     write_atomic(
         ROOT / "catalog.json",
         json_text({kind: [asdict(stream) for stream in catalogue[kind]] for kind in KINDS}),
@@ -199,9 +292,10 @@ def write_catalogue(catalogue):
 def refresh():
     config = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
     ffmpeg = get_ffmpeg_exe()
+    aliases, order = channel_rules()
     candidates = {}
     feed_errors = []
-    cache_path = STATE / "feed-cache.json"
+    cache_path = STATE / "feed-cache-v2.json"
     previous_feeds = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
     current_feeds = {}
     now = datetime.now().astimezone()
@@ -222,8 +316,20 @@ def refresh():
             else:
                 if source["format"] != "direct":
                     current_feeds[key] = {"fetched_at": now.isoformat(), "entries": [asdict(entry) for entry in entries]}
-            for stream in entries:
-                candidates.setdefault((stream.kind, stream.url), stream)
+            accepted = 0
+            per_channel = Counter()
+            for entry in entries:
+                stream = approved_stream(entry, aliases)
+                if stream is None:
+                    continue
+                key = (stream.kind, stream.url)
+                if key in candidates or per_channel[stream.name] >= source.get("per_channel", 4):
+                    continue
+                candidates[key] = stream
+                per_channel[stream.name] += 1
+                accepted += 1
+                if accepted >= source.get("limit", 100):
+                    break
         write_atomic(cache_path, json_text(current_feeds))
         checks = [
             (stream, executor.submit(probe, stream, ffmpeg, config["timeout_seconds"]))
@@ -232,16 +338,25 @@ def refresh():
         checked = [(stream, check.result()) for stream, check in checks]
 
     catalogue = {kind: [] for kind in KINDS}
+    per_channel = Counter()
     for stream, status in checked:
-        if status == "ok":
-            catalogue[stream.kind].append(stream)
-    ready = all(error["used_cache"] for error in feed_errors) and all(catalogue.values())
+        if status != "ok" or approved_stream(stream, aliases) is None:
+            continue
+        if stream.kind == "live":
+            if per_channel[stream.name] >= config.get("live_routes_per_channel", 5):
+                continue
+            per_channel[stream.name] += 1
+        catalogue[stream.kind].append(stream)
+    catalogue["live"].sort(key=lambda stream: order[stream.name])
+    ready = any(catalogue.values())
     if ready:
         write_catalogue(catalogue)
     report = {
         "finished_at": datetime.now().astimezone().isoformat(timespec="seconds"),
         "outputs_updated": ready,
         "feed_errors": feed_errors,
+        "published_counts": {kind: len(catalogue[kind]) for kind in KINDS},
+        "live_channel_count": len(per_channel),
         "counts": {
             kind: dict(Counter(status for stream, status in checked if stream.kind == kind))
             for kind in KINDS

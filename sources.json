@@ -1,7 +1,50 @@
 {
-  "workers": 16,
-  "timeout_seconds": 24,
+  "workers": 24,
+  "timeout_seconds": 21,
   "sources": [
+    {
+      "name": "Guovin｜IPv4",
+      "kind": "live",
+      "format": "m3u",
+      "url": "https://guovin.github.io/iptv-api/ipv4.m3u",
+      "limit": 140,
+      "per_channel": 3
+    },
+    {
+      "name": "Guovin｜IPv6",
+      "kind": "live",
+      "format": "m3u",
+      "url": "https://guovin.github.io/iptv-api/ipv6.m3u",
+      "limit": 80,
+      "per_channel": 2
+    },
+    {
+      "name": "imDazui｜国内电视台",
+      "kind": "live",
+      "format": "m3u",
+      "index_url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/README.md",
+      "index_link": "https://raw\\.githubusercontent\\.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/国内电视台20\\d{4}\\.m3u",
+      "limit": 160,
+      "per_channel": 3
+    },
+    {
+      "name": "ngo5 目录｜YueChan",
+      "kind": "live",
+      "format": "m3u",
+      "index_url": "https://raw.githubusercontent.com/ngo5/IPTV/main/README.md",
+      "index_link": "https://raw\\.githubusercontent\\.com/YueChan/Live/refs/heads/main/IPTV\\.m3u",
+      "limit": 100,
+      "per_channel": 2
+    },
+    {
+      "name": "ngo5 目录｜iptv_alive",
+      "kind": "live",
+      "format": "m3u",
+      "index_url": "https://raw.githubusercontent.com/ngo5/IPTV/main/README.md",
+      "index_link": "https://raw\\.githubusercontent\\.com/zwc456baby/iptv_alive/refs/heads/master/live\\.m3u",
+      "limit": 48,
+      "per_channel": 2
+    },
     {
       "name": "中国大陆｜公共与地方频道",
       "kind": "live",
@@ -173,28 +216,37 @@
       "kind": "live",
       "format": "iptv-txt",
       "url": "https://live.zbds.top/tv/iptv4.txt",
-      "match": [
-        "新闻",
-        "卫视",
-        "CGTN",
-        "公共",
-        "纪实"
-      ],
-      "limit": 48
+      "limit": 68,
+      "per_channel": 3
     },
     {
       "name": "经典电影｜PublicDomainM3U",
       "kind": "vod",
       "format": "m3u",
       "url": "https://raw.githubusercontent.com/OnlineM3U/publicdomainm3u/main/movies.m3u",
-      "limit": 34
+      "limit": 34,
+      "allowed_titles": [
+        "Popeye the Sailor meets Sinbad the Sailor (1936)",
+        "Charlie Chaplin's 'The Vagabond' (1916)",
+        "Charlie Chaplin's 'The Pawnshop' (1916)",
+        "Charlie Chaplin's 'The Rink' (1916)",
+        "Charlie Chaplin's 'The Floorwalker' (1916)",
+        "Charlie Chaplin's 'The Cure' (1917)",
+        "Charlie Chaplin's 'The Count' (1916)",
+        "Charlie Chaplin's 'One A.M.' (1916)",
+        "Charlie Chaplin's 'Kids Auto Race At Venice' (1914)",
+        "Mr. Robinson Crusoe (1932)"
+      ]
     },
     {
       "name": "经典剧集｜PublicDomainM3U",
       "kind": "vod",
       "format": "m3u",
       "url": "https://raw.githubusercontent.com/OnlineM3U/publicdomainm3u/main/series.m3u",
-      "limit": 12
+      "limit": 12,
+      "allowed_titles": [
+        "The Beverly Hillbillies - S01E01: The Clampetts Strike Oil (1962)"
+      ]
     },
     {
       "name": "开源电影｜AndroidX Media3",
@@ -202,6 +254,9 @@
       "format": "media3",
       "url": "https://raw.githubusercontent.com/androidx/media/release/demos/main/src/main/assets/media.exolist.json",
       "match": [
+        "Clear DASH / HD (MP4, H264)"
+      ],
+      "allowed_titles": [
         "Clear DASH / HD (MP4, H264)"
       ]
     },
@@ -296,5 +351,6 @@
       "group": "NASA 太空与科普影像",
       "url": "https://images-assets.nasa.gov/video/GSFC_20210930_NSL_Ep38_Landsat/GSFC_20210930_NSL_Ep38_Landsat~small.mp4"
     }
-  ]
+  ],
+  "live_routes_per_channel": 5
 }
