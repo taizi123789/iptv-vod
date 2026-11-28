@@ -209,8 +209,26 @@
     },
     {
       "kind": "live",
+      "name": "CCTV-10",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv10.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-10",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
       "name": "CCTV-11",
       "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-11",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-11",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv11.m3u8",
       "source": "Guovin｜IPv4",
       "tvg_id": "CCTV-11",
       "group": "央视频道",
@@ -293,15 +311,6 @@
       "name": "CCTV-14",
       "url": "http://204.12.221.218:8181/3m1080p/cctv14.m3u8",
       "source": "Guovin｜IPv4",
-      "tvg_id": "CCTV-14",
-      "group": "央视频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
-      "name": "CCTV-14",
-      "url": "http://112.46.105.20:8009/hls/14/index.m3u8",
-      "source": "imDazui｜国内电视台",
       "tvg_id": "CCTV-14",
       "group": "央视频道",
       "tvg_name": ""
@@ -470,15 +479,6 @@
     },
     {
       "kind": "live",
-      "name": "CGTN 西语",
-      "url": "https://0472.org/hls/cgtnx.m3u8",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": "CGTN 西语",
-      "group": "央视频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
       "name": "CGTN 阿语",
       "url": "https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8",
       "source": "中国大陆｜公共与地方频道",
@@ -569,6 +569,15 @@
     },
     {
       "kind": "live",
+      "name": "山西卫视",
+      "url": "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "山西卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
       "name": "内蒙古卫视",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws",
       "source": "Guovin｜IPv4",
@@ -650,33 +659,6 @@
     },
     {
       "kind": "live",
-      "name": "东方卫视",
-      "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": "东方卫视",
-      "group": "卫视频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
-      "name": "东方卫视",
-      "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": "东方卫视",
-      "group": "卫视频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
-      "name": "东方卫视",
-      "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": "东方卫视",
-      "group": "卫视频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
       "name": "江苏卫视",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd",
       "source": "Guovin｜IPv4",
@@ -741,7 +723,7 @@
     {
       "kind": "live",
       "name": "浙江卫视",
-      "url": "http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "浙江卫视",
       "group": "卫视频道",
@@ -1091,15 +1073,6 @@
     },
     {
       "kind": "live",
-      "name": "安多卫视",
-      "url": "https://liveout.xntv.tv/a65jur/96iln2.m3u8",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": "安多卫视",
-      "group": "卫视频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
       "name": "浙江新闻",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8",
       "source": "Guovin｜IPv4",
@@ -1236,7 +1209,7 @@
     {
       "kind": "live",
       "name": "浙江钱江都市",
-      "url": "http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8",
+      "url": "http://ali-xwl.cztv.com/live/channel02720Plxw.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "浙江钱江都市",
       "group": "地方频道",
@@ -1245,7 +1218,7 @@
     {
       "kind": "live",
       "name": "浙江钱江都市",
-      "url": "http://ali-xwl.cztv.com/live/channel02720Plxw.m3u8",
+      "url": "http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "浙江钱江都市",
       "group": "地方频道",
@@ -1263,7 +1236,7 @@
     {
       "kind": "live",
       "name": "浙江经济生活",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "浙江经济生活",
       "group": "地方频道",
@@ -1272,7 +1245,7 @@
     {
       "kind": "live",
       "name": "浙江经济生活",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "浙江经济生活",
       "group": "地方频道",
@@ -1343,10 +1316,10 @@
     },
     {
       "kind": "live",
-      "name": "义乌新闻综合",
-      "url": "https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_1796.m3u8?auth_key=4830573978-0-0-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine",
+      "name": "上虞新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8",
       "source": "imDazui｜国内电视台",
-      "tvg_id": "义乌新闻综合",
+      "tvg_id": "上虞新闻综合",
       "group": "地方频道",
       "tvg_name": ""
     },
@@ -1356,6 +1329,15 @@
       "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed",
       "source": "imDazui｜国内电视台",
       "tvg_id": "上虞新闻综合",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "萧山新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "萧山新闻综合",
       "group": "地方频道",
       "tvg_name": ""
     },
@@ -1380,7 +1362,7 @@
     {
       "kind": "live",
       "name": "嘉兴新闻综合",
-      "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
+      "url": "http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "嘉兴新闻综合",
       "group": "地方频道",
@@ -1389,7 +1371,7 @@
     {
       "kind": "live",
       "name": "嘉兴新闻综合",
-      "url": "http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8",
+      "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "嘉兴新闻综合",
       "group": "地方频道",
@@ -1410,6 +1392,24 @@
       "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "诸暨新闻综合",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "嵊州新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "嵊州新闻综合",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "嵊州新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "嵊州新闻综合",
       "group": "地方频道",
       "tvg_name": ""
     },
@@ -1478,15 +1478,6 @@
     },
     {
       "kind": "live",
-      "name": "广东体育",
-      "url": "http://173.208.234.146/live/gdty.m3u8",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "广东体育",
-      "group": "地方频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
       "name": "广州新闻",
       "url": "http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3",
       "source": "中国大陆｜TVBox 预设 IPv4",
@@ -1500,6 +1491,15 @@
       "url": "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "苏州新闻综合",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "南京新闻综合",
+      "url": "http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "南京新闻综合",
       "group": "地方频道",
       "tvg_name": ""
     },
@@ -1563,24 +1563,6 @@
       "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv",
       "source": "Guovin｜IPv4",
       "tvg_id": "凤凰中文",
-      "group": "港澳台频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
-      "name": "人间卫视",
-      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": "人间卫视",
-      "group": "港澳台频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
-      "name": "人间卫视",
-      "url": "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": "人间卫视",
       "group": "港澳台频道",
       "tvg_name": ""
     },
@@ -1786,6 +1768,24 @@
   "vod": [
     {
       "kind": "vod",
+      "name": "大富翁世界旅行4 第01集",
+      "url": "https://vod.ffzy-bofang.com/20261018/4058_8133415e/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "日韩综艺",
+      "tvg_name": ""
+    },
+    {
+      "kind": "vod",
+      "name": "乡村度假2 第01集",
+      "url": "https://vod.ffzy-bofang.com/20261121/5054_64eec0c3/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "日韩综艺",
+      "tvg_name": ""
+    },
+    {
+      "kind": "vod",
       "name": "任何事都为你做-秘书镇2 第01集",
       "url": "https://vod.ffzy-bofang.com/20260829/2572_c0e90532/index.m3u8",
       "source": "非凡资源",
@@ -1849,47 +1849,20 @@
     },
     {
       "kind": "vod",
-      "name": "极度吞噬 HD中字",
-      "url": "https://vod.ffzy-bofang.com/20261128/5258_36fa3ecc/index.m3u8",
+      "name": "大富翁世界旅行4 第02集",
+      "url": "https://vod.ffzy-bofang.com/20261025/4230_c0e19ce0/index.m3u8",
       "source": "非凡资源",
       "tvg_id": "",
-      "group": "恐怖片",
+      "group": "日韩综艺",
       "tvg_name": ""
     },
     {
       "kind": "vod",
-      "name": "疯狂魔幻墨西哥 HD中字",
-      "url": "https://vod.ffzy-bofang.com/20261128/5257_3dde8897/index.m3u8",
+      "name": "乡村度假2 第02集",
+      "url": "https://vod.ffzy-bofang.com/20261128/5271_08aac6ac/index.m3u8",
       "source": "非凡资源",
       "tvg_id": "",
-      "group": "喜剧片",
-      "tvg_name": ""
-    },
-    {
-      "kind": "vod",
-      "name": "蛛楼 HD中字",
-      "url": "https://vod.ffzy-bofang.com/20261128/5256_8819159f/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "恐怖片",
-      "tvg_name": ""
-    },
-    {
-      "kind": "vod",
-      "name": "从足球流氓到黑帮崛起7 HD中字",
-      "url": "https://vod.ffzy-bofang.com/20261128/5255_95e62984/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "动作片",
-      "tvg_name": ""
-    },
-    {
-      "kind": "vod",
-      "name": "不择手段 HD中字",
-      "url": "https://vod.ffzy-bofang.com/20261128/5254_5d0d5594/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "动作片",
+      "group": "日韩综艺",
       "tvg_name": ""
     },
     {
@@ -1957,6 +1930,15 @@
     },
     {
       "kind": "vod",
+      "name": "大富翁世界旅行4 第03集",
+      "url": "https://vod.ffzy-bofang.com/20261101/4421_12ced2db/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "日韩综艺",
+      "tvg_name": ""
+    },
+    {
+      "kind": "vod",
       "name": "任何事都为你做-秘书镇2 第03集",
       "url": "https://vod.ffzy-bofang.com/20260912/3050_ef72d539/index.m3u8",
       "source": "非凡资源",
@@ -2020,29 +2002,11 @@
     },
     {
       "kind": "vod",
-      "name": "美食新闻报道 第01集",
-      "url": "https://v.cdnlz18.com/20240727/14879_e529730a/index.m3u8",
-      "source": "量子资源",
+      "name": "大富翁世界旅行4 第04集",
+      "url": "https://vod.ffzy-bofang.com/20261115/4839_4b0a0290/index.m3u8",
+      "source": "非凡资源",
       "tvg_id": "",
-      "group": "港台综艺",
-      "tvg_name": ""
-    },
-    {
-      "kind": "vod",
-      "name": "美食新闻报道 第02集",
-      "url": "https://v.cdnlz18.com/20240727/14880_27403055/index.m3u8",
-      "source": "量子资源",
-      "tvg_id": "",
-      "group": "港台综艺",
-      "tvg_name": ""
-    },
-    {
-      "kind": "vod",
-      "name": "美食新闻报道 第03集",
-      "url": "https://v.cdnlz18.com/20240727/14881_c8a08fab/index.m3u8",
-      "source": "量子资源",
-      "tvg_id": "",
-      "group": "港台综艺",
+      "group": "日韩综艺",
       "tvg_name": ""
     },
     {
@@ -2052,6 +2016,15 @@
       "source": "经典电影｜PublicDomainM3U",
       "tvg_id": "",
       "group": "Horror",
+      "tvg_name": ""
+    },
+    {
+      "kind": "vod",
+      "name": "Captain Kidd (1945)",
+      "url": "https://archive.org/download/captain-kidd-1945_202609/CaptainKidd_512kb.mp4",
+      "source": "经典电影｜PublicDomainM3U",
+      "tvg_id": "",
+      "group": "Adventure",
       "tvg_name": ""
     },
     {
