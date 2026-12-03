@@ -92,6 +92,15 @@
     },
     {
       "kind": "live",
+      "name": "CCTV-4",
+      "url": "http://120.76.248.139/live/bfgd/4200000063.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "CCTV-4",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
       "name": "CCTV-5",
       "url": "http://107.150.60.122/live/cctv5hd.m3u8",
       "source": "Guovin｜IPv4",
@@ -200,8 +209,26 @@
     },
     {
       "kind": "live",
+      "name": "CCTV-10",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv10.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-10",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
       "name": "CCTV-11",
       "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-11",
+      "group": "央视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-11",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv11.m3u8",
       "source": "Guovin｜IPv4",
       "tvg_id": "CCTV-11",
       "group": "央视频道",
@@ -506,15 +533,6 @@
     },
     {
       "kind": "live",
-      "name": "山西卫视",
-      "url": "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": "山西卫视",
-      "group": "卫视频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
       "name": "内蒙古卫视",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws",
       "source": "Guovin｜IPv4",
@@ -569,6 +587,15 @@
     },
     {
       "kind": "live",
+      "name": "黑龙江卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "黑龙江卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
       "name": "东方卫视",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd",
       "source": "Guovin｜IPv4",
@@ -588,7 +615,7 @@
     {
       "kind": "live",
       "name": "东方卫视",
-      "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
+      "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "东方卫视",
       "group": "卫视频道",
@@ -597,7 +624,7 @@
     {
       "kind": "live",
       "name": "东方卫视",
-      "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
+      "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "东方卫视",
       "group": "卫视频道",
@@ -678,7 +705,7 @@
     {
       "kind": "live",
       "name": "浙江卫视",
-      "url": "http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
+      "url": "http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "浙江卫视",
       "group": "卫视频道",
@@ -751,6 +778,15 @@
       "kind": "live",
       "name": "湖北卫视",
       "url": "http://107.150.60.122/live/hbwshd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "湖北卫视",
+      "group": "卫视频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "湖北卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd",
       "source": "Guovin｜IPv4",
       "tvg_id": "湖北卫视",
       "group": "卫视频道",
@@ -984,15 +1020,6 @@
     {
       "kind": "live",
       "name": "延边卫视",
-      "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "延边卫视",
-      "group": "卫视频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
-      "name": "延边卫视",
       "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
       "source": "Guovin｜IPv4",
       "tvg_id": "延边卫视",
@@ -1146,7 +1173,7 @@
     {
       "kind": "live",
       "name": "浙江钱江都市",
-      "url": "http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8",
+      "url": "http://ali-xwl.cztv.com/live/channel02720Plxw.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "浙江钱江都市",
       "group": "地方频道",
@@ -1155,7 +1182,7 @@
     {
       "kind": "live",
       "name": "浙江钱江都市",
-      "url": "http://ali-xwl.cztv.com/live/channel02720Plxw.m3u8",
+      "url": "http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "浙江钱江都市",
       "group": "地方频道",
@@ -1248,6 +1275,15 @@
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8",
       "source": "ngo5 目录｜iptv_alive",
       "tvg_id": "中国蓝新闻",
+      "group": "地方频道",
+      "tvg_name": ""
+    },
+    {
+      "kind": "live",
+      "name": "义乌新闻综合",
+      "url": "https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_1796.m3u8?auth_key=4830573978-0-0-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "义乌新闻综合",
       "group": "地方频道",
       "tvg_name": ""
     },
@@ -1523,15 +1559,6 @@
     },
     {
       "kind": "live",
-      "name": "人间卫视",
-      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": "人间卫视",
-      "group": "港澳台频道",
-      "tvg_name": ""
-    },
-    {
-      "kind": "live",
       "name": "BBC News Europe",
       "url": "https://stream8.cinerama.uz/1251/tracks-v1a1/mono.m3u8",
       "source": "英国与欧洲｜国际新闻",
@@ -1732,8 +1759,26 @@
   "vod": [
     {
       "kind": "vod",
-      "name": "音乐缘计划3 第20261030期",
-      "url": "https://vod.ffzy-bofang.com/20261030/4384_12e59a33/index.m3u8",
+      "name": "爱·回家之三代同糖粤语 第01集",
+      "url": "https://vod.ffzy-bofang.com/20260811/1859_537de305/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "香港剧",
+      "tvg_name": ""
+    },
+    {
+      "kind": "vod",
+      "name": "我们的蓝调时光 第01集",
+      "url": "https://vod.ffzy-bofang.com/20261203/5425_8e621619/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "台湾剧",
+      "tvg_name": ""
+    },
+    {
+      "kind": "vod",
+      "name": "超正的我们 第20261022期上",
+      "url": "https://vod.ffzy-bofang.com/20261112/4762_ea81a3d2/index.m3u8",
       "source": "非凡资源",
       "tvg_id": "",
       "group": "大陆综艺",
@@ -1741,8 +1786,26 @@
     },
     {
       "kind": "vod",
-      "name": "听，谁在唱歌2 第20261011期",
-      "url": "https://vod.ffzy-bofang.com/20261014/3929_79f69230/index.m3u8",
+      "name": "大逃脱：都市怪谈 第01集",
+      "url": "https://vod.ffzy-bofang.com/20261203/5417_4db73860/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "日韩综艺",
+      "tvg_name": ""
+    },
+    {
+      "kind": "vod",
+      "name": "速度女王 第01集",
+      "url": "https://vod.ffzy-bofang.com/20261127/5225_169582a7/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "日韩综艺",
+      "tvg_name": ""
+    },
+    {
+      "kind": "vod",
+      "name": "声生不息·天涯共此时 第20261119期初见",
+      "url": "https://vod.ffzy-bofang.com/20261121/5047_1dba3025/index.m3u8",
       "source": "非凡资源",
       "tvg_id": "",
       "group": "大陆综艺",
@@ -1759,8 +1822,53 @@
     },
     {
       "kind": "vod",
-      "name": "只要有空第五季 第01集",
-      "url": "https://vod.ffzy-bofang.com/20260812/1872_2f25f6e3/index.m3u8",
+      "name": "音乐缘计划3 第20261030期",
+      "url": "https://vod.ffzy-bofang.com/20261030/4384_12e59a33/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": ""
+    },
+    {
+      "kind": "vod",
+      "name": "后会友期 第20261022期上",
+      "url": "https://vod.ffzy-bofang.com/20261023/4189_09e7655f/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": ""
+    },
+    {
+      "kind": "vod",
+      "name": "爱·回家之三代同糖粤语 第02集",
+      "url": "https://vod.ffzy-bofang.com/20260811/1860_96c5c28b/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "香港剧",
+      "tvg_name": ""
+    },
+    {
+      "kind": "vod",
+      "name": "我们的蓝调时光 第02集",
+      "url": "https://vod.ffzy-bofang.com/20261203/5426_d3696cfb/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "台湾剧",
+      "tvg_name": ""
+    },
+    {
+      "kind": "vod",
+      "name": "超正的我们 第20261022期下",
+      "url": "https://vod.ffzy-bofang.com/20261112/4763_191c62d3/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": ""
+    },
+    {
+      "kind": "vod",
+      "name": "速度女王 第02集",
+      "url": "https://vod.ffzy-bofang.com/20261203/5418_7d3e28d1/index.m3u8",
       "source": "非凡资源",
       "tvg_id": "",
       "group": "日韩综艺",
@@ -1768,53 +1876,8 @@
     },
     {
       "kind": "vod",
-      "name": "当家爸爸的聚会2 第20261018期",
-      "url": "https://vod.ffzy-bofang.com/20261018/4054_5487e79f/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "大陆综艺",
-      "tvg_name": ""
-    },
-    {
-      "kind": "vod",
-      "name": "偏爱之恋2 第20261017期",
-      "url": "https://vod.ffzy-bofang.com/20261020/4106_4ca9764c/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "大陆综艺",
-      "tvg_name": ""
-    },
-    {
-      "kind": "vod",
-      "name": "趁热打铁 第20261111期",
-      "url": "https://vod.ffzy-bofang.com/20261111/4727_6fb52e71/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "大陆综艺",
-      "tvg_name": ""
-    },
-    {
-      "kind": "vod",
-      "name": "爱的修学旅行第二季 第20261021期",
-      "url": "https://vod.ffzy-bofang.com/20261021/4131_0314c9b1/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "大陆综艺",
-      "tvg_name": ""
-    },
-    {
-      "kind": "vod",
-      "name": "音乐缘计划3 第20261106期上",
-      "url": "https://vod.ffzy-bofang.com/20261106/4588_fa131721/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "大陆综艺",
-      "tvg_name": ""
-    },
-    {
-      "kind": "vod",
-      "name": "听，谁在唱歌2 第20261014期",
-      "url": "https://vod.ffzy-bofang.com/20261014/3930_679d8bbd/index.m3u8",
+      "name": "声生不息·天涯共此时 第20261119期先导",
+      "url": "https://vod.ffzy-bofang.com/20261121/5048_c7b4bb94/index.m3u8",
       "source": "非凡资源",
       "tvg_id": "",
       "group": "大陆综艺",
@@ -1831,17 +1894,8 @@
     },
     {
       "kind": "vod",
-      "name": "只要有空第五季 第02集",
-      "url": "https://vod.ffzy-bofang.com/20260819/2194_cdf1e288/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "日韩综艺",
-      "tvg_name": ""
-    },
-    {
-      "kind": "vod",
-      "name": "当家爸爸的聚会2 第20261025期",
-      "url": "https://vod.ffzy-bofang.com/20261025/4245_e546594a/index.m3u8",
+      "name": "音乐缘计划3 第20261106期上",
+      "url": "https://vod.ffzy-bofang.com/20261106/4588_fa131721/index.m3u8",
       "source": "非凡资源",
       "tvg_id": "",
       "group": "大陆综艺",
@@ -1849,8 +1903,8 @@
     },
     {
       "kind": "vod",
-      "name": "偏爱之恋2 第20261020期",
-      "url": "https://vod.ffzy-bofang.com/20261020/4107_2297607a/index.m3u8",
+      "name": "后会友期 第20261022期下",
+      "url": "https://vod.ffzy-bofang.com/20261023/4190_77cdfc1e/index.m3u8",
       "source": "非凡资源",
       "tvg_id": "",
       "group": "大陆综艺",
@@ -1858,8 +1912,44 @@
     },
     {
       "kind": "vod",
-      "name": "趁热打铁 第20261112期",
-      "url": "https://vod.ffzy-bofang.com/20261112/4755_a7c628dc/index.m3u8",
+      "name": "爱·回家之三代同糖粤语 第03集",
+      "url": "https://vod.ffzy-bofang.com/20260812/1906_dea9ddb2/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "香港剧",
+      "tvg_name": ""
+    },
+    {
+      "kind": "vod",
+      "name": "我们的蓝调时光 第03集",
+      "url": "https://vod.ffzy-bofang.com/20261203/5427_07e87c2f/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "台湾剧",
+      "tvg_name": ""
+    },
+    {
+      "kind": "vod",
+      "name": "欲动小屋 第03集",
+      "url": "https://vod.ffzy-bofang.com/20261203/5424_44ba1d02/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "欧美综艺",
+      "tvg_name": ""
+    },
+    {
+      "kind": "vod",
+      "name": "欧耶一级棒 20260701期",
+      "url": "https://vod.ffzy-bofang.com/20260702/346_13f9896d/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "港台综艺",
+      "tvg_name": ""
+    },
+    {
+      "kind": "vod",
+      "name": "超正的我们 第20261023期",
+      "url": "https://vod.ffzy-bofang.com/20261112/4764_f60f6b0d/index.m3u8",
       "source": "非凡资源",
       "tvg_id": "",
       "group": "大陆综艺",
@@ -1867,26 +1957,8 @@
     },
     {
       "kind": "vod",
-      "name": "爱的修学旅行第二季 第20261022期",
-      "url": "https://vod.ffzy-bofang.com/20261022/4157_b837305e/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "大陆综艺",
-      "tvg_name": ""
-    },
-    {
-      "kind": "vod",
-      "name": "音乐缘计划3 第20261106期中",
-      "url": "https://vod.ffzy-bofang.com/20261106/4590_cfe912f5/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "大陆综艺",
-      "tvg_name": ""
-    },
-    {
-      "kind": "vod",
-      "name": "听，谁在唱歌2 第20261018期",
-      "url": "https://vod.ffzy-bofang.com/20261018/4059_75806e8a/index.m3u8",
+      "name": "声生不息·天涯共此时 第20261120期上",
+      "url": "https://vod.ffzy-bofang.com/20261121/5049_9718db12/index.m3u8",
       "source": "非凡资源",
       "tvg_id": "",
       "group": "大陆综艺",
@@ -1903,17 +1975,8 @@
     },
     {
       "kind": "vod",
-      "name": "只要有空第五季 第03集",
-      "url": "https://vod.ffzy-bofang.com/20260826/2432_d16509f6/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "日韩综艺",
-      "tvg_name": ""
-    },
-    {
-      "kind": "vod",
-      "name": "当家爸爸的聚会2 第20261028期",
-      "url": "https://vod.ffzy-bofang.com/20261029/4342_1f5e7f27/index.m3u8",
+      "name": "音乐缘计划3 第20261106期中",
+      "url": "https://vod.ffzy-bofang.com/20261106/4590_cfe912f5/index.m3u8",
       "source": "非凡资源",
       "tvg_id": "",
       "group": "大陆综艺",
@@ -1921,8 +1984,8 @@
     },
     {
       "kind": "vod",
-      "name": "偏爱之恋2 第20261021期",
-      "url": "https://vod.ffzy-bofang.com/20261021/4122_6098ed61/index.m3u8",
+      "name": "后会友期 第20261023期加更",
+      "url": "https://vod.ffzy-bofang.com/20261023/4191_331cc28f/index.m3u8",
       "source": "非凡资源",
       "tvg_id": "",
       "group": "大陆综艺",
@@ -1930,29 +1993,20 @@
     },
     {
       "kind": "vod",
-      "name": "趁热打铁 第20261118期",
-      "url": "https://vod.ffzy-bofang.com/20261118/4935_991327d6/index.m3u8",
+      "name": "爱·回家之三代同糖粤语 第04集",
+      "url": "https://vod.ffzy-bofang.com/20260813/1946_1f71e393/index.m3u8",
       "source": "非凡资源",
       "tvg_id": "",
-      "group": "大陆综艺",
+      "group": "香港剧",
       "tvg_name": ""
     },
     {
       "kind": "vod",
-      "name": "爱的修学旅行第二季 第20261023期",
-      "url": "https://vod.ffzy-bofang.com/20261023/4183_217f5e77/index.m3u8",
+      "name": "我们的蓝调时光 第04集",
+      "url": "https://vod.ffzy-bofang.com/20261203/5428_609c5e50/index.m3u8",
       "source": "非凡资源",
       "tvg_id": "",
-      "group": "大陆综艺",
-      "tvg_name": ""
-    },
-    {
-      "kind": "vod",
-      "name": "普法剧场 20260722期",
-      "url": "https://vod.ffzy-bofang.com/20260722/1105_af21d0c9/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "大陆综艺",
+      "group": "台湾剧",
       "tvg_name": ""
     },
     {
@@ -2133,6 +2187,15 @@
       "source": "经典电影｜PublicDomainM3U",
       "tvg_id": "",
       "group": "Noir",
+      "tvg_name": ""
+    },
+    {
+      "kind": "vod",
+      "name": "Meet John Doe (1941)",
+      "url": "https://archive.org/download/meet_john_doe/meet_john_doe_512kb.mp4",
+      "source": "经典电影｜PublicDomainM3U",
+      "tvg_id": "",
+      "group": "Drama",
       "tvg_name": ""
     },
     {
