@@ -243,8 +243,12 @@ def cms_streams(item, source):
 
 def collect_cms(source, url):
     shows = []
+    title = source.get("search_title")
     for page in range(1, source["pages"] + 1):
-        query = urlencode({"ac": "detail", "pg": page})
+        params = {"ac": "detail", "pg": page}
+        if title:
+            params["wd"] = title
+        query = urlencode(params)
         separator = "&" if "?" in url else "?"
         _, body = read_feed(f"{url}{separator}{query}")
         data = json.loads(body)
@@ -254,12 +258,16 @@ def collect_cms(source, url):
         if not entries:
             break
         for entry in entries:
-            if isinstance(entry, dict):
+            if isinstance(entry, dict) and (not title or str(entry.get("vod_name", "")).strip() == title):
                 streams = cms_streams(entry, source["name"])
                 if streams:
                     shows.append(streams)
+        if title and shows:
+            break
     if not shows:
         raise ValueError("no matching public streams in Apple CMS feed")
+    # CMS update pages can be dominated by shorts. Give currently updated domestic series the first slots.
+    shows.sort(key=lambda streams: streams[0].group not in {"国产剧", "大陆剧", "国产电视剧", "中国大陆剧"})
     # Give each show a chance before longer series fill the source's probe allowance.
     return [stream for batch in zip_longest(*shows) for stream in batch if stream is not None]
 
@@ -392,9 +400,15 @@ def refresh():
     previous_feeds = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
     current_feeds = {}
     upgrade_hosts = set(config.get("live_https_upgrade_hosts", []))
+    sources = config["sources"]
+    searches = [
+        source | {"search_title": title, "pages": 3, "limit": 90, "per_channel": 1}
+        for title in config.get("vod_search_titles", [])
+        for source in sources if source["format"] == "apple-cms"
+    ]
     now = datetime.now().astimezone()
     with ThreadPoolExecutor(max_workers=config["workers"]) as executor:
-        downloads = [(source, executor.submit(collect, source)) for source in config["sources"]]
+        downloads = [(source, executor.submit(collect, source)) for source in searches + sources]
         for source, download in downloads:
             key = json.dumps(source, ensure_ascii=False, sort_keys=True)
             try:
@@ -402,7 +416,8 @@ def refresh():
             except (OSError, ValueError, KeyError, TypeError) as error:
                 cached = previous_feeds.get(key)
                 usable = bool(cached and now - datetime.fromisoformat(cached["fetched_at"]) <= FEED_CACHE_MAX_AGE)
-                feed_errors.append({"source": source["name"], "error": str(error), "used_cache": usable})
+                label = f'{source["name"]} · {source["search_title"]}' if "search_title" in source else source["name"]
+                feed_errors.append({"source": label, "error": str(error), "used_cache": usable})
                 if not usable:
                     continue
                 current_feeds[key] = cached

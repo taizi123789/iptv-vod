@@ -178,154 +178,40 @@
       "kind": "vod",
       "format": "apple-cms",
       "url": "https://caiji.dyttzyapi.com/api.php/provide/vod",
-      "pages": 2,
-      "limit": 120
+      "pages": 4,
+      "limit": 160
     },
     {
       "name": "非凡资源",
       "kind": "vod",
       "format": "apple-cms",
       "url": "https://api.ffzyapi.com/api.php/provide/vod",
-      "pages": 2,
-      "limit": 120
+      "pages": 4,
+      "limit": 160
     },
     {
       "name": "光速资源",
       "kind": "vod",
       "format": "apple-cms",
       "url": "https://api.guangsuapi.com/api.php/provide/vod",
-      "pages": 2,
-      "limit": 120
+      "pages": 4,
+      "limit": 160
     },
     {
       "name": "量子资源",
       "kind": "vod",
       "format": "apple-cms",
       "url": "https://cj.lziapi.com/api.php/provide/vod",
-      "pages": 2,
-      "limit": 120
+      "pages": 4,
+      "limit": 160
     },
     {
       "name": "素博资源",
       "kind": "vod",
       "format": "apple-cms",
       "url": "https://subocaiji.com/api.php/provide/vod",
-      "pages": 2,
-      "limit": 120
-    },
-    {
-      "name": "经典电影｜PublicDomainM3U",
-      "kind": "vod",
-      "format": "m3u",
-      "url": "https://raw.githubusercontent.com/OnlineM3U/publicdomainm3u/main/movies.m3u",
-      "limit": 34
-    },
-    {
-      "name": "经典剧集｜PublicDomainM3U",
-      "kind": "vod",
-      "format": "m3u",
-      "url": "https://raw.githubusercontent.com/OnlineM3U/publicdomainm3u/main/series.m3u",
-      "limit": 12
-    },
-    {
-      "name": "开源电影｜AndroidX Media3",
-      "kind": "vod",
-      "format": "media3",
-      "url": "https://raw.githubusercontent.com/androidx/media/release/demos/main/src/main/assets/media.exolist.json",
-      "match": [
-        "Clear DASH / HD (MP4, H264)"
-      ]
-    },
-    {
-      "name": "Big Buck Bunny（HLS）",
-      "kind": "vod",
-      "format": "direct",
-      "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
-      "group": "开源影片与预告｜Mux、W3C"
-    },
-    {
-      "name": "Big Buck Bunny 预告片（W3C）",
-      "kind": "vod",
-      "format": "direct",
-      "url": "https://media.w3.org/2010/05/bunny/trailer.mp4",
-      "group": "开源影片与预告｜Mux、W3C"
-    },
-    {
-      "name": "Sintel 预告片（W3C）",
-      "kind": "vod",
-      "format": "direct",
-      "url": "https://media.w3.org/2010/05/sintel/trailer.mp4",
-      "group": "开源影片与预告｜Mux、W3C"
-    },
-    {
-      "name": "Spring（春）",
-      "kind": "vod",
-      "format": "direct",
-      "group": "Blender 开源影片",
-      "url": "https://video.blender.org/object-storage/web_videos/3d95fb3d-c866-42c8-9db1-fe82f48ccb95-720.mp4"
-    },
-    {
-      "name": "Coffee Run",
-      "kind": "vod",
-      "format": "direct",
-      "group": "Blender 开源影片",
-      "url": "https://video.blender.org/object-storage/web_videos/ff8fe61b-026f-4f07-b66b-2a790d6f6ab1-480.mp4"
-    },
-    {
-      "name": "WING IT!",
-      "kind": "vod",
-      "format": "direct",
-      "group": "Blender 开源影片",
-      "url": "https://video.blender.org/object-storage/web_videos/1be4c93c-1fd2-498d-adc7-50126823033e-480.mp4"
-    },
-    {
-      "name": "Caminandes 3: Llamigos",
-      "kind": "vod",
-      "format": "direct",
-      "group": "Blender 开源影片",
-      "url": "https://video.blender.org/object-storage/web_videos/23f3ef79-15dc-44c5-aa45-cf92e78a4509-720.mp4"
-    },
-    {
-      "name": "Glass Half",
-      "kind": "vod",
-      "format": "direct",
-      "group": "Blender 开源影片",
-      "url": "https://video.blender.org/object-storage/web_videos/64222c8a-c4c7-4b3b-9850-7fb2078edcf6-720.mp4"
-    },
-    {
-      "name": "Agent 327: Operation Barbershop",
-      "kind": "vod",
-      "format": "direct",
-      "group": "Blender 开源影片",
-      "url": "https://video.blender.org/object-storage/web_videos/264ff760-803e-430e-8d81-15648e904183-720.mp4"
-    },
-    {
-      "name": "从国际空间站看地球",
-      "kind": "vod",
-      "format": "direct",
-      "group": "NASA 太空与科普影像",
-      "url": "https://images-assets.nasa.gov/video/Earth%20Views%20from%20the%20International%20Space%20Station/Earth%20Views%20from%20the%20International%20Space%20Station~medium.mp4"
-    },
-    {
-      "name": "毅力号登陆火星",
-      "kind": "vod",
-      "format": "direct",
-      "group": "NASA 太空与科普影像",
-      "url": "https://images-assets.nasa.gov/video/JPL-20210305-M2020f-0001Perseverance%20Lands%20on%20Mars%20UHD%20Master/JPL-20210305-M2020f-0001Perseverance%20Lands%20on%20Mars%20UHD%20Master~medium.mp4"
-    },
-    {
-      "name": "阿波罗 11 号登月对照影像",
-      "kind": "vod",
-      "format": "direct",
-      "group": "NASA 太空与科普影像",
-      "url": "https://images-assets.nasa.gov/video/Buzz_Descends_Comparison__720p/Buzz_Descends_Comparison__720p~medium.mp4"
-    },
-    {
-      "name": "Landsat 地球观测历史",
-      "kind": "vod",
-      "format": "direct",
-      "group": "NASA 太空与科普影像",
-      "url": "https://images-assets.nasa.gov/video/GSFC_20210930_NSL_Ep38_Landsat/GSFC_20210930_NSL_Ep38_Landsat~small.mp4"
+      "pages": 4,
+      "limit": 160
     }
   ],
   "live_routes_per_channel": 5,
@@ -344,5 +230,9 @@
     "play.kankanlive.com",
     "tencentplay.gztv.com",
     "tvfile.jyrmt.cn"
+  ],
+  "vod_search_titles": [
+    "走马上任",
+    "繁花"
   ]
 }
