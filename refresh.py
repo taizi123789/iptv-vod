@@ -26,7 +26,7 @@ from imageio_ffmpeg import get_ffmpeg_exe
 ROOT = Path(__file__).resolve().parent
 STATE = ROOT / ".state"
 KINDS = ("live", "vod")
-OUTPUTS = ("live.m3u", "live.txt", "vod.m3u", "catalog.json", "README.md")
+OUTPUTS = ("live.m3u", "live.txt", "vod.m3u", "catalog.json", "tivplay.json", "README.md")
 BEIJING_TIME = timezone(timedelta(hours=8))
 MAX_FEED_BYTES = 4 * 1024 * 1024
 FEED_CACHE_MAX_AGE = timedelta(days=7)
@@ -91,6 +91,25 @@ def approved_stream(stream, aliases):
         return None
     group, name = match
     return replace(stream, name=name, group=group, tvg_id=name, tvg_name="")
+
+
+def tivplay_compatible(stream):
+    parts = urlsplit(stream.url)
+    return parts.scheme == "https" and not parts.fragment and len(stream.url) <= 2048
+
+
+def live_candidates(entries, upgrade_hosts):
+    secure = []
+    fallback = []
+    for stream in entries:
+        if tivplay_compatible(stream):
+            secure.append(stream)
+            continue
+        fallback.append(stream)
+        parts = urlsplit(stream.url)
+        if parts.scheme == "http" and parts.netloc in upgrade_hosts:
+            secure.append(replace(stream, url=parts._replace(scheme="https").geturl()))
+    return secure + fallback
 
 
 def public_http_url(url):
@@ -354,6 +373,13 @@ def write_catalogue(catalogue):
         ROOT / "catalog.json",
         json_text({kind: [asdict(stream) for stream in catalogue[kind]] for kind in KINDS}),
     )
+    write_atomic(ROOT / "tivplay.json", json_text({
+        kind: [
+            {"name": stream.name, "url": stream.url, "group": stream.group, "tvg_id": stream.tvg_id}
+            for stream in catalogue[kind] if tivplay_compatible(stream)
+        ]
+        for kind in KINDS
+    }))
 
 
 def refresh():
@@ -365,6 +391,7 @@ def refresh():
     cache_path = STATE / "feed-cache-v2.json"
     previous_feeds = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
     current_feeds = {}
+    upgrade_hosts = set(config.get("live_https_upgrade_hosts", []))
     now = datetime.now().astimezone()
     with ThreadPoolExecutor(max_workers=config["workers"]) as executor:
         downloads = [(source, executor.submit(collect, source)) for source in config["sources"]]
@@ -383,11 +410,15 @@ def refresh():
             else:
                 if source["format"] != "direct":
                     current_feeds[key] = {"fetched_at": now.isoformat(), "entries": [asdict(entry) for entry in entries]}
+            if source["kind"] == "live":
+                entries = live_candidates(entries, upgrade_hosts)
             accepted = 0
             per_channel = Counter()
             for entry in entries:
                 stream = approved_stream(entry, aliases)
                 if stream is None:
+                    continue
+                if source.get("https_only") and not tivplay_compatible(stream):
                     continue
                 key = (stream.kind, stream.url)
                 if key in candidates or per_channel[stream.name] >= source.get("per_channel", 4):
@@ -406,7 +437,9 @@ def refresh():
 
     catalogue = {kind: [] for kind in KINDS}
     per_channel = Counter()
-    for stream, status in checked:
+    for stream, status in sorted(
+        checked, key=lambda result: result[0].kind == "live" and not tivplay_compatible(result[0])
+    ):
         if status != "ok" or approved_stream(stream, aliases) is None:
             continue
         if stream.kind == "live":
@@ -415,7 +448,10 @@ def refresh():
             per_channel[stream.name] += 1
         catalogue[stream.kind].append(stream)
     catalogue["live"].sort(key=lambda stream: order[stream.name])
-    ready = any(catalogue.values())
+    tivplay_counts = {
+        kind: sum(tivplay_compatible(stream) for stream in catalogue[kind]) for kind in KINDS
+    }
+    ready = all(tivplay_counts.values())
     if ready:
         write_catalogue(catalogue)
     finished_at = datetime.now().astimezone()
@@ -426,6 +462,10 @@ def refresh():
         "outputs_updated": ready,
         "feed_errors": feed_errors,
         "published_counts": {kind: len(catalogue[kind]) for kind in KINDS},
+        "tivplay_counts": tivplay_counts,
+        "tivplay_live_channel_count": len({
+            stream.name for stream in catalogue["live"] if tivplay_compatible(stream)
+        }),
         "live_channel_count": len(per_channel),
         "counts": {
             kind: dict(Counter(status for stream, status in checked if stream.kind == kind))

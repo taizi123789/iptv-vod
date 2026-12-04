@@ -130,94 +130,48 @@
       "limit": 18
     },
     {
-      "name": "美国｜公共与社区频道",
-      "kind": "live",
-      "format": "m3u",
-      "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us.m3u",
-      "match": [
-        "PBSKids.us",
-        "HCTV",
-        "NatickGovernment",
-        "TVSAGovernment",
-        "CityofMonroeGovernment",
-        "GovernmentTV16",
-        "Government Channel",
-        "Public Access",
-        "Public Media",
-        "NASA",
-        "Smithsonian",
-        "FNX",
-        "WORLD Channel",
-        "C-SPAN",
-        "CSPAN",
-        "Seattle Channel",
-        "UN Web TV"
-      ],
-      "exclude": [
-        "[Geo-blocked]"
-      ],
-      "limit": 34
-    },
-    {
-      "name": "英国与欧洲｜国际新闻",
-      "kind": "live",
-      "format": "m3u",
-      "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk.m3u",
-      "match": [
-        "BBCNews",
-        "Bloomberg",
-        "GBNews",
-        "SkyNews",
-        "Reuters",
-        "France24",
-        "Euronews",
-        "DWEnglish",
-        "TRTWorld"
-      ],
-      "exclude": [
-        "[Geo-blocked]"
-      ],
-      "limit": 22
-    },
-    {
-      "name": "Free-TV｜国际新闻与公共频道",
-      "kind": "live",
-      "format": "m3u",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
-      "match": [
-        "Euronews",
-        "Al Jazeera",
-        "AlJazeera",
-        "France 24",
-        "France24",
-        "DW Deutsch",
-        "DW English",
-        "NHK World",
-        "NHKWorld",
-        "CNA",
-        "ABC News Australia",
-        "ABCNewsAustralia",
-        "PBS Kids",
-        "PBSKids",
-        "NASA",
-        "WeatherNation",
-        "TV5 Monde",
-        "TRT World"
-      ],
-      "exclude": [
-        "Ⓨ",
-        "Ⓣ",
-        "[Geo-blocked]"
-      ],
-      "limit": 33
-    },
-    {
       "name": "中国大陆｜TVBox 预设 IPv4",
       "kind": "live",
       "format": "iptv-txt",
       "url": "https://live.zbds.top/tv/iptv4.txt",
       "limit": 68,
       "per_channel": 3
+    },
+    {
+      "name": "patshin｜中国电视频道",
+      "kind": "live",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/patshin/cn-world-iptv/main/docs/live.m3u",
+      "https_only": true,
+      "limit": 48,
+      "per_channel": 2
+    },
+    {
+      "name": "fanmingming｜中国电视频道",
+      "kind": "live",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u",
+      "https_only": true,
+      "limit": 40,
+      "per_channel": 2
+    },
+    {
+      "name": "best-fan｜央视",
+      "kind": "live",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv_status.m3u8",
+      "https_only": true,
+      "limit": 36,
+      "per_channel": 2
+    },
+    {
+      "name": "yy-niuma｜中国电视频道",
+      "kind": "live",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/yy-niuma/live-tv/main/output/all_merged.m3u",
+      "https_only": true,
+      "limit": 80,
+      "per_channel": 2
     },
     {
       "name": "电影天堂资源",
@@ -374,5 +328,21 @@
       "url": "https://images-assets.nasa.gov/video/GSFC_20210930_NSL_Ep38_Landsat/GSFC_20210930_NSL_Ep38_Landsat~small.mp4"
     }
   ],
-  "live_routes_per_channel": 5
+  "live_routes_per_channel": 5,
+  "live_https_upgrade_hosts": [
+    "ali-m-l.cztv.com",
+    "ali-vl.cztv.com",
+    "ali-xwl.cztv.com",
+    "english-livetx.cgtn.com",
+    "espanol-liveali.cgtn.com",
+    "event.pull.hebtv.com",
+    "hlsal-ldvt.qing.mgtv.com",
+    "l.cztvcloud.com",
+    "live.zohi.tv",
+    "m3u8.channel.wsrtv.com.cn",
+    "nklive.nbs.cn",
+    "play.kankanlive.com",
+    "tencentplay.gztv.com",
+    "tvfile.jyrmt.cn"
+  ]
 }
