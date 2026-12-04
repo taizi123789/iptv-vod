@@ -30,6 +30,7 @@ OUTPUTS = ("live.m3u", "live.txt", "vod.m3u", "catalog.json", "tivplay.json", "R
 BEIJING_TIME = timezone(timedelta(hours=8))
 MAX_FEED_BYTES = 4 * 1024 * 1024
 FEED_CACHE_MAX_AGE = timedelta(days=7)
+VOD_VERIFICATION_MAX_AGE = timedelta(days=7)
 PRIVATE_QUERY_KEYS = {
     "access_token", "auth", "authorization", "expires", "key", "password",
     "signature", "sig", "token",
@@ -51,6 +52,7 @@ class Stream:
     tvg_id: str = ""
     group: str = ""
     tvg_name: str = ""
+    verified_at: str = ""
 
 
 def is_adult(*fields):
@@ -331,6 +333,11 @@ def probe(stream, ffmpeg, timeout):
     elapsed = re.findall(rb"(?m)^out_time_us=(\d+)", result.stdout)
     if result.returncode == 0 and frames and elapsed and int(frames[-1]) >= 12 and int(elapsed[-1]) >= 1_800_000:
         return "ok"
+    status = re.search(rb"(?:HTTP error|Server returned)\s+(\d{3})", result.stderr, re.IGNORECASE)
+    if status:
+        return "http_" + status[1].decode("ascii")
+    if re.search(rb"timed?\s*out|connection (?:reset|refused)|could not resolve", result.stderr, re.IGNORECASE):
+        return "connection_failed"
     return "decode_failed"
 
 
@@ -402,11 +409,18 @@ def refresh():
     upgrade_hosts = set(config.get("live_https_upgrade_hosts", []))
     sources = config["sources"]
     searches = [
-        source | {"search_title": title, "pages": 3, "limit": 90, "per_channel": 1}
+        source | {"search_title": title, "pages": 3, "limit": 120, "per_channel": 2}
         for title in config.get("vod_search_titles", [])
         for source in sources if source["format"] == "apple-cms"
     ]
     now = datetime.now().astimezone()
+    catalogue_path = ROOT / "catalog.json"
+    previous_vod = {}
+    if catalogue_path.exists():
+        for entry in json.loads(catalogue_path.read_text(encoding="utf-8"))["vod"]:
+            verified_at = entry.get("verified_at")
+            if verified_at and now - datetime.fromisoformat(verified_at) <= VOD_VERIFICATION_MAX_AGE:
+                previous_vod[entry["url"]] = verified_at
     with ThreadPoolExecutor(max_workers=config["workers"]) as executor:
         downloads = [(source, executor.submit(collect, source)) for source in searches + sources]
         for source, download in downloads:
@@ -452,10 +466,21 @@ def refresh():
 
     catalogue = {kind: [] for kind in KINDS}
     per_channel = Counter()
+    retained_vod = 0
     for stream, status in sorted(
         checked, key=lambda result: result[0].kind == "live" and not tivplay_compatible(result[0])
     ):
-        if status != "ok" or approved_stream(stream, aliases) is None:
+        if approved_stream(stream, aliases) is None:
+            continue
+        if stream.kind == "vod":
+            if status == "ok":
+                stream = replace(stream, verified_at=now.isoformat(timespec="seconds"))
+            elif stream.url in previous_vod and status not in {"http_404", "http_410"}:
+                stream = replace(stream, verified_at=previous_vod[stream.url])
+                retained_vod += 1
+            else:
+                continue
+        elif status != "ok":
             continue
         if stream.kind == "live":
             if per_channel[stream.name] >= config.get("live_routes_per_channel", 5):
@@ -478,6 +503,7 @@ def refresh():
         "feed_errors": feed_errors,
         "published_counts": {kind: len(catalogue[kind]) for kind in KINDS},
         "tivplay_counts": tivplay_counts,
+        "retained_vod_routes": retained_vod,
         "tivplay_live_channel_count": len({
             stream.name for stream in catalogue["live"] if tivplay_compatible(stream)
         }),
