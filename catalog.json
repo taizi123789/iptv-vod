@@ -22,6 +22,16 @@
     },
     {
       "kind": "live",
+      "name": "CCTV-1",
+      "url": "http://173.208.212.130:8181/720p/cctv1.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-1",
+      "group": "央视频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
       "name": "CCTV-2",
       "url": "https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8",
       "source": "best-fan｜央视",
@@ -143,6 +153,26 @@
     {
       "kind": "live",
       "name": "CCTV-6",
+      "url": "http://198.204.240.250:82/live/cctv6.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-6",
+      "group": "央视频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-6",
+      "url": "http://69.30.245.50/live/cctv6.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-6",
+      "group": "央视频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-6",
       "url": "http://74.91.26.218:82/live/cctv6hd.m3u8",
       "source": "Guovin｜IPv4",
       "tvg_id": "CCTV-6",
@@ -172,20 +202,20 @@
     },
     {
       "kind": "live",
-      "name": "CCTV-7",
-      "url": "http://107.150.60.122/live/cctv7hd.m3u8",
+      "name": "CCTV-8",
+      "url": "http://173.208.212.130:8181/720p/cctv8.m3u8",
       "source": "Guovin｜IPv4",
-      "tvg_id": "CCTV-7",
+      "tvg_id": "CCTV-8",
       "group": "央视频道",
       "tvg_name": "",
       "verified_at": ""
     },
     {
       "kind": "live",
-      "name": "CCTV-9",
-      "url": "https://v4-702cae17a28d6e4f0c0002bba021d934.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=7e840fd7fbe897861413c77ff2f143d6",
-      "source": "best-fan｜央视",
-      "tvg_id": "CCTV-9",
+      "name": "CCTV-8",
+      "url": "http://69.30.245.50/live/cctv8.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-8",
       "group": "央视频道",
       "tvg_name": "",
       "verified_at": ""
@@ -293,6 +323,16 @@
     {
       "kind": "live",
       "name": "CCTV-13",
+      "url": "https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "CCTV-13",
+      "group": "央视频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-13",
       "url": "https://10.fast.hidns.vip/163189/cctv13/",
       "source": "yy-niuma｜中国电视频道",
       "tvg_id": "CCTV-13",
@@ -304,16 +344,6 @@
       "kind": "live",
       "name": "CCTV-13",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "CCTV-13",
-      "group": "央视频道",
-      "tvg_name": "",
-      "verified_at": ""
-    },
-    {
-      "kind": "live",
-      "name": "CCTV-13",
-      "url": "http://74.91.26.218:82/live/cctv13hd.m3u8",
       "source": "Guovin｜IPv4",
       "tvg_id": "CCTV-13",
       "group": "央视频道",
@@ -352,6 +382,16 @@
     },
     {
       "kind": "live",
+      "name": "CCTV-14",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv14.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-14",
+      "group": "央视频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
       "name": "CCTV-15",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd",
       "source": "Guovin｜IPv4",
@@ -364,6 +404,16 @@
       "kind": "live",
       "name": "CCTV-15",
       "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-15",
+      "group": "央视频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-15",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv15.m3u8",
       "source": "Guovin｜IPv4",
       "tvg_id": "CCTV-15",
       "group": "央视频道",
@@ -516,6 +566,16 @@
       "url": "http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "CGTN 法语",
+      "group": "央视频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "CGTN 西语",
+      "url": "https://cdnbarinas.tvzamora.com/cgtn/index.m3u8",
+      "source": "中国大陆｜公共与地方频道",
+      "tvg_id": "CGTN 西语",
       "group": "央视频道",
       "tvg_name": "",
       "verified_at": ""
@@ -703,8 +763,8 @@
     {
       "kind": "live",
       "name": "黑龙江卫视",
-      "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708854.m3u8",
-      "source": "yy-niuma｜中国电视频道",
+      "url": "https://epg.pw/stream/c6c1262d0b35e59eac22bf513395f00f8b60cc5eab41f598412cdf8269312f32.m3u8",
+      "source": "Guovin｜IPv6",
       "tvg_id": "黑龙江卫视",
       "group": "卫视频道",
       "tvg_name": "",
@@ -914,16 +974,6 @@
       "kind": "live",
       "name": "河南卫视",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "河南卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": ""
-    },
-    {
-      "kind": "live",
-      "name": "河南卫视",
-      "url": "http://173.208.212.130:8181/720p/haws.m3u8",
       "source": "Guovin｜IPv4",
       "tvg_id": "河南卫视",
       "group": "卫视频道",
@@ -1213,16 +1263,6 @@
     {
       "kind": "live",
       "name": "东南卫视",
-      "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708823.m3u8",
-      "source": "yy-niuma｜中国电视频道",
-      "tvg_id": "东南卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": ""
-    },
-    {
-      "kind": "live",
-      "name": "东南卫视",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd",
       "source": "Guovin｜IPv4",
       "tvg_id": "东南卫视",
@@ -1282,6 +1322,16 @@
     },
     {
       "kind": "live",
+      "name": "延边卫视",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "延边卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
       "name": "安多卫视",
       "url": "https://play.kankanlive.com/live/1711956137852982.m3u8",
       "source": "中国大陆｜公共与地方频道",
@@ -1333,8 +1383,8 @@
     {
       "kind": "live",
       "name": "浙江新闻",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8",
-      "source": "Guovin｜IPv4",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "浙江新闻",
       "group": "地方频道",
       "tvg_name": "",
@@ -1343,8 +1393,8 @@
     {
       "kind": "live",
       "name": "浙江新闻",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
-      "source": "ngo5 目录｜iptv_alive",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8",
+      "source": "Guovin｜IPv4",
       "tvg_id": "浙江新闻",
       "group": "地方频道",
       "tvg_name": "",
@@ -1363,8 +1413,18 @@
     {
       "kind": "live",
       "name": "浙江少儿",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
-      "source": "ngo5 目录｜iptv_alive",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "浙江少儿",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江少儿",
+      "url": "http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "浙江少儿",
       "group": "地方频道",
       "tvg_name": "",
@@ -1393,6 +1453,16 @@
     {
       "kind": "live",
       "name": "浙江国际",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "浙江国际",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江国际",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "浙江国际",
@@ -1405,16 +1475,6 @@
       "name": "浙江国际",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
       "source": "ngo5 目录｜iptv_alive",
-      "tvg_id": "浙江国际",
-      "group": "地方频道",
-      "tvg_name": "",
-      "verified_at": ""
-    },
-    {
-      "kind": "live",
-      "name": "浙江国际",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8",
-      "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "浙江国际",
       "group": "地方频道",
       "tvg_name": "",
@@ -1484,6 +1544,16 @@
       "kind": "live",
       "name": "浙江经济生活",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "浙江经济生活",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江经济生活",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "浙江经济生活",
       "group": "地方频道",
@@ -1563,8 +1633,28 @@
     {
       "kind": "live",
       "name": "浙江民生休闲",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "浙江民生休闲",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江民生休闲",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
       "source": "ngo5 目录｜iptv_alive",
+      "tvg_id": "浙江民生休闲",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江民生休闲",
+      "url": "http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "浙江民生休闲",
       "group": "地方频道",
       "tvg_name": "",
@@ -1592,6 +1682,16 @@
     },
     {
       "kind": "live",
+      "name": "义乌新闻综合",
+      "url": "https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_1796.m3u8?auth_key=4830573978-0-0-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "义乌新闻综合",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
       "name": "上虞新闻综合",
       "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8",
       "source": "imDazui｜国内电视台",
@@ -1603,8 +1703,8 @@
     {
       "kind": "live",
       "name": "上虞新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed",
-      "source": "imDazui｜国内电视台",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed",
+      "source": "ngo5 目录｜iptv_alive",
       "tvg_id": "上虞新闻综合",
       "group": "地方频道",
       "tvg_name": "",
@@ -1613,17 +1713,7 @@
     {
       "kind": "live",
       "name": "萧山新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "萧山新闻综合",
-      "group": "地方频道",
-      "tvg_name": "",
-      "verified_at": ""
-    },
-    {
-      "kind": "live",
-      "name": "萧山新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
       "source": "imDazui｜国内电视台",
       "tvg_id": "萧山新闻综合",
       "group": "地方频道",
@@ -1673,7 +1763,17 @@
     {
       "kind": "live",
       "name": "诸暨新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "诸暨新闻综合",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "诸暨新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed",
       "source": "imDazui｜国内电视台",
       "tvg_id": "诸暨新闻综合",
       "group": "地方频道",
@@ -1683,7 +1783,7 @@
     {
       "kind": "live",
       "name": "嵊州新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
       "source": "imDazui｜国内电视台",
       "tvg_id": "嵊州新闻综合",
       "group": "地方频道",
@@ -1693,8 +1793,28 @@
     {
       "kind": "live",
       "name": "嵊州新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
       "source": "imDazui｜国内电视台",
+      "tvg_id": "嵊州新闻综合",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "嵊州新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
+      "source": "ngo5 目录｜iptv_alive",
+      "tvg_id": "嵊州新闻综合",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "嵊州新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "嵊州新闻综合",
       "group": "地方频道",
       "tvg_name": "",
@@ -1776,6 +1896,16 @@
       "url": "http://74.91.26.218:82/live/gdzj.m3u8",
       "source": "Guovin｜IPv4",
       "tvg_id": "广东珠江",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "广东体育",
+      "url": "http://173.208.234.146/live/gdty.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "广东体育",
       "group": "地方频道",
       "tvg_name": "",
       "verified_at": ""
@@ -1906,6 +2036,16 @@
       "url": "https://cdn5.163189.xyz/live/rthk32/stream.m3u8",
       "source": "yy-niuma｜中国电视频道",
       "tvg_id": "香港电台 32",
+      "group": "港澳台频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "人间卫视",
+      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "人间卫视",
       "group": "港澳台频道",
       "tvg_name": "",
       "verified_at": ""
@@ -3484,13 +3624,83 @@
     },
     {
       "kind": "vod",
+      "name": "神之珠 第01集",
+      "url": "https://vod.ffzy-bofang.com/20261205/5500_6e923226/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "韩国剧",
+      "tvg_name": "",
+      "verified_at": "2026-12-05T23:39:14+00:00"
+    },
+    {
+      "kind": "vod",
+      "name": "笑有新生2026 第20261107期",
+      "url": "https://vod.ffzy-bofang.com/20261122/5084_a714ec67/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": "",
+      "verified_at": "2026-12-05T23:39:14+00:00"
+    },
+    {
+      "kind": "vod",
+      "name": "不着边际的你 第01集",
+      "url": "https://vod.ffzy-bofang.com/20261024/4226_82edc5c9/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "韩国剧",
+      "tvg_name": "",
+      "verified_at": "2026-12-05T23:39:14+00:00"
+    },
+    {
+      "kind": "vod",
+      "name": "奔跑吧·大湾区篇 第20261122期",
+      "url": "https://vod.ffzy-bofang.com/20261122/5077_2e855f94/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": "",
+      "verified_at": "2026-12-05T23:39:14+00:00"
+    },
+    {
+      "kind": "vod",
+      "name": "一路前行第三季 第01集",
+      "url": "https://vod.ffzy-bofang.com/20261025/4240_fd272fe0/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": "",
+      "verified_at": "2026-12-05T23:39:14+00:00"
+    },
+    {
+      "kind": "vod",
+      "name": "好搭档2 第01集",
+      "url": "https://vod.ffzy-bofang.com/20261120/5016_7e3315fe/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "韩国剧",
+      "tvg_name": "",
+      "verified_at": "2026-12-05T23:39:14+00:00"
+    },
+    {
+      "kind": "vod",
+      "name": "文武 第01集",
+      "url": "https://vod.ffzy-bofang.com/20261114/4837_274a10ff/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "韩国剧",
+      "tvg_name": "",
+      "verified_at": "2026-12-05T23:39:14+00:00"
+    },
+    {
+      "kind": "vod",
       "name": "谎言2026 第01集",
       "url": "https://vod.ffzy-bofang.com/20261030/4387_6b4e2b93/index.m3u8",
       "source": "非凡资源",
       "tvg_id": "",
       "group": "韩国剧",
       "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
+      "verified_at": "2026-12-05T23:39:14+00:00"
     },
     {
       "kind": "vod",
@@ -3500,7 +3710,7 @@
       "tvg_id": "",
       "group": "韩国剧",
       "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
+      "verified_at": "2026-12-05T23:39:14+00:00"
     },
     {
       "kind": "vod",
@@ -3510,7 +3720,7 @@
       "tvg_id": "",
       "group": "日韩综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
+      "verified_at": "2026-12-05T23:39:14+00:00"
     },
     {
       "kind": "vod",
@@ -3520,7 +3730,7 @@
       "tvg_id": "",
       "group": "剧情片",
       "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
+      "verified_at": "2026-12-05T23:39:14+00:00"
     },
     {
       "kind": "vod",
@@ -3540,7 +3750,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
+      "verified_at": "2026-12-05T23:39:14+00:00"
     },
     {
       "kind": "vod",
@@ -3550,7 +3760,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
+      "verified_at": "2026-12-05T23:39:14+00:00"
     },
     {
       "kind": "vod",
@@ -3560,7 +3770,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
+      "verified_at": "2026-12-05T23:39:14+00:00"
     },
     {
       "kind": "vod",
@@ -3570,7 +3780,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
+      "verified_at": "2026-12-05T23:39:14+00:00"
     },
     {
       "kind": "vod",
@@ -3580,7 +3790,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
+      "verified_at": "2026-12-05T23:39:14+00:00"
     },
     {
       "kind": "vod",
@@ -3590,7 +3800,7 @@
       "tvg_id": "",
       "group": "韩国剧",
       "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
+      "verified_at": "2026-12-05T23:39:14+00:00"
     },
     {
       "kind": "vod",
@@ -3654,13 +3864,73 @@
     },
     {
       "kind": "vod",
+      "name": "笑有新生2026 第20261114期",
+      "url": "https://vod.ffzy-bofang.com/20261122/5085_9ce3c52f/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": "",
+      "verified_at": "2026-12-05T23:39:14+00:00"
+    },
+    {
+      "kind": "vod",
+      "name": "不着边际的你 第02集",
+      "url": "https://vod.ffzy-bofang.com/20261025/4257_c5e1ab9c/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "韩国剧",
+      "tvg_name": "",
+      "verified_at": "2026-12-05T23:39:14+00:00"
+    },
+    {
+      "kind": "vod",
+      "name": "奔跑吧·大湾区篇 第20261123期",
+      "url": "https://vod.ffzy-bofang.com/20261123/5109_7a0c1035/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": "",
+      "verified_at": "2026-12-05T23:39:14+00:00"
+    },
+    {
+      "kind": "vod",
+      "name": "一路前行第三季 第02集",
+      "url": "https://vod.ffzy-bofang.com/20261031/4411_e243aa93/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": "",
+      "verified_at": "2026-12-05T23:39:14+00:00"
+    },
+    {
+      "kind": "vod",
+      "name": "好搭档2 第02集",
+      "url": "https://vod.ffzy-bofang.com/20261121/5060_8d749ea5/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "韩国剧",
+      "tvg_name": "",
+      "verified_at": "2026-12-05T23:39:14+00:00"
+    },
+    {
+      "kind": "vod",
+      "name": "文武 第02集",
+      "url": "https://vod.ffzy-bofang.com/20261115/4861_933670f1/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "韩国剧",
+      "tvg_name": "",
+      "verified_at": "2026-12-05T23:39:14+00:00"
+    },
+    {
+      "kind": "vod",
       "name": "谎言2026 第02集",
       "url": "https://vod.ffzy-bofang.com/20261031/4412_6cf821bc/index.m3u8",
       "source": "非凡资源",
       "tvg_id": "",
       "group": "韩国剧",
       "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
+      "verified_at": "2026-12-05T23:39:14+00:00"
     },
     {
       "kind": "vod",
@@ -3670,7 +3940,7 @@
       "tvg_id": "",
       "group": "日韩综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
+      "verified_at": "2026-12-05T23:39:14+00:00"
     },
     {
       "kind": "vod",
@@ -3680,7 +3950,7 @@
       "tvg_id": "",
       "group": "日韩综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
+      "verified_at": "2026-12-05T23:39:14+00:00"
     },
     {
       "kind": "vod",
@@ -3700,7 +3970,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
+      "verified_at": "2026-12-05T23:39:14+00:00"
     },
     {
       "kind": "vod",
@@ -3710,7 +3980,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
+      "verified_at": "2026-12-05T23:39:14+00:00"
     },
     {
       "kind": "vod",
@@ -3720,7 +3990,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
+      "verified_at": "2026-12-05T23:39:14+00:00"
     },
     {
       "kind": "vod",
@@ -3730,7 +4000,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
+      "verified_at": "2026-12-05T23:39:14+00:00"
     },
     {
       "kind": "vod",
@@ -3740,7 +4010,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
+      "verified_at": "2026-12-05T23:39:14+00:00"
     },
     {
       "kind": "vod",
@@ -3750,7 +4020,7 @@
       "tvg_id": "",
       "group": "韩国剧",
       "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
+      "verified_at": "2026-12-05T23:39:14+00:00"
     },
     {
       "kind": "vod",
@@ -3814,11 +4084,11 @@
     },
     {
       "kind": "vod",
-      "name": "谜局鉴宝 第1集",
-      "url": "https://v.gsuus.com/play/bmZ74m9d/index.m3u8",
+      "name": "福星小子 第1-2集",
+      "url": "https://v.gsuus.com/play/e0R27Zvb/index.m3u8",
       "source": "光速资源",
       "tvg_id": "",
-      "group": "大陆剧",
+      "group": "日本动漫",
       "tvg_name": "",
       "verified_at": "2026-12-05T14:57:24+00:00"
     },
@@ -3849,16 +4119,6 @@
       "source": "光速资源",
       "tvg_id": "",
       "group": "现代都市",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "福星小子 第1-2集",
-      "url": "https://v.gsuus.com/play/e0R27Zvb/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "日本动漫",
       "tvg_name": "",
       "verified_at": "2026-12-05T14:57:24+00:00"
     },
@@ -4414,146 +4674,6 @@
     },
     {
       "kind": "vod",
-      "name": "晚酌的流派5：秋・冬篇 第1集",
-      "url": "https://v.gsuus.com/play/dwpk1ywe/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "日剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "这一世，我不做校草的白月光 全集完结",
-      "url": "https://v.gsuus.com/play/bqxANY7a/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "AI漫剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "泥面人",
-      "url": "https://v.gsuus.com/play/e9r342Za/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "恐怖片",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "穿到兽世后我爆红全星际 全集完结",
-      "url": "https://v.gsuus.com/play/e1wVRjZb/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "AI漫剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "别醋了，是大舅哥 全集完结",
-      "url": "https://v.gsuus.com/play/dL9A4gDe/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "AI漫剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "变美系统：谁还恋爱撒钱就行 全集完结",
-      "url": "https://v.gsuus.com/play/av2mVg8a/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "AI漫剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "心动停驻是她 全集完结",
-      "url": "https://v.gsuus.com/play/dBB14gQd/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "AI漫剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "造雨人第二季 第1集",
-      "url": "https://v.gsuus.com/play/ejRvA3We/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "欧美剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "先出发再说 景迈山好友聊天局",
-      "url": "https://v.gsuus.com/play/axko0Nne/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "大陆综艺",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "虚妄课堂 第1集",
-      "url": "https://v.gsuus.com/play/dJ6EmNod/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "中国动漫",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "男左女右",
-      "url": "https://v.gsuus.com/play/dNk7vPve/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "喜剧片",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "叛侣同行：爱欲轮廓 第1集",
-      "url": "https://v.gsuus.com/play/egJ7z2Gd/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "欧美剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "魔道重生的女武神 第1集",
-      "url": "https://v.gsuus.com/play/elYxOKJa/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "中国动漫",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "任何事都为你做-秘书镇2 第1期",
-      "url": "https://v.gsuus.com/play/aQW7pNYd/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "日韩综艺",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
       "name": "此刻的生活 第02集",
       "url": "https://v.gsuus.com/play/dL9AEBAe/index.m3u8",
       "source": "光速资源",
@@ -4604,11 +4724,11 @@
     },
     {
       "kind": "vod",
-      "name": "谜局鉴宝 第2集",
-      "url": "https://v.gsuus.com/play/av2m4y0a/index.m3u8",
+      "name": "福星小子 第3-4集",
+      "url": "https://v.gsuus.com/play/en5Yk1Rd/index.m3u8",
       "source": "光速资源",
       "tvg_id": "",
-      "group": "大陆剧",
+      "group": "日本动漫",
       "tvg_name": "",
       "verified_at": "2026-12-05T14:57:24+00:00"
     },
@@ -4619,16 +4739,6 @@
       "source": "光速资源",
       "tvg_id": "",
       "group": "中国动漫",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "福星小子 第3-4集",
-      "url": "https://v.gsuus.com/play/en5Yk1Rd/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "日本动漫",
       "tvg_name": "",
       "verified_at": "2026-12-05T14:57:24+00:00"
     },
@@ -4794,76 +4904,6 @@
     },
     {
       "kind": "vod",
-      "name": "晚酌的流派5：秋・冬篇 第2集",
-      "url": "https://v.gsuus.com/play/dG69yY8b/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "日剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "造雨人第二季 第2集",
-      "url": "https://v.gsuus.com/play/b4xkq07b/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "欧美剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "先出发再说 惊喜加更第1期",
-      "url": "https://v.gsuus.com/play/azpqGBrd/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "大陆综艺",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "虚妄课堂 第2集",
-      "url": "https://v.gsuus.com/play/dBB15nxd/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "中国动漫",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "叛侣同行：爱欲轮廓 第2集",
-      "url": "https://v.gsuus.com/play/dJ6E5NJd/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "欧美剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "魔道重生的女武神 第2集",
-      "url": "https://v.gsuus.com/play/bDk1RMYa/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "中国动漫",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "任何事都为你做-秘书镇2 第2期",
-      "url": "https://v.gsuus.com/play/dwprGWJe/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "日韩综艺",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
       "name": "此刻的生活 第03集",
       "url": "https://v.gsuus.com/play/dR68NBKd/index.m3u8",
       "source": "光速资源",
@@ -4934,8 +4974,8 @@
     },
     {
       "kind": "vod",
-      "name": "名侦探柯南 第1集",
-      "url": "https://play.xluuss.com/play/Xe08W1Ke/index.m3u8",
+      "name": "福星小子 第1-2集",
+      "url": "https://play.xluuss.com/play/egJxE0Yd/index.m3u8",
       "source": "素博资源",
       "tvg_id": "",
       "group": "日本动漫",
@@ -4944,8 +4984,8 @@
     },
     {
       "kind": "vod",
-      "name": "福星小子 第1-2集",
-      "url": "https://play.xluuss.com/play/egJxE0Yd/index.m3u8",
+      "name": "名侦探柯南 第1集",
+      "url": "https://play.xluuss.com/play/Xe08W1Ke/index.m3u8",
       "source": "素博资源",
       "tvg_id": "",
       "group": "日本动漫",
@@ -5534,156 +5574,6 @@
     },
     {
       "kind": "vod",
-      "name": "泥面人",
-      "url": "https://play.xluuss.com/play/e0RAQ9Kb/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "恐怖片",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "变美系统：谁还恋爱撒钱就行 全集完结",
-      "url": "https://play.xluuss.com/play/dwpnWjre/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "AI漫剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "心动停驻是她 全集完结",
-      "url": "https://play.xluuss.com/play/bDkw4R6a/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "AI漫剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "造雨人第二季 第1集",
-      "url": "https://play.xluuss.com/play/bkRw63xa/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "美剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "情人与黑帮 第1集",
-      "url": "https://play.xluuss.com/play/bo2v1B3a/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "泰剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "无上神帝 第01集",
-      "url": "https://play.xluuss.com/play/DdwPYYre/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "中国动漫",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "妈妈发疯了 第1集",
-      "url": "https://play.xluuss.com/play/bmZE969d/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "韩剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "逆天至尊 第01集",
-      "url": "https://play.xluuss.com/play/Xe0gymXd/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "中国动漫",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "万界独尊 第01集",
-      "url": "https://play.xluuss.com/play/RdG58l8a/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "中国动漫",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "叛侣同行：爱欲轮廓 第1集",
-      "url": "https://play.xluuss.com/play/ejRAD8Pe/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "美剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "背后2 第1期",
-      "url": "https://play.xluuss.com/play/e31wMLrb/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "大陆综艺",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "任何事都为你做-秘书镇2 第1期",
-      "url": "https://play.xluuss.com/play/dR61qMRd/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "日韩综艺",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "案发现场",
-      "url": "https://play.xluuss.com/play/e0RAQR5b/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "剧情片",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "十二月风起时 第1集",
-      "url": "https://play.xluuss.com/play/b4xWX6xb/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "美剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "真田十勇士：十忍之影 第1集",
-      "url": "https://play.xluuss.com/play/dPNM9Xza/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "日剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
       "name": "此刻的生活 第02集",
       "url": "https://play.xluuss.com/play/aM87GB5e/index.m3u8",
       "source": "素博资源",
@@ -5734,8 +5624,8 @@
     },
     {
       "kind": "vod",
-      "name": "名侦探柯南 第2集",
-      "url": "https://play.xluuss.com/play/nelRBzrb/index.m3u8",
+      "name": "福星小子 第3-4集",
+      "url": "https://play.xluuss.com/play/bo2vl1ja/index.m3u8",
       "source": "素博资源",
       "tvg_id": "",
       "group": "日本动漫",
@@ -5744,8 +5634,8 @@
     },
     {
       "kind": "vod",
-      "name": "福星小子 第3-4集",
-      "url": "https://play.xluuss.com/play/bo2vl1ja/index.m3u8",
+      "name": "名侦探柯南 第2集",
+      "url": "https://play.xluuss.com/play/nelRBzrb/index.m3u8",
       "source": "素博资源",
       "tvg_id": "",
       "group": "日本动漫",
@@ -5886,116 +5776,6 @@
       "kind": "vod",
       "name": "晚酌的流派5：秋・冬篇 第2集",
       "url": "https://play.xluuss.com/play/dJ6PGYPd/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "日剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "造雨人第二季 第2集",
-      "url": "https://play.xluuss.com/play/e5ylrGYe/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "美剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "情人与黑帮 第2集",
-      "url": "https://play.xluuss.com/play/bYEQ4QMb/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "泰剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "无上神帝 第02集",
-      "url": "https://play.xluuss.com/play/mepN46bM/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "中国动漫",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "妈妈发疯了 第2集",
-      "url": "https://play.xluuss.com/play/azpn8A7d/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "韩剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "逆天至尊 第02集",
-      "url": "https://play.xluuss.com/play/nelOVm6d/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "中国动漫",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "万界独尊 第02集",
-      "url": "https://play.xluuss.com/play/1aMQ1r5a/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "中国动漫",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "叛侣同行：爱欲轮廓 第2集",
-      "url": "https://play.xluuss.com/play/aKrA4LMe/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "美剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "背后2 长播客第1期",
-      "url": "https://play.xluuss.com/play/e9rgV0Pa/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "大陆综艺",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "任何事都为你做-秘书镇2 第2期",
-      "url": "https://play.xluuss.com/play/axk1JXJe/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "日韩综艺",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "十二月风起时 第2集",
-      "url": "https://play.xluuss.com/play/eXDY4Lge/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "美剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "真田十勇士：十忍之影 第2集",
-      "url": "https://play.xluuss.com/play/bqxV1X7a/index.m3u8",
       "source": "素博资源",
       "tvg_id": "",
       "group": "日剧",
