@@ -233,6 +233,16 @@
     {
       "kind": "live",
       "name": "CCTV-9",
+      "url": "https://v4-702cae17a28d6e4f0c0002bba021d934.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=40e0365ee12acde026019378b3270eb0",
+      "source": "best-fan｜央视",
+      "tvg_id": "CCTV-9",
+      "group": "央视频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-9",
       "url": "http://74.91.26.218:82/live/cctv9hd.m3u8",
       "source": "Guovin｜IPv4",
       "tvg_id": "CCTV-9",
@@ -272,16 +282,6 @@
     },
     {
       "kind": "live",
-      "name": "CCTV-10",
-      "url": "http://204.12.221.218:8181/3m1080p/cctv10.m3u8",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "CCTV-10",
-      "group": "央视频道",
-      "tvg_name": "",
-      "verified_at": ""
-    },
-    {
-      "kind": "live",
       "name": "CCTV-11",
       "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv11",
       "source": "yy-niuma｜中国电视频道",
@@ -302,16 +302,6 @@
     },
     {
       "kind": "live",
-      "name": "CCTV-11",
-      "url": "http://204.12.221.218:8181/3m1080p/cctv11.m3u8",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "CCTV-11",
-      "group": "央视频道",
-      "tvg_name": "",
-      "verified_at": ""
-    },
-    {
-      "kind": "live",
       "name": "CCTV-12",
       "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv12",
       "source": "yy-niuma｜中国电视频道",
@@ -324,6 +314,16 @@
       "kind": "live",
       "name": "CCTV-12",
       "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-12",
+      "group": "央视频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-12",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv12.m3u8",
       "source": "Guovin｜IPv4",
       "tvg_id": "CCTV-12",
       "group": "央视频道",
@@ -793,9 +793,29 @@
     {
       "kind": "live",
       "name": "黑龙江卫视",
+      "url": "https://epg.pw/stream/c6c1262d0b35e59eac22bf513395f00f8b60cc5eab41f598412cdf8269312f32.m3u8",
+      "source": "Guovin｜IPv6",
+      "tvg_id": "黑龙江卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "黑龙江卫视",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd",
       "source": "Guovin｜IPv4",
       "tvg_id": "黑龙江卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "东方卫视",
+      "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "东方卫视",
       "group": "卫视频道",
       "tvg_name": "",
       "verified_at": ""
@@ -815,6 +835,26 @@
       "name": "东方卫视",
       "url": "http://107.150.60.122/live/dfwshd.m3u8",
       "source": "Guovin｜IPv4",
+      "tvg_id": "东方卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "东方卫视",
+      "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "东方卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "东方卫视",
+      "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "东方卫视",
       "group": "卫视频道",
       "tvg_name": "",
@@ -873,6 +913,16 @@
     {
       "kind": "live",
       "name": "浙江卫视",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "浙江卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江卫视",
       "url": "https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "浙江卫视",
@@ -885,16 +935,6 @@
       "name": "浙江卫视",
       "url": "https://ali-xwl.cztv.com/live/channel4k2160p.m3u8",
       "source": "patshin｜中国电视频道",
-      "tvg_id": "浙江卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": ""
-    },
-    {
-      "kind": "live",
-      "name": "浙江卫视",
-      "url": "http://107.150.60.122/live/zjwshd.m3u8",
-      "source": "Guovin｜IPv4",
       "tvg_id": "浙江卫视",
       "group": "卫视频道",
       "tvg_name": "",
@@ -1212,16 +1252,6 @@
     },
     {
       "kind": "live",
-      "name": "新疆卫视",
-      "url": "http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd",
-      "source": "中国大陆｜TVBox 预设 IPv4",
-      "tvg_id": "新疆卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": ""
-    },
-    {
-      "kind": "live",
       "name": "深圳卫视",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd",
       "source": "Guovin｜IPv4",
@@ -1293,8 +1323,28 @@
     {
       "kind": "live",
       "name": "延边卫视",
+      "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "延边卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "延边卫视",
       "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
       "source": "Guovin｜IPv4",
+      "tvg_id": "延边卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "延边卫视",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "延边卫视",
       "group": "卫视频道",
       "tvg_name": "",
@@ -1443,7 +1493,7 @@
     {
       "kind": "live",
       "name": "浙江国际",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "浙江国际",
       "group": "地方频道",
@@ -1453,7 +1503,7 @@
     {
       "kind": "live",
       "name": "浙江国际",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "浙江国际",
       "group": "地方频道",
@@ -1793,6 +1843,16 @@
     {
       "kind": "live",
       "name": "诸暨新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "诸暨新闻综合",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "诸暨新闻综合",
       "url": "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed",
       "source": "imDazui｜国内电视台",
       "tvg_id": "诸暨新闻综合",
@@ -1843,7 +1903,7 @@
     {
       "kind": "live",
       "name": "嵊州新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
       "source": "中国大陆｜TVBox 预设 IPv4",
       "tvg_id": "嵊州新闻综合",
       "group": "地方频道",
@@ -2023,16 +2083,6 @@
     {
       "kind": "live",
       "name": "凤凰中文",
-      "url": "http://31.43.191.125:8080/restream/restream/34629",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "凤凰中文",
-      "group": "港澳台频道",
-      "tvg_name": "",
-      "verified_at": ""
-    },
-    {
-      "kind": "live",
-      "name": "凤凰中文",
       "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv",
       "source": "Guovin｜IPv4",
       "tvg_id": "凤凰中文",
@@ -2056,6 +2106,16 @@
       "url": "https://cdn5.163189.xyz/live/rthk32/stream.m3u8",
       "source": "yy-niuma｜中国电视频道",
       "tvg_id": "香港电台 32",
+      "group": "港澳台频道",
+      "tvg_name": "",
+      "verified_at": ""
+    },
+    {
+      "kind": "live",
+      "name": "人间卫视",
+      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
+      "source": "中国大陆｜TVBox 预设 IPv4",
+      "tvg_id": "人间卫视",
       "group": "港澳台频道",
       "tvg_name": "",
       "verified_at": ""
@@ -3624,13 +3684,43 @@
     },
     {
       "kind": "vod",
+      "name": "听，谁在唱歌2 第20261011期",
+      "url": "https://vod.ffzy-bofang.com/20261014/3929_79f69230/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": "",
+      "verified_at": "2026-12-06T23:46:30+00:00"
+    },
+    {
+      "kind": "vod",
+      "name": "神之珠 第01集",
+      "url": "https://vod.ffzy-bofang.com/20261205/5500_6e923226/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "韩国剧",
+      "tvg_name": "",
+      "verified_at": "2026-12-06T23:46:30+00:00"
+    },
+    {
+      "kind": "vod",
+      "name": "不着边际的你 第01集",
+      "url": "https://vod.ffzy-bofang.com/20261024/4226_82edc5c9/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "韩国剧",
+      "tvg_name": "",
+      "verified_at": "2026-12-06T23:46:30+00:00"
+    },
+    {
+      "kind": "vod",
       "name": "文武 第01集",
       "url": "https://vod.ffzy-bofang.com/20261114/4837_274a10ff/index.m3u8",
       "source": "非凡资源",
       "tvg_id": "",
       "group": "韩国剧",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3640,7 +3730,7 @@
       "tvg_id": "",
       "group": "韩国剧",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3650,7 +3740,7 @@
       "tvg_id": "",
       "group": "日韩综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3660,7 +3750,7 @@
       "tvg_id": "",
       "group": "韩国剧",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3670,7 +3760,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3680,7 +3770,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3690,7 +3780,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3700,7 +3790,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3710,7 +3800,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3720,7 +3810,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3730,7 +3820,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3740,7 +3830,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3750,7 +3840,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3770,67 +3860,7 @@
       "tvg_id": "",
       "group": "剧情片",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "笹枕 HD中字",
-      "url": "https://vod.ffzy-bofang.com/20261206/5507_23e582ad/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "剧情片",
-      "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "芭蕾囚局 HD中字",
-      "url": "https://vod.ffzy-bofang.com/20261206/5506_99b410aa/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "剧情片",
-      "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "幽灵与枪 HD中字",
-      "url": "https://vod.ffzy-bofang.com/20261206/5505_07ff46bb/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "动作片",
-      "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "我不好惹3 HD中字",
-      "url": "https://vod.ffzy-bofang.com/20261206/5504_fdaa09fc/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "动作片",
-      "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "你钱我花独自旅行6 第01集",
-      "url": "https://vod.ffzy-bofang.com/20261101/4420_fc8fdb29/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "日韩综艺",
-      "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "大富翁世界旅行4 第01集",
-      "url": "https://vod.ffzy-bofang.com/20261018/4058_8133415e/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "日韩综艺",
-      "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3874,13 +3904,43 @@
     },
     {
       "kind": "vod",
+      "name": "听，谁在唱歌2 第20261014期",
+      "url": "https://vod.ffzy-bofang.com/20261014/3930_679d8bbd/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": "",
+      "verified_at": "2026-12-06T23:46:30+00:00"
+    },
+    {
+      "kind": "vod",
+      "name": "神之珠 第02集",
+      "url": "https://vod.ffzy-bofang.com/20261206/5531_d5a28f81/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "韩国剧",
+      "tvg_name": "",
+      "verified_at": "2026-12-06T23:46:30+00:00"
+    },
+    {
+      "kind": "vod",
+      "name": "不着边际的你 第02集",
+      "url": "https://vod.ffzy-bofang.com/20261025/4257_c5e1ab9c/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "韩国剧",
+      "tvg_name": "",
+      "verified_at": "2026-12-06T23:46:30+00:00"
+    },
+    {
+      "kind": "vod",
       "name": "文武 第02集",
       "url": "https://vod.ffzy-bofang.com/20261115/4861_933670f1/index.m3u8",
       "source": "非凡资源",
       "tvg_id": "",
       "group": "韩国剧",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3890,7 +3950,7 @@
       "tvg_id": "",
       "group": "韩国剧",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3900,7 +3960,7 @@
       "tvg_id": "",
       "group": "日韩综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3910,7 +3970,7 @@
       "tvg_id": "",
       "group": "韩国剧",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3920,7 +3980,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3930,7 +3990,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3940,7 +4000,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3950,7 +4010,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3960,7 +4020,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3970,7 +4030,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3980,7 +4040,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -3990,7 +4050,7 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
+      "verified_at": "2026-12-06T23:46:30+00:00"
     },
     {
       "kind": "vod",
@@ -4001,66 +4061,6 @@
       "group": "大陆综艺",
       "tvg_name": "",
       "verified_at": "2026-12-04T17:34:23+08:00"
-    },
-    {
-      "kind": "vod",
-      "name": "你钱我花独自旅行6 第02集",
-      "url": "https://vod.ffzy-bofang.com/20261108/4621_5739fb4e/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "日韩综艺",
-      "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "大富翁世界旅行4 第02集",
-      "url": "https://vod.ffzy-bofang.com/20261025/4230_c0e19ce0/index.m3u8",
-      "source": "非凡资源",
-      "tvg_id": "",
-      "group": "日韩综艺",
-      "tvg_name": "",
-      "verified_at": "2026-12-06T14:56:34+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "不为人知的故事 第01集",
-      "url": "https://v.gsuus.com/play/e9r3yJYa/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "大陆剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "不为人知的故事 第02集",
-      "url": "https://v.gsuus.com/play/dL9A2jje/index.m3u8",
-      "source": "光速资源",
-      "tvg_id": "",
-      "group": "大陆剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "不为人知的故事 第01集",
-      "url": "https://play.xluuss.com/play/e0RAmw3b/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "大陆剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
-    },
-    {
-      "kind": "vod",
-      "name": "不为人知的故事 第02集",
-      "url": "https://play.xluuss.com/play/aM872kRe/index.m3u8",
-      "source": "素博资源",
-      "tvg_id": "",
-      "group": "大陆剧",
-      "tvg_name": "",
-      "verified_at": "2026-12-05T14:57:24+00:00"
     }
   ]
 }

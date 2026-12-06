@@ -31,6 +31,12 @@
       "tvg_id": "CCTV-7"
     },
     {
+      "name": "CCTV-9",
+      "url": "https://v4-702cae17a28d6e4f0c0002bba021d934.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=40e0365ee12acde026019378b3270eb0",
+      "group": "央视频道",
+      "tvg_id": "CCTV-9"
+    },
+    {
       "name": "CCTV-11",
       "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv11",
       "group": "央视频道",
@@ -181,6 +187,18 @@
       "tvg_id": "内蒙古卫视"
     },
     {
+      "name": "黑龙江卫视",
+      "url": "https://epg.pw/stream/c6c1262d0b35e59eac22bf513395f00f8b60cc5eab41f598412cdf8269312f32.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "黑龙江卫视"
+    },
+    {
+      "name": "东方卫视",
+      "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "东方卫视"
+    },
+    {
       "name": "浙江卫视",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
       "group": "卫视频道",
@@ -189,6 +207,12 @@
     {
       "name": "浙江卫视",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "浙江卫视"
+    },
+    {
+      "name": "浙江卫视",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
@@ -254,7 +278,19 @@
     },
     {
       "name": "延边卫视",
+      "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "延边卫视"
+    },
+    {
+      "name": "延边卫视",
       "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "延边卫视"
+    },
+    {
+      "name": "延边卫视",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
       "group": "卫视频道",
       "tvg_id": "延边卫视"
     },
@@ -314,13 +350,13 @@
     },
     {
       "name": "浙江国际",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江国际"
     },
     {
       "name": "浙江国际",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江国际"
     },
@@ -433,6 +469,12 @@
       "tvg_id": "诸暨新闻综合"
     },
     {
+      "name": "诸暨新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "诸暨新闻综合"
+    },
+    {
       "name": "嵊州新闻综合",
       "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
       "group": "地方频道",
@@ -509,6 +551,12 @@
       "url": "https://cdn5.163189.xyz/live/rthk32/stream.m3u8",
       "group": "港澳台频道",
       "tvg_id": "香港电台 32"
+    },
+    {
+      "name": "人间卫视",
+      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
+      "group": "港澳台频道",
+      "tvg_id": "人间卫视"
     }
   ],
   "vod": [
@@ -1449,6 +1497,24 @@
       "tvg_id": ""
     },
     {
+      "name": "听，谁在唱歌2 第20261011期",
+      "url": "https://vod.ffzy-bofang.com/20261014/3929_79f69230/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "神之珠 第01集",
+      "url": "https://vod.ffzy-bofang.com/20261205/5500_6e923226/index.m3u8",
+      "group": "韩国剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "不着边际的你 第01集",
+      "url": "https://vod.ffzy-bofang.com/20261024/4226_82edc5c9/index.m3u8",
+      "group": "韩国剧",
+      "tvg_id": ""
+    },
+    {
       "name": "文武 第01集",
       "url": "https://vod.ffzy-bofang.com/20261114/4837_274a10ff/index.m3u8",
       "group": "韩国剧",
@@ -1539,42 +1605,6 @@
       "tvg_id": ""
     },
     {
-      "name": "笹枕 HD中字",
-      "url": "https://vod.ffzy-bofang.com/20261206/5507_23e582ad/index.m3u8",
-      "group": "剧情片",
-      "tvg_id": ""
-    },
-    {
-      "name": "芭蕾囚局 HD中字",
-      "url": "https://vod.ffzy-bofang.com/20261206/5506_99b410aa/index.m3u8",
-      "group": "剧情片",
-      "tvg_id": ""
-    },
-    {
-      "name": "幽灵与枪 HD中字",
-      "url": "https://vod.ffzy-bofang.com/20261206/5505_07ff46bb/index.m3u8",
-      "group": "动作片",
-      "tvg_id": ""
-    },
-    {
-      "name": "我不好惹3 HD中字",
-      "url": "https://vod.ffzy-bofang.com/20261206/5504_fdaa09fc/index.m3u8",
-      "group": "动作片",
-      "tvg_id": ""
-    },
-    {
-      "name": "你钱我花独自旅行6 第01集",
-      "url": "https://vod.ffzy-bofang.com/20261101/4420_fc8fdb29/index.m3u8",
-      "group": "日韩综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "大富翁世界旅行4 第01集",
-      "url": "https://vod.ffzy-bofang.com/20261018/4058_8133415e/index.m3u8",
-      "group": "日韩综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "第五名发家 第02集",
       "url": "https://svip.feifei-play.com/20261201/48207_3dfc20df/index.m3u8",
       "group": "国产剧",
@@ -1596,6 +1626,24 @@
       "name": "从邪恶中拯救我2026 第02集",
       "url": "https://super.ffzy-online6.com/20261201/46976_abe24565/index.m3u8",
       "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "听，谁在唱歌2 第20261014期",
+      "url": "https://vod.ffzy-bofang.com/20261014/3930_679d8bbd/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "神之珠 第02集",
+      "url": "https://vod.ffzy-bofang.com/20261206/5531_d5a28f81/index.m3u8",
+      "group": "韩国剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "不着边际的你 第02集",
+      "url": "https://vod.ffzy-bofang.com/20261025/4257_c5e1ab9c/index.m3u8",
+      "group": "韩国剧",
       "tvg_id": ""
     },
     {
@@ -1674,42 +1722,6 @@
       "name": "普法剧场 20260721期",
       "url": "https://vip.ffzy-play9.com/20260721/45131_e24ae1f3/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "你钱我花独自旅行6 第02集",
-      "url": "https://vod.ffzy-bofang.com/20261108/4621_5739fb4e/index.m3u8",
-      "group": "日韩综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "大富翁世界旅行4 第02集",
-      "url": "https://vod.ffzy-bofang.com/20261025/4230_c0e19ce0/index.m3u8",
-      "group": "日韩综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "不为人知的故事 第01集",
-      "url": "https://v.gsuus.com/play/e9r3yJYa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "不为人知的故事 第02集",
-      "url": "https://v.gsuus.com/play/dL9A2jje/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "不为人知的故事 第01集",
-      "url": "https://play.xluuss.com/play/e0RAmw3b/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "不为人知的故事 第02集",
-      "url": "https://play.xluuss.com/play/aM872kRe/index.m3u8",
-      "group": "大陆剧",
       "tvg_id": ""
     }
   ]
