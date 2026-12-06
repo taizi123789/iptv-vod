@@ -7,12 +7,6 @@
       "tvg_id": "CCTV-2"
     },
     {
-      "name": "CCTV-3",
-      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv3",
-      "group": "央视频道",
-      "tvg_id": "CCTV-3"
-    },
-    {
       "name": "CCTV-4",
       "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv4",
       "group": "央视频道",
@@ -181,12 +175,6 @@
       "tvg_id": "内蒙古卫视"
     },
     {
-      "name": "黑龙江卫视",
-      "url": "https://epg.pw/stream/c6c1262d0b35e59eac22bf513395f00f8b60cc5eab41f598412cdf8269312f32.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "黑龙江卫视"
-    },
-    {
       "name": "东方卫视",
       "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
       "group": "卫视频道",
@@ -200,13 +188,13 @@
     },
     {
       "name": "浙江卫视",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
+      "url": "https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
     {
       "name": "浙江卫视",
-      "url": "https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
@@ -277,6 +265,12 @@
       "tvg_id": "延边卫视"
     },
     {
+      "name": "延边卫视",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "延边卫视"
+    },
+    {
       "name": "安多卫视",
       "url": "https://play.kankanlive.com/live/1711956137852982.m3u8",
       "group": "卫视频道",
@@ -301,20 +295,8 @@
       "tvg_id": "浙江新闻"
     },
     {
-      "name": "浙江新闻",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江新闻"
-    },
-    {
       "name": "浙江少儿",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江少儿"
-    },
-    {
-      "name": "浙江少儿",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江少儿"
     },
@@ -327,12 +309,6 @@
     {
       "name": "浙江国际",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江国际"
-    },
-    {
-      "name": "浙江国际",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江国际"
     },
@@ -373,12 +349,6 @@
       "tvg_id": "浙江经济生活"
     },
     {
-      "name": "浙江经济生活",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江经济生活"
-    },
-    {
       "name": "浙江教科影院",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
       "group": "地方频道",
@@ -403,28 +373,34 @@
       "tvg_id": "浙江民生休闲"
     },
     {
-      "name": "浙江民生休闲",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江民生休闲"
-    },
-    {
       "name": "中国蓝新闻",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8",
       "group": "地方频道",
       "tvg_id": "中国蓝新闻"
     },
     {
-      "name": "义乌新闻综合",
-      "url": "https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_1796.m3u8?auth_key=4830573978-0-0-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine",
-      "group": "地方频道",
-      "tvg_id": "义乌新闻综合"
-    },
-    {
       "name": "上虞新闻综合",
       "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8",
       "group": "地方频道",
       "tvg_id": "上虞新闻综合"
+    },
+    {
+      "name": "上虞新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed",
+      "group": "地方频道",
+      "tvg_id": "上虞新闻综合"
+    },
+    {
+      "name": "萧山新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "萧山新闻综合"
+    },
+    {
+      "name": "萧山新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed",
+      "group": "地方频道",
+      "tvg_id": "萧山新闻综合"
     },
     {
       "name": "嘉兴新闻综合",
@@ -434,9 +410,21 @@
     },
     {
       "name": "诸暨新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed",
+      "group": "地方频道",
+      "tvg_id": "诸暨新闻综合"
+    },
+    {
+      "name": "诸暨新闻综合",
       "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
       "group": "地方频道",
       "tvg_id": "诸暨新闻综合"
+    },
+    {
+      "name": "嵊州新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "嵊州新闻综合"
     },
     {
       "name": "嵊州新闻综合",
@@ -509,12 +497,6 @@
       "url": "https://cdn5.163189.xyz/live/rthk32/stream.m3u8",
       "group": "港澳台频道",
       "tvg_id": "香港电台 32"
-    },
-    {
-      "name": "人间卫视",
-      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
-      "group": "港澳台频道",
-      "tvg_id": "人间卫视"
     }
   ],
   "vod": [
@@ -1431,8 +1413,8 @@
       "tvg_id": ""
     },
     {
-      "name": "偶然回来的一天 第01集",
-      "url": "https://super.ffzy-online6.com/20261204/47244_ac095ad4/index.m3u8",
+      "name": "第五名发家 第01集",
+      "url": "https://svip.feifei-play.com/20261201/48206_cc250a9a/index.m3u8",
       "group": "国产剧",
       "tvg_id": ""
     },
@@ -1443,8 +1425,8 @@
       "tvg_id": ""
     },
     {
-      "name": "第五名发家 第01集",
-      "url": "https://svip.feifei-play.com/20261201/48206_cc250a9a/index.m3u8",
+      "name": "你好，我是警察 第01集",
+      "url": "https://super.ffzy-online6.com/20261204/47239_f101b87d/index.m3u8",
       "group": "国产剧",
       "tvg_id": ""
     },
@@ -1455,9 +1437,93 @@
       "tvg_id": ""
     },
     {
-      "name": "你好，我是警察 第01集",
-      "url": "https://super.ffzy-online6.com/20261204/47239_f101b87d/index.m3u8",
-      "group": "国产剧",
+      "name": "现在就出发第四季 第20261010期",
+      "url": "https://vod.ffzy-bofang.com/20261010/3816_c911241d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "好好生活 第20261128期",
+      "url": "https://vod.ffzy-bofang.com/20261128/5266_59b85c25/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "打歌2026 第20260911期",
+      "url": "https://vod.ffzy-bofang.com/20260912/3053_177540c7/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "我家那闺女2026 第20260821期上",
+      "url": "https://vod.ffzy-bofang.com/20260821/2259_04ad5632/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "快乐老家2 第20261122期",
+      "url": "https://vod.ffzy-bofang.com/20261122/5072_a6e8ad49/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "名侦探学院第十季 第20261114期",
+      "url": "https://vod.ffzy-bofang.com/20261114/4825_9238b8c4/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "当家爸爸的聚会2 第20261018期",
+      "url": "https://vod.ffzy-bofang.com/20261018/4054_5487e79f/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20260720期",
+      "url": "https://vip.ffzy-play9.com/20260721/45130_20ded8fd/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "超宇宙刑事卡邦无限：太阳哭泣之日 HD中字",
+      "url": "https://vod.ffzy-bofang.com/20261206/5509_eded0708/index.m3u8",
+      "group": "剧情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "笹枕 HD中字",
+      "url": "https://vod.ffzy-bofang.com/20261206/5507_23e582ad/index.m3u8",
+      "group": "剧情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "芭蕾囚局 HD中字",
+      "url": "https://vod.ffzy-bofang.com/20261206/5506_99b410aa/index.m3u8",
+      "group": "剧情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "幽灵与枪 HD中字",
+      "url": "https://vod.ffzy-bofang.com/20261206/5505_07ff46bb/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "我不好惹3 HD中字",
+      "url": "https://vod.ffzy-bofang.com/20261206/5504_fdaa09fc/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "你钱我花独自旅行6 第01集",
+      "url": "https://vod.ffzy-bofang.com/20261101/4420_fc8fdb29/index.m3u8",
+      "group": "日韩综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "大富翁世界旅行4 第01集",
+      "url": "https://vod.ffzy-bofang.com/20261018/4058_8133415e/index.m3u8",
+      "group": "日韩综艺",
       "tvg_id": ""
     },
     {
@@ -1527,56 +1593,8 @@
       "tvg_id": ""
     },
     {
-      "name": "豆腐妈妈 第01集",
-      "url": "https://vod.ffzy-plays50.com/20260325/50762_e6c1142a/index.m3u8",
-      "group": "台湾剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "现在就出发第四季 第20261010期",
-      "url": "https://vod.ffzy-bofang.com/20261010/3816_c911241d/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "名侦探学院第十季 第20261114期",
-      "url": "https://vod.ffzy-bofang.com/20261114/4825_9238b8c4/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "声生不息·天涯共此时 第20261119期初见",
-      "url": "https://vod.ffzy-bofang.com/20261121/5047_1dba3025/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "偏爱之恋2 第20261017期",
-      "url": "https://vod.ffzy-bofang.com/20261020/4106_4ca9764c/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "花儿与少年第八季 第20260904期首映篇",
-      "url": "https://vod.ffzy-bofang.com/20260904/2786_fb3f7685/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "任何事都为你做-秘书镇2 第01集",
-      "url": "https://vod.ffzy-bofang.com/20260829/2572_c0e90532/index.m3u8",
-      "group": "韩国剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "普法剧场 20260720期",
-      "url": "https://vip.ffzy-play9.com/20260721/45130_20ded8fd/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "偶然回来的一天 第02集",
-      "url": "https://super.ffzy-online6.com/20261204/47245_23fd9a01/index.m3u8",
+      "name": "第五名发家 第02集",
+      "url": "https://svip.feifei-play.com/20261201/48207_3dfc20df/index.m3u8",
       "group": "国产剧",
       "tvg_id": ""
     },
@@ -1587,8 +1605,8 @@
       "tvg_id": ""
     },
     {
-      "name": "第五名发家 第02集",
-      "url": "https://svip.feifei-play.com/20261201/48207_3dfc20df/index.m3u8",
+      "name": "你好，我是警察 第02集",
+      "url": "https://super.ffzy-online6.com/20261204/47240_b02c6bdb/index.m3u8",
       "group": "国产剧",
       "tvg_id": ""
     },
@@ -1599,9 +1617,63 @@
       "tvg_id": ""
     },
     {
-      "name": "你好，我是警察 第02集",
-      "url": "https://super.ffzy-online6.com/20261204/47240_b02c6bdb/index.m3u8",
-      "group": "国产剧",
+      "name": "现在就出发第四季 第20261010期纯享",
+      "url": "https://vod.ffzy-bofang.com/20261010/3817_fa6c9446/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "好好生活 第20261128期加码",
+      "url": "https://vod.ffzy-bofang.com/20261128/5267_4cef5b5e/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "打歌2026 第20260912期",
+      "url": "https://vod.ffzy-bofang.com/20260912/3054_d9b1655c/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "我家那闺女2026 第20260821期下",
+      "url": "https://vod.ffzy-bofang.com/20260821/2260_4cb81113/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "快乐老家2 第20261123期",
+      "url": "https://vod.ffzy-bofang.com/20261123/5103_03a3655f/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "名侦探学院第十季 第20261115期",
+      "url": "https://vod.ffzy-bofang.com/20261115/4845_1e8eec0d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "当家爸爸的聚会2 第20261025期",
+      "url": "https://vod.ffzy-bofang.com/20261025/4245_e546594a/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20260721期",
+      "url": "https://vip.ffzy-play9.com/20260721/45131_e24ae1f3/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你钱我花独自旅行6 第02集",
+      "url": "https://vod.ffzy-bofang.com/20261108/4621_5739fb4e/index.m3u8",
+      "group": "日韩综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "大富翁世界旅行4 第02集",
+      "url": "https://vod.ffzy-bofang.com/20261025/4230_c0e19ce0/index.m3u8",
+      "group": "日韩综艺",
       "tvg_id": ""
     },
     {
@@ -1659,62 +1731,8 @@
       "tvg_id": ""
     },
     {
-      "name": "豆腐妈妈 第02集",
-      "url": "https://vod.ffzy-plays50.com/20260325/50763_55ca0f8c/index.m3u8",
-      "group": "台湾剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "现在就出发第四季 第20261010期纯享",
-      "url": "https://vod.ffzy-bofang.com/20261010/3817_fa6c9446/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "名侦探学院第十季 第20261115期",
-      "url": "https://vod.ffzy-bofang.com/20261115/4845_1e8eec0d/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "声生不息·天涯共此时 第20261119期先导",
-      "url": "https://vod.ffzy-bofang.com/20261121/5048_c7b4bb94/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "偏爱之恋2 第20261020期",
-      "url": "https://vod.ffzy-bofang.com/20261020/4107_2297607a/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "花儿与少年第八季 第20260904期陪看记",
-      "url": "https://vod.ffzy-bofang.com/20260904/2785_5be278a9/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "任何事都为你做-秘书镇2 第02集",
-      "url": "https://vod.ffzy-bofang.com/20260905/2825_3fc2c60b/index.m3u8",
-      "group": "韩国剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "普法剧场 20260721期",
-      "url": "https://vip.ffzy-play9.com/20260721/45131_e24ae1f3/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第01集",
-      "url": "https://v.gsuus.com/play/e1wVL7Pb/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "多喜一家人 第01集",
-      "url": "https://v.gsuus.com/play/en5GzyRd/index.m3u8",
+      "name": "不为人知的故事 第01集",
+      "url": "https://v.gsuus.com/play/e9r3yJYa/index.m3u8",
       "group": "大陆剧",
       "tvg_id": ""
     },
@@ -1725,380 +1743,8 @@
       "tvg_id": ""
     },
     {
-      "name": "古乐风华录 第01集",
-      "url": "https://v.gsuus.com/play/bo2ABKNa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "不为人知的故事 第01集",
-      "url": "https://v.gsuus.com/play/e9r3yJYa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "福星小子 第1-2集",
-      "url": "https://v.gsuus.com/play/e0R27Zvb/index.m3u8",
-      "group": "日本动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "月薪八千被嫌弃 全集完结",
-      "url": "https://v.gsuus.com/play/dPN646wa/index.m3u8",
-      "group": "言情总裁",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗破苍穹 年番 第01集",
-      "url": "https://v.gsuus.com/play/mbk5n8Ye/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "一品良臣 全集完结",
-      "url": "https://v.gsuus.com/play/bkR6E65a/index.m3u8",
-      "group": "现代都市",
-      "tvg_id": ""
-    },
-    {
-      "name": "D宿舍 第1集",
-      "url": "https://v.gsuus.com/play/eXDMYmke/index.m3u8",
-      "group": "泰剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "秦始皇：朕有华夏全明星阵容第四季 全集完结",
-      "url": "https://v.gsuus.com/play/e1wVRp3b/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "秦始皇：朕有华夏全明星阵容第一季 全集完结",
-      "url": "https://v.gsuus.com/play/dBB14Exd/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "秦始皇：朕有华夏全明星阵容第二季 全集完结",
-      "url": "https://v.gsuus.com/play/e73D4ywe/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "秦始皇：朕有华夏全明星阵容第三季 全集完结",
-      "url": "https://v.gsuus.com/play/dR689KLd/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "只是异性朋友 第1期",
-      "url": "https://v.gsuus.com/play/dPN6qRya/index.m3u8",
-      "group": "日韩综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "多伦多法律与秩序：犯罪倾向第四季 第1集",
-      "url": "https://v.gsuus.com/play/ejRn3Gle/index.m3u8",
-      "group": "欧美剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "太空堡垒卡拉狄加 第一季 第1集",
-      "url": "https://v.gsuus.com/play/eERK4vKa/index.m3u8",
-      "group": "欧美剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "不是，谁家唱戏的能请神啊！第二季 全集完结",
-      "url": "https://v.gsuus.com/play/bmZ7JqGd/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "奔跑吧大湾区篇 第1期",
-      "url": "https://v.gsuus.com/play/eVOJoX1a/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "武动乾坤 第七季 第01集",
-      "url": "https://v.gsuus.com/play/eERKLjva/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "名侦探柯南 第1集",
-      "url": "https://v.gsuus.com/play/Pe99klZe/index.m3u8",
-      "group": "日本动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "名侦探柯南（中配） 第1集",
-      "url": "https://v.gsuus.com/play/zbq4Q5Ra/index.m3u8",
-      "group": "日本动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "樱笋 第1集",
-      "url": "https://v.gsuus.com/play/eERK4WNa/index.m3u8",
-      "group": "台湾剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "执宰天下 全集完结",
-      "url": "https://v.gsuus.com/play/e31YWKMb/index.m3u8",
-      "group": "古装仙侠",
-      "tvg_id": ""
-    },
-    {
-      "name": "终宋第二季 全集完结",
-      "url": "https://v.gsuus.com/play/e9r34Lxa/index.m3u8",
-      "group": "古装仙侠",
-      "tvg_id": ""
-    },
-    {
-      "name": "再婚关系 全集完结",
-      "url": "https://v.gsuus.com/play/bW6W4jJa/index.m3u8",
-      "group": "言情总裁",
-      "tvg_id": ""
-    },
-    {
-      "name": "重生85：我带闺女逆风翻盘 全集完结",
-      "url": "https://v.gsuus.com/play/eERK46va/index.m3u8",
-      "group": "重生民国",
-      "tvg_id": ""
-    },
-    {
-      "name": "油站风波 全集完结",
-      "url": "https://v.gsuus.com/play/dNk7456e/index.m3u8",
-      "group": "反转爽剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "众惧禁咒天罚，我挥禁术寻常 全集完结",
-      "url": "https://v.gsuus.com/play/bo2AL6ja/index.m3u8",
-      "group": "脑洞悬疑",
-      "tvg_id": ""
-    },
-    {
-      "name": "义姐妹嫁给亲兄弟 全集完结",
-      "url": "https://v.gsuus.com/play/axkoX79e/index.m3u8",
-      "group": "言情总裁",
-      "tvg_id": ""
-    },
-    {
-      "name": "隐退长媳，反手掀翻棋局 全集完结",
-      "url": "https://v.gsuus.com/play/e5yAYABe/index.m3u8",
-      "group": "现代都市",
-      "tvg_id": ""
-    },
-    {
-      "name": "予你迟来的心动 全集完结",
-      "url": "https://v.gsuus.com/play/egJ7zQYd/index.m3u8",
-      "group": "言情总裁",
-      "tvg_id": ""
-    },
-    {
-      "name": "重返课堂，我带差生强势崛起 全集完结",
-      "url": "https://v.gsuus.com/play/bYEVgVKb/index.m3u8",
-      "group": "反转爽剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "长夜漫漫路迢迢2026",
-      "url": "https://v.gsuus.com/play/bo2ALXza/index.m3u8",
-      "group": "剧情片",
-      "tvg_id": ""
-    },
-    {
-      "name": "转身之后，自有青云 全集完结",
-      "url": "https://v.gsuus.com/play/dJ6E5E2d/index.m3u8",
-      "group": "现代都市",
-      "tvg_id": ""
-    },
-    {
-      "name": "纵入危情 全集完结",
-      "url": "https://v.gsuus.com/play/bqxANA2a/index.m3u8",
-      "group": "现代都市",
-      "tvg_id": ""
-    },
-    {
-      "name": "火旺 第01集",
-      "url": "https://v.gsuus.com/play/e1wVREjb/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "钟太太的继承反击2026 全集完结",
-      "url": "https://v.gsuus.com/play/azpqZqYd/index.m3u8",
-      "group": "言情总裁",
-      "tvg_id": ""
-    },
-    {
-      "name": "情人与黑帮 第1集",
-      "url": "https://v.gsuus.com/play/en5Y1AEd/index.m3u8",
-      "group": "泰剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "我独自生活 第494期",
-      "url": "https://v.gsuus.com/play/Pe9Y9yDe/index.m3u8",
-      "group": "日韩综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "蜜谍 第1集",
-      "url": "https://v.gsuus.com/play/elY82gJa/index.m3u8",
-      "group": "欧美剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "余生与你岁岁年年 全集完结",
-      "url": "https://v.gsuus.com/play/bqxANVGa/index.m3u8",
-      "group": "言情总裁",
-      "tvg_id": ""
-    },
-    {
-      "name": "脱衣舞俱乐部第三季 第1集",
-      "url": "https://v.gsuus.com/play/e31YW9xb/index.m3u8",
-      "group": "欧美剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "中年闺女回门，全家重新排座次 全集完结",
-      "url": "https://v.gsuus.com/play/bkR6EwEa/index.m3u8",
-      "group": "现代都市",
-      "tvg_id": ""
-    },
-    {
-      "name": "妈妈发疯了 第1集",
-      "url": "https://v.gsuus.com/play/elYp9Lga/index.m3u8",
-      "group": "韩剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "野蔷薇：绽放 全集完结",
-      "url": "https://v.gsuus.com/play/e73D4nre/index.m3u8",
-      "group": "现代都市",
-      "tvg_id": ""
-    },
-    {
-      "name": "赵大小姐出摊啦 全集完结",
-      "url": "https://v.gsuus.com/play/dR689MKd/index.m3u8",
-      "group": "言情总裁",
-      "tvg_id": ""
-    },
-    {
-      "name": "月牙归处 全集完结",
-      "url": "https://v.gsuus.com/play/e1wVRYPb/index.m3u8",
-      "group": "现代都市",
-      "tvg_id": ""
-    },
-    {
-      "name": "一个亿，捐明白了才不烧心 全集完结",
-      "url": "https://v.gsuus.com/play/dL9A4YAe/index.m3u8",
-      "group": "现代都市",
-      "tvg_id": ""
-    },
-    {
-      "name": "摘下围裙后我活出精彩人生 全集完结",
-      "url": "https://v.gsuus.com/play/dBB148Nd/index.m3u8",
-      "group": "现代都市",
-      "tvg_id": ""
-    },
-    {
-      "name": "重生那年我翻身 全集完结",
-      "url": "https://v.gsuus.com/play/av2mVjXa/index.m3u8",
-      "group": "重生民国",
-      "tvg_id": ""
-    },
-    {
-      "name": "成为魂界之主后宗门全疯了 全集完结",
-      "url": "https://v.gsuus.com/play/e1wVRGVb/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "这个保洁大叔有点强 全集完结",
-      "url": "https://v.gsuus.com/play/bmZ7JErd/index.m3u8",
-      "group": "言情总裁",
-      "tvg_id": ""
-    },
-    {
-      "name": "穿越兽世：冷血兽夫美如画 全集完结",
-      "url": "https://v.gsuus.com/play/dR689POd/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "极寒末世我有空间吃香喝辣 全集完结",
-      "url": "https://v.gsuus.com/play/dL9A4ZXe/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "毒妃入怀：太子殿下沦陷了 全集完结",
-      "url": "https://v.gsuus.com/play/av2mVQ0a/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "迟迟追人之重拾少年意第二季 全集完结",
-      "url": "https://v.gsuus.com/play/dBB14rkd/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "家有眠眠，福气绵绵：第三季 全集完结",
-      "url": "https://v.gsuus.com/play/bmZ7Jq9d/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "不辞冰雪为卿热 全集完结",
-      "url": "https://v.gsuus.com/play/egJ7zZkd/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "穿书80年代：前夫夜夜翻墙求复婚 全集完结",
-      "url": "https://v.gsuus.com/play/bYEVgv2b/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "超市通万界，我给祖国进货 全集完结",
-      "url": "https://v.gsuus.com/play/dJ6E5qgd/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "带着敬业系统穿七零第一季 全集完结",
-      "url": "https://v.gsuus.com/play/azpqZKyd/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "穿书七零：组长媳妇不好惹 全集完结",
-      "url": "https://v.gsuus.com/play/bqxANYpa/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "我们的蓝调时光 第1集",
-      "url": "https://v.gsuus.com/play/egJ739Yd/index.m3u8",
-      "group": "台湾剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第02集",
-      "url": "https://v.gsuus.com/play/dL9AEBAe/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "多喜一家人 第02集",
-      "url": "https://v.gsuus.com/play/aOYJZBpd/index.m3u8",
+      "name": "不为人知的故事 第02集",
+      "url": "https://v.gsuus.com/play/dL9A2jje/index.m3u8",
       "group": "大陆剧",
       "tvg_id": ""
     },
@@ -2109,146 +1755,8 @@
       "tvg_id": ""
     },
     {
-      "name": "古乐风华录 第02集",
-      "url": "https://v.gsuus.com/play/bo2ABKza/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "不为人知的故事 第02集",
-      "url": "https://v.gsuus.com/play/dL9A2jje/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "福星小子 第3-4集",
-      "url": "https://v.gsuus.com/play/en5Yk1Rd/index.m3u8",
-      "group": "日本动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗破苍穹 年番 第02集",
-      "url": "https://v.gsuus.com/play/xboYrVNe/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "D宿舍 第2集",
-      "url": "https://v.gsuus.com/play/en5Y4j4d/index.m3u8",
-      "group": "泰剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "只是异性朋友 第2期",
-      "url": "https://v.gsuus.com/play/dNk74jKe/index.m3u8",
-      "group": "日韩综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "多伦多法律与秩序：犯罪倾向第四季 第2集",
-      "url": "https://v.gsuus.com/play/eXDMJmAe/index.m3u8",
-      "group": "欧美剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "太空堡垒卡拉狄加 第一季 第2集",
-      "url": "https://v.gsuus.com/play/bYEVgZ9b/index.m3u8",
-      "group": "欧美剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "奔跑吧大湾区篇 第1期彩蛋",
-      "url": "https://v.gsuus.com/play/dBB1EOQd/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "武动乾坤 第七季 第02集",
-      "url": "https://v.gsuus.com/play/dNk7ov6e/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "名侦探柯南 第2集",
-      "url": "https://v.gsuus.com/play/mbk2AyEa/index.m3u8",
-      "group": "日本动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "名侦探柯南（中配） 第2集",
-      "url": "https://v.gsuus.com/play/QdJw8Ale/index.m3u8",
-      "group": "日本动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "樱笋 第2集",
-      "url": "https://v.gsuus.com/play/axkoXLJe/index.m3u8",
-      "group": "台湾剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "火旺 第02集",
-      "url": "https://v.gsuus.com/play/e73D4YAe/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "情人与黑帮 第2集",
-      "url": "https://v.gsuus.com/play/eXD7375e/index.m3u8",
-      "group": "泰剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "我独自生活 第495期",
-      "url": "https://v.gsuus.com/play/QbYYVj0b/index.m3u8",
-      "group": "日韩综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "蜜谍 第2集",
-      "url": "https://v.gsuus.com/play/erkgmowa/index.m3u8",
-      "group": "欧美剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "脱衣舞俱乐部第三季 第2集",
-      "url": "https://v.gsuus.com/play/dL9A4n4e/index.m3u8",
-      "group": "欧美剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "妈妈发疯了 第2集",
-      "url": "https://v.gsuus.com/play/dyPm4zwb/index.m3u8",
-      "group": "韩剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "我们的蓝调时光 第2集",
-      "url": "https://v.gsuus.com/play/bo2A5gja/index.m3u8",
-      "group": "台湾剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第03集",
-      "url": "https://v.gsuus.com/play/dR68NBKd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "多喜一家人 第03集",
-      "url": "https://v.gsuus.com/play/dwpnkLRe/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第01集",
-      "url": "https://play.xluuss.com/play/b2kGMJNd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "多喜一家人 第01集",
-      "url": "https://play.xluuss.com/play/bo2AOzja/index.m3u8",
+      "name": "不为人知的故事 第01集",
+      "url": "https://play.xluuss.com/play/e0RAmw3b/index.m3u8",
       "group": "大陆剧",
       "tvg_id": ""
     },
@@ -2259,386 +1767,8 @@
       "tvg_id": ""
     },
     {
-      "name": "古乐风华录 第01集",
-      "url": "https://play.xluuss.com/play/epY9DKra/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "不为人知的故事 第01集",
-      "url": "https://play.xluuss.com/play/e0RAmw3b/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "福星小子 第1-2集",
-      "url": "https://play.xluuss.com/play/egJxE0Yd/index.m3u8",
-      "group": "日本动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "名侦探柯南 第1集",
-      "url": "https://play.xluuss.com/play/Xe08W1Ke/index.m3u8",
-      "group": "日本动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "D宿舍 第1集",
-      "url": "https://play.xluuss.com/play/bYEMVo0b/index.m3u8",
-      "group": "泰剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "秦始皇：朕有华夏全明星阵容第一季 全集完结",
-      "url": "https://play.xluuss.com/play/bDkw4EBa/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "秦始皇：朕有华夏全明星阵容第二季 全集完结",
-      "url": "https://play.xluuss.com/play/b82X4zle/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "秦始皇：朕有华夏全明星阵容第三季 全集完结",
-      "url": "https://play.xluuss.com/play/eVOJ625a/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "秦始皇：朕有华夏全明星阵容第四季 全集完结",
-      "url": "https://play.xluuss.com/play/b2kGVqJd/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "只是异性朋友 第1期",
-      "url": "https://play.xluuss.com/play/aQWArVMd/index.m3u8",
-      "group": "日韩综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "太空堡垒卡拉狄加 第一季 第1集",
-      "url": "https://play.xluuss.com/play/dG6w4xQb/index.m3u8",
-      "group": "美剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "奔跑吧大湾区篇 第1期",
-      "url": "https://play.xluuss.com/play/bW6WpYga/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗破苍穹 年番 第01集",
-      "url": "https://play.xluuss.com/play/nelOoxJd/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "武动乾坤 第七季 第01集",
-      "url": "https://play.xluuss.com/play/dG6wNl7b/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "名侦探柯南（中配） 第1集",
-      "url": "https://play.xluuss.com/play/Yer425kb/index.m3u8",
-      "group": "日本动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "樱笋 第1集",
-      "url": "https://play.xluuss.com/play/dG6w4Wyb/index.m3u8",
-      "group": "台湾剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "多伦多法律与秩序：犯罪倾向第四季 第1集",
-      "url": "https://play.xluuss.com/play/bkRo3JEa/index.m3u8",
-      "group": "美剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "再婚关系 全集完结",
-      "url": "https://play.xluuss.com/play/eXDY4kWe/index.m3u8",
-      "group": "言情总裁",
-      "tvg_id": ""
-    },
-    {
-      "name": "执宰天下 全集完结",
-      "url": "https://play.xluuss.com/play/b4xWXY1b/index.m3u8",
-      "group": "古装仙侠",
-      "tvg_id": ""
-    },
-    {
-      "name": "终宋第二季 全集完结",
-      "url": "https://play.xluuss.com/play/e0RAQXvb/index.m3u8",
-      "group": "古装仙侠",
-      "tvg_id": ""
-    },
-    {
-      "name": "予你迟来的心动 全集完结",
-      "url": "https://play.xluuss.com/play/ejRADORe/index.m3u8",
-      "group": "言情总裁",
-      "tvg_id": ""
-    },
-    {
-      "name": "众惧禁咒天罚，我挥禁术寻常 全集完结",
-      "url": "https://play.xluuss.com/play/epY9MX2a/index.m3u8",
-      "group": "脑洞悬疑",
-      "tvg_id": ""
-    },
-    {
-      "name": "义姐妹嫁给亲兄弟 全集完结",
-      "url": "https://play.xluuss.com/play/dyPpYJ7b/index.m3u8",
-      "group": "言情总裁",
-      "tvg_id": ""
-    },
-    {
-      "name": "重生85：我带闺女逆风翻盘 全集完结",
-      "url": "https://play.xluuss.com/play/dG6w4Q7b/index.m3u8",
-      "group": "重生民国",
-      "tvg_id": ""
-    },
-    {
-      "name": "油站风波 全集完结",
-      "url": "https://play.xluuss.com/play/aOYJ45pd/index.m3u8",
-      "group": "反转爽剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "长夜漫漫路迢迢2026",
-      "url": "https://play.xluuss.com/play/epY9ML1a/index.m3u8",
-      "group": "剧情片",
-      "tvg_id": ""
-    },
-    {
-      "name": "重返课堂，我带差生强势崛起 全集完结",
-      "url": "https://play.xluuss.com/play/eZ6ZjZJe/index.m3u8",
-      "group": "反转爽剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "隐退长媳，反手掀翻棋局 全集完结",
-      "url": "https://play.xluuss.com/play/b68YZYne/index.m3u8",
-      "group": "现代都市",
-      "tvg_id": ""
-    },
-    {
-      "name": "纵入危情 全集完结",
-      "url": "https://play.xluuss.com/play/erkgOgEa/index.m3u8",
-      "group": "现代都市",
-      "tvg_id": ""
-    },
-    {
-      "name": "月薪八千被嫌弃 全集完结",
-      "url": "https://play.xluuss.com/play/aQWA4Ald/index.m3u8",
-      "group": "言情总裁",
-      "tvg_id": ""
-    },
-    {
-      "name": "转身之后，自有青云 全集完结",
-      "url": "https://play.xluuss.com/play/aKrA4ARe/index.m3u8",
-      "group": "现代都市",
-      "tvg_id": ""
-    },
-    {
-      "name": "火旺 第01集",
-      "url": "https://play.xluuss.com/play/b2kGV2vd/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "钟太太的继承反击2026 全集完结",
-      "url": "https://play.xluuss.com/play/aAD848Oe/index.m3u8",
-      "group": "言情总裁",
-      "tvg_id": ""
-    },
-    {
-      "name": "一品良臣 全集完结",
-      "url": "https://play.xluuss.com/play/elY8G85a/index.m3u8",
-      "group": "现代都市",
-      "tvg_id": ""
-    },
-    {
-      "name": "余生与你岁岁年年 全集完结",
-      "url": "https://play.xluuss.com/play/erkgOEKa/index.m3u8",
-      "group": "言情总裁",
-      "tvg_id": ""
-    },
-    {
-      "name": "脱衣舞俱乐部第三季 第1集",
-      "url": "https://play.xluuss.com/play/b4xWX9nb/index.m3u8",
-      "group": "美剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "蜜谍 第1集",
-      "url": "https://play.xluuss.com/play/bmZ7YjAd/index.m3u8",
-      "group": "美剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "月牙归处 全集完结",
-      "url": "https://play.xluuss.com/play/b2kGVgNd/index.m3u8",
-      "group": "现代都市",
-      "tvg_id": ""
-    },
-    {
-      "name": "野蔷薇：绽放 全集完结",
-      "url": "https://play.xluuss.com/play/b82X4oLe/index.m3u8",
-      "group": "现代都市",
-      "tvg_id": ""
-    },
-    {
-      "name": "中年闺女回门，全家重新排座次 全集完结",
-      "url": "https://play.xluuss.com/play/elY8Gvra/index.m3u8",
-      "group": "现代都市",
-      "tvg_id": ""
-    },
-    {
-      "name": "摘下围裙后我活出精彩人生 全集完结",
-      "url": "https://play.xluuss.com/play/bDkw4Yqa/index.m3u8",
-      "group": "现代都市",
-      "tvg_id": ""
-    },
-    {
-      "name": "一个亿，捐明白了才不烧心 全集完结",
-      "url": "https://play.xluuss.com/play/aM874E5e/index.m3u8",
-      "group": "现代都市",
-      "tvg_id": ""
-    },
-    {
-      "name": "赵大小姐出摊啦 全集完结",
-      "url": "https://play.xluuss.com/play/eVOJ65Wa/index.m3u8",
-      "group": "言情总裁",
-      "tvg_id": ""
-    },
-    {
-      "name": "成为魂界之主后宗门全疯了 全集完结",
-      "url": "https://play.xluuss.com/play/b2kGV71d/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "这个保洁大叔有点强 全集完结",
-      "url": "https://play.xluuss.com/play/en5GKzEd/index.m3u8",
-      "group": "言情总裁",
-      "tvg_id": ""
-    },
-    {
-      "name": "重生那年我翻身 全集完结",
-      "url": "https://play.xluuss.com/play/dwpnWkMe/index.m3u8",
-      "group": "重生民国",
-      "tvg_id": ""
-    },
-    {
-      "name": "毒妃入怀：太子殿下沦陷了 全集完结",
-      "url": "https://play.xluuss.com/play/dwpnW01e/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "迟迟追人之重拾少年意第二季 全集完结",
-      "url": "https://play.xluuss.com/play/bDkw4qya/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "极寒末世我有空间吃香喝辣 全集完结",
-      "url": "https://play.xluuss.com/play/aM874ZOe/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "穿越兽世：冷血兽夫美如画 全集完结",
-      "url": "https://play.xluuss.com/play/eVOJ67va/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "不辞冰雪为卿热 全集完结",
-      "url": "https://play.xluuss.com/play/ejRADZve/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "不是，谁家唱戏的能请神啊！第二季 全集完结",
-      "url": "https://play.xluuss.com/play/en5GKR7d/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "家有眠眠，福气绵绵：第三季 全集完结",
-      "url": "https://play.xluuss.com/play/en5GKRWd/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "穿书80年代：前夫夜夜翻墙求复婚 全集完结",
-      "url": "https://play.xluuss.com/play/eZ6ZjV5e/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "带着敬业系统穿七零第一季 全集完结",
-      "url": "https://play.xluuss.com/play/aAD84Ple/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "穿书七零：组长媳妇不好惹 全集完结",
-      "url": "https://play.xluuss.com/play/erkgORpa/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "超市通万界，我给祖国进货 全集完结",
-      "url": "https://play.xluuss.com/play/aKrA4Zxe/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "我们的蓝调时光 第1集",
-      "url": "https://play.xluuss.com/play/ejRA39Re/index.m3u8",
-      "group": "台湾剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "晚酌的流派5：秋・冬篇 第1集",
-      "url": "https://play.xluuss.com/play/axklgzre/index.m3u8",
-      "group": "日剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "别醋了，是大舅哥 全集完结",
-      "url": "https://play.xluuss.com/play/aM874jme/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "穿到兽世后我爆红全星际 全集完结",
-      "url": "https://play.xluuss.com/play/b2kGVRMd/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "这一世，我不做校草的白月光 全集完结",
-      "url": "https://play.xluuss.com/play/erkgOR2a/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第02集",
-      "url": "https://play.xluuss.com/play/aM87GB5e/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "多喜一家人 第02集",
-      "url": "https://play.xluuss.com/play/dPN6YDwa/index.m3u8",
+      "name": "不为人知的故事 第02集",
+      "url": "https://play.xluuss.com/play/aM872kRe/index.m3u8",
       "group": "大陆剧",
       "tvg_id": ""
     },
@@ -2646,114 +1776,6 @@
       "name": "天命在我手 第02集",
       "url": "https://play.xluuss.com/play/erkgOB6a/index.m3u8",
       "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第02集",
-      "url": "https://play.xluuss.com/play/epY9DK1a/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "不为人知的故事 第02集",
-      "url": "https://play.xluuss.com/play/aM872kRe/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "福星小子 第3-4集",
-      "url": "https://play.xluuss.com/play/bo2vl1ja/index.m3u8",
-      "group": "日本动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "名侦探柯南 第2集",
-      "url": "https://play.xluuss.com/play/nelRBzrb/index.m3u8",
-      "group": "日本动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "D宿舍 第2集",
-      "url": "https://play.xluuss.com/play/bo2v4kza/index.m3u8",
-      "group": "泰剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "只是异性朋友 第2期",
-      "url": "https://play.xluuss.com/play/aOYJ4kGd/index.m3u8",
-      "group": "日韩综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "太空堡垒卡拉狄加 第一季 第2集",
-      "url": "https://play.xluuss.com/play/eZ6ZjgEe/index.m3u8",
-      "group": "美剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "奔跑吧大湾区篇 第1期彩蛋",
-      "url": "https://play.xluuss.com/play/bDkwE66a/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗破苍穹 年番 第02集",
-      "url": "https://play.xluuss.com/play/mepgv8rd/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "武动乾坤 第七季 第02集",
-      "url": "https://play.xluuss.com/play/aOYJpwpd/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "名侦探柯南（中配） 第2集",
-      "url": "https://play.xluuss.com/play/1aKx8Bzb/index.m3u8",
-      "group": "日本动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "樱笋 第2集",
-      "url": "https://play.xluuss.com/play/dyPpY2Vb/index.m3u8",
-      "group": "台湾剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "多伦多法律与秩序：犯罪倾向第四季 第2集",
-      "url": "https://play.xluuss.com/play/bYEMKonb/index.m3u8",
-      "group": "美剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "火旺 第02集",
-      "url": "https://play.xluuss.com/play/b82X4Woe/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "脱衣舞俱乐部第三季 第2集",
-      "url": "https://play.xluuss.com/play/aM874o3e/index.m3u8",
-      "group": "美剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "蜜谍 第2集",
-      "url": "https://play.xluuss.com/play/av2m8vVa/index.m3u8",
-      "group": "美剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "我们的蓝调时光 第2集",
-      "url": "https://play.xluuss.com/play/epY93j2a/index.m3u8",
-      "group": "台湾剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "晚酌的流派5：秋・冬篇 第2集",
-      "url": "https://play.xluuss.com/play/dJ6PGYPd/index.m3u8",
-      "group": "日剧",
       "tvg_id": ""
     }
   ]
