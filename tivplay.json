@@ -235,8 +235,32 @@
       "tvg_id": "CGTN 阿语"
     },
     {
+      "name": "北京卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/bjws/51/20251127/index.m3u8?msisdn=9603eacc84e91499fa640a852f860574&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261207085041&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=39.103.155.149&SecurityKey=20261207085041&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=363ac4cf0925767ad37de52a4ddc9bd8&ddCalcu=83d6vb3a9awccad4dc4fa02952e5d77637da&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "北京卫视"
+    },
+    {
+      "name": "天津卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "天津卫视"
+    },
+    {
+      "name": "河北卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/hbws/51/20251225/index.m3u8?msisdn=cc7c487dbf1cace8eea30c49a9e23531&mdspid=&spid=600725&netType=0&sid=5910022316&pid=2028597139&timestamp=20261207085042&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=962042070&ParentNodeID=-99&assertID=5910022316&client_ip=39.103.155.149&SecurityKey=20261207085042&promotionId=&mvid=5900006782&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b421f768c0dd776f8ac612baef157254&ddCalcu=4b54v22a71c5fa17f6e8acb02d1d67c7a68f&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "河北卫视"
+    },
+    {
       "name": "河北卫视",
       "url": "https://event.pull.hebtv.com/live/live101.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "河北卫视"
+    },
+    {
+      "name": "河北卫视",
+      "url": "https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1854721069&k=ca557faf4d869ca5959ee951a3da2817",
       "group": "卫视频道",
       "tvg_id": "河北卫视"
     },
@@ -247,16 +271,118 @@
       "tvg_id": "河北卫视"
     },
     {
+      "name": "山西卫视",
+      "url": "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "山西卫视"
+    },
+    {
+      "name": "山西卫视",
+      "url": "https://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "山西卫视"
+    },
+    {
       "name": "内蒙古卫视",
       "url": "https://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
       "group": "卫视频道",
       "tvg_id": "内蒙古卫视"
     },
     {
+      "name": "内蒙古卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "内蒙古卫视"
+    },
+    {
+      "name": "辽宁卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/liaoningwshd/2000/index.m3u8?msisdn=ce63cf8629d3966345af0274d18b4fd0&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261207085041&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=8.142.213.0&SecurityKey=20261207085041&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e05a5641a05a3239d99312bf87ebf362&ddCalcu=2e60v35afaxb5ae67481fab0251a339293d9&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "辽宁卫视"
+    },
+    {
+      "name": "辽宁卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "辽宁卫视"
+    },
+    {
+      "name": "吉林卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=5fd45ace1d0225b55203385b870f784f&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261207085044&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=8.142.213.0&SecurityKey=20261207085044&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=98c4e2a6dd3f8b5e8c4f386e0214fbf1&ddCalcu=19f8vbcaf4z4ea122a06ed6d833ff84bc58e&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "吉林卫视"
+    },
+    {
+      "name": "吉林卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "吉林卫视"
+    },
+    {
+      "name": "吉林卫视",
+      "url": "https://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=jilin&videoTVChannel=jilin&P2PChannelID=pd://cctv_p2p_hdjilin&tai=jilin&VideoName=jilin&channelID=jilin",
+      "group": "卫视频道",
+      "tvg_id": "吉林卫视"
+    },
+    {
+      "name": "黑龙江卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/nxjj/51/20251225/index.m3u8?msisdn=351ec9c519f221f7d192fcc9547bf379&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20261207085047&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=39.103.155.149&SecurityKey=20261207085047&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9ea925e8fd3a19b3e979d7873cb161cf&ddCalcu=f9cev1aa69l12ab5ce387f8d73da91799be3&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "黑龙江卫视"
+    },
+    {
+      "name": "黑龙江卫视",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "黑龙江卫视"
+    },
+    {
+      "name": "黑龙江卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "黑龙江卫视"
+    },
+    {
+      "name": "东方卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r4/dfl/dongfangwshd/1200/index.m3u8?msisdn=d9a836a9c7675ab26e055d9191430db4&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261207085041&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=8.142.213.0&SecurityKey=20261207085041&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8b2372cb0b3f735003d0f52da510b53c&ddCalcu=c83bv52ab3w07a125cabd02b53ff07d33500&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "东方卫视"
+    },
+    {
       "name": "东方卫视",
       "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
       "group": "卫视频道",
       "tvg_id": "东方卫视"
+    },
+    {
+      "name": "江苏卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=b2f39e8cca29022a6b7f3570ea7e5a8c&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261207085041&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=39.103.155.149&SecurityKey=20261207085041&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7021d41d477e43648c8fd860cf6e3aa8&ddCalcu=87a0va2a31beda64f1cd046787def483c684&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "江苏卫视"
+    },
+    {
+      "name": "江苏卫视",
+      "url": "https://stream2.jlntv.cn/sytv/sd/live.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "江苏卫视"
+    },
+    {
+      "name": "浙江卫视",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?",
+      "group": "卫视频道",
+      "tvg_id": "浙江卫视"
+    },
+    {
+      "name": "浙江卫视",
+      "url": "https://ali-xwl.cztv.com/live/channel4k2160p.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "浙江卫视"
+    },
+    {
+      "name": "浙江卫视",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "浙江卫视"
     },
     {
       "name": "浙江卫视",
@@ -271,28 +397,70 @@
       "tvg_id": "浙江卫视"
     },
     {
-      "name": "浙江卫视",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "浙江卫视"
-    },
-    {
-      "name": "浙江卫视",
-      "url": "https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "浙江卫视"
-    },
-    {
-      "name": "浙江卫视",
-      "url": "https://ali-xwl.cztv.com/live/channel4k2160p.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "浙江卫视"
-    },
-    {
       "name": "安徽卫视",
       "url": "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8",
       "group": "卫视频道",
       "tvg_id": "安徽卫视"
+    },
+    {
+      "name": "安徽卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "安徽卫视"
+    },
+    {
+      "name": "江西卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/jxwshd/51/20190820/index.m3u8?msisdn=a48eca47797d1774c0a1f85c0b8ed4ca&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261207085043&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=39.103.155.149&SecurityKey=20261207085043&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d6750aa1db427769d68eb2e888e56f79&ddCalcu=9d76vf7a65y50aea8a818deb24b2e78766d9&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "江西卫视"
+    },
+    {
+      "name": "江西卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "江西卫视"
+    },
+    {
+      "name": "山东卫视",
+      "url": "https://stream2.jlntv.cn/sptv/sd/live.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "山东卫视"
+    },
+    {
+      "name": "山东卫视",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "山东卫视"
+    },
+    {
+      "name": "河南卫视",
+      "url": "https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=985ebb910dd1e9ad9603ffd7670bd155&wsTime=1791183481",
+      "group": "卫视频道",
+      "tvg_id": "河南卫视"
+    },
+    {
+      "name": "河南卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/wd-henanwssd-600/index.m3u8?msisdn=aa5276858deb6ca5c9bae548aed81379&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261207085043&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=39.103.155.149&SecurityKey=20261207085043&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d34ee8a59a60c5105f60b831b3460ad7&ddCalcu=7dd3va4a0ea6ea483ab5193a86b00c65f150&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "河南卫视"
+    },
+    {
+      "name": "河南卫视",
+      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=c4fe2a0ddf51712971cb51ddf2e1256e&wsTime=1796623398",
+      "group": "卫视频道",
+      "tvg_id": "河南卫视"
+    },
+    {
+      "name": "湖北卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/hubeiwshd/2000/index.m3u8?msisdn=c7dbaaba227355b0937292de2f3e3830&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261207085044&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=39.103.155.149&SecurityKey=20261207085044&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=eff8e5329447205e3df0258d11698437&ddCalcu=7e3fv4fa88y9ea651312d984542702f0d53e&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "湖北卫视"
+    },
+    {
+      "name": "湖南卫视",
+      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "湖南卫视"
     },
     {
       "name": "湖南卫视",
@@ -307,20 +475,98 @@
       "tvg_id": "湖南卫视"
     },
     {
-      "name": "湖南卫视",
-      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "湖南卫视"
-    },
-    {
       "name": "广东卫视",
       "url": "https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4",
       "group": "卫视频道",
       "tvg_id": "广东卫视"
     },
     {
+      "name": "广东卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=c4c6da7e596b64246cb7bd0de68528ae&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261207085041&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=39.103.155.149&SecurityKey=20261207085041&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=781d6a6dbd3de1d9f1c418f25638bb2f&ddCalcu=f728vb1abda86a3a665d2bfd831d4ec11df9&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "广东卫视"
+    },
+    {
+      "name": "广西卫视",
+      "url": "https://hlscdn.liangtv.cn/live/de0f97348eb84f62aa6b7d8cf0430770/dd505d87880c478f901f38560ca4d4e6.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "广西卫视"
+    },
+    {
+      "name": "广西卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "广西卫视"
+    },
+    {
+      "name": "海南卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/SD/lvyou/711/index.m3u8?msisdn=68a794d1c62d9f41eb82d93e1376c350&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261207085044&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=8.142.213.0&SecurityKey=20261207085044&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=390e22e2e6efc99c5c73b2b3e19d21fe&ddCalcu=e3f9v10a2ezd2a921ee23eb62ebf3c79c95c&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "海南卫视"
+    },
+    {
+      "name": "海南卫视",
+      "url": "https://kavencat01.kodview.com/live/hnntv.php?id=hnws",
+      "group": "卫视频道",
+      "tvg_id": "海南卫视"
+    },
+    {
+      "name": "海南卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "海南卫视"
+    },
+    {
+      "name": "重庆卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=86e6e0844ee53ec960ef4a631a650281&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261207085046&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=39.103.155.149&SecurityKey=20261207085046&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c157634f3a2901997339a875efa5ebb0&ddCalcu=0cb1vb5ae7l56aa3f4ef537a82a990313979&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "重庆卫视"
+    },
+    {
+      "name": "重庆卫视",
+      "url": "https://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=chongqing&videoTVChannel=chongqing&P2PChannelID=pd://cctv_p2p_hdchongqing&tai=chongqing&VideoName=chongqing&channelID=chongqing",
+      "group": "卫视频道",
+      "tvg_id": "重庆卫视"
+    },
+    {
+      "name": "贵州卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "贵州卫视"
+    },
+    {
+      "name": "云南卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "云南卫视"
+    },
+    {
+      "name": "西藏卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "西藏卫视"
+    },
+    {
+      "name": "陕西卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/shan3xiws/51/20220809/index.m3u8?msisdn=83fc87cf23ebf8fb1ee5d053e138e092&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261207085043&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=39.103.155.149&SecurityKey=20261207085043&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d0ae59557cca1e7942046f94a41c06dd&ddCalcu=ddd0v6aa0ekc5a1945a5479cfc6a410e2749&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "陕西卫视"
+    },
+    {
+      "name": "陕西卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "陕西卫视"
+    },
+    {
       "name": "甘肃卫视",
       "url": "https://live.gstv.com.cn/live/oxfhvoy.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "甘肃卫视"
+    },
+    {
+      "name": "甘肃卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8",
       "group": "卫视频道",
       "tvg_id": "甘肃卫视"
     },
@@ -331,20 +577,92 @@
       "tvg_id": "青海卫视"
     },
     {
+      "name": "青海卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=36c827d08a2a3b3d62a5c9438055a5df&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261207085044&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=8.142.213.0&SecurityKey=20261207085044&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=389b216f6a20034df943a62f422cefe9&ddCalcu=93e8vf9aebzc2a21264ff62a62a0304394fd&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "青海卫视"
+    },
+    {
+      "name": "青海卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "青海卫视"
+    },
+    {
+      "name": "宁夏卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=392d4a30f5d2b5f9fec2cc148a6e2dd5&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261207085046&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=39.103.155.149&SecurityKey=20261207085046&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a62ea5f45876cca32fe81c4708d14f90&ddCalcu=0a96vf2a4ez1aad58f047548c7168cecfa23&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "宁夏卫视"
+    },
+    {
+      "name": "宁夏卫视",
+      "url": "https://hls.ningxiahuangheyun.com/live/nxws1M.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "宁夏卫视"
+    },
+    {
+      "name": "宁夏卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "宁夏卫视"
+    },
+    {
+      "name": "新疆卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "新疆卫视"
+    },
+    {
+      "name": "新疆卫视",
+      "url": "https://live.wjyanghu.com/live/CH1.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "新疆卫视"
+    },
+    {
       "name": "东南卫视",
       "url": "https://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
       "group": "卫视频道",
       "tvg_id": "东南卫视"
     },
     {
+      "name": "东南卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "东南卫视"
+    },
+    {
+      "name": "东南卫视",
+      "url": "https://player.cntv.cn/standard/live_HLSDRM20180606.swf?ChannelID=dongnan&P2PChannelID=pd://cctv_p2p_dongnan",
+      "group": "卫视频道",
+      "tvg_id": "东南卫视"
+    },
+    {
+      "name": "厦门卫视",
+      "url": "https://epg.pw/stream/aa65dd411565991ace44f9e5934bd018fdd52122e052d471a363b6ee839e1079.ctv",
+      "group": "卫视频道",
+      "tvg_id": "厦门卫视"
+    },
+    {
+      "name": "厦门卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIAMEN/G_XIAMEN.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "厦门卫视"
+    },
+    {
+      "name": "三沙卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/ssws/50/20251127/index.m3u8?msisdn=45fbe4d911c64c98675abf50cc976abe&mdspid=&spid=600697&netType=0&sid=5910022307&pid=2028597139&timestamp=20261207085047&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961023778&ParentNodeID=-99&assertID=5910022307&client_ip=39.103.155.149&SecurityKey=20261207085047&promotionId=&mvid=5900006777&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c16c61bfeb4a8fe0c914165898de75a0&ddCalcu=0ca1v56a7cxe6ad18b9f8e5b641a481f9ec0&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "三沙卫视"
+    },
+    {
       "name": "延边卫视",
-      "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
+      "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
       "group": "卫视频道",
       "tvg_id": "延边卫视"
     },
     {
       "name": "延边卫视",
-      "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
+      "url": "https://stream2.jlntv.cn/jlyb/sd/live.m3u8",
       "group": "卫视频道",
       "tvg_id": "延边卫视"
     },
@@ -355,10 +673,40 @@
       "tvg_id": "延边卫视"
     },
     {
+      "name": "延边卫视",
+      "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "延边卫视"
+    },
+    {
+      "name": "兵团卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/btws/51/20250804/index.m3u8?msisdn=b759031a7fb0b637da72d2a7dead196c&mdspid=&spid=600697&netType=0&sid=5910022192&pid=2028597139&timestamp=20261207085046&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956923145&ParentNodeID=-99&assertID=5910022192&client_ip=8.142.213.0&SecurityKey=20261207085046&promotionId=&mvid=5900006716&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1a3e34bffd33fe63d66eedd107de4919&ddCalcu=911av93a4ede3ad47b0f1fddd3e3ef6e66d3&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "兵团卫视"
+    },
+    {
       "name": "安多卫视",
       "url": "https://play.kankanlive.com/live/1711956137852982.m3u8",
       "group": "卫视频道",
       "tvg_id": "安多卫视"
+    },
+    {
+      "name": "海峡卫视",
+      "url": "https://10.fast.hidns.vip/163189/hxws/",
+      "group": "卫视频道",
+      "tvg_id": "海峡卫视"
+    },
+    {
+      "name": "海峡卫视",
+      "url": "https://r.jdshipin.com/WtYt3",
+      "group": "卫视频道",
+      "tvg_id": "海峡卫视"
+    },
+    {
+      "name": "海峡卫视",
+      "url": "https://cdn5.163189.xyz/163189/hxws",
+      "group": "卫视频道",
+      "tvg_id": "海峡卫视"
     },
     {
       "name": "浙江新闻",
@@ -533,12 +881,6 @@
       "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
       "group": "地方频道",
       "tvg_id": "诸暨新闻综合"
-    },
-    {
-      "name": "嵊州新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "嵊州新闻综合"
     },
     {
       "name": "嵊州新闻综合",
@@ -5658,348 +6000,6 @@
       "name": "她似巫山 第06集",
       "url": "https://super.ffzy-online6.com/20261202/47083_3f16df31/index.m3u8",
       "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "反诈对决 第06集",
-      "url": "https://super.ffzy-online6.com/20261129/46803_fe0cb524/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "黑境 第06集",
-      "url": "https://super.ffzy-online6.com/20261127/46615_a1a03f21/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "不夜港 第2集",
-      "url": "https://v.gsuus.com/play/egJ707kd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "冒牌王妃 第06集",
-      "url": "https://super.ffzy-online6.com/20261205/47365_02cf3aa2/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "折金枝AI版 第06集",
-      "url": "https://svip.feifei-play.com/20261205/48441_3557cd5b/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "笑有新生2026 第20261128期",
-      "url": "https://v.gsuus.com/play/dNk7oove/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "你好星期六 第20221119期",
-      "url": "https://vip.ffzy-play5.com/20221119/2729_3ff58554/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "奔跑吧·大湾区篇 第20261201期",
-      "url": "https://vod.ffzy-bofang.com/20261201/5360_4c4e5249/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "一路前行第三季 第06集",
-      "url": "https://vod.ffzy-bofang.com/20261205/5495_b05bf587/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "声生不息·天涯共此时 第20261121期加更",
-      "url": "https://vod.ffzy-bofang.com/20261121/5052_86b48b56/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "偏爱之恋2 第20261022期岛民",
-      "url": "https://vod.ffzy-bofang.com/20261022/4156_bba6bca0/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "花儿与少年第八季 第20260908期",
-      "url": "https://vod.ffzy-bofang.com/20260908/2917_dfb84a11/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "音乐缘计划3 第20261110期",
-      "url": "https://vod.ffzy-bofang.com/20261111/4732_fd1d83de/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "超正的我们 第20261030期",
-      "url": "https://vod.ffzy-bofang.com/20261112/4767_a3f61f3a/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "仙逆 第06集",
-      "url": "https://vip.ffzy-plays.com/20231016/18177_0d6aef04/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "牧神记 第2集",
-      "url": "https://v.gsuus.com/play/Rb4X51Vb/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "武神主宰 第06集",
-      "url": "https://vod.feifei-kan.com/20221109/2984_1ca80a6a/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "动态漫画·全民诡异：开局掌握零元购 第06集",
-      "url": "https://vip.ffzy-plays.com/20250415/40281_810cd6ad/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "凌天独尊 第2集",
-      "url": "https://v.gsuus.com/play/YerJ1MLe/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "都市古仙医 第2集",
-      "url": "https://v.gsuus.com/play/DdwW2kwd/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "傲风 第06集",
-      "url": "https://svip.feifei-play.com/20261203/48270_28b6e9ac/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "武动乾坤第七季 第02集",
-      "url": "https://v.gsuus.com/play/dNk7ov6e/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "凡人修仙传 第06集",
-      "url": "https://vip.ffzy-play9.com/20230104/32920_67147d73/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "万界独尊 第06集",
-      "url": "https://vip.ffzy-play5.com/20221108/1681_bd9866ec/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "光阴之外 第06集",
-      "url": "https://vip.ffzy-plays.com/20260125/49777_85837c77/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "穹顶之上 第06集",
-      "url": "https://svip.feifei-play.com/20261126/47998_0ef0b676/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "炼气十万年 第06集",
-      "url": "https://vod.feifei-kan.com/20230225/9007_f21b6ae6/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第四季 第06集",
-      "url": "https://vip.ffzy-play9.com/20261126/54062_847f6431/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第二季 第06集",
-      "url": "https://vip.ffzy-play9.com/20261126/54060_43f6fe17/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第一季 第06集",
-      "url": "https://vod.ffzy-plays50.com/20261126/76487_42044595/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "庶女2026 第06集",
-      "url": "https://v.gsuus.com/play/axkoj9le/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "对家和我 第6集",
-      "url": "https://v.gsuus.com/play/aAD8Nlle/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "偶然回来的一天 第6集",
-      "url": "https://v.gsuus.com/play/eERKwD0a/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "从邪恶中拯救我 第6集",
-      "url": "https://v.gsuus.com/play/av2mBVLa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "岁岁沉香 第04集",
-      "url": "https://super.ffzy-online6.com/20261129/46824_d3f55ce5/index.m3u8",
-      "group": "台湾剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "钱塘老娘舅 第20260520期",
-      "url": "https://v.gsuus.com/play/axknP89e/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "职来职往2026 第6期",
-      "url": "https://v.gsuus.com/play/aADNDJje/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "打歌2026·X舞台 第2期精编版",
-      "url": "https://v.gsuus.com/play/aKr653Ge/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "群英会2026 第260127期",
-      "url": "https://v.gsuus.com/play/dNkxjwze/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "梅绽芳华·中国戏剧梅花奖艺术家口述史 第20260822期",
-      "url": "https://v.gsuus.com/play/b2kWo71d/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "你好，星期六 2022 第20220205期",
-      "url": "https://v.gsuus.com/play/oeElEJ0d/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "魔道重生的女武神 第6集",
-      "url": "https://v.gsuus.com/play/aKr1OKle/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "我带超市穿到古代养丞相 第6集",
-      "url": "https://v.gsuus.com/play/e31yJrMb/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "都市怪谈录 第6集",
-      "url": "https://v.gsuus.com/play/aKrY0Ane/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "三角洲：唐王的日常生活 第6集",
-      "url": "https://v.gsuus.com/play/e31YNWAb/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "楼道惊魂夜 第6集",
-      "url": "https://v.gsuus.com/play/e9r340xa/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "绝世武神第九季 第6集",
-      "url": "https://v.gsuus.com/play/b68mo47e/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "诡异降临：我成了移动庇护所 第6集",
-      "url": "https://v.gsuus.com/play/bqxAqWRa/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "诸天万界游：开局大圣求我加好友 第6集",
-      "url": "https://v.gsuus.com/play/dG6wgoJb/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "高危禁药我却越喝越强 第6集",
-      "url": "https://v.gsuus.com/play/aM8EXoGe/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "奇异志聊斋 第8集",
-      "url": "https://v.gsuus.com/play/eXD73NAe/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "未归 第6集",
-      "url": "https://v.gsuus.com/play/aOYEjRRd/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "命案现场 第6集",
-      "url": "https://v.gsuus.com/play/eZ6wPo8e/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "守护解放西·探案季 第06集",
-      "url": "https://svip.feifei-play.com/20260403/40962_67107e5f/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "闪闪的儿科医生第四季 第06集",
-      "url": "https://super.ffzy-online6.com/20260703/35957_34576207/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "731实录：日本731部队新罪证披露 第06集",
-      "url": "https://vod.ffzy-plays50.com/20260629/69240_1296c16d/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "灵武大陆 第06集",
-      "url": "https://vip.ffzy-plays.com/20240802/30930_b9be7a79/index.m3u8",
-      "group": "国产动漫",
       "tvg_id": ""
     }
   ]

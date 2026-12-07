@@ -34,6 +34,7 @@ FEED_CACHE_MAX_AGE = timedelta(days=7)
 VOD_VERIFICATION_MAX_AGE = timedelta(days=7)
 LIVE_VERIFICATION_MAX_AGE = timedelta(hours=48)
 TIVPLAY_IMPORT_LIMIT = 1_000
+SATELLITE_GROUP = "卫视频道"
 MAINLAND_GROUPS = {
     "国产剧", "大陆剧", "国产电视剧", "中国大陆剧", "大陆综艺", "中国综艺", "国产综艺",
     "国产动漫", "中国动漫", "大陆动漫",
@@ -482,8 +483,9 @@ def refresh():
     live_sources = {source["name"]: source for source in sources if source["kind"] == "live"}
     recent_live = {
         stream.url: stream for stream in map(lambda entry: Stream(**entry), previous["live"])
-        if stream.source in live_sources and live_sources[stream.source].get("channels")
-        and stream.name in live_sources[stream.source]["channels"]
+        if stream.source in live_sources
+        and (stream.name in live_sources[stream.source].get("channels", [])
+             or stream.group == SATELLITE_GROUP)
         and stream.verified_at and now - datetime.fromisoformat(stream.verified_at) <= LIVE_VERIFICATION_MAX_AGE
         and tivplay_compatible(stream) and approved_stream(stream, aliases) is not None
     }
@@ -593,9 +595,12 @@ def refresh():
         catalogue[stream.kind].append(stream)
     catalogue["live"].sort(key=lambda stream: order[stream.name])
     catalogue["vod"] = list(archive.values())
-    tivplay_counts = {
-        kind: len(streams) for kind, streams in tivplay_entries(catalogue).items()
-    }
+    tivplay = tivplay_entries(catalogue)
+    tivplay_counts = {kind: len(streams) for kind, streams in tivplay.items()}
+    tivplay_satellite = {stream.name for stream in tivplay["live"] if stream.group == SATELLITE_GROUP}
+    missing_satellite = sorted({
+        name for group, name in aliases.values() if group == SATELLITE_GROUP
+    } - tivplay_satellite, key=order.__getitem__)
     ready = all(tivplay_counts.values())
     if ready:
         write_catalogue(catalogue)
@@ -609,9 +614,11 @@ def refresh():
         "feed_errors": feed_errors,
         "published_counts": {kind: len(catalogue[kind]) for kind in KINDS},
         "tivplay_counts": tivplay_counts,
+        "tivplay_satellite_count": len(tivplay_satellite),
+        "tivplay_missing_satellite": missing_satellite,
         "retained_vod_routes": retained_vod,
         "tivplay_live_channel_count": len({
-            stream.name for stream in catalogue["live"] if tivplay_compatible(stream)
+            stream.name for stream in tivplay["live"]
         }),
         "live_channel_count": len(per_channel),
         "counts": {

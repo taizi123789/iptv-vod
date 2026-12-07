@@ -39,6 +39,60 @@
       "per_channel": 4
     },
     {
+      "name": "lemonTV｜卫视",
+      "kind": "live",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/jia070310/lemonTV/main/iptv-fe.m3u",
+      "channels": ["北京卫视", "河北卫视", "辽宁卫视", "吉林卫视", "黑龙江卫视", "东方卫视", "江苏卫视", "江西卫视", "河南卫视", "湖北卫视", "广东卫视", "大湾区卫视", "海南卫视", "重庆卫视", "四川卫视", "陕西卫视", "青海卫视", "宁夏卫视", "深圳卫视", "三沙卫视", "兵团卫视", "康巴卫视"],
+      "https_only": true,
+      "per_channel": 5
+    },
+    {
+      "name": "best-fan｜卫视",
+      "kind": "live",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8",
+      "channels": ["天津卫视", "黑龙江卫视", "安徽卫视", "大湾区卫视", "四川卫视", "新疆卫视", "深圳卫视", "东南卫视", "康巴卫视"],
+      "https_only": true,
+      "per_channel": 5
+    },
+    {
+      "name": "Supprise0901｜卫视",
+      "kind": "live",
+      "format": "iptv-txt",
+      "url": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
+      "channels": ["河北卫视", "山西卫视", "内蒙古卫视", "辽宁卫视", "吉林卫视", "江苏卫视", "江西卫视", "山东卫视", "河南卫视", "大湾区卫视", "广西卫视", "海南卫视", "四川卫视", "贵州卫视", "云南卫视", "西藏卫视", "陕西卫视", "甘肃卫视", "青海卫视", "宁夏卫视", "新疆卫视", "深圳卫视", "厦门卫视", "延边卫视", "康巴卫视"],
+      "https_only": true,
+      "per_channel": 5
+    },
+    {
+      "name": "CCSH｜卫视",
+      "kind": "live",
+      "format": "iptv-txt",
+      "url": "https://raw.githubusercontent.com/CCSH/IPTV/main/live_lite.txt",
+      "channels": ["河北卫视", "吉林卫视", "大湾区卫视", "重庆卫视", "四川卫视", "深圳卫视", "东南卫视", "康巴卫视", "海峡卫视"],
+      "https_only": true,
+      "per_channel": 5
+    },
+    {
+      "name": "vbskycn｜卫视",
+      "kind": "live",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
+      "channels": ["山西卫视", "东方卫视", "浙江卫视", "大湾区卫视", "四川卫视", "深圳卫视", "东南卫视", "延边卫视", "康巴卫视"],
+      "https_only": true,
+      "per_channel": 5
+    },
+    {
+      "name": "iptv-org｜卫视",
+      "kind": "live",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
+      "channels": ["安徽卫视", "大湾区卫视", "四川卫视", "青海卫视", "深圳卫视", "安多卫视", "康巴卫视"],
+      "https_only": true,
+      "per_channel": 5
+    },
+    {
       "name": "Guovin｜IPv4",
       "kind": "live",
       "format": "m3u",
@@ -279,18 +333,25 @@
     "ali-m-l.cztv.com",
     "ali-vl.cztv.com",
     "ali-xwl.cztv.com",
+    "bp-resource-dfl.bestv.cn",
+    "cdn5.163189.xyz",
     "english-livetx.cgtn.com",
     "espanol-liveali.cgtn.com",
     "event.pull.hebtv.com",
     "gslbmgsplive.miguvideo.com",
     "hlsal-ldvt.qing.mgtv.com",
     "l.cztvcloud.com",
+    "live.wjyanghu.com",
     "live.zohi.tv",
     "m3u8.channel.wsrtv.com.cn",
     "nklive.nbs.cn",
     "play.kankanlive.com",
+    "play1-qk.nmtv.cn",
+    "player.cntv.cn",
+    "r.jdshipin.com",
     "shangyan-livod-cdn.cmsrict.com",
     "tencentplay.gztv.com",
+    "tvcdn.stream3.hndt.com",
     "tvfile.jyrmt.cn"
   ],
   "vod_probe_per_source": 240,

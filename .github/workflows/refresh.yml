@@ -60,6 +60,8 @@ jobs:
             "- Verified live routes: $($report.published_counts.live)"
             "- Verified VOD entries: $($report.published_counts.vod)"
             "- TivPlay channels: $($report.tivplay_live_channel_count)"
+            "- TivPlay satellite channels: $($report.tivplay_satellite_count)"
+            "- Missing satellite channels: $($report.tivplay_missing_satellite -join ', ')"
             "- TivPlay live routes: $($report.tivplay_counts.live)"
             "- TivPlay VOD entries: $($report.tivplay_counts.vod)"
             "- Previously verified VOD entries retained after a failed recheck: $($report.retained_vod_routes)"
