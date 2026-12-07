@@ -7,10 +7,34 @@
       "tvg_id": "CCTV-2"
     },
     {
+      "name": "CCTV-3",
+      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv3",
+      "group": "央视频道",
+      "tvg_id": "CCTV-3"
+    },
+    {
+      "name": "CCTV-4",
+      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv4",
+      "group": "央视频道",
+      "tvg_id": "CCTV-4"
+    },
+    {
+      "name": "CCTV-4",
+      "url": "https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8",
+      "group": "央视频道",
+      "tvg_id": "CCTV-4"
+    },
+    {
       "name": "CCTV-9",
       "url": "https://v4-702cae17a28d6e4f0c0002bba021d934.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=40e0365ee12acde026019378b3270eb0",
       "group": "央视频道",
       "tvg_id": "CCTV-9"
+    },
+    {
+      "name": "CCTV-12",
+      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv12",
+      "group": "央视频道",
+      "tvg_id": "CCTV-12"
     },
     {
       "name": "CCTV-13",
@@ -43,8 +67,20 @@
       "tvg_id": "CCTV-14"
     },
     {
+      "name": "CCTV-16",
+      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv16",
+      "group": "央视频道",
+      "tvg_id": "CCTV-16"
+    },
+    {
       "name": "CGTN",
       "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
+      "group": "央视频道",
+      "tvg_id": "CGTN"
+    },
+    {
+      "name": "CGTN",
+      "url": "https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8",
       "group": "央视频道",
       "tvg_id": "CGTN"
     },
@@ -62,6 +98,18 @@
     },
     {
       "name": "CGTN 纪录",
+      "url": "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8",
+      "group": "央视频道",
+      "tvg_id": "CGTN 纪录"
+    },
+    {
+      "name": "CGTN 纪录",
+      "url": "https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8",
+      "group": "央视频道",
+      "tvg_id": "CGTN 纪录"
+    },
+    {
+      "name": "CGTN 纪录",
       "url": "https://0472.org/hls/cgtnd.m3u8",
       "group": "央视频道",
       "tvg_id": "CGTN 纪录"
@@ -73,16 +121,16 @@
       "tvg_id": "CGTN 纪录"
     },
     {
-      "name": "CGTN 纪录",
-      "url": "https://english-livebkali.cgtn.com/live/doccgtn.m3u8",
-      "group": "央视频道",
-      "tvg_id": "CGTN 纪录"
-    },
-    {
       "name": "CGTN 法语",
       "url": "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8",
       "group": "央视频道",
       "tvg_id": "CGTN 法语"
+    },
+    {
+      "name": "CGTN 西语",
+      "url": "https://cdnbarinas.tvzamora.com/cgtn/index.m3u8",
+      "group": "央视频道",
+      "tvg_id": "CGTN 西语"
     },
     {
       "name": "CGTN 西语",
@@ -107,12 +155,6 @@
       "url": "https://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8",
       "group": "卫视频道",
       "tvg_id": "河北卫视"
-    },
-    {
-      "name": "山西卫视",
-      "url": "https://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "山西卫视"
     },
     {
       "name": "内蒙古卫视",
@@ -203,12 +245,6 @@
       "url": "https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8",
       "group": "卫视频道",
       "tvg_id": "青海卫视"
-    },
-    {
-      "name": "宁夏卫视",
-      "url": "https://hls.ningxiahuangheyun.com/live/nxws1M.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "宁夏卫视"
     },
     {
       "name": "东南卫视",
@@ -463,24 +499,6 @@
       "tvg_id": "湖南经视"
     },
     {
-      "name": "吉林都市",
-      "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8",
-      "group": "地方频道",
-      "tvg_id": "吉林都市"
-    },
-    {
-      "name": "吉林生活",
-      "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8",
-      "group": "地方频道",
-      "tvg_id": "吉林生活"
-    },
-    {
-      "name": "吉林乡村",
-      "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8",
-      "group": "地方频道",
-      "tvg_id": "吉林乡村"
-    },
-    {
       "name": "新疆维语综合",
       "url": "https://hls.quklive.com/live/play-sh-21.quklive.com/1777511615189085.m3u8?auth_key=2092871636-a39d8614688744d0b170b856b086ba80-0-33900446b83fa0b5befeb6bedbcd51a0",
       "group": "地方频道",
@@ -509,6 +527,12 @@
       "url": "https://cdn5.163189.xyz/live/rthk32/stream.m3u8",
       "group": "港澳台频道",
       "tvg_id": "香港电台 32"
+    },
+    {
+      "name": "人间卫视",
+      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
+      "group": "港澳台频道",
+      "tvg_id": "人间卫视"
     }
   ],
   "vod": [
@@ -4179,6 +4203,12 @@
       "tvg_id": ""
     },
     {
+      "name": "普法剧场 20260727期",
+      "url": "https://vod.ffzy-bofang.com/20260729/1332_28e209b6/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "狄仁杰之通天令 第03集",
       "url": "https://vip.ffzy-play9.com/20261206/54255_a481ce16/index.m3u8",
       "group": "短剧",
@@ -5969,36 +5999,6 @@
     {
       "name": "文成传奇 第07集",
       "url": "https://super.ffzy-online6.com/20261121/46196_e64b5017/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "驯养守则 第2集",
-      "url": "https://v.gsuus.com/play/b68mQzQe/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "多喜一家人 第07集",
-      "url": "https://super.ffzy-online6.com/20261118/45917_ca26ee32/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第07集",
-      "url": "https://svip.feifei-play.com/20261205/48455_e355819c/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第07集",
-      "url": "https://super.ffzy-online6.com/20261201/47020_e06a3d7d/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "天命在我手 第07集",
-      "url": "https://super.ffzy-online6.com/20261206/47411_9777196c/index.m3u8",
       "group": "国产剧",
       "tvg_id": ""
     }
