@@ -130,7 +130,7 @@
       "limit": 18
     },
     {
-      "name": "中国大陆｜TVBox 预设 IPv4",
+      "name": "中国大陆｜IPv4 直播合集",
       "kind": "live",
       "format": "iptv-txt",
       "url": "https://live.zbds.top/tv/iptv4.txt",
@@ -177,41 +177,60 @@
       "name": "电影天堂资源",
       "kind": "vod",
       "format": "apple-cms",
-      "url": "https://caiji.dyttzyapi.com/api.php/provide/vod",
-      "pages": 4,
-      "limit": 160
+      "url": "https://caiji.dyttzyapi.com/api.php/provide/vod"
     },
     {
       "name": "非凡资源",
       "kind": "vod",
       "format": "apple-cms",
       "url": "https://api.ffzyapi.com/api.php/provide/vod",
-      "pages": 4,
-      "limit": 160
+      "categories": {
+        "series": 13,
+        "variety": 25,
+        "animation": 29,
+        "action": 6,
+        "comedy": 7,
+        "romance": 8,
+        "science_fiction": 9,
+        "horror": 10,
+        "drama_films": 11,
+        "war": 12,
+        "short_series": 36,
+        "documentary": 20
+      }
     },
     {
       "name": "光速资源",
       "kind": "vod",
       "format": "apple-cms",
       "url": "https://api.guangsuapi.com/api.php/provide/vod",
-      "pages": 4,
-      "limit": 160
+      "categories": {
+        "series": 13,
+        "variety": 37,
+        "animation": 41,
+        "action": 6,
+        "comedy": 7,
+        "romance": 8,
+        "science_fiction": 9,
+        "drama_films": 10,
+        "horror": 11,
+        "war": 12,
+        "animated_films": 20,
+        "short_series": 31,
+        "documentary": 24
+      }
     },
     {
       "name": "量子资源",
       "kind": "vod",
       "format": "apple-cms",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
-      "pages": 4,
-      "limit": 160
+      "url": "https://cj.lziapi.com/api.php/provide/vod"
     },
     {
       "name": "素博资源",
       "kind": "vod",
       "format": "apple-cms",
-      "url": "https://subocaiji.com/api.php/provide/vod",
-      "pages": 4,
-      "limit": 160
+      "url": "https://subocaiji.com/api.php/provide/vod"
     }
   ],
   "live_routes_per_channel": 5,
@@ -231,8 +250,6 @@
     "tencentplay.gztv.com",
     "tvfile.jyrmt.cn"
   ],
-  "vod_search_titles": [
-    "走马上任",
-    "繁花"
-  ]
+  "vod_probe_per_source": 240,
+  "vod_recheck_per_run": 192
 }

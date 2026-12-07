@@ -1,0 +1,132 @@
+{
+  "非凡资源": {
+    "all": [
+      3,
+      30
+    ],
+    "series": [
+      1,
+      127
+    ],
+    "variety": [
+      1,
+      137
+    ],
+    "animation": [
+      1,
+      111
+    ],
+    "action": [
+      3,
+      18
+    ],
+    "comedy": [
+      4,
+      0
+    ],
+    "romance": [
+      3,
+      2
+    ],
+    "science_fiction": [
+      3,
+      10
+    ],
+    "horror": [
+      4,
+      0
+    ],
+    "drama_films": [
+      4,
+      0
+    ],
+    "war": [
+      2,
+      14
+    ],
+    "short_series": [
+      1,
+      40
+    ],
+    "documentary": [
+      2,
+      28
+    ]
+  },
+  "光速资源": {
+    "all": [
+      3,
+      59
+    ],
+    "series": [
+      1,
+      129
+    ],
+    "variety": [
+      1,
+      109
+    ],
+    "animation": [
+      1,
+      115
+    ],
+    "action": [
+      4,
+      0
+    ],
+    "comedy": [
+      4,
+      0
+    ],
+    "romance": [
+      4,
+      0
+    ],
+    "science_fiction": [
+      4,
+      0
+    ],
+    "drama_films": [
+      4,
+      0
+    ],
+    "horror": [
+      4,
+      0
+    ],
+    "war": [
+      2,
+      13
+    ],
+    "animated_films": [
+      4,
+      0
+    ],
+    "short_series": [
+      1,
+      0
+    ],
+    "documentary": [
+      4,
+      1
+    ]
+  },
+  "电影天堂资源": {
+    "all": [
+      1,
+      0
+    ]
+  },
+  "量子资源": {
+    "all": [
+      1,
+      0
+    ]
+  },
+  "素博资源": {
+    "all": [
+      1,
+      0
+    ]
+  }
+}

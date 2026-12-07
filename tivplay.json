@@ -7,46 +7,10 @@
       "tvg_id": "CCTV-2"
     },
     {
-      "name": "CCTV-3",
-      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv3",
-      "group": "央视频道",
-      "tvg_id": "CCTV-3"
-    },
-    {
-      "name": "CCTV-4",
-      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv4",
-      "group": "央视频道",
-      "tvg_id": "CCTV-4"
-    },
-    {
-      "name": "CCTV-4",
-      "url": "https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8",
-      "group": "央视频道",
-      "tvg_id": "CCTV-4"
-    },
-    {
-      "name": "CCTV-7",
-      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv7",
-      "group": "央视频道",
-      "tvg_id": "CCTV-7"
-    },
-    {
       "name": "CCTV-9",
       "url": "https://v4-702cae17a28d6e4f0c0002bba021d934.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=40e0365ee12acde026019378b3270eb0",
       "group": "央视频道",
       "tvg_id": "CCTV-9"
-    },
-    {
-      "name": "CCTV-11",
-      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv11",
-      "group": "央视频道",
-      "tvg_id": "CCTV-11"
-    },
-    {
-      "name": "CCTV-12",
-      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv12",
-      "group": "央视频道",
-      "tvg_id": "CCTV-12"
     },
     {
       "name": "CCTV-13",
@@ -79,26 +43,8 @@
       "tvg_id": "CCTV-14"
     },
     {
-      "name": "CCTV-16",
-      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv16",
-      "group": "央视频道",
-      "tvg_id": "CCTV-16"
-    },
-    {
-      "name": "CCTV-17",
-      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv17",
-      "group": "央视频道",
-      "tvg_id": "CCTV-17"
-    },
-    {
       "name": "CGTN",
       "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
-      "group": "央视频道",
-      "tvg_id": "CGTN"
-    },
-    {
-      "name": "CGTN",
-      "url": "https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8",
       "group": "央视频道",
       "tvg_id": "CGTN"
     },
@@ -113,18 +59,6 @@
       "url": "https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8",
       "group": "央视频道",
       "tvg_id": "CGTN"
-    },
-    {
-      "name": "CGTN 纪录",
-      "url": "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8",
-      "group": "央视频道",
-      "tvg_id": "CGTN 纪录"
-    },
-    {
-      "name": "CGTN 纪录",
-      "url": "https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8",
-      "group": "央视频道",
-      "tvg_id": "CGTN 纪录"
     },
     {
       "name": "CGTN 纪录",
@@ -152,12 +86,6 @@
     },
     {
       "name": "CGTN 西语",
-      "url": "https://cdnbarinas.tvzamora.com/cgtn/index.m3u8",
-      "group": "央视频道",
-      "tvg_id": "CGTN 西语"
-    },
-    {
-      "name": "CGTN 西语",
       "url": "https://0472.org/hls/cgtnx.m3u8",
       "group": "央视频道",
       "tvg_id": "CGTN 西语"
@@ -179,6 +107,12 @@
       "url": "https://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8",
       "group": "卫视频道",
       "tvg_id": "河北卫视"
+    },
+    {
+      "name": "山西卫视",
+      "url": "https://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "山西卫视"
     },
     {
       "name": "内蒙古卫视",
@@ -269,6 +203,12 @@
       "url": "https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8",
       "group": "卫视频道",
       "tvg_id": "青海卫视"
+    },
+    {
+      "name": "宁夏卫视",
+      "url": "https://hls.ningxiahuangheyun.com/live/nxws1M.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "宁夏卫视"
     },
     {
       "name": "东南卫视",
@@ -523,6 +463,24 @@
       "tvg_id": "湖南经视"
     },
     {
+      "name": "吉林都市",
+      "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8",
+      "group": "地方频道",
+      "tvg_id": "吉林都市"
+    },
+    {
+      "name": "吉林生活",
+      "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8",
+      "group": "地方频道",
+      "tvg_id": "吉林生活"
+    },
+    {
+      "name": "吉林乡村",
+      "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8",
+      "group": "地方频道",
+      "tvg_id": "吉林乡村"
+    },
+    {
       "name": "新疆维语综合",
       "url": "https://hls.quklive.com/live/play-sh-21.quklive.com/1777511615189085.m3u8?auth_key=2092871636-a39d8614688744d0b170b856b086ba80-0-33900446b83fa0b5befeb6bedbcd51a0",
       "group": "地方频道",
@@ -551,12 +509,6 @@
       "url": "https://cdn5.163189.xyz/live/rthk32/stream.m3u8",
       "group": "港澳台频道",
       "tvg_id": "香港电台 32"
-    },
-    {
-      "name": "人间卫视",
-      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
-      "group": "港澳台频道",
-      "tvg_id": "人间卫视"
     }
   ],
   "vod": [
@@ -567,908 +519,8 @@
       "tvg_id": ""
     },
     {
-      "name": "走马上任 第02集",
-      "url": "https://super.ffzy-online6.com/20261102/44637_e5218ff8/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第03集",
-      "url": "https://super.ffzy-online6.com/20261102/44638_0bbeb62d/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第04集",
-      "url": "https://super.ffzy-online6.com/20261102/44639_b4994d80/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第05集",
-      "url": "https://super.ffzy-online6.com/20261102/44685_742ac6b5/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第06集",
-      "url": "https://super.ffzy-online6.com/20261103/44712_ec4a6c0d/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第07集",
-      "url": "https://super.ffzy-online6.com/20261103/44759_2be35d4c/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第08集",
-      "url": "https://super.ffzy-online6.com/20261104/44802_6e61e57c/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第09集",
-      "url": "https://super.ffzy-online6.com/20261104/44849_4e6809f2/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第10集",
-      "url": "https://super.ffzy-online6.com/20261105/44879_6d2442b4/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第11集",
-      "url": "https://super.ffzy-online6.com/20261105/44934_355c140f/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第12集",
-      "url": "https://super.ffzy-online6.com/20261106/44980_93a48d54/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第13集",
-      "url": "https://super.ffzy-online6.com/20261106/45026_2847ae92/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第14集",
-      "url": "https://super.ffzy-online6.com/20261107/45070_d166d6ef/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第15集",
-      "url": "https://super.ffzy-online6.com/20261107/45103_450b97a4/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第16集",
-      "url": "https://super.ffzy-online6.com/20261108/45150_f8c88aca/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第17集",
-      "url": "https://super.ffzy-online6.com/20261109/45201_533935c8/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第18集",
-      "url": "https://super.ffzy-online6.com/20261109/45202_e66292f4/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第19集",
-      "url": "https://super.ffzy-online6.com/20261109/45223_636d2697/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第20集",
-      "url": "https://super.ffzy-online6.com/20261110/45269_361f991a/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第21集",
-      "url": "https://super.ffzy-online6.com/20261110/45282_41f68228/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第22集",
-      "url": "https://super.ffzy-online6.com/20261111/45328_3216f719/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第23集",
-      "url": "https://super.ffzy-online6.com/20261111/45343_f0285c1d/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第24集",
-      "url": "https://super.ffzy-online6.com/20261112/45416_24584682/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第25集",
-      "url": "https://super.ffzy-online6.com/20261112/45452_ec37ce15/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第26集",
-      "url": "https://super.ffzy-online6.com/20261113/45506_5d39eac2/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第27集",
-      "url": "https://super.ffzy-online6.com/20261113/45545_17c7fa4c/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第28集",
-      "url": "https://super.ffzy-online6.com/20261114/45592_38b4fac8/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第29集",
-      "url": "https://super.ffzy-online6.com/20261114/45619_7cd7cb3d/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第30集",
-      "url": "https://super.ffzy-online6.com/20261115/45656_f21b26f4/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第31集",
-      "url": "https://super.ffzy-online6.com/20261115/45684_3ecf7005/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第32集",
-      "url": "https://super.ffzy-online6.com/20261116/45718_89b11213/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第33集",
-      "url": "https://super.ffzy-online6.com/20261116/45742_ecf77995/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第34集",
-      "url": "https://super.ffzy-online6.com/20261117/45786_b543b38a/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第35集",
-      "url": "https://super.ffzy-online6.com/20261117/45840_aca7c9e7/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第36集",
-      "url": "https://super.ffzy-online6.com/20261118/45890_2b9a1384/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第37集",
-      "url": "https://super.ffzy-online6.com/20261118/45899_28172a8c/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第38集",
-      "url": "https://super.ffzy-online6.com/20261118/45900_5b39e8d3/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第39集",
-      "url": "https://super.ffzy-online6.com/20261118/45901_dfab8882/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第40集",
-      "url": "https://super.ffzy-online6.com/20261118/45902_af8ba6e9/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第01集",
-      "url": "https://v.gsuus.com/play/elYvnEra/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第02集",
-      "url": "https://v.gsuus.com/play/b82o5KLe/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第03集",
-      "url": "https://v.gsuus.com/play/erkEwVKa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第04集",
-      "url": "https://v.gsuus.com/play/elYvn65a/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第05集",
-      "url": "https://v.gsuus.com/play/b68m54Qe/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第06集",
-      "url": "https://v.gsuus.com/play/e0R2GL7b/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第07集",
-      "url": "https://v.gsuus.com/play/b82oQO2e/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第08集",
-      "url": "https://v.gsuus.com/play/dyP6KDgb/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第09集",
-      "url": "https://v.gsuus.com/play/elYvqWja/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第10集",
-      "url": "https://v.gsuus.com/play/b82oj53e/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第11集",
-      "url": "https://v.gsuus.com/play/eXD7Z3me/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第12集",
-      "url": "https://v.gsuus.com/play/eVO54mMa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第13集",
-      "url": "https://v.gsuus.com/play/bDkYGZka/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第14集",
-      "url": "https://v.gsuus.com/play/ejRvx1le/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第15集",
-      "url": "https://v.gsuus.com/play/epYREOXa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第16集",
-      "url": "https://v.gsuus.com/play/en5YDvEd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第17集",
-      "url": "https://v.gsuus.com/play/dyP6R1Vb/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第18集",
-      "url": "https://v.gsuus.com/play/epYRONpa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第19集",
-      "url": "https://v.gsuus.com/play/dwpEMmwe/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第20集",
-      "url": "https://v.gsuus.com/play/e0R2vW3b/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第21集",
-      "url": "https://v.gsuus.com/play/aQWAJkLd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第22集",
-      "url": "https://v.gsuus.com/play/e0RAqZKb/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第23集",
-      "url": "https://v.gsuus.com/play/dG6wnpyb/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第24集",
-      "url": "https://v.gsuus.com/play/elY8O6ra/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第25集",
-      "url": "https://v.gsuus.com/play/eXDY60me/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第26集",
-      "url": "https://v.gsuus.com/play/erkg804a/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第27集",
-      "url": "https://v.gsuus.com/play/b4xWQ96b/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第28集",
-      "url": "https://v.gsuus.com/play/dwpn0k1e/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第29集",
-      "url": "https://v.gsuus.com/play/aAD8627e/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第30集",
-      "url": "https://v.gsuus.com/play/b4xWzNxb/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第31集",
-      "url": "https://v.gsuus.com/play/aOYJP1pd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第32集",
-      "url": "https://v.gsuus.com/play/elY8p5ra/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第33集",
-      "url": "https://v.gsuus.com/play/ejRAnn5e/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第34集",
-      "url": "https://v.gsuus.com/play/aOYJEqNd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第35集",
-      "url": "https://v.gsuus.com/play/b82Xol2e/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第36集",
-      "url": "https://v.gsuus.com/play/aOYJ5LRd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第37集",
-      "url": "https://v.gsuus.com/play/en5GN65d/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第37集",
-      "url": "https://v.gsuus.com/play/aAD89K9e/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第38集",
-      "url": "https://v.gsuus.com/play/eXDYkqve/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第39集",
-      "url": "https://v.gsuus.com/play/e0RAXE5b/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第40集已完结",
-      "url": "https://v.gsuus.com/play/b4xWYV7b/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第01集",
-      "url": "https://play.xluuss.com/play/bmZ2oNrd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第02集",
-      "url": "https://play.xluuss.com/play/e9rp5YZa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第03集",
-      "url": "https://play.xluuss.com/play/av2YALXa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第04集",
-      "url": "https://play.xluuss.com/play/bmZ2oXOd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第05集",
-      "url": "https://play.xluuss.com/play/e73n52Ge/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第06集",
-      "url": "https://play.xluuss.com/play/egJxm29d/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第07集",
-      "url": "https://play.xluuss.com/play/e9rp0O8a/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第08集",
-      "url": "https://play.xluuss.com/play/azpBLEOd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第09集",
-      "url": "https://play.xluuss.com/play/bmZ2rzRd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第10集",
-      "url": "https://play.xluuss.com/play/e9rpk5Da/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第11集",
-      "url": "https://play.xluuss.com/play/bYEQ1kpb/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第12集",
-      "url": "https://play.xluuss.com/play/bW6w5nJa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第13集",
-      "url": "https://play.xluuss.com/play/eERZJXla/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第14集",
-      "url": "https://play.xluuss.com/play/bkRwy1Ea/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第15集",
-      "url": "https://play.xluuss.com/play/bqxVGPDa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第16集",
-      "url": "https://play.xluuss.com/play/bo2vEw3a/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第17集",
-      "url": "https://play.xluuss.com/play/azpB02rd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第18集",
-      "url": "https://play.xluuss.com/play/bqxVPO0a/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第19集",
-      "url": "https://play.xluuss.com/play/axkVOvre/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第20集",
-      "url": "https://play.xluuss.com/play/egJx1wDd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第21集",
-      "url": "https://play.xluuss.com/play/dR68YlKd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第22集",
-      "url": "https://play.xluuss.com/play/egJ7Yo3d/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第23集",
-      "url": "https://play.xluuss.com/play/dJ6ED0Dd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第24集",
-      "url": "https://play.xluuss.com/play/bmZ7wXrd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第25集",
-      "url": "https://play.xluuss.com/play/bYEV6Rpb/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第26集",
-      "url": "https://play.xluuss.com/play/av2mlg0a/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第27集",
-      "url": "https://play.xluuss.com/play/e5yAQWRe/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第28集",
-      "url": "https://play.xluuss.com/play/egJ7pk3d/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第29集",
-      "url": "https://play.xluuss.com/play/dBB1r22d/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第30集",
-      "url": "https://play.xluuss.com/play/e5yARO8e/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第31集",
-      "url": "https://play.xluuss.com/play/dPN6z2wa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第32集",
-      "url": "https://play.xluuss.com/play/bmZ7EQrd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第33集",
-      "url": "https://play.xluuss.com/play/bkR6ooXa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第34集",
-      "url": "https://play.xluuss.com/play/dPN6Mrna/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第35集",
-      "url": "https://play.xluuss.com/play/e9r3pm8a/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第36集",
-      "url": "https://play.xluuss.com/play/dPN65gAa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第37集",
-      "url": "https://play.xluuss.com/play/bo2A6XYa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第37集",
-      "url": "https://play.xluuss.com/play/dBB1R9Qd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第38集",
-      "url": "https://play.xluuss.com/play/bYEVlrAb/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第39集",
-      "url": "https://play.xluuss.com/play/egJ7Q8rd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "走马上任 第40集已完结",
-      "url": "https://play.xluuss.com/play/e5yA1VYe/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
       "name": "繁花 第01集",
       "url": "https://vod.feifei-kan.com/20231227/22726_53322783/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第02集",
-      "url": "https://vod.feifei-kan.com/20231227/22727_9b05845d/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第03集",
-      "url": "https://vod.feifei-kan.com/20231227/22730_7172d6fb/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第04集",
-      "url": "https://vod.feifei-kan.com/20231227/22735_94b34e5e/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第05集",
-      "url": "https://vod.feifei-kan.com/20231228/22760_319bbb2e/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第06集",
-      "url": "https://vod.feifei-kan.com/20231228/22764_fe300eda/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第07集",
-      "url": "https://vod.feifei-kan.com/20231229/22820_28e60e9f/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第08集",
-      "url": "https://vod.feifei-kan.com/20231229/22819_e6cbc8bf/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第09集",
-      "url": "https://vod.feifei-kan.com/20231230/22871_6c39a2f3/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第10集",
-      "url": "https://vod.feifei-kan.com/20231230/22870_ea0bb520/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第11集",
-      "url": "https://vod.feifei-kan.com/20231231/22899_3eeb1149/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第12集",
-      "url": "https://vod.feifei-kan.com/20231231/22898_1bfcd412/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第13集",
-      "url": "https://vod.feifei-kan.com/20240101/22937_c40b5144/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第14集",
-      "url": "https://vod.feifei-kan.com/20240101/22936_0252f3a8/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第15集",
-      "url": "https://vod.feifei-kan.com/20240102/22974_8fa32b04/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第16集",
-      "url": "https://vod.feifei-kan.com/20240102/22973_3cb3e538/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第17集",
-      "url": "https://vod.feifei-kan.com/20240103/23000_adb161cb/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第18集",
-      "url": "https://vod.feifei-kan.com/20240103/22999_24c56ee0/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第19集",
-      "url": "https://vod.feifei-kan.com/20240104/23038_50963822/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第20集",
-      "url": "https://vod.feifei-kan.com/20240104/23037_0ed7ba82/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第21集",
-      "url": "https://vod.feifei-kan.com/20240105/23085_253eed54/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第22集",
-      "url": "https://vod.feifei-kan.com/20240105/23087_0cc6ccd4/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第23集",
-      "url": "https://vod.feifei-kan.com/20240106/23117_b99bc295/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第24集",
-      "url": "https://vod.feifei-kan.com/20240106/23119_6db279e8/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第25集",
-      "url": "https://vod.feifei-kan.com/20240107/23152_16bbf528/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第26集",
-      "url": "https://vod.feifei-kan.com/20240107/23155_da39f399/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第27集",
-      "url": "https://vod.feifei-kan.com/20240108/23172_9dd5fa10/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第28集",
-      "url": "https://vod.feifei-kan.com/20240108/23174_ae616363/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第29集",
-      "url": "https://vod.feifei-kan.com/20240109/23207_40779096/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第30集",
-      "url": "https://vod.feifei-kan.com/20240109/23206_7df8726e/index.m3u8",
       "group": "国产剧",
       "tvg_id": ""
     },
@@ -1500,42 +552,6 @@
       "name": "听，谁在唱歌2 第20261011期",
       "url": "https://vod.ffzy-bofang.com/20261014/3929_79f69230/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "神之珠 第01集",
-      "url": "https://vod.ffzy-bofang.com/20261205/5500_6e923226/index.m3u8",
-      "group": "韩国剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "不着边际的你 第01集",
-      "url": "https://vod.ffzy-bofang.com/20261024/4226_82edc5c9/index.m3u8",
-      "group": "韩国剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "文武 第01集",
-      "url": "https://vod.ffzy-bofang.com/20261114/4837_274a10ff/index.m3u8",
-      "group": "韩国剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "天赋 第01集",
-      "url": "https://vod.ffzy-bofang.com/20261205/5490_c900ced7/index.m3u8",
-      "group": "韩国剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "小镇魔发师第二季 第01集",
-      "url": "https://vod.ffzy-bofang.com/20261129/5309_55acf853/index.m3u8",
-      "group": "日韩综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "爱情来了 第01集",
-      "url": "https://vod.ffzy-bofang.com/20260726/1231_6c14da10/index.m3u8",
-      "group": "韩国剧",
       "tvg_id": ""
     },
     {
@@ -1599,9 +615,1941 @@
       "tvg_id": ""
     },
     {
-      "name": "超宇宙刑事卡邦无限：太阳哭泣之日 HD中字",
-      "url": "https://vod.ffzy-bofang.com/20261206/5509_eded0708/index.m3u8",
+      "name": "普法剧场 20260721期",
+      "url": "https://vip.ffzy-play9.com/20260721/45131_e24ae1f3/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "文成传奇 第01集",
+      "url": "https://vip.ffzy-play9.com/20261118/53991_5b63f3f6/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "樱笋 第01集",
+      "url": "https://super.ffzy-online6.com/20261205/47374_6c489ad0/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "驯养守则 第01集",
+      "url": "https://super.ffzy-online6.com/20261130/46867_27093d51/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "多喜一家人 第01集",
+      "url": "https://super.ffzy-online6.com/20261117/45775_c29b6bce/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第01集",
+      "url": "https://svip.feifei-play.com/20261203/48314_240a1ab5/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "古乐风华录 第01集",
+      "url": "https://super.ffzy-online6.com/20261129/46843_240aab87/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "天命在我手 第01集",
+      "url": "https://super.ffzy-online6.com/20261206/47405_88a6b952/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "疾风劲草 第01集",
+      "url": "https://svip.feifei-play.com/20261204/48391_9f4a44a1/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "谜局鉴宝 第01集",
+      "url": "https://super.ffzy-online6.com/20261202/47070_812aaef0/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "笑探太平镇 第01集",
+      "url": "https://super.ffzy-online6.com/20261128/46739_4f126adf/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "她似巫山 第01集",
+      "url": "https://super.ffzy-online6.com/20261202/47078_712c8121/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "反诈对决 第01集",
+      "url": "https://super.ffzy-online6.com/20261129/46798_7e736050/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "黑境 第01集",
+      "url": "https://super.ffzy-online6.com/20261127/46610_4c45e402/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "不夜港 第01集",
+      "url": "https://super.ffzy-online6.com/20261203/47160_11d2bcb1/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "冒牌王妃 第01集",
+      "url": "https://super.ffzy-online6.com/20261205/47360_45fa9bea/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "折金枝AI版 第01集",
+      "url": "https://svip.feifei-play.com/20261205/48436_2ef1bbdc/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "笑有新生2026 第20261107期",
+      "url": "https://vod.ffzy-bofang.com/20261122/5084_a714ec67/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20221001期",
+      "url": "https://vip.ffzy-online5.com/20221101/764_410c8c94/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "奔跑吧·大湾区篇 第20261122期",
+      "url": "https://vod.ffzy-bofang.com/20261122/5077_2e855f94/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "一路前行第三季 第01集",
+      "url": "https://vod.ffzy-bofang.com/20261025/4240_fd272fe0/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "声生不息·天涯共此时 第20261119期初见",
+      "url": "https://vod.ffzy-bofang.com/20261121/5047_1dba3025/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 第20261017期",
+      "url": "https://vod.ffzy-bofang.com/20261020/4106_4ca9764c/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "花儿与少年第八季 第20260904期首映篇",
+      "url": "https://vod.ffzy-bofang.com/20260904/2786_fb3f7685/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "音乐缘计划3 第20261030期",
+      "url": "https://vod.ffzy-bofang.com/20261030/4384_12e59a33/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "超正的我们 第20261022期上",
+      "url": "https://vod.ffzy-bofang.com/20261112/4762_ea81a3d2/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20260722期",
+      "url": "https://vod.ffzy-bofang.com/20260722/1105_af21d0c9/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20260723期",
+      "url": "https://vod.ffzy-bofang.com/20260729/1328_4c22bd44/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20260724期",
+      "url": "https://vod.ffzy-bofang.com/20260729/1329_01e9565c/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "仙逆 第01集",
+      "url": "https://vip.ffzy-plays.com/20230925/17084_a75c0511/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "牧神记 第01集",
+      "url": "https://vip.ffzy-plays.com/20241027/34142_33807476/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "武神主宰 第01集",
+      "url": "https://vod.feifei-kan.com/20221109/2974_99beb5cb/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "动态漫画·全民诡异：开局掌握零元购 第01集",
+      "url": "https://vip.ffzy-plays.com/20250415/40276_91739c99/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "凌天独尊 第01集",
+      "url": "https://vip.ffzy-plays.com/20250702/42697_b5870aed/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "都市古仙医 第01集",
+      "url": "https://vip.ffzy-plays.com/20241002/33063_21ca2c13/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "傲风 第01集",
+      "url": "https://svip.feifei-play.com/20261127/48028_01021c63/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "武动乾坤第七季 第01集",
+      "url": "https://svip.feifei-play.com/20261129/48109_f63f7107/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "火旺 第01集",
+      "url": "https://svip.feifei-play.com/20261205/48451_c30a870d/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "凡人修仙传 第01集",
+      "url": "https://vip.ffzy-play9.com/20230104/32917_009575e7/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "疍家风云 HD国语",
+      "url": "https://svip.feifei-play.com/20261205/48427_7872060e/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "万界独尊 第01集",
+      "url": "https://vip.ffzy-play5.com/20221108/1676_89e230dd/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "光阴之外 第01集",
+      "url": "https://vip.ffzy-plays.com/20251228/48972_08703b55/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "穹顶之上 第01集",
+      "url": "https://svip.feifei-play.com/20261126/47993_ac30f395/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "炼气十万年 第01集",
+      "url": "https://vod.feifei-kan.com/20230218/7813_8f8356ff/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "逆天至尊 第01集",
+      "url": "https://vod.feifei-kan.com/20221108/2535_97119ad3/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "择日飞升 第01集",
+      "url": "https://vip.ffzy-plays.com/20260718/55890_33c6343b/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "斗罗大陆2：绝世唐门 第01集",
+      "url": "https://vip.ffzy-plays.com/20230624/12999_dfa227ef/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "开心锤锤世界 第01集",
+      "url": "https://vip.ffzy-plays.com/20250516/41354_5d64ea6b/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "罗小黑战记 第01集",
+      "url": "https://vip.ffzy-play2.com/20230103/19467_2b13719d/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "守护解放西·传承季 第01集",
+      "url": "https://vod.ffzy-bofang.com/20261121/5042_ba6d843e/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "舞向巅峰 HD国语",
+      "url": "https://svip.feifei-play.com/20261203/48306_e49d2c55/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "人生一串第四季 第01集",
+      "url": "https://vod.ffzy-bofang.com/20261119/4964_02052c0f/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "舌尖上的中国第四季 第01集",
+      "url": "https://vod.feifei-kan.com/20250208/35686_822d2e6c/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "舌尖上的中国第二季 第01集",
+      "url": "https://vip.ffzy-play9.com/20261126/54055_98fc7d51/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "舌尖上的中国第一季 第01集",
+      "url": "https://vod.ffzy-plays50.com/20261126/76482_87d655b3/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "看见豹之地·寻护者第二季 第01集",
+      "url": "https://vod.ffzy-bofang.com/20261103/4493_438124b4/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "中国救护2 第01集",
+      "url": "https://vod.ffzy-plays50.com/20261012/73505_e4bcca53/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "走近这片海 第01集",
+      "url": "https://super.ffzy-online6.com/20260814/38723_73ea60cd/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "八零换嫁：冷面工程师偏爱我 全集完结",
+      "url": "https://v.gsuus.com/play/e9r30MYa/index.m3u8",
+      "group": "AI漫剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "白月光回国我连夜备好离婚协议2026 全集完结",
+      "url": "https://v.gsuus.com/play/e31YLD9b/index.m3u8",
+      "group": "AI漫剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "我家仙妻不太正经第五季 全集完结",
+      "url": "https://v.gsuus.com/play/eERK3M4a/index.m3u8",
+      "group": "AI漫剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "被长姐换亲之后我穿越遇到重生长姐第五季 全集完结",
+      "url": "https://v.gsuus.com/play/bo2Axrka/index.m3u8",
+      "group": "AI漫剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "渡君心第三季 全集完结",
+      "url": "https://v.gsuus.com/play/axkoKEEe/index.m3u8",
+      "group": "AI漫剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "闯遍副本，每关解锁男友新形态 全集完结",
+      "url": "https://v.gsuus.com/play/bYEV3AWb/index.m3u8",
+      "group": "AI漫剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "团宠狗师妹，我的师门全是大妖第四季 全集完结",
+      "url": "https://v.gsuus.com/play/dPN63k2a/index.m3u8",
+      "group": "AI漫剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "拉胯女侯：小夫郎偏要送她上青云 全集完结",
+      "url": "https://v.gsuus.com/play/azpqMDOd/index.m3u8",
+      "group": "AI漫剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "副本boss竟是失忆男友 全集完结",
+      "url": "https://v.gsuus.com/play/dJ6E3Mvd/index.m3u8",
+      "group": "AI漫剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "变美神豪：我逆袭成万人迷 全集完结",
+      "url": "https://v.gsuus.com/play/bkR6qkra/index.m3u8",
+      "group": "AI漫剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "被弃养的怪物Boss盯上了第二季 全集完结",
+      "url": "https://v.gsuus.com/play/e73DPm8e/index.m3u8",
+      "group": "AI漫剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "浓雾深处有客来 全集完结",
+      "url": "https://v.gsuus.com/play/dL9A3ppe/index.m3u8",
+      "group": "AI漫剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "薄总太太要和你离婚第二季 全集完结",
+      "url": "https://v.gsuus.com/play/bmZ7v4nd/index.m3u8",
+      "group": "AI漫剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "奔跑的音符——新就业形态劳动者歌手大赛总决赛 第20261206期",
+      "url": "https://v.gsuus.com/play/bmZ7v43d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "相思难渡 全集完结",
+      "url": "https://v.gsuus.com/play/bW6W3A4a/index.m3u8",
+      "group": "AI漫剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "盛夏予你偏爱 全集完结",
+      "url": "https://v.gsuus.com/play/eERK3Lma/index.m3u8",
+      "group": "AI漫剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "笼中雀先下手为强 全集完结",
+      "url": "https://v.gsuus.com/play/dNk73ome/index.m3u8",
+      "group": "AI漫剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "我的傲娇少年满眼都是我 全集完结",
+      "url": "https://v.gsuus.com/play/eERK3Q0a/index.m3u8",
+      "group": "言情总裁",
+      "tvg_id": ""
+    },
+    {
+      "name": "我的诊断书，是他们所有人的判决书 全集完结",
+      "url": "https://v.gsuus.com/play/axkoKjqe/index.m3u8",
+      "group": "现代都市",
+      "tvg_id": ""
+    },
+    {
+      "name": "岁岁沉香 第1-3集",
+      "url": "https://v.gsuus.com/play/azpqYw5d/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "庶女2026 第01集",
+      "url": "https://v.gsuus.com/play/eERKQGWa/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "对家和我 第1集",
+      "url": "https://v.gsuus.com/play/b82oLn2e/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "偶然回来的一天 第1集",
+      "url": "https://v.gsuus.com/play/av2m1n0a/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "从邪恶中拯救我 第1集",
+      "url": "https://v.gsuus.com/play/dNk7mqme/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "岁岁沉香 第4-5集",
+      "url": "https://v.gsuus.com/play/axko0l3e/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "岁岁沉香 第6集",
+      "url": "https://v.gsuus.com/play/bYEV3V2b/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "家乡美食大赛 湖南站第1集",
+      "url": "https://v.gsuus.com/play/e1wGOJPb/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 260905回顾特辑",
+      "url": "https://v.gsuus.com/play/aOY8Vzpd/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "钱塘老娘舅 第20260515期",
+      "url": "https://v.gsuus.com/play/bkR8ELNa/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "先出发再说 景迈山好友聊天局",
+      "url": "https://v.gsuus.com/play/axko0Nne/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "2026爱奇艺尖叫之夜 红毯上",
+      "url": "https://v.gsuus.com/play/bkR6qrva/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "职来职往2026 第1期",
+      "url": "https://v.gsuus.com/play/bmZQEE0d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "周游记第四季 第1期",
+      "url": "https://v.gsuus.com/play/e9r3z8za/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "打歌2026·X舞台 第1期",
+      "url": "https://v.gsuus.com/play/aM89jDPe/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "戏宇宙海外季 第20261121期",
+      "url": "https://v.gsuus.com/play/e0RAD05b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "群英会2026 第260107期",
+      "url": "https://v.gsuus.com/play/dL9gDqge/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "梅绽芳华·中国戏剧梅花奖艺术家口述史 第20260711期",
+      "url": "https://v.gsuus.com/play/e5yRW4Be/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好，星期六 2022 第20220101期",
+      "url": "https://v.gsuus.com/play/Pe98oJZd/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "当家爸爸的聚会第二季 第1期",
+      "url": "https://v.gsuus.com/play/dwpERKMe/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "快乐老家2之直播聚会 直播聚会第1期",
+      "url": "https://v.gsuus.com/play/e0R2Lj5b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "家乡美食大赛 湖南站第2集",
+      "url": "https://v.gsuus.com/play/e1wGJn0b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 260906回顾特辑",
+      "url": "https://v.gsuus.com/play/dG68yo7b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "先出发再说 惊喜加更第1期",
+      "url": "https://v.gsuus.com/play/azpqGBrd/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "2026爱奇艺尖叫之夜 红毯中",
+      "url": "https://v.gsuus.com/play/e73DPpBe/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "好好生活 正片加码第1期",
+      "url": "https://v.gsuus.com/play/dBB1m5od/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "名侦探学院第十季 学院普拉斯第1期",
+      "url": "https://v.gsuus.com/play/dyPp9qEb/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "快乐老家2之直播聚会 超前企划",
+      "url": "https://v.gsuus.com/play/dyPp296b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "家乡美食大赛 湖南站第3集",
+      "url": "https://v.gsuus.com/play/dJ6NGqJd/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 260913回顾特辑",
+      "url": "https://v.gsuus.com/play/eZ6WZyve/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "先出发再说 第1期",
+      "url": "https://v.gsuus.com/play/e5yA5Axe/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "2026爱奇艺尖叫之夜 红毯下",
+      "url": "https://v.gsuus.com/play/e1wVJGqb/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "当家爸爸的聚会第二季 萌娃纯享版第1期",
+      "url": "https://v.gsuus.com/play/aM8EqBme/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "好好生活 好好聊天第1期",
+      "url": "https://v.gsuus.com/play/dNk7rx8e/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "快乐老家2之直播聚会 第1期",
+      "url": "https://v.gsuus.com/play/e5yA01Xe/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "家乡美食大赛 湖南站第4集",
+      "url": "https://v.gsuus.com/play/aQW7Ng0d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 260919回顾特辑",
+      "url": "https://v.gsuus.com/play/b680Yy7e/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "先出发再说 先玩再说第1期",
+      "url": "https://v.gsuus.com/play/e73D4NGe/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "2026爱奇艺尖叫之夜 综艺单元",
+      "url": "https://v.gsuus.com/play/bqxAzlya/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "魔道重生的女武神 第1集",
+      "url": "https://v.gsuus.com/play/elYxOKJa/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "反派大师兄 师妹们不按套路出牌·动态漫画 第1集",
+      "url": "https://v.gsuus.com/play/vbmmwpnb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "我带超市穿到古代养丞相 第1集",
+      "url": "https://v.gsuus.com/play/bo2jJ7Ba/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "都市怪谈录 第1集",
+      "url": "https://v.gsuus.com/play/ejRvxO5e/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "三角洲：唐王的日常生活 第1集",
+      "url": "https://v.gsuus.com/play/dPN6Ak6a/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "楼道惊魂夜 第1集",
+      "url": "https://v.gsuus.com/play/bo2ALxja/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "假戏共晚风 第1集",
+      "url": "https://v.gsuus.com/play/bW6W4xga/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "绝世武神第九季 第1集",
+      "url": "https://v.gsuus.com/play/aM89xQGe/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "诡异降临：我成了移动庇护所 第1集",
+      "url": "https://v.gsuus.com/play/e73DmBwe/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "诸天万界游：开局大圣求我加好友 第1集",
+      "url": "https://v.gsuus.com/play/aQWAvR9d/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "高危禁药我却越喝越强 第1集",
+      "url": "https://v.gsuus.com/play/b82ogW3e/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "我真没想重生啊动态漫画第一季 第1集",
+      "url": "https://v.gsuus.com/play/bmZwDkOd/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "苍绝剑尊 第1集",
+      "url": "https://v.gsuus.com/play/e739LZje/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "一家三口闯仙域 第1集",
+      "url": "https://v.gsuus.com/play/bo2jnwLa/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "奇异志聊斋 第1集",
+      "url": "https://v.gsuus.com/play/dG6YGp8b/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "未归 第1集",
+      "url": "https://v.gsuus.com/play/aQWNl2Gd/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "命案现场 第1集",
+      "url": "https://v.gsuus.com/play/b2kgLrjd/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20260725期",
+      "url": "https://vod.ffzy-bofang.com/20260729/1330_fe51510c/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "猎毒风暴2 HD国语",
+      "url": "https://svip.feifei-play.com/20261205/48428_e027b931/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "蛇窝 HD国语",
+      "url": "https://svip.feifei-play.com/20261203/48303_de8e50b1/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "盛唐无邪 HD国语",
+      "url": "https://svip.feifei-play.com/20261203/48275_c937a83c/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "借脸2026 HD国语",
+      "url": "https://super.ffzy-online6.com/20261130/46878_b764fcd2/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "尘缘2026 HD国语",
+      "url": "https://super.ffzy-online6.com/20261124/46338_0d0e8e5e/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "短兵少年 HD国语",
+      "url": "https://super.ffzy-online6.com/20261119/46003_98b8bfc1/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "狼蛇行动 HD国语",
+      "url": "https://super.ffzy-online6.com/20261119/46002_dbcdb943/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "生死制暴 HD国语",
+      "url": "https://super.ffzy-online6.com/20261117/45837_4e8c6d5e/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "诡岭迷窟 HD国语",
+      "url": "https://super.ffzy-online6.com/20261112/45462_8a152128/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "极限逃生2026 HD国语",
+      "url": "https://super.ffzy-online6.com/20261112/45463_0dacbbb6/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "寄生狂潮 HD国语",
+      "url": "https://super.ffzy-online6.com/20261111/45324_0c28423a/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "敦煌英雄 HD国语",
+      "url": "https://super.ffzy-online6.com/20261029/44293_23dd0dfb/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "毒战囚笼 HD国语",
+      "url": "https://super.ffzy-online6.com/20261027/44190_ca78c448/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "狄仁杰之不死军 HD国语",
+      "url": "https://super.ffzy-online6.com/20261020/43636_37086104/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "丛林野人 HD国语",
+      "url": "https://super.ffzy-online6.com/20261018/43555_790d8fa5/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "杯雪·一战成名 HD国语",
+      "url": "https://super.ffzy-online6.com/20261016/43382_10b56f27/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "重生2 TC国语",
+      "url": "https://vod.ffzy-plays50.com/20261015/73753_048333a7/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "战神戚继光之不让江山 HD国语",
+      "url": "https://super.ffzy-online6.com/20261013/43183_e1eb0dc6/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "学警出击 HD国语",
+      "url": "https://super.ffzy-online6.com/20261012/43126_0b81962e/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "战无不胜2026 HD国语",
+      "url": "https://super.ffzy-online6.com/20261005/42578_01fa234d/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "铁笼斗士 HD国语",
+      "url": "https://super.ffzy-online6.com/20260929/42111_cb805649/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "替身2026 HD国语",
+      "url": "https://super.ffzy-online6.com/20260928/42020_21dd2bb7/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "夺命狂花2026 HD国语",
+      "url": "https://super.ffzy-online6.com/20260926/41855_0a30984c/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "八面埋伏2026 HD国语",
+      "url": "https://super.ffzy-online6.com/20260924/41735_f253583b/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "仰天一笑 HD国语",
+      "url": "https://super.ffzy-online6.com/20261124/46339_42abb461/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "无可替代的你 TC国语",
+      "url": "https://vip.ffzy-play9.com/20261112/53804_267aa80d/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "昏头转向 HD国语",
+      "url": "https://super.ffzy-online6.com/20261109/45232_098a1f7a/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "矛山九叔 HD国语",
+      "url": "https://super.ffzy-online6.com/20261031/44540_5160bab0/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "燃烧吧！爸爸 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20261028/74930_0a921a53/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "追梦吧！青春 HD国语",
+      "url": "https://super.ffzy-online6.com/20261027/44192_77256f6a/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "战邮1942 HD国语",
+      "url": "https://super.ffzy-online6.com/20261025/44040_f9639421/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "老江湖 HD国语",
+      "url": "https://super.ffzy-online6.com/20261021/43763_bb36fd8f/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "珠事吉祥 HD国语",
+      "url": "https://vip.ffzy-plays.com/20261012/59407_89334959/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "一路超平安 HD国语",
+      "url": "https://vip.ffzy-plays.com/20261012/59406_2c68139e/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "什么意思夫妇 TC国语",
+      "url": "https://vod.ffzy-plays50.com/20261012/73497_b72e37e9/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "冒牌暴徒 HD国语",
+      "url": "https://super.ffzy-online6.com/20260927/41953_71d2f46b/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "年会不能停！2 HD国语",
+      "url": "https://super.ffzy-online6.com/20260918/41271_af5f1871/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "蓝蓝的天上白云飘 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260912/71549_e7696fba/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "不成功穿越指南 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260910/71546_e9a5fa82/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "奇门遁甲：逢凶化吉 HD中字",
+      "url": "https://super.ffzy-online6.com/20260908/40526_5815383d/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "霸道总裁蓝百万 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260906/71501_b10ec5bd/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "特立独行 HD国语",
+      "url": "https://super.ffzy-online6.com/20260904/40259_ea1acb55/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "男左女右 HD国语",
+      "url": "https://svip.feifei-play.com/20261205/48429_1ff69bc1/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "时空渡 HD国语",
+      "url": "https://svip.feifei-play.com/20261203/48304_8122ef54/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "我想留在你身边 HD国语",
+      "url": "https://vip.ffzy-play9.com/20261105/52338_91bb2710/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "空门迷影 HD国语",
+      "url": "https://super.ffzy-online6.com/20261018/43554_71d8c7b3/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "四重心影 HD国语",
+      "url": "https://super.ffzy-online6.com/20260921/41536_391853e9/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "家1 HD国语",
+      "url": "https://super.ffzy-online6.com/20260901/40061_cba85cf9/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "我看见两朵一样的云 HD国语",
+      "url": "https://super.ffzy-online6.com/20260830/39920_9f40f8ee/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "爱是愤怒 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260821/70513_ac1fc3f1/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "我们的老电影 HD国语",
+      "url": "https://super.ffzy-online6.com/20260813/38688_18c968e3/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "错过了，遗憾吗？ HD国语",
+      "url": "https://vip.ffzy-play9.com/20260808/47259_adf61af6/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "不能错过的只有你2 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260803/69793_aa13379d/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "陵水之恋 HD国语",
+      "url": "https://super.ffzy-online6.com/20260802/37925_6349238d/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "阿颖 HD国语",
+      "url": "https://super.ffzy-online6.com/20260802/37922_8bb136fd/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "相爱在西双版纳 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260724/69694_a884b53a/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "爱上透明的你 HD国语",
+      "url": "https://super.ffzy-online6.com/20260720/36977_aa22671a/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "九尾狐 HD中字",
+      "url": "https://super.ffzy-online6.com/20260705/36063_cf265152/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "昆仑的回声 HD国语",
+      "url": "https://vip.ffzy-plays.com/20260701/55315_6986bd1d/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "情人假日酒店 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260630/69290_22653045/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "不是为了爱情 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260620/68781_b7881acc/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "吞天巨蛙 HD国语",
+      "url": "https://svip.feifei-play.com/20261205/48430_f5a1d0cc/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "以明天为眼 HD国语",
+      "url": "https://svip.feifei-play.com/20261203/48307_3b864667/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "补天2026 HD国语",
+      "url": "https://super.ffzy-online6.com/20261117/45825_86ebc434/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "超凡战队2026 HD国语",
+      "url": "https://super.ffzy-online6.com/20261106/45018_7723b516/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "异变：辐射 HD国语",
+      "url": "https://super.ffzy-online6.com/20261027/44191_438a2387/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "深空法则 HD国语",
+      "url": "https://super.ffzy-online6.com/20260824/39461_d7779e62/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "荒漠异形 HD国语",
+      "url": "https://super.ffzy-online6.com/20260720/36978_4828decb/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "星河入梦 HD国语",
+      "url": "https://vip.ffzy-plays.com/20260502/53064_6199aeed/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "不可触碰 HD国语",
+      "url": "https://svip.feifei-play.com/20260420/41982_9af79ea3/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "侵入 HD国语",
+      "url": "https://svip.feifei-play.com/20260418/41877_b6094ce2/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "完美的一天 HD国语",
+      "url": "https://svip.feifei-play.com/20260416/41733_5c27c063/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "我的学姐是青蛇 HD中字",
+      "url": "https://svip.feifei-play.com/20260414/41568_099c0edd/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "最优路径 HD国语",
+      "url": "https://vip.ffzy-plays.com/20260413/52348_fde7db93/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "致命解药 HD国语",
+      "url": "https://svip.feifei-play.com/20260409/41248_c1e59876/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "守护游戏 HD国语",
+      "url": "https://svip.feifei-play.com/20260408/41181_0c43763b/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "天问 HD国语",
+      "url": "https://svip.feifei-play.com/20260331/40638_aad30043/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "比如父子2025 HD国语",
+      "url": "https://svip.feifei-play.com/20260317/39661_eda866dc/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "未来之心 HD国语",
+      "url": "https://svip.feifei-play.com/20260305/38838_92ef030b/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "太空异种2026 HD国语",
+      "url": "https://svip.feifei-play.com/20260304/38742_1bf50b1a/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "狂野时代 HD国语",
+      "url": "https://svip.feifei-play.com/20260225/38275_4ee3a0ca/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "星际变种 HD国语",
+      "url": "https://vip.ffzy-plays.com/20260214/50559_58b05a2a/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "孤岛巨蟒 HD国语",
+      "url": "https://svip.feifei-play.com/20260126/36404_e4df7614/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "铁律破茧 HD国语",
+      "url": "https://svip.feifei-play.com/20261203/48305_48b0c1e7/index.m3u8",
       "group": "剧情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "迷雾无边 HD国语",
+      "url": "https://svip.feifei-play.com/20261203/48302_d63c989b/index.m3u8",
+      "group": "剧情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "奇妙连接 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20261202/76532_3335282c/index.m3u8",
+      "group": "剧情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "大秦文公 HD国语",
+      "url": "https://super.ffzy-online6.com/20261123/46312_c4b5d00f/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "关索岭 HD国语",
+      "url": "https://vip.ffzy-play9.com/20260917/49390_e327949a/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "四渡 HD国语",
+      "url": "https://vip.ffzy-play9.com/20260908/49240_d374d0c1/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "欢迎来龙餐馆 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260830/71497_6ff26823/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "烟烽未尽 HD国语",
+      "url": "https://super.ffzy-online6.com/20260824/39457_5db1ffc1/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "浴血忠魂 HD国语",
+      "url": "https://super.ffzy-online6.com/20260728/37566_1d6f9e1c/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "小城春秋 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260724/69695_7168e8c7/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "无影侦察队 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260724/69688_5dbeb59d/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "仗义英雄 HD国语",
+      "url": "https://vip.ffzy-play9.com/20260703/44954_1b889d77/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "朱德与史沫特莱 HD国语",
+      "url": "https://vip.ffzy-play9.com/20260703/44962_00701bfa/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "逆行战场 HD国语",
+      "url": "https://super.ffzy-online6.com/20260718/36874_27ddb8d5/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "勇者无疆 HD国语",
+      "url": "https://super.ffzy-online6.com/20260707/36177_d72a3078/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "车轮滚滚 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260628/69193_c4ffe703/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "战地之星 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260628/69213_67b1f8c9/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "贺龙军长 HD国语",
+      "url": "https://vip.ffzy-play9.com/20260627/44852_7da2f6b5/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "南海风云 HD国语",
+      "url": "https://vip.ffzy-play9.com/20260626/44834_98826328/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "花枝俏 HD国语",
+      "url": "https://vip.ffzy-play9.com/20260621/44767_933beb9e/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "血誓1990 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260620/68801_efb98336/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "破袭战 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260620/68795_979a7853/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "拂晓的爆炸 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260620/68784_eb98a974/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "我的长征 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260620/68799_a2b0b375/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "枪访要塞 HD国语",
+      "url": "https://vip.ffzy-play9.com/20260618/44700_70f17f00/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "无形的战线 HD国语",
+      "url": "https://vip.ffzy-play9.com/20260618/44703_27ce438e/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "巴山儿女 HD国语",
+      "url": "https://vip.ffzy-play9.com/20260618/44684_283189e6/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "九死一生——把一切献给党 HD国语",
+      "url": "https://vip.ffzy-play9.com/20260617/44663_1ae78e32/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "浴血疆城 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260615/68579_c2a95de4/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "愤怒的孤岛 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260615/68565_6ad200fb/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "狄仁杰之通天令 第01集",
+      "url": "https://vip.ffzy-play9.com/20261206/54253_759916a0/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "我真得控制你了 第01集",
+      "url": "https://vip.ffzy-play9.com/20261027/51635_b91f9a80/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "囚鸟之恋 第01集",
+      "url": "https://vip.ffzy-play9.com/20260912/49257_c7f32eb1/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "在雪融化之前 第01集",
+      "url": "https://vod.ffzy-plays50.com/20260829/71263_0fa82e56/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "错认暗恋，校霸偏爱我 第01集",
+      "url": "https://vip.ffzy-play9.com/20260818/47369_d2625d00/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "系统逼我当悍妻，相公却听见了我的心声 第01集",
+      "url": "https://vip.ffzy-play9.com/20260818/47997_907f872f/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "别人逃生死我却把日子过得飘香 第01集",
+      "url": "https://vip.ffzy-play9.com/20260818/47935_8a550e68/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "穿越侍郎千金，上朝心声全网公开第三季 第001集",
+      "url": "https://vip.ffzy-play9.com/20260818/47608_13e388b2/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "穿越侍郎千金，上朝心声全网公开第二季 第001集",
+      "url": "https://vip.ffzy-play9.com/20260818/47454_dedf106c/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "穿越侍郎千金，上朝心声全网公开 第01集",
+      "url": "https://vip.ffzy-play9.com/20260818/47727_7a2af65d/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "我在修仙界开超市第二季 第01集",
+      "url": "https://vip.ffzy-play9.com/20260818/47885_4d9687c6/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "我在修仙界开超市第一季 第01集",
+      "url": "https://vip.ffzy-play9.com/20260818/47851_ae51a9b8/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "篮神重生顶流女友有点甜 第01集",
+      "url": "https://vip.ffzy-play9.com/20260818/47820_44c6cc91/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "三年网缘，终见真心 第01集",
+      "url": "https://vip.ffzy-play9.com/20260818/47332_ea09e5ee/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "默默守护顶流女星 第01集",
+      "url": "https://vod.ffzy-plays50.com/20260818/70138_53a9ab5e/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "醉宿迷情 第01集",
+      "url": "https://vod.ffzy-plays50.com/20260811/69913_1f4deb77/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "龙日一，你死定了(短剧) 第01集",
+      "url": "https://vod.ffzy-plays50.com/20260806/69825_f4cbd7ef/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "我只想种地，修仙界却奉我为神 第01集",
+      "url": "https://vod.ffzy-plays50.com/20260717/69563_cc06959c/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "闪婚总裁契约妻 第01集",
+      "url": "https://vip.ffzy-play9.com/20260713/45032_49cd1601/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "命运与人 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260829/71401_29854b16/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "守护解放西·探案季 第01集",
+      "url": "https://svip.feifei-play.com/20260313/39404_83227bdc/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "闪闪的儿科医生第四季 第01集",
+      "url": "https://svip.feifei-play.com/20260619/45544_795614ab/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "北京小妞 HD中字",
+      "url": "https://vod.ffzy-plays50.com/20260629/69215_474890c8/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "731实录：日本731部队新罪证披露 第01集",
+      "url": "https://vod.ffzy-plays50.com/20260629/69235_afa2575a/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "窗外是蓝星 HD国语",
+      "url": "https://vod.ffzy-plays50.com/20260623/68853_c44d6d3e/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "灵武大陆 第01集",
+      "url": "https://vip.ffzy-plays.com/20240726/30646_1e19e9a1/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "2026爱奇艺尖叫之夜 海外单元",
+      "url": "https://v.gsuus.com/play/dBB13Pod/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "疾速保镖",
+      "url": "https://v.gsuus.com/play/b4xkrMkb/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "杯雪一战成名",
+      "url": "https://v.gsuus.com/play/eVO5QL1a/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "惩罚者2026",
+      "url": "https://v.gsuus.com/play/b2k9x0Jd/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "蜂鸟行动",
+      "url": "https://v.gsuus.com/play/aADmDRBe/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "热血部落",
+      "url": "https://v.gsuus.com/play/dwprP01e/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "山竹刀",
+      "url": "https://v.gsuus.com/play/eVOQ17va/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "捉妖记",
+      "url": "https://v.gsuus.com/play/bYEVYXWb/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "偷天陷阱2026",
+      "url": "https://v.gsuus.com/play/aADQZR9e/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "梁祝传说",
+      "url": "https://v.gsuus.com/play/eXDYDrge/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "半山腰的索玛花",
+      "url": "https://v.gsuus.com/play/eZ6wPzRe/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "冰雪猴",
+      "url": "https://v.gsuus.com/play/erkYRYWa/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "温柔2026",
+      "url": "https://v.gsuus.com/play/dG68l90b/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "补天",
+      "url": "https://v.gsuus.com/play/eZ6Z8VQe/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "巨蛇闯体校",
+      "url": "https://v.gsuus.com/play/b68mPBle/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "钢铁侠3",
+      "url": "https://v.gsuus.com/play/eZ6wLB5e/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "豆巴",
+      "url": "https://v.gsuus.com/play/egJ7zmYd/index.m3u8",
+      "group": "剧情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "疍家风云",
+      "url": "https://v.gsuus.com/play/bW6WG2xa/index.m3u8",
+      "group": "剧情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "苗寨秘事1935",
+      "url": "https://v.gsuus.com/play/egJ7zz3d/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "快跑！孩子",
+      "url": "https://v.gsuus.com/play/bo2ALL3a/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "古寨枪声",
+      "url": "https://v.gsuus.com/play/en5OM4pd/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "烽烟未尽",
+      "url": "https://v.gsuus.com/play/aOY8qqpd/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "双枪红娘子",
+      "url": "https://v.gsuus.com/play/dPNz0rna/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "斩毒行动",
+      "url": "https://v.gsuus.com/play/e1wG0qqb/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "浴血困牛山",
+      "url": "https://v.gsuus.com/play/e73p5DOe/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "四渡赤水",
+      "url": "https://v.gsuus.com/play/e9rDWLxa/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "庄蹻演义",
+      "url": "https://v.gsuus.com/play/bqxQyMRa/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "红石滩阻击战",
+      "url": "https://v.gsuus.com/play/erk8oXEa/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "拂晓计划",
+      "url": "https://v.gsuus.com/play/aADN713e/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "英雄无声",
+      "url": "https://v.gsuus.com/play/eVOA2mBa/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "英雄三元里",
+      "url": "https://v.gsuus.com/play/eZ6YYVEe/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "去你的岛",
+      "url": "https://v.gsuus.com/play/bqxA14ka/index.m3u8",
+      "group": "动漫电影",
+      "tvg_id": ""
+    },
+    {
+      "name": "斗破苍穹剧场版双帝之战",
+      "url": "https://v.gsuus.com/play/eZ6ZrXJe/index.m3u8",
+      "group": "动漫电影",
+      "tvg_id": ""
+    },
+    {
+      "name": "天机俑士",
+      "url": "https://v.gsuus.com/play/b82XX22e/index.m3u8",
+      "group": "动漫电影",
+      "tvg_id": ""
+    },
+    {
+      "name": "八仙",
+      "url": "https://v.gsuus.com/play/eZ6wAM2e/index.m3u8",
+      "group": "动漫电影",
+      "tvg_id": ""
+    },
+    {
+      "name": "宝莲灯凡心问天",
+      "url": "https://v.gsuus.com/play/ejRvr6ye/index.m3u8",
+      "group": "动漫电影",
+      "tvg_id": ""
+    },
+    {
+      "name": "三国第一部：争洛阳 抢先版",
+      "url": "https://v.gsuus.com/play/epYR7E2a/index.m3u8",
+      "group": "动漫电影",
+      "tvg_id": ""
+    },
+    {
+      "name": "小猪佩奇·完美假期 抢先版",
+      "url": "https://v.gsuus.com/play/elYvO45a/index.m3u8",
+      "group": "动漫电影",
+      "tvg_id": ""
+    },
+    {
+      "name": "青蛙王国之冰冻大冒险",
+      "url": "https://v.gsuus.com/play/oeEkAmb0/index.m3u8",
+      "group": "动漫电影",
+      "tvg_id": ""
+    },
+    {
+      "name": "大唐妖探",
+      "url": "https://v.gsuus.com/play/b680lv7e/index.m3u8",
+      "group": "动漫电影",
+      "tvg_id": ""
+    },
+    {
+      "name": "熊出没·原始时代",
+      "url": "https://v.gsuus.com/play/9av4X5dG/index.m3u8",
+      "group": "动漫电影",
+      "tvg_id": ""
+    },
+    {
+      "name": "熊出没·变形记",
+      "url": "https://v.gsuus.com/play/xbo4NXdg/index.m3u8",
+      "group": "动漫电影",
+      "tvg_id": ""
+    },
+    {
+      "name": "团圆令",
+      "url": "https://v.gsuus.com/play/erkY6l4a/index.m3u8",
+      "group": "动漫电影",
+      "tvg_id": ""
+    },
+    {
+      "name": "肖申卓",
+      "url": "https://v.gsuus.com/play/aM810ZOe/index.m3u8",
+      "group": "动漫电影",
+      "tvg_id": ""
+    },
+    {
+      "name": "隐者山河",
+      "url": "https://v.gsuus.com/play/dwpEqDre/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "20岁，离岸生长 第1集",
+      "url": "https://v.gsuus.com/play/aQWNgK5d/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "天真一代第一季 第1集",
+      "url": "https://v.gsuus.com/play/aQW7Zp7d/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "我们的国家公园 第1集",
+      "url": "https://v.gsuus.com/play/neg99oYb/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "走马上任 第02集",
+      "url": "https://super.ffzy-online6.com/20261102/44637_e5218ff8/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "繁花 第02集",
+      "url": "https://vod.feifei-kan.com/20231227/22727_9b05845d/index.m3u8",
+      "group": "国产剧",
       "tvg_id": ""
     },
     {
@@ -1635,44 +2583,14 @@
       "tvg_id": ""
     },
     {
-      "name": "神之珠 第02集",
-      "url": "https://vod.ffzy-bofang.com/20261206/5531_d5a28f81/index.m3u8",
-      "group": "韩国剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "不着边际的你 第02集",
-      "url": "https://vod.ffzy-bofang.com/20261025/4257_c5e1ab9c/index.m3u8",
-      "group": "韩国剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "文武 第02集",
-      "url": "https://vod.ffzy-bofang.com/20261115/4861_933670f1/index.m3u8",
-      "group": "韩国剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "天赋 第02集",
-      "url": "https://vod.ffzy-bofang.com/20261206/5527_e41e164f/index.m3u8",
-      "group": "韩国剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "小镇魔发师第二季 第02集",
-      "url": "https://vod.ffzy-bofang.com/20261206/5526_3eefceb8/index.m3u8",
-      "group": "日韩综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "爱情来了 第02集",
-      "url": "https://vod.ffzy-bofang.com/20260727/1260_f4573fc7/index.m3u8",
-      "group": "韩国剧",
-      "tvg_id": ""
-    },
-    {
       "name": "家乡美食大赛 第20260802期",
       "url": "https://vod.ffzy-bofang.com/20260802/1514_83f25503/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "哈哈哈哈哈特别篇 第1期上",
+      "url": "https://v.gsuus.com/play/e73DPLOe/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -1719,9 +2637,3369 @@
       "tvg_id": ""
     },
     {
-      "name": "普法剧场 20260721期",
-      "url": "https://vip.ffzy-play9.com/20260721/45131_e24ae1f3/index.m3u8",
+      "name": "文成传奇 第02集",
+      "url": "https://vip.ffzy-play9.com/20261118/53992_715ccc53/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "樱笋 第02集",
+      "url": "https://super.ffzy-online6.com/20261205/47375_d91942b1/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "驯养守则 第02集",
+      "url": "https://super.ffzy-online6.com/20261130/46868_aedfc9ce/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "多喜一家人 第02集",
+      "url": "https://super.ffzy-online6.com/20261117/45776_13aa1df0/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第02集",
+      "url": "https://svip.feifei-play.com/20261203/48315_b1b5dc76/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "古乐风华录 第02集",
+      "url": "https://super.ffzy-online6.com/20261129/46844_aa98ed8d/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "天命在我手 第02集",
+      "url": "https://super.ffzy-online6.com/20261206/47406_1e1662a9/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "疾风劲草 第02集",
+      "url": "https://svip.feifei-play.com/20261204/48392_d6fc14b9/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "谜局鉴宝 第02集",
+      "url": "https://super.ffzy-online6.com/20261202/47071_13f348fd/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "笑探太平镇 第02集",
+      "url": "https://super.ffzy-online6.com/20261128/46740_faff332e/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "她似巫山 第02集",
+      "url": "https://super.ffzy-online6.com/20261202/47079_bea6f482/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "反诈对决 第02集",
+      "url": "https://super.ffzy-online6.com/20261129/46799_51f9202d/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "黑境 第02集",
+      "url": "https://super.ffzy-online6.com/20261127/46611_6c4d541f/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "不夜港 第02集",
+      "url": "https://super.ffzy-online6.com/20261203/47161_5c2ef9d8/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "冒牌王妃 第02集",
+      "url": "https://super.ffzy-online6.com/20261205/47361_5f308303/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "折金枝AI版 第02集",
+      "url": "https://svip.feifei-play.com/20261205/48437_6948fe29/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "笑有新生2026 第20261114期",
+      "url": "https://vod.ffzy-bofang.com/20261122/5085_9ce3c52f/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20221008期",
+      "url": "https://vip.ffzy-online5.com/20221101/765_7a5a80e8/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "奔跑吧·大湾区篇 第20261123期",
+      "url": "https://vod.ffzy-bofang.com/20261123/5109_7a0c1035/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "一路前行第三季 第02集",
+      "url": "https://vod.ffzy-bofang.com/20261031/4411_e243aa93/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "声生不息·天涯共此时 第20261119期先导",
+      "url": "https://vod.ffzy-bofang.com/20261121/5048_c7b4bb94/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 第20261020期",
+      "url": "https://vod.ffzy-bofang.com/20261020/4107_2297607a/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "花儿与少年第八季 第20260904期陪看记",
+      "url": "https://vod.ffzy-bofang.com/20260904/2785_5be278a9/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "音乐缘计划3 第20261106期上",
+      "url": "https://vod.ffzy-bofang.com/20261106/4588_fa131721/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "超正的我们 第20261022期下",
+      "url": "https://vod.ffzy-bofang.com/20261112/4763_191c62d3/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "仙逆 第02集",
+      "url": "https://vip.ffzy-plays.com/20230925/17085_6f4a8a1d/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "牧神记 第02集",
+      "url": "https://vip.ffzy-plays.com/20241027/34143_7c7b9ebf/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "武神主宰 第02集",
+      "url": "https://vod.feifei-kan.com/20221109/2975_40f3a13a/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "动态漫画·全民诡异：开局掌握零元购 第02集",
+      "url": "https://vip.ffzy-plays.com/20250415/40277_244a2a16/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "凌天独尊 第02集",
+      "url": "https://vip.ffzy-plays.com/20250702/42698_e1508a95/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "都市古仙医 第02集",
+      "url": "https://vip.ffzy-plays.com/20241002/33064_4d16ad3b/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "傲风 第02集",
+      "url": "https://svip.feifei-play.com/20261127/48029_2ce46e16/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "武动乾坤第七季 第02集",
+      "url": "https://svip.feifei-play.com/20261129/48110_6feb1ebd/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "火旺 第02集",
+      "url": "https://svip.feifei-play.com/20261205/48452_ef4ef75d/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "凡人修仙传 第02集",
+      "url": "https://vip.ffzy-play9.com/20230104/32915_2fb357b7/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "万界独尊 第02集",
+      "url": "https://vip.ffzy-play5.com/20221108/1677_37160bca/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "光阴之外 第02集",
+      "url": "https://vip.ffzy-plays.com/20251228/48973_791ce193/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "穹顶之上 第02集",
+      "url": "https://svip.feifei-play.com/20261126/47994_ca03af88/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "炼气十万年 第02集",
+      "url": "https://vod.feifei-kan.com/20230218/7814_f5728416/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "逆天至尊 第02集",
+      "url": "https://vod.feifei-kan.com/20221108/2536_6133ce34/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "择日飞升 第02集",
+      "url": "https://vip.ffzy-plays.com/20260718/55891_b9488e8d/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "斗罗大陆2：绝世唐门 第02集",
+      "url": "https://vip.ffzy-plays.com/20230624/12998_56569df0/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "开心锤锤世界 第02集",
+      "url": "https://vip.ffzy-plays.com/20250516/41355_5797dcaf/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "罗小黑战记 第02集",
+      "url": "https://vip.ffzy-play2.com/20230103/19468_cba85371/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "守护解放西·传承季 第02集",
+      "url": "https://super.ffzy-online6.com/20261127/46708_e39c7820/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "人生一串第四季 第02集",
+      "url": "https://vod.ffzy-bofang.com/20261119/4965_2c6a0bae/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "舌尖上的中国第四季 第02集",
+      "url": "https://vod.feifei-kan.com/20250208/35687_bf5a56c4/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "舌尖上的中国第二季 第02集",
+      "url": "https://vip.ffzy-play9.com/20261126/54056_8c2c4ddc/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "舌尖上的中国第一季 第02集",
+      "url": "https://vod.ffzy-plays50.com/20261126/76483_f14314bf/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "看见豹之地·寻护者第二季 第02集",
+      "url": "https://vod.ffzy-bofang.com/20261103/4494_1731592a/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "中国救护2 第02集",
+      "url": "https://vod.ffzy-plays50.com/20261012/73506_6da8b99d/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "走近这片海 第02集",
+      "url": "https://super.ffzy-online6.com/20260814/38724_ac4f918b/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "庶女2026 第02集",
+      "url": "https://v.gsuus.com/play/dNk71p2e/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "对家和我 第2集",
+      "url": "https://v.gsuus.com/play/b2kgBpjd/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "偶然回来的一天 第2集",
+      "url": "https://v.gsuus.com/play/e73DRoye/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "从邪恶中拯救我 第2集",
+      "url": "https://v.gsuus.com/play/eERKM5ma/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "岁岁沉香 第7集",
+      "url": "https://v.gsuus.com/play/e5yAN18e/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "钱塘老娘舅 第20260516期",
+      "url": "https://v.gsuus.com/play/e9r1kpza/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "职来职往2026 第2期",
+      "url": "https://v.gsuus.com/play/bW67okJa/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "周游记第四季 第2期",
+      "url": "https://v.gsuus.com/play/dJ6E3qvd/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "打歌2026·X舞台 第1期纯享",
+      "url": "https://v.gsuus.com/play/eXDMDm8e/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "戏宇宙海外季 第20261205期",
+      "url": "https://v.gsuus.com/play/bqxAzYka/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "群英会2026 第260113期",
+      "url": "https://v.gsuus.com/play/bmZw65pd/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "梅绽芳华·中国戏剧梅花奖艺术家口述史 第20260718期",
+      "url": "https://v.gsuus.com/play/azp7A68d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好，星期六 2022 第20220108期",
+      "url": "https://v.gsuus.com/play/mbk5kYEe/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "当家爸爸的聚会第二季 第2期",
+      "url": "https://v.gsuus.com/play/eVO591Wa/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "快乐老家2之直播聚会 加更版第1期",
+      "url": "https://v.gsuus.com/play/e1wVp43b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "魔道重生的女武神 第2集",
+      "url": "https://v.gsuus.com/play/bDk1RMYa/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "反派大师兄 师妹们不按套路出牌·动态漫画 第2集",
+      "url": "https://v.gsuus.com/play/9avyR3me/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "我带超市穿到古代养丞相 第2集",
+      "url": "https://v.gsuus.com/play/dBBPEvJd/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "都市怪谈录 第2集",
+      "url": "https://v.gsuus.com/play/aM8EME3e/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "三角洲：唐王的日常生活 第2集",
+      "url": "https://v.gsuus.com/play/bYEVNwYb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "楼道惊魂夜 第2集",
+      "url": "https://v.gsuus.com/play/axkoXK9e/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "假戏共晚风 第2集",
+      "url": "https://v.gsuus.com/play/e31YWkQb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "绝世武神第九季 第2集",
+      "url": "https://v.gsuus.com/play/bDk0l9Ka/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "诡异降临：我成了移动庇护所 第2集",
+      "url": "https://v.gsuus.com/play/dPN6kqla/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "诸天万界游：开局大圣求我加好友 第2集",
+      "url": "https://v.gsuus.com/play/ejRALNve/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "高危禁药我却越喝越强 第2集",
+      "url": "https://v.gsuus.com/play/elYv0XMa/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "我真没想重生啊动态漫画第一季 第2集",
+      "url": "https://v.gsuus.com/play/av2gPwma/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "苍绝剑尊 第2集",
+      "url": "https://v.gsuus.com/play/bqxQYkpa/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "一家三口闯仙域 第2集",
+      "url": "https://v.gsuus.com/play/dPNzKB6a/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "奇异志聊斋 第2集",
+      "url": "https://v.gsuus.com/play/epYRGypa/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "未归 第2集",
+      "url": "https://v.gsuus.com/play/epYRpPQa/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "命案现场 第2集",
+      "url": "https://v.gsuus.com/play/ejRvokBe/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20260726期",
+      "url": "https://vod.ffzy-bofang.com/20260729/1331_e077e1a5/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "猎毒风暴2",
+      "url": "https://v.gsuus.com/play/eERKjDga/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "盛唐无邪",
+      "url": "https://v.gsuus.com/play/dBB1Zpnd/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "借脸2026",
+      "url": "https://v.gsuus.com/play/dNk7gxme/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "尘缘2026",
+      "url": "https://v.gsuus.com/play/av2mxMXa/index.m3u8",
+      "group": "剧情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "短兵少年",
+      "url": "https://v.gsuus.com/play/dG6wQPLb/index.m3u8",
+      "group": "剧情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "狼蛇行动",
+      "url": "https://v.gsuus.com/play/dyPpJ1Eb/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "生死制暴",
+      "url": "https://v.gsuus.com/play/b2kGG4jd/index.m3u8",
+      "group": "剧情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "极限逃生2026",
+      "url": "https://v.gsuus.com/play/erkgREBa/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "寄生狂潮",
+      "url": "https://v.gsuus.com/play/aOYJYPrd/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "敦煌英雄",
+      "url": "https://v.gsuus.com/play/e0R2nG3b/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "重生2 抢先版",
+      "url": "https://v.gsuus.com/play/aOYEP6Qd/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "战神戚继光之不让江山",
+      "url": "https://v.gsuus.com/play/eXD7ovve/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "学警出击",
+      "url": "https://v.gsuus.com/play/b68moJze/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "战无不胜2026",
+      "url": "https://v.gsuus.com/play/dwpkBQge/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "夺命狂花2026",
+      "url": "https://v.gsuus.com/play/aOYZ2WRd/index.m3u8",
+      "group": "动作片",
+      "tvg_id": ""
+    },
+    {
+      "name": "仰天一笑",
+      "url": "https://v.gsuus.com/play/dNk7Krpe/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "无可替代的你 抢先版",
+      "url": "https://v.gsuus.com/play/ejRAqQRe/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "昏头转向",
+      "url": "https://v.gsuus.com/play/b4xkg07b/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "燃烧吧！爸爸",
+      "url": "https://v.gsuus.com/play/eXD7G8oe/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "追梦吧！青春",
+      "url": "https://v.gsuus.com/play/eXD7BYge/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "战邮1942",
+      "url": "https://v.gsuus.com/play/eXD7RNge/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "珠事吉祥",
+      "url": "https://v.gsuus.com/play/eXDM1wWe/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "一路超平安",
+      "url": "https://v.gsuus.com/play/bDk0zn5a/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "什么意思夫妇 抢先版",
+      "url": "https://v.gsuus.com/play/dwpEpzJe/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "男左女右",
+      "url": "https://v.gsuus.com/play/dNk7vPve/index.m3u8",
+      "group": "喜剧片",
+      "tvg_id": ""
+    },
+    {
+      "name": "时空渡",
+      "url": "https://v.gsuus.com/play/dJ6EM4Jd/index.m3u8",
+      "group": "剧情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "家1",
+      "url": "https://v.gsuus.com/play/dyPX3mWb/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "我看见两朵一样的云",
+      "url": "https://v.gsuus.com/play/erk9xyBa/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "爱是愤怒",
+      "url": "https://v.gsuus.com/play/eXD5P5ve/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "错过了，遗憾吗？",
+      "url": "https://v.gsuus.com/play/dL9vNnDe/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "不能错过的只有你2",
+      "url": "https://v.gsuus.com/play/dR6PE8Ed/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "陵水之恋",
+      "url": "https://v.gsuus.com/play/egJnzBDd/index.m3u8",
+      "group": "爱情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "吞天巨蛙",
+      "url": "https://v.gsuus.com/play/bkR614Ka/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "以明天为眼",
+      "url": "https://v.gsuus.com/play/azpqDrZd/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "超凡战队2026",
+      "url": "https://v.gsuus.com/play/dwpEOEwe/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "异变：辐射",
+      "url": "https://v.gsuus.com/play/epYRq72a/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "深空法则",
+      "url": "https://v.gsuus.com/play/ejR8B04e/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "星河入梦",
+      "url": "https://v.gsuus.com/play/e0RYm25b/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "侵入",
+      "url": "https://v.gsuus.com/play/b82121me/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "致命解药",
+      "url": "https://v.gsuus.com/play/dBBL4OXd/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "守护游戏",
+      "url": "https://v.gsuus.com/play/dNk9qjNe/index.m3u8",
+      "group": "科幻片",
+      "tvg_id": ""
+    },
+    {
+      "name": "铁律破茧",
+      "url": "https://v.gsuus.com/play/dPN6k01a/index.m3u8",
+      "group": "剧情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "大秦文公",
+      "url": "https://v.gsuus.com/play/aOYJ5VYd/index.m3u8",
+      "group": "剧情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "关索岭",
+      "url": "https://v.gsuus.com/play/dG69QZQb/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "四渡",
+      "url": "https://v.gsuus.com/play/b4xWYEVb/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "欢迎来龙餐馆",
+      "url": "https://v.gsuus.com/play/egJ7N2kd/index.m3u8",
+      "group": "剧情片",
+      "tvg_id": ""
+    },
+    {
+      "name": "浴血忠魂",
+      "url": "https://v.gsuus.com/play/dPNzDPAa/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "逆行战场",
+      "url": "https://v.gsuus.com/play/dBBPEqQd/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "勇者无疆",
+      "url": "https://v.gsuus.com/play/dBBPNAJd/index.m3u8",
+      "group": "战争片",
+      "tvg_id": ""
+    },
+    {
+      "name": "狄仁杰之通天令 第02集",
+      "url": "https://vip.ffzy-play9.com/20261206/54254_684bb92f/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "我真得控制你了 第02集",
+      "url": "https://vip.ffzy-play9.com/20261027/51636_e8d9c0dc/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "囚鸟之恋 第02集",
+      "url": "https://vip.ffzy-play9.com/20260912/49258_0fcbf0a2/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "在雪融化之前 第02集",
+      "url": "https://vod.ffzy-plays50.com/20260829/71265_4152564e/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "错认暗恋，校霸偏爱我 第02集",
+      "url": "https://vip.ffzy-play9.com/20260818/47375_d91942b1/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "系统逼我当悍妻，相公却听见了我的心声 第02集",
+      "url": "https://vip.ffzy-play9.com/20260818/48000_3f1cd3d5/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "别人逃生死我却把日子过得飘香 第02集",
+      "url": "https://vip.ffzy-play9.com/20260818/47934_4ff499e4/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "穿越侍郎千金，上朝心声全网公开第三季 第002集",
+      "url": "https://vip.ffzy-play9.com/20260818/47607_56ecdfc0/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "穿越侍郎千金，上朝心声全网公开第二季 第002集",
+      "url": "https://vip.ffzy-play9.com/20260818/47457_68730bb2/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "穿越侍郎千金，上朝心声全网公开 第02集",
+      "url": "https://vip.ffzy-play9.com/20260818/47732_59c9d333/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "我在修仙界开超市第二季 第02集",
+      "url": "https://vip.ffzy-play9.com/20260818/47884_c05a1a7e/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "我在修仙界开超市第一季 第02集",
+      "url": "https://vip.ffzy-play9.com/20260818/47854_c13451d9/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "篮神重生顶流女友有点甜 第02集",
+      "url": "https://vip.ffzy-play9.com/20260818/47819_854af0d8/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "三年网缘，终见真心 第02集",
+      "url": "https://vip.ffzy-play9.com/20260818/47331_d2c1295f/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "默默守护顶流女星 第02集",
+      "url": "https://vod.ffzy-plays50.com/20260818/70140_3f11327c/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "醉宿迷情 第02集",
+      "url": "https://vod.ffzy-plays50.com/20260811/69912_7cbf2e74/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "龙日一，你死定了(短剧) 第02集",
+      "url": "https://vod.ffzy-plays50.com/20260806/69826_d08a4fc9/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "我只想种地，修仙界却奉我为神 第02集",
+      "url": "https://vod.ffzy-plays50.com/20260717/69564_e9738a48/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "闪婚总裁契约妻 第02集",
+      "url": "https://vip.ffzy-play9.com/20260713/45036_abb2e494/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "守护解放西·探案季 第02集",
+      "url": "https://svip.feifei-play.com/20260313/39405_a3badea6/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "闪闪的儿科医生第四季 第02集",
+      "url": "https://svip.feifei-play.com/20260619/45545_17c7fa4c/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "731实录：日本731部队新罪证披露 第02集",
+      "url": "https://vod.ffzy-plays50.com/20260629/69236_9fb7d328/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "灵武大陆 第02集",
+      "url": "https://vip.ffzy-plays.com/20240726/30645_211a1fef/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "2026爱奇艺尖叫之夜 戏剧单元",
+      "url": "https://v.gsuus.com/play/dPN63QAa/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "20岁，离岸生长 第2集",
+      "url": "https://v.gsuus.com/play/ejRv6g4e/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "天真一代第一季 第2集",
+      "url": "https://v.gsuus.com/play/aAD1jzBe/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "走马上任 第03集",
+      "url": "https://super.ffzy-online6.com/20261102/44638_0bbeb62d/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "繁花 第03集",
+      "url": "https://vod.feifei-kan.com/20231227/22730_7172d6fb/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "第五名发家 第03集",
+      "url": "https://svip.feifei-play.com/20261201/48208_8b38db7d/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "不为人知的故事 第03集",
+      "url": "https://svip.feifei-play.com/20261126/48010_267d75d8/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好，我是警察 第03集",
+      "url": "https://super.ffzy-online6.com/20261204/47241_b41d773d/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "从邪恶中拯救我2026 第03集",
+      "url": "https://super.ffzy-online6.com/20261201/46977_88227a1a/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "听，谁在唱歌2 第20261018期",
+      "url": "https://vod.ffzy-bofang.com/20261018/4059_75806e8a/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "家乡美食大赛 第20260823期",
+      "url": "https://vod.ffzy-bofang.com/20260823/2342_2321994d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 第20261010期捣蛋",
+      "url": "https://vod.ffzy-bofang.com/20261010/3818_b9946974/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "好好生活 第20261129期",
+      "url": "https://vod.ffzy-bofang.com/20261129/5301_b27d5296/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "打歌2026 第20260918期",
+      "url": "https://vod.ffzy-bofang.com/20260918/3252_1e3b21cb/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "我家那闺女2026 第20260822期上",
+      "url": "https://vod.ffzy-bofang.com/20260822/2310_49c0b9d8/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "快乐老家2 第20261124期",
+      "url": "https://vod.ffzy-bofang.com/20261124/5135_3ec27c2c/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "名侦探学院第十季 第20261121期",
+      "url": "https://vod.ffzy-bofang.com/20261121/5043_b6f8dc08/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "当家爸爸的聚会2 第20261028期",
+      "url": "https://vod.ffzy-bofang.com/20261029/4342_1f5e7f27/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "文成传奇 第03集",
+      "url": "https://vod.ffzy-plays50.com/20261118/76327_11d76a70/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "樱笋 第03集",
+      "url": "https://super.ffzy-online6.com/20261206/47423_226e6ee3/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "驯养守则 第03集",
+      "url": "https://super.ffzy-online6.com/20261130/46869_9a9edc17/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "多喜一家人 第03集",
+      "url": "https://super.ffzy-online6.com/20261117/45777_034dd9a5/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第03集",
+      "url": "https://svip.feifei-play.com/20261203/48316_a7e6d523/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "古乐风华录 第03集",
+      "url": "https://super.ffzy-online6.com/20261129/46845_80189d34/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "天命在我手 第03集",
+      "url": "https://super.ffzy-online6.com/20261206/47407_2ce9720c/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "疾风劲草 第03集",
+      "url": "https://svip.feifei-play.com/20261204/48393_91bddefc/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "谜局鉴宝 第03集",
+      "url": "https://super.ffzy-online6.com/20261202/47072_a387933e/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "笑探太平镇 第03集",
+      "url": "https://super.ffzy-online6.com/20261128/46741_22c0b2a1/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "她似巫山 第03集",
+      "url": "https://super.ffzy-online6.com/20261202/47080_1b3792d7/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "反诈对决 第03集",
+      "url": "https://super.ffzy-online6.com/20261129/46800_6d25adbe/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "黑境 第03集",
+      "url": "https://super.ffzy-online6.com/20261127/46612_3466b68a/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "不夜港 第03集",
+      "url": "https://super.ffzy-online6.com/20261203/47162_eeb09655/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "冒牌王妃 第03集",
+      "url": "https://super.ffzy-online6.com/20261205/47362_08612aff/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "折金枝AI版 第03集",
+      "url": "https://svip.feifei-play.com/20261205/48438_0be57745/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "笑有新生2026 第20261121期",
+      "url": "https://vod.ffzy-bofang.com/20261122/5086_71e63ef5/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20221105期",
+      "url": "https://vip.ffzy-play5.com/20221105/1082_a8b60cf1/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "奔跑吧·大湾区篇 第20261124期",
+      "url": "https://vod.ffzy-bofang.com/20261124/5134_cceff8fa/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "一路前行第三季 第03集",
+      "url": "https://vod.ffzy-bofang.com/20261108/4637_fcfe9c77/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "声生不息·天涯共此时 第20261120期上",
+      "url": "https://vod.ffzy-bofang.com/20261121/5049_9718db12/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 第20261021期",
+      "url": "https://vod.ffzy-bofang.com/20261021/4122_6098ed61/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "花儿与少年第八季 第20260905期",
+      "url": "https://vod.ffzy-bofang.com/20260907/2881_445e1050/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "音乐缘计划3 第20261106期中",
+      "url": "https://vod.ffzy-bofang.com/20261106/4590_cfe912f5/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "超正的我们 第20261023期",
+      "url": "https://vod.ffzy-bofang.com/20261112/4764_f60f6b0d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "仙逆 第03集",
+      "url": "https://vip.ffzy-plays.com/20230925/17086_265c9d5e/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "牧神记 第03集",
+      "url": "https://vip.ffzy-plays.com/20241103/34410_11eed2e8/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "武神主宰 第03集",
+      "url": "https://vod.feifei-kan.com/20221109/2976_1a12af4e/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "动态漫画·全民诡异：开局掌握零元购 第03集",
+      "url": "https://vip.ffzy-plays.com/20250415/40278_e633c6ab/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "凌天独尊 第03集",
+      "url": "https://vip.ffzy-plays.com/20250702/42699_c6e98355/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "都市古仙医 第03集",
+      "url": "https://vip.ffzy-plays.com/20241002/33065_70d5c573/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "傲风 第03集",
+      "url": "https://svip.feifei-play.com/20261127/48030_e00747f1/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "武动乾坤第七季 第03集",
+      "url": "https://svip.feifei-play.com/20261129/48111_25a66e13/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "火旺 第03集",
+      "url": "https://svip.feifei-play.com/20261205/48453_d4be5395/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "凡人修仙传 第03集",
+      "url": "https://vip.ffzy-play9.com/20230104/32916_b0c09a03/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "万界独尊 第03集",
+      "url": "https://vip.ffzy-play5.com/20221108/1678_277a5eea/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "光阴之外 第03集",
+      "url": "https://vip.ffzy-plays.com/20260104/49167_14b315ad/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "穹顶之上 第03集",
+      "url": "https://svip.feifei-play.com/20261126/47995_7f9943df/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "炼气十万年 第03集",
+      "url": "https://vod.feifei-kan.com/20230218/7815_11927950/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "逆天至尊 第03集",
+      "url": "https://vod.feifei-kan.com/20221108/2534_9b6b9963/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "择日飞升 第03集",
+      "url": "https://vip.ffzy-plays.com/20260718/55892_f9cf4213/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "斗罗大陆2：绝世唐门 第03集",
+      "url": "https://vip.ffzy-plays.com/20230701/13324_960c3ccd/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "开心锤锤世界 第03集",
+      "url": "https://vip.ffzy-plays.com/20250516/41356_c0ae985f/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "罗小黑战记 第03集",
+      "url": "https://vip.ffzy-play2.com/20230103/19470_e3d4a416/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "守护解放西·传承季 第03集",
+      "url": "https://super.ffzy-online6.com/20261204/47321_b7f57beb/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "人生一串第四季 第03集",
+      "url": "https://vod.ffzy-bofang.com/20261119/4966_30d4e642/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "舌尖上的中国第四季 第03集",
+      "url": "https://vod.feifei-kan.com/20250208/35688_6172a70b/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "舌尖上的中国第二季 第03集",
+      "url": "https://vip.ffzy-play9.com/20261126/54057_b8631b66/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "舌尖上的中国第一季 第03集",
+      "url": "https://vod.ffzy-plays50.com/20261126/76484_c4882334/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "中国救护2 第03集",
+      "url": "https://vod.ffzy-plays50.com/20261012/73507_468aa3cc/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "走近这片海 第03集",
+      "url": "https://vod.ffzy-plays50.com/20260829/71492_98212844/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "庶女2026 第03集",
+      "url": "https://v.gsuus.com/play/bW6WBmEa/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "对家和我 第3集",
+      "url": "https://v.gsuus.com/play/erkE4rBa/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "偶然回来的一天 第3集",
+      "url": "https://v.gsuus.com/play/bqxA1OGa/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "从邪恶中拯救我 第3集",
+      "url": "https://v.gsuus.com/play/bW6WyD4a/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "岁岁沉香 第01集",
+      "url": "https://super.ffzy-online6.com/20261122/46225_28f36aa8/index.m3u8",
+      "group": "台湾剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "钱塘老娘舅 第20260517期",
+      "url": "https://v.gsuus.com/play/e1wWXVZb/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "职来职往2026 第3期",
+      "url": "https://v.gsuus.com/play/dR6oJ8wd/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "打歌2026·X舞台 第1期精编版",
+      "url": "https://v.gsuus.com/play/b680R67e/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "戏宇宙海外季 第20261206期",
+      "url": "https://v.gsuus.com/play/bkR6qZKa/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "群英会2026 第260114期",
+      "url": "https://v.gsuus.com/play/av2g51ra/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "梅绽芳华·中国戏剧梅花奖艺术家口述史 第20260725期",
+      "url": "https://v.gsuus.com/play/e1wGO7jb/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好，星期六 2022 第20220115期",
+      "url": "https://v.gsuus.com/play/xboYo33e/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "当家爸爸的聚会第二季 第3期",
+      "url": "https://v.gsuus.com/play/epYR3zNa/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "快乐老家2之直播聚会 超前营业第1期",
+      "url": "https://v.gsuus.com/play/dPN6wN6a/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "魔道重生的女武神 第3集",
+      "url": "https://v.gsuus.com/play/dG6v5nrb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "反派大师兄 师妹们不按套路出牌·动态漫画 第3集",
+      "url": "https://v.gsuus.com/play/zbqq6Epb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "我带超市穿到古代养丞相 第3集",
+      "url": "https://v.gsuus.com/play/bkRrMKXa/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "都市怪谈录 第3集",
+      "url": "https://v.gsuus.com/play/b4xk542b/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "三角洲：唐王的日常生活 第3集",
+      "url": "https://v.gsuus.com/play/dJ6ErMyd/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "楼道惊魂夜 第3集",
+      "url": "https://v.gsuus.com/play/eERK43va/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "假戏共晚风 第3集",
+      "url": "https://v.gsuus.com/play/bmZ7JK0d/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "绝世武神第九季 第3集",
+      "url": "https://v.gsuus.com/play/bDk0nOqa/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "诡异降临：我成了移动庇护所 第3集",
+      "url": "https://v.gsuus.com/play/bYEVwD9b/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "诸天万界游：开局大圣求我加好友 第3集",
+      "url": "https://v.gsuus.com/play/eZ6ZpR5e/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "高危禁药我却越喝越强 第3集",
+      "url": "https://v.gsuus.com/play/dwpExZ8e/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "我真没想重生啊动态漫画第一季 第3集",
+      "url": "https://v.gsuus.com/play/axkGRz9e/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "苍绝剑尊 第3集",
+      "url": "https://v.gsuus.com/play/bo2ZQkYa/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "一家三口闯仙域 第3集",
+      "url": "https://v.gsuus.com/play/e5yRwOXe/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "奇异志聊斋 第3集",
+      "url": "https://v.gsuus.com/play/dyP6RKPb/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "未归 第3集",
+      "url": "https://v.gsuus.com/play/dG6YJEKb/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "命案现场 第3集",
+      "url": "https://v.gsuus.com/play/epYRxqma/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "狄仁杰之通天令 第03集",
+      "url": "https://vip.ffzy-play9.com/20261206/54255_a481ce16/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "我真得控制你了 第03集",
+      "url": "https://vip.ffzy-play9.com/20261027/51634_741b6f7d/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "守护解放西·探案季 第03集",
+      "url": "https://svip.feifei-play.com/20260313/39406_44ccfe39/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "闪闪的儿科医生第四季 第03集",
+      "url": "https://svip.feifei-play.com/20260619/45546_d276fd6b/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "731实录：日本731部队新罪证披露 第03集",
+      "url": "https://vod.ffzy-plays50.com/20260629/69237_48a86736/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "灵武大陆 第03集",
+      "url": "https://vip.ffzy-plays.com/20240726/30644_f716794a/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "20岁，离岸生长 第3集",
+      "url": "https://v.gsuus.com/play/epYRLoya/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "天真一代第一季 第3集",
+      "url": "https://v.gsuus.com/play/aKrQKjre/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "走马上任 第04集",
+      "url": "https://super.ffzy-online6.com/20261102/44639_b4994d80/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "繁花 第04集",
+      "url": "https://vod.feifei-kan.com/20231227/22735_94b34e5e/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "第五名发家 第04集",
+      "url": "https://svip.feifei-play.com/20261201/48209_4bbf8d87/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "不为人知的故事 第04集",
+      "url": "https://svip.feifei-play.com/20261126/48013_b3dc4dfd/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好，我是警察 第04集",
+      "url": "https://super.ffzy-online6.com/20261204/47242_b012acb7/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "从邪恶中拯救我2026 第04集",
+      "url": "https://super.ffzy-online6.com/20261201/46978_2fc945b5/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "听，谁在唱歌2 第20261021期",
+      "url": "https://vod.ffzy-bofang.com/20261021/4124_7dc3338d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "家乡美食大赛 第20260830期",
+      "url": "https://vod.ffzy-bofang.com/20260830/2602_64036755/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 第20261011期",
+      "url": "https://vod.ffzy-bofang.com/20261011/3832_ea9268cb/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "好好生活 第20261206期",
+      "url": "https://vod.ffzy-bofang.com/20261206/5517_6c7cd904/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "打歌2026 第20260919期",
+      "url": "https://vod.ffzy-bofang.com/20260919/3264_f0eaf559/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "我家那闺女2026 第20260822期下",
+      "url": "https://vod.ffzy-bofang.com/20260822/2311_046ddf96/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "快乐老家2 第20261129期",
+      "url": "https://vod.ffzy-bofang.com/20261129/5300_bd380c81/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "名侦探学院第十季 第20261122期",
+      "url": "https://vod.ffzy-bofang.com/20261122/5070_80748568/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "当家爸爸的聚会2 第20261101期",
+      "url": "https://vod.ffzy-bofang.com/20261101/4436_a1f0cf94/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "文成传奇 第04集",
+      "url": "https://vod.ffzy-plays50.com/20261118/76328_9abdeebb/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "驯养守则 第04集",
+      "url": "https://super.ffzy-online6.com/20261130/46870_101ca20b/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "多喜一家人 第04集",
+      "url": "https://super.ffzy-online6.com/20261117/45778_fbd75e8a/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第04集",
+      "url": "https://svip.feifei-play.com/20261203/48320_25a05eaa/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "古乐风华录 第04集",
+      "url": "https://super.ffzy-online6.com/20261129/46850_1cb9a2cd/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "天命在我手 第04集",
+      "url": "https://super.ffzy-online6.com/20261206/47408_c8fd3d6d/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "疾风劲草 第04集",
+      "url": "https://svip.feifei-play.com/20261205/48435_abcb67d9/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "谜局鉴宝 第04集",
+      "url": "https://super.ffzy-online6.com/20261202/47073_28eb72be/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "笑探太平镇 第04集",
+      "url": "https://super.ffzy-online6.com/20261128/46755_8b1364fb/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "她似巫山 第04集",
+      "url": "https://super.ffzy-online6.com/20261202/47081_a128c87f/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "反诈对决 第04集",
+      "url": "https://super.ffzy-online6.com/20261129/46801_6751c52d/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "黑境 第04集",
+      "url": "https://super.ffzy-online6.com/20261127/46613_a2a8f72a/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "不夜港 第04集",
+      "url": "https://super.ffzy-online6.com/20261203/47163_045ce2e6/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "冒牌王妃 第04集",
+      "url": "https://super.ffzy-online6.com/20261205/47363_55e666f6/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "折金枝AI版 第04集",
+      "url": "https://svip.feifei-play.com/20261205/48439_d7abe7b2/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "笑有新生2026 第20261205期",
+      "url": "https://vod.ffzy-bofang.com/20261205/5499_d149231f/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20221112期",
+      "url": "https://vip.ffzy-play5.com/20221112/2213_67928f23/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "奔跑吧·大湾区篇 第20261128期",
+      "url": "https://vod.ffzy-bofang.com/20261129/5293_7967cc8e/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "一路前行第三季 第04集",
+      "url": "https://vod.ffzy-bofang.com/20261115/4849_ec1f7645/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "声生不息·天涯共此时 第20261120期下",
+      "url": "https://vod.ffzy-bofang.com/20261121/5050_8977ecbb/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 第20261021期日记",
+      "url": "https://vod.ffzy-bofang.com/20261021/4123_92fde850/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "花儿与少年第八季 第20260906期",
+      "url": "https://vod.ffzy-bofang.com/20260907/2882_2ef35a8b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "音乐缘计划3 第20261106期下",
+      "url": "https://vod.ffzy-bofang.com/20261106/4589_4ef1477d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "超正的我们 第20261029期上",
+      "url": "https://vod.ffzy-bofang.com/20261112/4765_cfe795a0/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "仙逆 第04集",
+      "url": "https://vip.ffzy-plays.com/20231002/17408_b308fcb3/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "牧神记 第04集",
+      "url": "https://vip.ffzy-plays.com/20241110/34669_17cb0fd7/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "武神主宰 第04集",
+      "url": "https://vod.feifei-kan.com/20221109/2977_569c6f49/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "动态漫画·全民诡异：开局掌握零元购 第04集",
+      "url": "https://vip.ffzy-plays.com/20250415/40279_124ef391/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "凌天独尊 第04集",
+      "url": "https://vip.ffzy-plays.com/20250702/42700_ae922cf5/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "都市古仙医 第04集",
+      "url": "https://vip.ffzy-plays.com/20241002/33066_9739d184/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "傲风 第04集",
+      "url": "https://svip.feifei-play.com/20261203/48268_b5641cd5/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "武动乾坤第七季 第04集",
+      "url": "https://svip.feifei-play.com/20261205/48454_292e9b17/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "凡人修仙传 第04集",
+      "url": "https://vip.ffzy-play9.com/20230104/32918_6ec362e4/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "万界独尊 第04集",
+      "url": "https://vip.ffzy-play5.com/20221108/1679_9e063840/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "光阴之外 第04集",
+      "url": "https://vip.ffzy-plays.com/20260111/49383_c224804e/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "穹顶之上 第04集",
+      "url": "https://svip.feifei-play.com/20261126/47996_ea7436bc/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "炼气十万年 第04集",
+      "url": "https://vod.feifei-kan.com/20230218/7816_0b54d9f3/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "逆天至尊 第04集",
+      "url": "https://vod.feifei-kan.com/20221108/2538_32eb6c5c/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "择日飞升 第04集",
+      "url": "https://vip.ffzy-plays.com/20260725/56211_d2142608/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "斗罗大陆2：绝世唐门 第04集",
+      "url": "https://vip.ffzy-plays.com/20230708/13562_8657eb36/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "开心锤锤世界 第04集",
+      "url": "https://vip.ffzy-plays.com/20250516/41357_84a98e9b/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "罗小黑战记 第04集",
+      "url": "https://vip.ffzy-play2.com/20230103/19469_8260ad20/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "人生一串第四季 第04集",
+      "url": "https://vod.ffzy-bofang.com/20261126/5188_988dce18/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "舌尖上的中国第四季 第04集",
+      "url": "https://vod.feifei-kan.com/20250208/35689_3761f194/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "舌尖上的中国第二季 第04集",
+      "url": "https://vip.ffzy-play9.com/20261126/54058_4d0d9e07/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "舌尖上的中国第一季 第04集",
+      "url": "https://vod.ffzy-plays50.com/20261126/76485_d3f1b378/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "中国救护2 第04集",
+      "url": "https://vod.ffzy-plays50.com/20261012/73508_ba5a3d29/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "走近这片海 第04集",
+      "url": "https://super.ffzy-online6.com/20260814/38726_4157e307/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "庶女2026 第04集",
+      "url": "https://v.gsuus.com/play/e9r3XOJa/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "对家和我 第4集",
+      "url": "https://v.gsuus.com/play/elYv4l7a/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "偶然回来的一天 第4集",
+      "url": "https://v.gsuus.com/play/axkogQqe/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "从邪恶中拯救我 第4集",
+      "url": "https://v.gsuus.com/play/e31Yn54b/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "岁岁沉香 第02集",
+      "url": "https://super.ffzy-online6.com/20261122/46226_fc274888/index.m3u8",
+      "group": "台湾剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "钱塘老娘舅 第20260518期",
+      "url": "https://v.gsuus.com/play/eER8Y5Ka/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "职来职往2026 第4期",
+      "url": "https://v.gsuus.com/play/bmZQxWnd/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "打歌2026·X舞台 第2期",
+      "url": "https://v.gsuus.com/play/dyPm6Wnb/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "群英会2026 第260120期",
+      "url": "https://v.gsuus.com/play/av2g51Va/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "梅绽芳华·中国戏剧梅花奖艺术家口述史 第20260808期",
+      "url": "https://v.gsuus.com/play/dL9vX1ve/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好，星期六 2022 第20220122期",
+      "url": "https://v.gsuus.com/play/9avgynXb/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "当家爸爸的聚会第二季 萌娃纯享版第2期",
+      "url": "https://v.gsuus.com/play/b4xkNy7b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "魔道重生的女武神 第4集",
+      "url": "https://v.gsuus.com/play/dwpVmpze/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "反派大师兄 师妹们不按套路出牌·动态漫画 第4集",
+      "url": "https://v.gsuus.com/play/NbWrRrva/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "我带超市穿到古代养丞相 第4集",
+      "url": "https://v.gsuus.com/play/bYEyXXKb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "都市怪谈录 第4集",
+      "url": "https://v.gsuus.com/play/aKrY09ze/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "三角洲：唐王的日常生活 第4集",
+      "url": "https://v.gsuus.com/play/e5yAXkXe/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "楼道惊魂夜 第4集",
+      "url": "https://v.gsuus.com/play/dNk7436e/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "假戏共晚风 第4集",
+      "url": "https://v.gsuus.com/play/dJ6E5LDd/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "绝世武神第九季 第4集",
+      "url": "https://v.gsuus.com/play/erkY1LKa/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "诡异降临：我成了移动庇护所 第4集",
+      "url": "https://v.gsuus.com/play/dJ6EMkld/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "诸天万界游：开局大圣求我加好友 第4集",
+      "url": "https://v.gsuus.com/play/aKrAmRxe/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "高危禁药我却越喝越强 第4集",
+      "url": "https://v.gsuus.com/play/dwpExZre/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "我真没想重生啊动态漫画第一季 第4集",
+      "url": "https://v.gsuus.com/play/e9r8kAxa/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "苍绝剑尊 第4集",
+      "url": "https://v.gsuus.com/play/bYE7vRAb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "一家三口闯仙域 第4集",
+      "url": "https://v.gsuus.com/play/bYEyYOYb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "奇异志聊斋 第4集",
+      "url": "https://v.gsuus.com/play/ejRvypPe/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "未归 第4集",
+      "url": "https://v.gsuus.com/play/ejRvjkye/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "命案现场 第4集",
+      "url": "https://v.gsuus.com/play/eVO5LrBa/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "守护解放西·探案季 第04集",
+      "url": "https://svip.feifei-play.com/20260327/40429_49b2e211/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "闪闪的儿科医生第四季 第04集",
+      "url": "https://svip.feifei-play.com/20260619/45547_b30e7997/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "731实录：日本731部队新罪证披露 第04集",
+      "url": "https://vod.ffzy-plays50.com/20260629/69238_f267fef5/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "灵武大陆 第04集",
+      "url": "https://vip.ffzy-plays.com/20240726/30643_7b1f021d/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "20岁，离岸生长 第4集",
+      "url": "https://v.gsuus.com/play/eZ6wrGge/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "天真一代第一季 第4集",
+      "url": "https://v.gsuus.com/play/eXDMjmoe/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "走马上任 第05集",
+      "url": "https://super.ffzy-online6.com/20261102/44685_742ac6b5/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "繁花 第05集",
+      "url": "https://vod.feifei-kan.com/20231228/22760_319bbb2e/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "第五名发家 第05集",
+      "url": "https://svip.feifei-play.com/20261202/48244_5a15c204/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "不为人知的故事 第05集",
+      "url": "https://svip.feifei-play.com/20261127/48037_56b42b0a/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好，我是警察 第1集",
+      "url": "https://v.gsuus.com/play/bqxA3j3a/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "从邪恶中拯救我2026 第05集",
+      "url": "https://super.ffzy-online6.com/20261201/46979_18b16aa4/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "听，谁在唱歌2 第20261025期",
+      "url": "https://vod.ffzy-bofang.com/20261025/4254_29c0c0ee/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "家乡美食大赛 第20260906期",
+      "url": "https://vod.ffzy-bofang.com/20260906/2857_4491777b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 第20261011期纯享",
+      "url": "https://vod.ffzy-bofang.com/20261011/3833_65b1e92c/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "好好生活 第1期",
+      "url": "https://v.gsuus.com/play/e73D05Be/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "打歌2026 第20260925期",
+      "url": "https://vod.ffzy-bofang.com/20260926/3443_12092a75/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "我家那闺女2026 第20260829期超前",
+      "url": "https://vod.ffzy-bofang.com/20260829/2566_42fe8808/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "快乐老家2 第20261130期",
+      "url": "https://vod.ffzy-bofang.com/20261130/5321_8da57fac/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "名侦探学院第十季 第20261128期",
+      "url": "https://vod.ffzy-bofang.com/20261128/5264_6332a8f6/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "当家爸爸的聚会2 第20261108期",
+      "url": "https://vod.ffzy-bofang.com/20261108/4635_1013c8b9/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "文成传奇 第05集",
+      "url": "https://super.ffzy-online6.com/20261121/46131_87aa935d/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "驯养守则 第05集",
+      "url": "https://super.ffzy-online6.com/20261130/46871_04c227d9/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "多喜一家人 第05集",
+      "url": "https://super.ffzy-online6.com/20261117/45842_9c1eac30/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第05集",
+      "url": "https://svip.feifei-play.com/20261204/48394_7ef3c671/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "古乐风华录 第05集",
+      "url": "https://super.ffzy-online6.com/20261130/46927_a58bc8cf/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "天命在我手 第05集",
+      "url": "https://super.ffzy-online6.com/20261206/47409_44d652df/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "疾风劲草 第1集",
+      "url": "https://v.gsuus.com/play/dPN6x91a/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "谜局鉴宝 第1集",
+      "url": "https://v.gsuus.com/play/bmZ74m9d/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "笑探太平镇 第1集",
+      "url": "https://v.gsuus.com/play/dL9Am1pe/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "她似巫山 第05集",
+      "url": "https://super.ffzy-online6.com/20261202/47082_d29a8d29/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "反诈对决 第05集",
+      "url": "https://super.ffzy-online6.com/20261129/46802_5f38506e/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "黑境 第05集",
+      "url": "https://super.ffzy-online6.com/20261127/46614_a13a0697/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "不夜港 第1集",
+      "url": "https://v.gsuus.com/play/axkogoBe/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "冒牌王妃 第05集",
+      "url": "https://super.ffzy-online6.com/20261205/47364_b7517a0e/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "折金枝AI版 第05集",
+      "url": "https://svip.feifei-play.com/20261205/48440_1f255e4d/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "笑有新生2026 第20261126期",
+      "url": "https://v.gsuus.com/play/axkomore/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20221113期",
+      "url": "https://vip.ffzy-play5.com/20221113/2259_80e58dac/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "奔跑吧·大湾区篇 第20261130期",
+      "url": "https://vod.ffzy-bofang.com/20261130/5322_a4a8a317/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "一路前行第三季 第05集",
+      "url": "https://vod.ffzy-bofang.com/20261129/5294_f1e52846/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "声生不息·天涯共此时 第20261121期纯享",
+      "url": "https://vod.ffzy-bofang.com/20261121/5051_744878fb/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 第20261022期纯享",
+      "url": "https://vod.ffzy-bofang.com/20261022/4155_18a9042b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "花儿与少年第八季 第20260907期",
+      "url": "https://vod.ffzy-bofang.com/20260907/2883_c3008b2c/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "音乐缘计划3 第20261107期",
+      "url": "https://vod.ffzy-bofang.com/20261107/4608_3cfacd1b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "超正的我们 第20261029期下",
+      "url": "https://vod.ffzy-bofang.com/20261112/4766_9abe3665/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "仙逆 第05集",
+      "url": "https://vip.ffzy-plays.com/20231009/17764_6400672d/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "牧神记 第1集",
+      "url": "https://v.gsuus.com/play/YaO4ONYb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "武神主宰 第05集",
+      "url": "https://vod.feifei-kan.com/20221109/2983_7c5c60ec/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "动态漫画·全民诡异：开局掌握零元购 第05集",
+      "url": "https://vip.ffzy-plays.com/20250415/40280_424ea4fb/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "凌天独尊 第1集",
+      "url": "https://v.gsuus.com/play/qaQQMvGa/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "都市古仙医 第1集",
+      "url": "https://v.gsuus.com/play/Xe0QE9Xa/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "傲风 第05集",
+      "url": "https://svip.feifei-play.com/20261203/48269_80e3536e/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "武动乾坤第七季 第01集",
+      "url": "https://v.gsuus.com/play/eERKLjva/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "凡人修仙传 第05集",
+      "url": "https://vip.ffzy-play9.com/20230104/32919_3ffddabe/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "万界独尊 第05集",
+      "url": "https://vip.ffzy-play5.com/20221108/1680_b9173bf7/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "光阴之外 第05集",
+      "url": "https://vip.ffzy-plays.com/20260118/49585_b3b8a37f/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "穹顶之上 第05集",
+      "url": "https://svip.feifei-play.com/20261126/47997_907f872f/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "炼气十万年 第05集",
+      "url": "https://vod.feifei-kan.com/20230221/8871_9f1b989b/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "逆天至尊 第05集",
+      "url": "https://vod.feifei-kan.com/20221108/2537_081403dd/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "择日飞升 第05集",
+      "url": "https://vip.ffzy-plays.com/20260801/56486_14a8fcb2/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "斗罗大陆2：绝世唐门 第05集",
+      "url": "https://vip.ffzy-plays.com/20230715/13855_ce0c252f/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "开心锤锤世界 第05集",
+      "url": "https://vip.ffzy-plays.com/20250523/41572_12c43b11/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "罗小黑战记 第05集",
+      "url": "https://vip.ffzy-play2.com/20230103/19472_665888c9/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "人生一串第四季 第05集",
+      "url": "https://vod.ffzy-bofang.com/20261203/5404_c4098249/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "舌尖上的中国第四季 第05集",
+      "url": "https://vod.feifei-kan.com/20250208/35690_266c29a5/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "舌尖上的中国第二季 第05集",
+      "url": "https://vip.ffzy-play9.com/20261126/54059_69c627fd/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "舌尖上的中国第一季 第05集",
+      "url": "https://vod.ffzy-plays50.com/20261126/76486_34dabb2f/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "走近这片海 第05集",
+      "url": "https://super.ffzy-online6.com/20260814/38727_0e09236d/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "庶女2026 第05集",
+      "url": "https://v.gsuus.com/play/e31YJOAb/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "对家和我 第5集",
+      "url": "https://v.gsuus.com/play/b4xkgkVb/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "偶然回来的一天 第5集",
+      "url": "https://v.gsuus.com/play/bYEV82nb/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "从邪恶中拯救我 第5集",
+      "url": "https://v.gsuus.com/play/bmZ7pJEd/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "岁岁沉香 第03集",
+      "url": "https://super.ffzy-online6.com/20261122/46227_af49ca97/index.m3u8",
+      "group": "台湾剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "钱塘老娘舅 第20260519期",
+      "url": "https://v.gsuus.com/play/bo2VD8ja/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "职来职往2026 第5期",
+      "url": "https://v.gsuus.com/play/dBBLwyQd/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "打歌2026·X舞台 第2期纯享版",
+      "url": "https://v.gsuus.com/play/elYp8mJa/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "群英会2026 第260121期",
+      "url": "https://v.gsuus.com/play/bW6nvJga/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "梅绽芳华·中国戏剧梅花奖艺术家口述史 第20260815期",
+      "url": "https://v.gsuus.com/play/eVOQk7va/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好，星期六 2022 第20220129期",
+      "url": "https://v.gsuus.com/play/kazmD1me/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "当家爸爸的聚会第二季 第4期",
+      "url": "https://v.gsuus.com/play/aKrYMgRe/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "魔道重生的女武神 第5集",
+      "url": "https://v.gsuus.com/play/b4xQRmgb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "反派大师兄 师妹们不按套路出牌·动态漫画 第5集",
+      "url": "https://v.gsuus.com/play/Pe9oMZ3b/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "我带超市穿到古代养丞相 第5集",
+      "url": "https://v.gsuus.com/play/av28Jwma/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "都市怪谈录 第5集",
+      "url": "https://v.gsuus.com/play/aQWNQAYd/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "三角洲：唐王的日常生活 第5集",
+      "url": "https://v.gsuus.com/play/e9r3oRxa/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "楼道惊魂夜 第5集",
+      "url": "https://v.gsuus.com/play/bW6W43Ja/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "假戏共晚风 第6集",
+      "url": "https://v.gsuus.com/play/dBB14Dxd/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "绝世武神第九季 第5集",
+      "url": "https://v.gsuus.com/play/b680rjOe/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "诡异降临：我成了移动庇护所 第5集",
+      "url": "https://v.gsuus.com/play/bkR6k0xa/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "诸天万界游：开局大圣求我加好友 第5集",
+      "url": "https://v.gsuus.com/play/b68Y24Re/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "高危禁药我却越喝越强 第5集",
+      "url": "https://v.gsuus.com/play/b2kgXOzd/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "我真没想重生啊动态漫画第一季 第5集",
+      "url": "https://v.gsuus.com/play/bo2YGnja/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "奇异志聊斋 第6集",
+      "url": "https://v.gsuus.com/play/ejRvyple/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "未归 第5集",
+      "url": "https://v.gsuus.com/play/eZ6wxoQe/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "命案现场 第5集",
+      "url": "https://v.gsuus.com/play/aQWNDqZd/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "守护解放西·探案季 第05集",
+      "url": "https://svip.feifei-play.com/20260327/40430_f9990943/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "闪闪的儿科医生第四季 第05集",
+      "url": "https://svip.feifei-play.com/20260626/45968_5a48316d/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "731实录：日本731部队新罪证披露 第05集",
+      "url": "https://vod.ffzy-plays50.com/20260629/69239_e5124d49/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "灵武大陆 第05集",
+      "url": "https://vip.ffzy-plays.com/20240731/30833_c2db41e3/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "20岁，离岸生长 第5集已完结",
+      "url": "https://v.gsuus.com/play/b68mKxNe/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "天真一代第一季 第5集",
+      "url": "https://v.gsuus.com/play/b4x9pEkb/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "走马上任 第06集",
+      "url": "https://super.ffzy-online6.com/20261103/44712_ec4a6c0d/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "繁花 第06集",
+      "url": "https://vod.feifei-kan.com/20231228/22764_fe300eda/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "第五名发家 第06集",
+      "url": "https://svip.feifei-play.com/20261202/48245_e9b960bc/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "不为人知的故事 第06集",
+      "url": "https://svip.feifei-play.com/20261127/48038_3188907d/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好，我是警察 第2集",
+      "url": "https://v.gsuus.com/play/bkR635Xa/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "从邪恶中拯救我2026 第06集",
+      "url": "https://super.ffzy-online6.com/20261201/46980_fe2e9cb2/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "听，谁在唱歌2 第20261028期",
+      "url": "https://vod.ffzy-bofang.com/20261028/4320_e0640c93/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "家乡美食大赛 第20260913期",
+      "url": "https://vod.ffzy-bofang.com/20260913/3096_60792d85/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 第20261012期",
+      "url": "https://vod.ffzy-bofang.com/20261013/3897_b957d475/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "好好生活 第2期",
+      "url": "https://v.gsuus.com/play/e1wV88jb/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "打歌2026 第20260926期",
+      "url": "https://vod.ffzy-bofang.com/20260926/3444_758be1f9/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "我家那闺女2026 第1期",
+      "url": "https://v.gsuus.com/play/epY2VEma/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "快乐老家2 第20261201期",
+      "url": "https://vod.ffzy-bofang.com/20261201/5356_7ec0dbee/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "名侦探学院第十季 第1期",
+      "url": "https://v.gsuus.com/play/en5GRJld/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "当家爸爸的聚会2 第20261111期",
+      "url": "https://vod.ffzy-bofang.com/20261111/4723_53420bd6/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "文成传奇 第06集",
+      "url": "https://super.ffzy-online6.com/20261121/46132_3f54048b/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "驯养守则 第1集",
+      "url": "https://v.gsuus.com/play/b68mQ8le/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "多喜一家人 第06集",
+      "url": "https://super.ffzy-online6.com/20261117/45852_40a862df/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第06集",
+      "url": "https://svip.feifei-play.com/20261204/48397_fb3ca242/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "古乐风华录 第06集",
+      "url": "https://super.ffzy-online6.com/20261130/46933_c57bf132/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "天命在我手 第06集",
+      "url": "https://super.ffzy-online6.com/20261206/47410_9bb9ade1/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "疾风劲草 第2集",
+      "url": "https://v.gsuus.com/play/bYEVKnMb/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "谜局鉴宝 第2集",
+      "url": "https://v.gsuus.com/play/av2m4y0a/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "笑探太平镇 第2集",
+      "url": "https://v.gsuus.com/play/bmZ7W0Ed/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "她似巫山 第06集",
+      "url": "https://super.ffzy-online6.com/20261202/47083_3f16df31/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "反诈对决 第06集",
+      "url": "https://super.ffzy-online6.com/20261129/46803_fe0cb524/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "黑境 第06集",
+      "url": "https://super.ffzy-online6.com/20261127/46615_a1a03f21/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "不夜港 第2集",
+      "url": "https://v.gsuus.com/play/egJ707kd/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "冒牌王妃 第06集",
+      "url": "https://super.ffzy-online6.com/20261205/47365_02cf3aa2/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "折金枝AI版 第06集",
+      "url": "https://svip.feifei-play.com/20261205/48441_3557cd5b/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "笑有新生2026 第20261128期",
+      "url": "https://v.gsuus.com/play/dNk7oove/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20221119期",
+      "url": "https://vip.ffzy-play5.com/20221119/2729_3ff58554/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "奔跑吧·大湾区篇 第20261201期",
+      "url": "https://vod.ffzy-bofang.com/20261201/5360_4c4e5249/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "一路前行第三季 第06集",
+      "url": "https://vod.ffzy-bofang.com/20261205/5495_b05bf587/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "声生不息·天涯共此时 第20261121期加更",
+      "url": "https://vod.ffzy-bofang.com/20261121/5052_86b48b56/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 第20261022期岛民",
+      "url": "https://vod.ffzy-bofang.com/20261022/4156_bba6bca0/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "花儿与少年第八季 第20260908期",
+      "url": "https://vod.ffzy-bofang.com/20260908/2917_dfb84a11/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "音乐缘计划3 第20261110期",
+      "url": "https://vod.ffzy-bofang.com/20261111/4732_fd1d83de/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "超正的我们 第20261030期",
+      "url": "https://vod.ffzy-bofang.com/20261112/4767_a3f61f3a/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "仙逆 第06集",
+      "url": "https://vip.ffzy-plays.com/20231016/18177_0d6aef04/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "牧神记 第2集",
+      "url": "https://v.gsuus.com/play/Rb4X51Vb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "武神主宰 第06集",
+      "url": "https://vod.feifei-kan.com/20221109/2984_1ca80a6a/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "动态漫画·全民诡异：开局掌握零元购 第06集",
+      "url": "https://vip.ffzy-plays.com/20250415/40281_810cd6ad/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "凌天独尊 第2集",
+      "url": "https://v.gsuus.com/play/YerJ1MLe/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "都市古仙医 第2集",
+      "url": "https://v.gsuus.com/play/DdwW2kwd/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "傲风 第06集",
+      "url": "https://svip.feifei-play.com/20261203/48270_28b6e9ac/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "武动乾坤第七季 第02集",
+      "url": "https://v.gsuus.com/play/dNk7ov6e/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "凡人修仙传 第06集",
+      "url": "https://vip.ffzy-play9.com/20230104/32920_67147d73/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "万界独尊 第06集",
+      "url": "https://vip.ffzy-play5.com/20221108/1681_bd9866ec/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "光阴之外 第06集",
+      "url": "https://vip.ffzy-plays.com/20260125/49777_85837c77/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "穹顶之上 第06集",
+      "url": "https://svip.feifei-play.com/20261126/47998_0ef0b676/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "炼气十万年 第06集",
+      "url": "https://vod.feifei-kan.com/20230225/9007_f21b6ae6/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "舌尖上的中国第四季 第06集",
+      "url": "https://vip.ffzy-play9.com/20261126/54062_847f6431/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "舌尖上的中国第二季 第06集",
+      "url": "https://vip.ffzy-play9.com/20261126/54060_43f6fe17/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "舌尖上的中国第一季 第06集",
+      "url": "https://vod.ffzy-plays50.com/20261126/76487_42044595/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "庶女2026 第06集",
+      "url": "https://v.gsuus.com/play/axkoj9le/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "对家和我 第6集",
+      "url": "https://v.gsuus.com/play/aAD8Nlle/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "偶然回来的一天 第6集",
+      "url": "https://v.gsuus.com/play/eERKwD0a/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "从邪恶中拯救我 第6集",
+      "url": "https://v.gsuus.com/play/av2mBVLa/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "岁岁沉香 第04集",
+      "url": "https://super.ffzy-online6.com/20261129/46824_d3f55ce5/index.m3u8",
+      "group": "台湾剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "钱塘老娘舅 第20260520期",
+      "url": "https://v.gsuus.com/play/axknP89e/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "职来职往2026 第6期",
+      "url": "https://v.gsuus.com/play/aADNDJje/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "打歌2026·X舞台 第2期精编版",
+      "url": "https://v.gsuus.com/play/aKr653Ge/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "群英会2026 第260127期",
+      "url": "https://v.gsuus.com/play/dNkxjwze/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "梅绽芳华·中国戏剧梅花奖艺术家口述史 第20260822期",
+      "url": "https://v.gsuus.com/play/b2kWo71d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好，星期六 2022 第20220205期",
+      "url": "https://v.gsuus.com/play/oeElEJ0d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "魔道重生的女武神 第6集",
+      "url": "https://v.gsuus.com/play/aKr1OKle/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "我带超市穿到古代养丞相 第6集",
+      "url": "https://v.gsuus.com/play/e31yJrMb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "都市怪谈录 第6集",
+      "url": "https://v.gsuus.com/play/aKrY0Ane/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "三角洲：唐王的日常生活 第6集",
+      "url": "https://v.gsuus.com/play/e31YNWAb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "楼道惊魂夜 第6集",
+      "url": "https://v.gsuus.com/play/e9r340xa/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "绝世武神第九季 第6集",
+      "url": "https://v.gsuus.com/play/b68mo47e/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "诡异降临：我成了移动庇护所 第6集",
+      "url": "https://v.gsuus.com/play/bqxAqWRa/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "诸天万界游：开局大圣求我加好友 第6集",
+      "url": "https://v.gsuus.com/play/dG6wgoJb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "高危禁药我却越喝越强 第6集",
+      "url": "https://v.gsuus.com/play/aM8EXoGe/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "奇异志聊斋 第8集",
+      "url": "https://v.gsuus.com/play/eXD73NAe/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "未归 第6集",
+      "url": "https://v.gsuus.com/play/aOYEjRRd/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "命案现场 第6集",
+      "url": "https://v.gsuus.com/play/eZ6wPo8e/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "守护解放西·探案季 第06集",
+      "url": "https://svip.feifei-play.com/20260403/40962_67107e5f/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "闪闪的儿科医生第四季 第06集",
+      "url": "https://super.ffzy-online6.com/20260703/35957_34576207/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "731实录：日本731部队新罪证披露 第06集",
+      "url": "https://vod.ffzy-plays50.com/20260629/69240_1296c16d/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "灵武大陆 第06集",
+      "url": "https://vip.ffzy-plays.com/20240802/30930_b9be7a79/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "天真一代第一季 第6集",
+      "url": "https://v.gsuus.com/play/e0R9lv3b/index.m3u8",
+      "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "走马上任 第07集",
+      "url": "https://super.ffzy-online6.com/20261103/44759_2be35d4c/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "繁花 第07集",
+      "url": "https://vod.feifei-kan.com/20231229/22820_28e60e9f/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "第五名发家 第07集",
+      "url": "https://svip.feifei-play.com/20261203/48278_65d44914/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "不为人知的故事 第07集",
+      "url": "https://v.gsuus.com/play/e31YXA9b/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好，我是警察 第3集",
+      "url": "https://v.gsuus.com/play/bqxA3jra/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "听，谁在唱歌2 第20261101期",
+      "url": "https://vod.ffzy-bofang.com/20261108/4647_250dd568/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "家乡美食大赛 第20260920期",
+      "url": "https://vod.ffzy-bofang.com/20260920/3294_7a430339/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 第20261013期",
+      "url": "https://vod.ffzy-bofang.com/20261013/3898_37db6bb5/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "好好生活 好好聊天第2期",
+      "url": "https://v.gsuus.com/play/bkR6E9Ya/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "打歌2026 第20260927期",
+      "url": "https://vod.ffzy-bofang.com/20260927/3477_6d6968d8/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "我家那闺女2026 第2期",
+      "url": "https://v.gsuus.com/play/dyPXk0gb/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "快乐老家2 第20261206期",
+      "url": "https://vod.ffzy-bofang.com/20261206/5513_44e6b86a/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "名侦探学院第十季 第2期",
+      "url": "https://v.gsuus.com/play/b2kG2GKd/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "当家爸爸的聚会2 第20261115期",
+      "url": "https://vod.ffzy-bofang.com/20261115/4848_3e9f0fc9/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "文成传奇 第07集",
+      "url": "https://super.ffzy-online6.com/20261121/46196_e64b5017/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "驯养守则 第2集",
+      "url": "https://v.gsuus.com/play/b68mQzQe/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "多喜一家人 第07集",
+      "url": "https://super.ffzy-online6.com/20261118/45917_ca26ee32/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第07集",
+      "url": "https://svip.feifei-play.com/20261205/48455_e355819c/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "古乐风华录 第07集",
+      "url": "https://super.ffzy-online6.com/20261201/47020_e06a3d7d/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "天命在我手 第07集",
+      "url": "https://super.ffzy-online6.com/20261206/47411_9777196c/index.m3u8",
+      "group": "国产剧",
       "tvg_id": ""
     }
   ]

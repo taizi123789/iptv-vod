@@ -62,7 +62,7 @@ jobs:
             "- TivPlay channels: $($report.tivplay_live_channel_count)"
             "- TivPlay live routes: $($report.tivplay_counts.live)"
             "- TivPlay VOD entries: $($report.tivplay_counts.vod)"
-            "- VOD entries carried forward from a successful check in the last seven days: $($report.retained_vod_routes)"
+            "- Previously verified VOD entries retained after a failed recheck: $($report.retained_vod_routes)"
           ) | Tee-Object -FilePath $env:GITHUB_STEP_SUMMARY
           if ($result -ne 0 -or $report.tivplay_counts.live -lt 1 -or $report.tivplay_counts.vod -lt 1) {
             throw 'The refresh must produce both live and VOD entries for TivPlay.'

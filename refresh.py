@@ -6,7 +6,7 @@ from dataclasses import asdict, dataclass, replace
 from datetime import datetime, timedelta, timezone
 from html import unescape
 import ipaddress
-from itertools import zip_longest
+from itertools import islice, zip_longest
 import json
 import msvcrt
 import os
@@ -26,17 +26,24 @@ from imageio_ffmpeg import get_ffmpeg_exe
 ROOT = Path(__file__).resolve().parent
 STATE = ROOT / ".state"
 KINDS = ("live", "vod")
-OUTPUTS = ("live.m3u", "live.txt", "vod.m3u", "catalog.json", "tivplay.json", "README.md")
+OUTPUTS = ("live.m3u", "live.txt", "vod.m3u", "catalog.json", "tivplay.json", "tivplay.m3u",
+           "vod-progress.json", "README.md")
 BEIJING_TIME = timezone(timedelta(hours=8))
 MAX_FEED_BYTES = 4 * 1024 * 1024
 FEED_CACHE_MAX_AGE = timedelta(days=7)
 VOD_VERIFICATION_MAX_AGE = timedelta(days=7)
+TIVPLAY_IMPORT_LIMIT = 1_000
+MAINLAND_GROUPS = {
+    "国产剧", "大陆剧", "国产电视剧", "中国大陆剧", "大陆综艺", "中国综艺", "国产综艺",
+    "国产动漫", "中国动漫", "大陆动漫",
+}
+MAINLAND_AREAS = {"大陆", "中国大陆", "中国内地", "内地", "中国"}
 PRIVATE_QUERY_KEYS = {
     "access_token", "auth", "authorization", "expires", "key", "password",
     "signature", "sig", "token",
 }
 ADULT_METADATA = re.compile(
-    r"成人|色情|情色|限制級|限制级|深夜福利|伦理片|倫理片|里番|裏番|无码|無碼|"
+    r"成人|色情|情色|限制級|限制级|深夜福利|伦理片|倫理片|擦边短剧|里番|裏番|无码|無碼|"
     r"(?<![a-z0-9])(?:adult|adults|nsfw|xxx|porn\w*|erotic\w*|hentai|18\s*\+|r18|jav|"
     r"playboy|penthouse|hustler|brazzers|red[\W_]*light)(?![a-z0-9])",
     re.IGNORECASE,
@@ -53,6 +60,9 @@ class Stream:
     group: str = ""
     tvg_name: str = ""
     verified_at: str = ""
+    area: str = ""
+    checked_at: str = ""
+    title: str = ""
 
 
 def is_adult(*fields):
@@ -98,6 +108,11 @@ def approved_stream(stream, aliases):
 def tivplay_compatible(stream):
     parts = urlsplit(stream.url)
     return parts.scheme == "https" and not parts.fragment and len(stream.url) <= 2048
+
+
+def mainland_vod(area, group):
+    regions = re.split(r"[\s、,，/／;；|]+", unicodedata.normalize("NFKC", area))
+    return any(region in MAINLAND_AREAS for region in regions) or (not area and group in MAINLAND_GROUPS)
 
 
 def live_candidates(entries, upgrade_hosts):
@@ -219,10 +234,11 @@ def listed_url(source):
 def cms_streams(item, source):
     title = str(item.get("vod_name") or "").strip()
     group = str(item.get("type_name") or "").strip()
+    area = str(item.get("vod_area") or "").strip()
     labels = [str(item.get(key) or "") for key in (
         "vod_sub", "vod_class", "vod_tag", "vod_remarks", "vod_play_from", "vod_play_note",
     )]
-    if not title or group in {"伦理", "倫理", "福利", "写真", "福利片", "伦理片", "倫理片"}:
+    if not title or not mainland_vod(area, group) or group in {"伦理", "倫理", "福利", "写真", "福利片", "伦理片", "倫理片"}:
         return []
     if is_adult(title, group, *labels):
         return []
@@ -238,40 +254,69 @@ def cms_streams(item, source):
             if not public_http_url(url) or is_adult(episode, url):
                 continue
             name = f"{title} {episode}" if episode and episode != "正片" else title
-            streams.append(Stream("vod", name, url, source, group=group))
+            stream = Stream("vod", name, url, source, group=group, area=area, title=title)
+            if tivplay_compatible(stream):
+                streams.append(stream)
     streams.sort(key=lambda stream: not urlsplit(stream.url).path.lower().endswith((".m3u8", ".mp4", ".mpd")))
     return streams
 
 
-def collect_cms(source, url):
-    shows = []
-    title = source.get("search_title")
-    for page in range(1, source["pages"] + 1):
-        params = {"ac": "detail", "pg": page}
-        if title:
-            params["wd"] = title
-        query = urlencode(params)
-        separator = "&" if "?" in url else "?"
-        _, body = read_feed(f"{url}{separator}{query}")
-        data = json.loads(body)
-        entries = data.get("list") if isinstance(data, dict) else None
-        if not isinstance(entries, list):
-            raise ValueError("invalid Apple CMS response")
-        if not entries:
-            break
-        for entry in entries:
-            if isinstance(entry, dict) and (not title or str(entry.get("vod_name", "")).strip() == title):
-                streams = cms_streams(entry, source["name"])
-                if streams:
-                    shows.append(streams)
-        if title and shows:
-            break
-    if not shows:
-        raise ValueError("no matching public streams in Apple CMS feed")
-    # CMS update pages can be dominated by shorts. Give currently updated domestic series the first slots.
-    shows.sort(key=lambda streams: streams[0].group not in {"国产剧", "大陆剧", "国产电视剧", "中国大陆剧"})
-    # Give each show a chance before longer series fill the source's probe allowance.
-    return [stream for batch in zip_longest(*shows) for stream in batch if stream is not None]
+def cms_request(url, **params):
+    separator = "&" if "?" in url else "?"
+    _, body = read_feed(f"{url}{separator}{urlencode(params)}")
+    data = json.loads(body)
+    if not isinstance(data, dict) or not isinstance(data.get("list"), list):
+        raise ValueError("invalid Apple CMS response")
+    return data
+
+
+def cms_page(source, page, category=None, hours=None):
+    params = {"ac": "detail", "pg": page}
+    if category:
+        params["t"] = category
+    if hours:
+        params["h"] = hours
+    data = cms_request(source["url"], **params)
+    shows = [cms_streams(item, source["name"]) for item in data["list"] if isinstance(item, dict)]
+    streams = {stream.url: stream for batch in zip_longest(*shows) for stream in batch if stream is not None}
+    return list(streams.values()), max(1, int(data.get("pagecount") or 1))
+
+
+def collect_cms(source, progress, known, budget):
+    categories = source.get("categories", {})
+    keys = ["all", *categories]
+    states = {key: progress.get(key, [1, 0]) for key in keys}
+    candidates = {}
+    errors = []
+    # Walk the general library and the mainland categories independently so older titles get turns.
+    for key in keys:
+        page, offset = states[key]
+        remaining = budget // len(keys)
+        for _ in range(3):
+            try:
+                streams, last_page = cms_page(source, page, categories.get(key))
+            except (OSError, ValueError, TypeError) as error:
+                errors.append(f"{key}/{page}: {error}")
+                break
+            unseen = [stream for stream in streams[offset:] if stream.url not in known and stream.url not in candidates]
+            selected = unseen[:remaining]
+            candidates.update((stream.url, stream) for stream in selected)
+            remaining -= len(selected)
+            if len(unseen) > len(selected):
+                offset = next(i for i, stream in enumerate(streams) if stream.url == unseen[len(selected)].url)
+                break
+            page, offset = (page + 1 if page < last_page else 1), 0
+            if page == 1 or not remaining:
+                break
+        states[key] = [page, offset]
+    try:
+        recent, _ = cms_page(source, 1, hours=48)
+    except (OSError, ValueError, TypeError) as error:
+        errors.append(f"recent: {error}")
+    else:
+        recent = [stream for stream in recent if stream.url not in known and stream.url not in candidates]
+        candidates.update((stream.url, stream) for stream in recent[:budget // 5])
+    return list(candidates.values()), states, errors
 
 
 def collect(source):
@@ -284,9 +329,6 @@ def collect(source):
         raise ValueError("invalid category or source URL")
     if format_name == "direct":
         return [Stream(kind, name, url, source.get("group", name))]
-    if format_name == "apple-cms" and kind == "vod":
-        return collect_cms(source, url)
-
     base, content = read_feed(url)
     if format_name == "m3u":
         entries = parse_m3u(content)
@@ -366,16 +408,38 @@ def update_readme(finished_at):
         write_atomic(path, updated)
 
 
+def write_m3u(filename, streams):
+    lines = ["#EXTM3U"]
+    for stream in streams:
+        title = " ".join(stream.name.split())
+        tvg_id = stream.tvg_id.replace('"', "").replace("\r", "").replace("\n", "")
+        attribute = f' tvg-id="{tvg_id}"' if tvg_id else ""
+        group = " ".join((stream.group or stream.source).replace('"', "").split())
+        lines.extend((f'#EXTINF:-1{attribute} group-title="{group}",{title}', stream.url))
+    write_atomic(ROOT / filename, "\n".join(lines) + "\n")
+
+
+def tivplay_entries(catalogue):
+    live = [stream for stream in catalogue["live"] if tivplay_compatible(stream)]
+    # Give every visible program one slot before including backup links.
+    programs = {}
+    for stream in catalogue["vod"]:
+        if tivplay_compatible(stream):
+            title = stream.title or re.sub(r" 第[\d一二三四五六七八九十百零两]+[集期话話].*$", "", stream.name)
+            programs.setdefault(title, {}).setdefault(stream.name, []).append(stream)
+    titles = [
+        [stream for batch in zip_longest(*episodes.values()) for stream in batch if stream is not None]
+        for episodes in programs.values()
+    ]
+    vod = (stream for batch in zip_longest(*titles) for stream in batch if stream is not None)
+    return {"live": live, "vod": list(islice(vod, max(0, TIVPLAY_IMPORT_LIMIT - len(live))))}
+
+
 def write_catalogue(catalogue):
     for kind in KINDS:
-        lines = ["#EXTM3U"]
-        for stream in catalogue[kind]:
-            title = " ".join(stream.name.split())
-            tvg_id = stream.tvg_id.replace('"', "").replace("\r", "").replace("\n", "")
-            attribute = f' tvg-id="{tvg_id}"' if tvg_id else ""
-            group = " ".join((stream.group or stream.source).replace('"', "").split())
-            lines.extend((f'#EXTINF:-1{attribute} group-title="{group}",{title}', stream.url))
-        write_atomic(ROOT / f"{kind}.m3u", "\n".join(lines) + "\n")
+        write_m3u(f"{kind}.m3u", catalogue[kind])
+    tivplay = tivplay_entries(catalogue)
+    write_m3u("tivplay.m3u", tivplay["live"] + tivplay["vod"])
     lines = []
     group = None
     for stream in catalogue["live"]:
@@ -391,7 +455,7 @@ def write_catalogue(catalogue):
     write_atomic(ROOT / "tivplay.json", json_text({
         kind: [
             {"name": stream.name, "url": stream.url, "group": stream.group, "tvg_id": stream.tvg_id}
-            for stream in catalogue[kind] if tivplay_compatible(stream)
+            for stream in tivplay[kind]
         ]
         for kind in KINDS
     }))
@@ -408,21 +472,24 @@ def refresh():
     current_feeds = {}
     upgrade_hosts = set(config.get("live_https_upgrade_hosts", []))
     sources = config["sources"]
-    searches = [
-        source | {"search_title": title, "pages": 3, "limit": 120, "per_channel": 2}
-        for title in config.get("vod_search_titles", [])
-        for source in sources if source["format"] == "apple-cms"
-    ]
     now = datetime.now().astimezone()
+    stamp = now.isoformat(timespec="seconds")
     catalogue_path = ROOT / "catalog.json"
-    previous_vod = {}
-    if catalogue_path.exists():
-        for entry in json.loads(catalogue_path.read_text(encoding="utf-8"))["vod"]:
-            verified_at = entry.get("verified_at")
-            if verified_at and now - datetime.fromisoformat(verified_at) <= VOD_VERIFICATION_MAX_AGE:
-                previous_vod[entry["url"]] = verified_at
+    progress_path = ROOT / "vod-progress.json"
+    progress = json.loads(progress_path.read_text(encoding="utf-8")) if progress_path.exists() else {}
+    previous = json.loads(catalogue_path.read_text(encoding="utf-8"))["vod"] if catalogue_path.exists() else []
+    vod_sources = {source["name"]: source for source in sources if source["format"] == "apple-cms"}
+    archive = {
+        stream.url: stream for stream in map(lambda entry: Stream(**entry), previous)
+        if stream.source in vod_sources and mainland_vod(stream.area, stream.group)
+        and tivplay_compatible(stream) and approved_stream(stream, aliases) is not None
+    }
     with ThreadPoolExecutor(max_workers=config["workers"]) as executor:
-        downloads = [(source, executor.submit(collect, source)) for source in searches + sources]
+        downloads = [(source, executor.submit(collect, source)) for source in sources if source["kind"] == "live"]
+        vod_downloads = {
+            name: executor.submit(collect_cms, source, progress.get(name, {}), set(archive), config["vod_probe_per_source"])
+            for name, source in vod_sources.items()
+        }
         for source, download in downloads:
             key = json.dumps(source, ensure_ascii=False, sort_keys=True)
             try:
@@ -430,8 +497,7 @@ def refresh():
             except (OSError, ValueError, KeyError, TypeError) as error:
                 cached = previous_feeds.get(key)
                 usable = bool(cached and now - datetime.fromisoformat(cached["fetched_at"]) <= FEED_CACHE_MAX_AGE)
-                label = f'{source["name"]} · {source["search_title"]}' if "search_title" in source else source["name"]
-                feed_errors.append({"source": label, "error": str(error), "used_cache": usable})
+                feed_errors.append({"source": source["name"], "error": str(error), "used_cache": usable})
                 if not usable:
                     continue
                 current_feeds[key] = cached
@@ -457,6 +523,19 @@ def refresh():
                 accepted += 1
                 if accepted >= source.get("limit", 100):
                     break
+        for name, download in vod_downloads.items():
+            try:
+                entries, progress[name], errors = download.result()
+            except (OSError, ValueError, KeyError, TypeError) as error:
+                feed_errors.append({"source": name, "error": str(error), "used_cache": False})
+                continue
+            for error in errors:
+                feed_errors.append({"source": name, "error": error, "used_cache": False})
+            for stream in entries:
+                candidates.setdefault(("vod", stream.url), stream)
+        oldest = sorted(archive.values(), key=lambda stream: stream.checked_at or stream.verified_at)
+        for stream in oldest[:config["vod_recheck_per_run"]]:
+            candidates.setdefault(("vod", stream.url), stream)
         write_atomic(cache_path, json_text(current_feeds))
         checks = [
             (stream, executor.submit(probe, stream, ffmpeg, config["timeout_seconds"]))
@@ -474,12 +553,16 @@ def refresh():
             continue
         if stream.kind == "vod":
             if status == "ok":
-                stream = replace(stream, verified_at=now.isoformat(timespec="seconds"))
-            elif stream.url in previous_vod and status not in {"http_404", "http_410"}:
-                stream = replace(stream, verified_at=previous_vod[stream.url])
-                retained_vod += 1
-            else:
-                continue
+                archive[stream.url] = replace(stream, verified_at=stamp, checked_at=stamp)
+            elif stream.url in archive:
+                last_success = stream.verified_at
+                expired = not last_success or now - datetime.fromisoformat(last_success) > VOD_VERIFICATION_MAX_AGE
+                if status in {"http_404", "http_410"} or expired:
+                    archive.pop(stream.url)
+                else:
+                    archive[stream.url] = replace(stream, checked_at=stamp)
+                    retained_vod += 1
+            continue
         elif status != "ok":
             continue
         if stream.kind == "live":
@@ -488,12 +571,14 @@ def refresh():
             per_channel[stream.name] += 1
         catalogue[stream.kind].append(stream)
     catalogue["live"].sort(key=lambda stream: order[stream.name])
+    catalogue["vod"] = list(archive.values())
     tivplay_counts = {
-        kind: sum(tivplay_compatible(stream) for stream in catalogue[kind]) for kind in KINDS
+        kind: len(streams) for kind, streams in tivplay_entries(catalogue).items()
     }
     ready = all(tivplay_counts.values())
     if ready:
         write_catalogue(catalogue)
+        write_atomic(progress_path, json_text(progress))
     finished_at = datetime.now().astimezone()
     if ready:
         update_readme(finished_at)
