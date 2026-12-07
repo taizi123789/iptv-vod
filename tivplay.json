@@ -565,6 +565,12 @@
       "tvg_id": "重庆卫视"
     },
     {
+      "name": "四川卫视",
+      "url": "https://cdn6.bkpcp.top/tl/tuiliu.php?id=scws",
+      "group": "卫视频道",
+      "tvg_id": "四川卫视"
+    },
+    {
       "name": "贵州卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8",
       "group": "卫视频道",
@@ -653,6 +659,12 @@
       "url": "https://live.wjyanghu.com/live/CH1.m3u8",
       "group": "卫视频道",
       "tvg_id": "新疆卫视"
+    },
+    {
+      "name": "深圳卫视",
+      "url": "https://cdn6.bkpcp.top/tl/tuiliu.php?id=szws",
+      "group": "卫视频道",
+      "tvg_id": "深圳卫视"
     },
     {
       "name": "东南卫视",
@@ -5988,18 +6000,6 @@
       "name": "名侦探学院第十季 第1期",
       "url": "https://v.gsuus.com/play/en5GRJld/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "当家爸爸的聚会2 第20261111期",
-      "url": "https://vod.ffzy-bofang.com/20261111/4723_53420bd6/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "文成传奇 第06集",
-      "url": "https://super.ffzy-online6.com/20261121/46132_3f54048b/index.m3u8",
-      "group": "国产剧",
       "tvg_id": ""
     }
   ]

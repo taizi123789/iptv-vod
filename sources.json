@@ -93,6 +93,24 @@
       "per_channel": 5
     },
     {
+      "name": "bang359｜四川与深圳卫视",
+      "kind": "live",
+      "format": "iptv-txt",
+      "url": "https://raw.githubusercontent.com/bang359/dsj/HEAD/dsj.txt",
+      "match": ["四川卫视", "深圳卫视"],
+      "channels": ["四川卫视", "深圳卫视"],
+      "https_only": true,
+      "per_channel": 4
+    },
+    {
+      "name": "康巴卫视",
+      "kind": "live",
+      "format": "direct",
+      "url": "http://110.185.237.164:8888/hls/30/index.m3u8",
+      "group": "CCSH｜康巴卫视",
+      "channels": ["康巴卫视"]
+    },
+    {
       "name": "Guovin｜IPv4",
       "kind": "live",
       "format": "m3u",
@@ -334,6 +352,7 @@
     "ali-vl.cztv.com",
     "ali-xwl.cztv.com",
     "bp-resource-dfl.bestv.cn",
+    "cdn6.bkpcp.top",
     "cdn5.163189.xyz",
     "english-livetx.cgtn.com",
     "espanol-liveali.cgtn.com",

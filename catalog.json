@@ -2083,6 +2083,19 @@
     {
       "kind": "live",
       "name": "四川卫视",
+      "url": "https://cdn6.bkpcp.top/tl/tuiliu.php?id=scws",
+      "source": "bang359｜四川与深圳卫视",
+      "tvg_id": "四川卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-07T11:05:42+08:00",
+      "area": "",
+      "checked_at": "2026-12-07T11:05:42+08:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "四川卫视",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd",
       "source": "Guovin｜IPv4",
       "tvg_id": "四川卫视",
@@ -2421,6 +2434,19 @@
     {
       "kind": "live",
       "name": "深圳卫视",
+      "url": "https://cdn6.bkpcp.top/tl/tuiliu.php?id=szws",
+      "source": "bang359｜四川与深圳卫视",
+      "tvg_id": "深圳卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-07T11:05:42+08:00",
+      "area": "",
+      "checked_at": "2026-12-07T11:05:42+08:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "深圳卫视",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd",
       "source": "Guovin｜IPv4",
       "tvg_id": "深圳卫视",
@@ -2663,6 +2689,19 @@
       "verified_at": "2026-12-07T02:54:26+00:00",
       "area": "",
       "checked_at": "2026-12-07T02:54:26+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "康巴卫视",
+      "url": "http://110.185.237.164:8888/hls/30/index.m3u8",
+      "source": "CCSH｜康巴卫视",
+      "tvg_id": "康巴卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-07T11:05:42+08:00",
+      "area": "",
+      "checked_at": "2026-12-07T11:05:42+08:00",
       "title": ""
     },
     {

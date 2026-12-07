@@ -160,6 +160,7 @@ CGTN 阿语,https://0472.org/hls/cgtna.m3u8
 重庆卫视,https://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=chongqing&videoTVChannel=chongqing&P2PChannelID=pd://cctv_p2p_hdchongqing&tai=chongqing&VideoName=chongqing&channelID=chongqing
 重庆卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd
 重庆卫视,http://107.150.60.122/live/cqwshd.m3u8
+四川卫视,https://cdn6.bkpcp.top/tl/tuiliu.php?id=scws
 四川卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd
 四川卫视,http://204.12.221.218:8181/3m1080p/scws.m3u8
 贵州卫视,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
@@ -186,6 +187,7 @@ CGTN 阿语,https://0472.org/hls/cgtna.m3u8
 新疆卫视,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8
 新疆卫视,https://live.wjyanghu.com/live/CH1.m3u8
 新疆卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xjws
+深圳卫视,https://cdn6.bkpcp.top/tl/tuiliu.php?id=szws
 深圳卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd
 深圳卫视,http://107.150.60.122/live/szwshd.m3u8
 东南卫视,https://live.zohi.tv/video/s10001-fztv-3/index.m3u8
@@ -205,6 +207,7 @@ CGTN 阿语,https://0472.org/hls/cgtna.m3u8
 兵团卫视,https://gslbmgsplive.miguvideo.com/migu/kailu/btws/51/20250804/index.m3u8?msisdn=b759031a7fb0b637da72d2a7dead196c&mdspid=&spid=600697&netType=0&sid=5910022192&pid=2028597139&timestamp=20261207085046&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956923145&ParentNodeID=-99&assertID=5910022192&client_ip=8.142.213.0&SecurityKey=20261207085046&promotionId=&mvid=5900006716&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1a3e34bffd33fe63d66eedd107de4919&ddCalcu=911av93a4ede3ad47b0f1fddd3e3ef6e66d3&sv=10004&ct=android
 安多卫视,https://play.kankanlive.com/live/1711956137852982.m3u8
 安多卫视,http://play.kankanlive.com/live/1711956137852982.m3u8
+康巴卫视,http://110.185.237.164:8888/hls/30/index.m3u8
 海峡卫视,https://cdn5.163189.xyz/163189/hxws
 海峡卫视,https://10.fast.hidns.vip/163189/hxws/
 海峡卫视,https://r.jdshipin.com/WtYt3
