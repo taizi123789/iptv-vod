@@ -128,12 +128,6 @@
     },
     {
       "name": "CCTV-13",
-      "url": "https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8",
-      "group": "央视频道",
-      "tvg_id": "CCTV-13"
-    },
-    {
-      "name": "CCTV-13",
       "url": "https://10.fast.hidns.vip/163189/cctv13/",
       "group": "央视频道",
       "tvg_id": "CCTV-13"
@@ -257,12 +251,6 @@
       "url": "https://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
       "group": "卫视频道",
       "tvg_id": "内蒙古卫视"
-    },
-    {
-      "name": "黑龙江卫视",
-      "url": "https://epg.pw/stream/c6c1262d0b35e59eac22bf513395f00f8b60cc5eab41f598412cdf8269312f32.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "黑龙江卫视"
     },
     {
       "name": "东方卫视",
@@ -505,12 +493,6 @@
       "tvg_id": "中国蓝新闻"
     },
     {
-      "name": "义乌新闻综合",
-      "url": "https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_1796.m3u8?auth_key=4830573978-0-0-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine",
-      "group": "地方频道",
-      "tvg_id": "义乌新闻综合"
-    },
-    {
       "name": "上虞新闻综合",
       "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8",
       "group": "地方频道",
@@ -567,6 +549,12 @@
     {
       "name": "东莞新闻综合",
       "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
+      "group": "地方频道",
+      "tvg_id": "东莞新闻综合"
+    },
+    {
+      "name": "东莞新闻综合",
+      "url": "https://stream.sun0769.com/dgrtv1/mp4tv1/index.m3u8",
       "group": "地方频道",
       "tvg_id": "东莞新闻综合"
     },
@@ -5481,6 +5469,12 @@
       "tvg_id": ""
     },
     {
+      "name": "普法剧场 20260729期",
+      "url": "https://vod.ffzy-bofang.com/20260729/1367_a223c6b3/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "守护解放西·探案季 第05集",
       "url": "https://svip.feifei-play.com/20260327/40430_f9990943/index.m3u8",
       "group": "记录片",
@@ -6000,6 +5994,12 @@
       "name": "731实录：日本731部队新罪证披露 第06集",
       "url": "https://vod.ffzy-plays50.com/20260629/69240_1296c16d/index.m3u8",
       "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "灵武大陆 第06集",
+      "url": "https://vip.ffzy-plays.com/20240802/30930_b9be7a79/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     }
   ]
