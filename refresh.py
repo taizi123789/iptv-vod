@@ -559,8 +559,12 @@ def refresh():
     catalogue = {kind: [] for kind in KINDS}
     per_channel = Counter()
     retained_vod = 0
+    preferred_sources = config.get("live_preferred_sources", {})
     for stream, status in sorted(
-        checked, key=lambda result: result[0].kind == "live" and not tivplay_compatible(result[0])
+        checked, key=lambda result: (
+            result[0].kind == "live" and not tivplay_compatible(result[0]),
+            result[0].source != preferred_sources.get(result[0].name, result[0].source),
+        )
     ):
         if approved_stream(stream, aliases) is None:
             continue

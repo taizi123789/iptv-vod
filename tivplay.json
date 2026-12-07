@@ -2,13 +2,13 @@
   "live": [
     {
       "name": "CCTV-1",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/1200/index.m3u8?msisdn=21cd1289a59000aa46b8fd3bc7dae1b9&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261207085031&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=39.103.155.149&SecurityKey=20261207085031&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ed21cb4e24ea3d0200e55d09631aac61&ddCalcu=1e6dvc2aa1yaca1b346e9204de5a53ed0002&sv=10004&ct=android",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8",
       "group": "央视频道",
       "tvg_id": "CCTV-1"
     },
     {
       "name": "CCTV-1",
-      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/1200/index.m3u8?msisdn=21cd1289a59000aa46b8fd3bc7dae1b9&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261207085031&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=39.103.155.149&SecurityKey=20261207085031&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ed21cb4e24ea3d0200e55d09631aac61&ddCalcu=1e6dvc2aa1yaca1b346e9204de5a53ed0002&sv=10004&ct=android",
       "group": "央视频道",
       "tvg_id": "CCTV-1"
     },
@@ -62,13 +62,13 @@
     },
     {
       "name": "CCTV-6",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv6hd/2000/index.m3u8?msisdn=7a895c20cb3637b081da8e229fee7f0b&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261207085032&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=39.103.155.149&SecurityKey=20261207085032&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=bbcea7d57e9c9461d6ecef51dc3f67a7&ddCalcu=7babv7ca6ebfaa37cdd5175ef9ecc9e466d1&sv=10004&ct=android",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8",
       "group": "央视频道",
       "tvg_id": "CCTV-6"
     },
     {
       "name": "CCTV-6",
-      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv6hd/2000/index.m3u8?msisdn=7a895c20cb3637b081da8e229fee7f0b&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261207085032&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=39.103.155.149&SecurityKey=20261207085032&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=bbcea7d57e9c9461d6ecef51dc3f67a7&ddCalcu=7babv7ca6ebfaa37cdd5175ef9ecc9e466d1&sv=10004&ct=android",
       "group": "央视频道",
       "tvg_id": "CCTV-6"
     },
@@ -92,13 +92,13 @@
     },
     {
       "name": "CCTV-10",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv10hd/2000/index.m3u8?msisdn=6b8d8a3ad507734aca9f37d231fc84b4&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261207085034&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=8.142.213.0&SecurityKey=20261207085034&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=006653ae7ce545bd90855bf0c0b34da9&ddCalcu=90a0vd6a46y35ab30ace07fcbe5554850b9d&sv=10004&ct=android",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8",
       "group": "央视频道",
       "tvg_id": "CCTV-10"
     },
     {
       "name": "CCTV-10",
-      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv10hd/2000/index.m3u8?msisdn=6b8d8a3ad507734aca9f37d231fc84b4&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261207085034&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=8.142.213.0&SecurityKey=20261207085034&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=006653ae7ce545bd90855bf0c0b34da9&ddCalcu=90a0vd6a46y35ab30ace07fcbe5554850b9d&sv=10004&ct=android",
       "group": "央视频道",
       "tvg_id": "CCTV-10"
     },

@@ -2,13 +2,13 @@
 
 国内电视直播与大陆影视点播。TivPlay 使用仓库首页地址 `https://github.com/taizi123789/iptv-vod`。在「按来源查看」打开 `iptv-vod` 的导入清单，央视、卫视、地方及港澳台直播分组在影视点播前面。
 
-**更新时间** 2026-12-07 10:13:07（北京时间）
+**更新时间** 2026-12-07 10:23:13（北京时间）
 
 ## 订阅
 
 | 格式 | 订阅地址 | 内容 |
 | --- | --- | --- |
-| 仓库导入 | [tivplay.m3u](https://ghfast.top/https://raw.githubusercontent.com/taizi123789/iptv-vod/main/tivplay.m3u) | 直播排在点播前，供 TivPlay 自动扫描 |
+| 仓库导入 | [tivplay.m3u](https://ghfast.top/https://raw.githubusercontent.com/taizi123789/iptv-vod/main/tivplay.m3u) · [备用](https://fastly.jsdelivr.net/gh/taizi123789/iptv-vod@main/tivplay.m3u) | 直播排在点播前，供 TivPlay 自动扫描 |
 | 直播 M3U | [live.m3u](https://raw.githubusercontent.com/taizi123789/iptv-vod/main/live.m3u) | 央视、卫视、地方和港澳台频道 |
 | 完整点播 M3U | [vod.m3u](https://raw.githubusercontent.com/taizi123789/iptv-vod/main/vod.m3u) | 所有已收录的大陆剧集、电影、综艺、动画等 |
 | 直播 TXT | [live.txt](https://raw.githubusercontent.com/taizi123789/iptv-vod/main/live.txt) | 与直播 M3U 相同的频道和线路，使用 `#genre#` 分组 |

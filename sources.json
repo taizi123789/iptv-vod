@@ -270,6 +270,11 @@
     }
   ],
   "live_routes_per_channel": 5,
+  "live_preferred_sources": {
+    "CCTV-1": "best-fan｜央视候选",
+    "CCTV-6": "TV1｜央视体育和电影",
+    "CCTV-10": "best-fan｜央视候选"
+  },
   "live_https_upgrade_hosts": [
     "ali-m-l.cztv.com",
     "ali-vl.cztv.com",
