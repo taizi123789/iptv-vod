@@ -31,12 +31,6 @@
       "tvg_id": "CCTV-2"
     },
     {
-      "name": "CCTV-3",
-      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv3",
-      "group": "央视频道",
-      "tvg_id": "CCTV-3"
-    },
-    {
       "name": "CCTV-4",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8",
       "group": "央视频道",
@@ -398,12 +392,6 @@
     },
     {
       "name": "浙江卫视",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "浙江卫视"
-    },
-    {
-      "name": "浙江卫视",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
@@ -411,6 +399,12 @@
     {
       "name": "浙江卫视",
       "url": "https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "浙江卫视"
+    },
+    {
+      "name": "浙江卫视",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
@@ -470,13 +464,19 @@
     },
     {
       "name": "河南卫视",
-      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=6603fb47ed14e5a3ecfd6b22af7724a0&wsTime=1796627008",
+      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=bd64a9542e9439f0b5a79931a435bb61&wsTime=1796634234",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
     },
     {
       "name": "河南卫视",
       "url": "https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=985ebb910dd1e9ad9603ffd7670bd155&wsTime=1791183481",
+      "group": "卫视频道",
+      "tvg_id": "河南卫视"
+    },
+    {
+      "name": "河南卫视",
+      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=6603fb47ed14e5a3ecfd6b22af7724a0&wsTime=1796627008",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
     },
@@ -793,8 +793,20 @@
       "tvg_id": "浙江新闻"
     },
     {
+      "name": "浙江新闻",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "浙江新闻"
+    },
+    {
       "name": "浙江少儿",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "浙江少儿"
+    },
+    {
+      "name": "浙江少儿",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江少儿"
     },
@@ -807,6 +819,12 @@
     {
       "name": "浙江国际",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "浙江国际"
+    },
+    {
+      "name": "浙江国际",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江国际"
     },
@@ -847,6 +865,12 @@
       "tvg_id": "浙江经济生活"
     },
     {
+      "name": "浙江经济生活",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "浙江经济生活"
+    },
+    {
       "name": "浙江教科影院",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
       "group": "地方频道",
@@ -871,10 +895,22 @@
       "tvg_id": "浙江民生休闲"
     },
     {
+      "name": "浙江民生休闲",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "浙江民生休闲"
+    },
+    {
       "name": "中国蓝新闻",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8",
       "group": "地方频道",
       "tvg_id": "中国蓝新闻"
+    },
+    {
+      "name": "义乌新闻综合",
+      "url": "https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_1796.m3u8?auth_key=4830573978-0-0-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine",
+      "group": "地方频道",
+      "tvg_id": "义乌新闻综合"
     },
     {
       "name": "上虞新闻综合",
@@ -1007,12 +1043,6 @@
       "url": "https://cdn5.163189.xyz/live/rthk32/stream.m3u8",
       "group": "港澳台频道",
       "tvg_id": "香港电台 32"
-    },
-    {
-      "name": "人间卫视",
-      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
-      "group": "港澳台频道",
-      "tvg_id": "人间卫视"
     }
   ],
   "vod": [
@@ -3045,6 +3075,18 @@
       "tvg_id": ""
     },
     {
+      "name": "日落时分说爱你2 第20261202期",
+      "url": "https://vod.ffzy-bofang.com/20261202/5380_b3dd760e/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "有你的恋歌第三季 第20261116期下",
+      "url": "https://vod.ffzy-bofang.com/20261116/4876_77bdfcff/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "走马上任 第02集",
       "url": "https://super.ffzy-online6.com/20261102/44637_e5218ff8/index.m3u8",
       "group": "国产剧",
@@ -4101,6 +4143,18 @@
       "tvg_id": ""
     },
     {
+      "name": "日落时分说爱你2 第20261113期",
+      "url": "https://vod.ffzy-bofang.com/20261116/4877_b71155d9/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "有你的恋歌第三季 第20261012期先导片",
+      "url": "https://vod.ffzy-bofang.com/20261012/3870_c255c052/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "走马上任 第03集",
       "url": "https://super.ffzy-online6.com/20261102/44638_0bbeb62d/index.m3u8",
       "group": "国产剧",
@@ -4145,6 +4199,12 @@
     {
       "name": "家乡美食大赛 第20260823期",
       "url": "https://vod.ffzy-bofang.com/20260823/2342_2321994d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "哈哈哈哈哈特别篇 第20261207期",
+      "url": "https://vod.ffzy-bofang.com/20261207/5547_80f2f159/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -4734,6 +4794,18 @@
       "name": "天真一代第一季 第3集",
       "url": "https://v.gsuus.com/play/aKrQKjre/index.m3u8",
       "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "日落时分说爱你2 第20261116期",
+      "url": "https://vod.ffzy-bofang.com/20261116/4878_aa108f56/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "有你的恋歌第三季 第20261012期上",
+      "url": "https://vod.ffzy-bofang.com/20261012/3868_70162fe6/index.m3u8",
+      "group": "大陆综艺",
       "tvg_id": ""
     },
     {
@@ -5331,6 +5403,18 @@
       "tvg_id": ""
     },
     {
+      "name": "日落时分说爱你2 第20261117期",
+      "url": "https://vod.ffzy-bofang.com/20261117/4904_d5036c64/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "有你的恋歌第三季 第20261012期下",
+      "url": "https://vod.ffzy-bofang.com/20261012/3869_2c620a8c/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "走马上任 第05集",
       "url": "https://super.ffzy-online6.com/20261102/44685_742ac6b5/index.m3u8",
       "group": "国产剧",
@@ -5907,99 +5991,15 @@
       "tvg_id": ""
     },
     {
-      "name": "走马上任 第06集",
-      "url": "https://super.ffzy-online6.com/20261103/44712_ec4a6c0d/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "繁花 第06集",
-      "url": "https://vod.feifei-kan.com/20231228/22764_fe300eda/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "第五名发家 第06集",
-      "url": "https://svip.feifei-play.com/20261202/48245_e9b960bc/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "不为人知的故事 第06集",
-      "url": "https://svip.feifei-play.com/20261127/48038_3188907d/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "你好，我是警察 第2集",
-      "url": "https://v.gsuus.com/play/bkR635Xa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "从邪恶中拯救我2026 第06集",
-      "url": "https://super.ffzy-online6.com/20261201/46980_fe2e9cb2/index.m3u8",
-      "group": "国产剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "听，谁在唱歌2 第20261028期",
-      "url": "https://vod.ffzy-bofang.com/20261028/4320_e0640c93/index.m3u8",
+      "name": "日落时分说爱你2 第20261118期",
+      "url": "https://vod.ffzy-bofang.com/20261118/4930_aba22f74/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
     {
-      "name": "家乡美食大赛 第20260913期",
-      "url": "https://vod.ffzy-bofang.com/20260913/3096_60792d85/index.m3u8",
+      "name": "有你的恋歌第三季 第20261019期上",
+      "url": "https://vod.ffzy-bofang.com/20261019/4079_9c9f1366/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "现在就出发第四季 第20261012期",
-      "url": "https://vod.ffzy-bofang.com/20261013/3897_b957d475/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "好好生活 第2期",
-      "url": "https://v.gsuus.com/play/e1wV88jb/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "打歌2026 第20260926期",
-      "url": "https://vod.ffzy-bofang.com/20260926/3444_758be1f9/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "我家那闺女2026 第1期",
-      "url": "https://v.gsuus.com/play/epY2VEma/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "快乐老家2 第20261201期",
-      "url": "https://vod.ffzy-bofang.com/20261201/5356_7ec0dbee/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "名侦探学院第十季 第1期",
-      "url": "https://v.gsuus.com/play/en5GRJld/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "当家爸爸的聚会2 第20261111期",
-      "url": "https://vod.ffzy-bofang.com/20261111/4723_53420bd6/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "文成传奇 第06集",
-      "url": "https://super.ffzy-online6.com/20261121/46132_3f54048b/index.m3u8",
-      "group": "国产剧",
       "tvg_id": ""
     }
   ]
