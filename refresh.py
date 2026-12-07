@@ -32,6 +32,7 @@ BEIJING_TIME = timezone(timedelta(hours=8))
 MAX_FEED_BYTES = 4 * 1024 * 1024
 FEED_CACHE_MAX_AGE = timedelta(days=7)
 VOD_VERIFICATION_MAX_AGE = timedelta(days=7)
+LIVE_VERIFICATION_MAX_AGE = timedelta(hours=48)
 TIVPLAY_IMPORT_LIMIT = 1_000
 MAINLAND_GROUPS = {
     "国产剧", "大陆剧", "国产电视剧", "中国大陆剧", "大陆综艺", "中国综艺", "国产综艺",
@@ -98,7 +99,7 @@ def approved_stream(stream, aliases):
         return None
     if stream.kind == "vod":
         return stream
-    match = aliases.get(channel_key(stream.name))
+    match = aliases.get(channel_key(stream.name)) or aliases.get(channel_key(stream.tvg_id))
     if match is None:
         return None
     group, name = match
@@ -477,10 +478,18 @@ def refresh():
     catalogue_path = ROOT / "catalog.json"
     progress_path = ROOT / "vod-progress.json"
     progress = json.loads(progress_path.read_text(encoding="utf-8")) if progress_path.exists() else {}
-    previous = json.loads(catalogue_path.read_text(encoding="utf-8"))["vod"] if catalogue_path.exists() else []
+    previous = json.loads(catalogue_path.read_text(encoding="utf-8")) if catalogue_path.exists() else {"live": [], "vod": []}
+    live_sources = {source["name"]: source for source in sources if source["kind"] == "live"}
+    recent_live = {
+        stream.url: stream for stream in map(lambda entry: Stream(**entry), previous["live"])
+        if stream.source in live_sources and live_sources[stream.source].get("channels")
+        and stream.name in live_sources[stream.source]["channels"]
+        and stream.verified_at and now - datetime.fromisoformat(stream.verified_at) <= LIVE_VERIFICATION_MAX_AGE
+        and tivplay_compatible(stream) and approved_stream(stream, aliases) is not None
+    }
     vod_sources = {source["name"]: source for source in sources if source["format"] == "apple-cms"}
     archive = {
-        stream.url: stream for stream in map(lambda entry: Stream(**entry), previous)
+        stream.url: stream for stream in map(lambda entry: Stream(**entry), previous["vod"])
         if stream.source in vod_sources and mainland_vod(stream.area, stream.group)
         and tivplay_compatible(stream) and approved_stream(stream, aliases) is not None
     }
@@ -513,6 +522,8 @@ def refresh():
                 stream = approved_stream(entry, aliases)
                 if stream is None:
                     continue
+                if source.get("channels") and stream.name not in source["channels"]:
+                    continue
                 if source.get("https_only") and not tivplay_compatible(stream):
                     continue
                 key = (stream.kind, stream.url)
@@ -536,6 +547,8 @@ def refresh():
         oldest = sorted(archive.values(), key=lambda stream: stream.checked_at or stream.verified_at)
         for stream in oldest[:config["vod_recheck_per_run"]]:
             candidates.setdefault(("vod", stream.url), stream)
+        for stream in recent_live.values():
+            candidates.setdefault(("live", stream.url), stream)
         write_atomic(cache_path, json_text(current_feeds))
         checks = [
             (stream, executor.submit(probe, stream, ffmpeg, config["timeout_seconds"]))
@@ -563,7 +576,11 @@ def refresh():
                     archive[stream.url] = replace(stream, checked_at=stamp)
                     retained_vod += 1
             continue
-        elif status != "ok":
+        elif status == "ok":
+            stream = replace(stream, verified_at=stamp, checked_at=stamp)
+        elif stream.url in recent_live and status not in {"http_404", "http_410"}:
+            stream = replace(recent_live[stream.url], checked_at=stamp)
+        else:
             continue
         if stream.kind == "live":
             if per_channel[stream.name] >= config.get("live_routes_per_channel", 5):

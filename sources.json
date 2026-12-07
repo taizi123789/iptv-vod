@@ -3,6 +3,42 @@
   "timeout_seconds": 21,
   "sources": [
     {
+      "name": "lemonTV｜央视",
+      "kind": "live",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/jia070310/lemonTV/main/iptv-fe.m3u",
+      "channels": ["CCTV-1", "CCTV-5", "CCTV-6", "CCTV-8", "CCTV-10", "CCTV-15"],
+      "https_only": true,
+      "per_channel": 3
+    },
+    {
+      "name": "best-fan｜央视候选",
+      "kind": "live",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv.m3u8",
+      "channels": ["CCTV-1", "CCTV-5", "CCTV-6", "CCTV-8", "CCTV-10", "CCTV-15"],
+      "https_only": true,
+      "per_channel": 5
+    },
+    {
+      "name": "4yt1k｜央视体育",
+      "kind": "live",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/4yt1k/m3u-autoupdate/master/output/result.m3u",
+      "channels": ["CCTV-5"],
+      "https_only": true,
+      "per_channel": 4
+    },
+    {
+      "name": "TV1｜央视体育和电影",
+      "kind": "live",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/xiongjian83/TV1/master/output/result.m3u",
+      "channels": ["CCTV-5", "CCTV-6"],
+      "https_only": true,
+      "per_channel": 4
+    },
+    {
       "name": "Guovin｜IPv4",
       "kind": "live",
       "format": "m3u",
@@ -241,12 +277,14 @@
     "english-livetx.cgtn.com",
     "espanol-liveali.cgtn.com",
     "event.pull.hebtv.com",
+    "gslbmgsplive.miguvideo.com",
     "hlsal-ldvt.qing.mgtv.com",
     "l.cztvcloud.com",
     "live.zohi.tv",
     "m3u8.channel.wsrtv.com.cn",
     "nklive.nbs.cn",
     "play.kankanlive.com",
+    "shangyan-livod-cdn.cmsrict.com",
     "tencentplay.gztv.com",
     "tvfile.jyrmt.cn"
   ],
