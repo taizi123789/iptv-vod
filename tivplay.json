@@ -25,8 +25,20 @@
       "tvg_id": "CCTV-2"
     },
     {
+      "name": "CCTV-3",
+      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv3",
+      "group": "央视频道",
+      "tvg_id": "CCTV-3"
+    },
+    {
       "name": "CCTV-4",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8",
+      "group": "央视频道",
+      "tvg_id": "CCTV-4"
+    },
+    {
+      "name": "CCTV-4",
+      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv4",
       "group": "央视频道",
       "tvg_id": "CCTV-4"
     },
@@ -55,6 +67,12 @@
       "tvg_id": "CCTV-7"
     },
     {
+      "name": "CCTV-7",
+      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv7",
+      "group": "央视频道",
+      "tvg_id": "CCTV-7"
+    },
+    {
       "name": "CCTV-10",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8",
       "group": "央视频道",
@@ -65,6 +83,18 @@
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
       "group": "央视频道",
       "tvg_id": "CCTV-11"
+    },
+    {
+      "name": "CCTV-11",
+      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv11",
+      "group": "央视频道",
+      "tvg_id": "CCTV-11"
+    },
+    {
+      "name": "CCTV-12",
+      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv12",
+      "group": "央视频道",
+      "tvg_id": "CCTV-12"
     },
     {
       "name": "CCTV-13",
@@ -116,13 +146,19 @@
     },
     {
       "name": "CCTV-16",
-      "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709272.m3u8",
+      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv16",
       "group": "央视频道",
       "tvg_id": "CCTV-16"
     },
     {
       "name": "CCTV-17",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8",
+      "group": "央视频道",
+      "tvg_id": "CCTV-17"
+    },
+    {
+      "name": "CCTV-17",
+      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv17",
       "group": "央视频道",
       "tvg_id": "CCTV-17"
     },
@@ -159,12 +195,6 @@
     {
       "name": "CGTN 纪录",
       "url": "https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8",
-      "group": "央视频道",
-      "tvg_id": "CGTN 纪录"
-    },
-    {
-      "name": "CGTN 纪录",
-      "url": "https://0472.org/hls/cgtnd.m3u8",
       "group": "央视频道",
       "tvg_id": "CGTN 纪录"
     },
@@ -332,13 +362,13 @@
     },
     {
       "name": "浙江卫视",
-      "url": "https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
     {
       "name": "浙江卫视",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+      "url": "https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
@@ -404,6 +434,12 @@
     },
     {
       "name": "河南卫视",
+      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=90f6ba74ea4005e9939f3023e8cbd13a&wsTime=1796857458",
+      "group": "卫视频道",
+      "tvg_id": "河南卫视"
+    },
+    {
+      "name": "河南卫视",
       "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=a6fa26a2a3ea42681f6c515f2a3c3a28&wsTime=1796799788",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
@@ -423,12 +459,6 @@
     {
       "name": "河南卫视",
       "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=5eaaad6152ada4126f45a57748eb31a1&wsTime=1796720601",
-      "group": "卫视频道",
-      "tvg_id": "河南卫视"
-    },
-    {
-      "name": "河南卫视",
-      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=6d783e465224c524e5ae74b9de08d0a0&wsTime=1796677423",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
     },
@@ -463,6 +493,12 @@
       "tvg_id": "大湾区卫视"
     },
     {
+      "name": "大湾区卫视",
+      "url": "https://ysp.lml1971.ccwu.cc/gd_dawanquweishi_haiwai/playlist.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "大湾区卫视"
+    },
+    {
       "name": "广西卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8",
       "group": "卫视频道",
@@ -489,6 +525,12 @@
     {
       "name": "海南卫视",
       "url": "https://my9.ltd/tv/migu/?pid=947472502",
+      "group": "卫视频道",
+      "tvg_id": "海南卫视"
+    },
+    {
+      "name": "海南卫视",
+      "url": "https://hainaniptv.pages.dev/play?id=13",
       "group": "卫视频道",
       "tvg_id": "海南卫视"
     },
@@ -739,20 +781,8 @@
       "tvg_id": "浙江新闻"
     },
     {
-      "name": "浙江新闻",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江新闻"
-    },
-    {
       "name": "浙江少儿",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江少儿"
-    },
-    {
-      "name": "浙江少儿",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江少儿"
     },
@@ -765,12 +795,6 @@
     {
       "name": "浙江国际",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江国际"
-    },
-    {
-      "name": "浙江国际",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江国际"
     },
@@ -811,12 +835,6 @@
       "tvg_id": "浙江经济生活"
     },
     {
-      "name": "浙江经济生活",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江经济生活"
-    },
-    {
       "name": "浙江教科影院",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
       "group": "地方频道",
@@ -841,22 +859,28 @@
       "tvg_id": "浙江民生休闲"
     },
     {
-      "name": "浙江民生休闲",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江民生休闲"
-    },
-    {
-      "name": "浙江民生休闲",
-      "url": "https://ali-xwl.cztv.com/live/channel061080Plxw.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江民生休闲"
-    },
-    {
       "name": "中国蓝新闻",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8",
       "group": "地方频道",
       "tvg_id": "中国蓝新闻"
+    },
+    {
+      "name": "义乌新闻综合",
+      "url": "https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_1796.m3u8?auth_key=4830573978-0-0-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine",
+      "group": "地方频道",
+      "tvg_id": "义乌新闻综合"
+    },
+    {
+      "name": "上虞新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "上虞新闻综合"
+    },
+    {
+      "name": "上虞新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed",
+      "group": "地方频道",
+      "tvg_id": "上虞新闻综合"
     },
     {
       "name": "萧山新闻综合",
@@ -865,10 +889,34 @@
       "tvg_id": "萧山新闻综合"
     },
     {
+      "name": "萧山新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed",
+      "group": "地方频道",
+      "tvg_id": "萧山新闻综合"
+    },
+    {
       "name": "嘉兴新闻综合",
       "url": "https://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
       "group": "地方频道",
       "tvg_id": "嘉兴新闻综合"
+    },
+    {
+      "name": "诸暨新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed",
+      "group": "地方频道",
+      "tvg_id": "诸暨新闻综合"
+    },
+    {
+      "name": "诸暨新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "诸暨新闻综合"
+    },
+    {
+      "name": "嵊州新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
+      "group": "地方频道",
+      "tvg_id": "嵊州新闻综合"
     },
     {
       "name": "东莞新闻综合",
@@ -881,12 +929,6 @@
       "url": "https://stream.sun0769.com/dgrtv1/mp4tv1/index.m3u8",
       "group": "地方频道",
       "tvg_id": "东莞新闻综合"
-    },
-    {
-      "name": "广东体育",
-      "url": "https://epg.pw/stream/7b470f9fc5c305db0c8622117b7b25ca00eb35ba3e93e865cf0ff9df5c736681.m3u8",
-      "group": "地方频道",
-      "tvg_id": "广东体育"
     },
     {
       "name": "广东体育",
@@ -955,28 +997,10 @@
       "tvg_id": "凤凰中文"
     },
     {
-      "name": "香港电台 31",
-      "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
-      "group": "港澳台频道",
-      "tvg_id": "香港电台 31"
-    },
-    {
       "name": "香港电台 32",
       "url": "https://cdn5.163189.xyz/live/rthk32/stream.m3u8",
       "group": "港澳台频道",
       "tvg_id": "香港电台 32"
-    },
-    {
-      "name": "台湾公共电视",
-      "url": "https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8",
-      "group": "港澳台频道",
-      "tvg_id": "台湾公共电视"
-    },
-    {
-      "name": "人间卫视",
-      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
-      "group": "港澳台频道",
-      "tvg_id": "人间卫视"
     }
   ],
   "vod": [
@@ -3035,6 +3059,18 @@
     {
       "name": "跟着书本去旅行 20240106",
       "url": "https://v.cdnlz18.com/20240107/8915_0ad635a8/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "爱的修学旅行第二季 第20261202期下",
+      "url": "https://vod.ffzy-bofang.com/20261202/5374_90610aa0/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "爱情保卫战 20240110",
+      "url": "https://v.cdnlz18.com/20240111/9118_cc1d7799/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -5964,42 +6000,6 @@
       "name": "731实录：日本731部队新罪证披露 第05集",
       "url": "https://vod.ffzy-plays50.com/20260629/69239_e5124d49/index.m3u8",
       "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "灵武大陆 第05集",
-      "url": "https://vip.ffzy-plays.com/20240731/30833_c2db41e3/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "20岁，离岸生长 第5集已完结",
-      "url": "https://v.gsuus.com/play/b68mKxNe/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "天真一代第一季 第5集",
-      "url": "https://v.gsuus.com/play/b4x9pEkb/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "日落时分说爱你2 第20261118期",
-      "url": "https://vod.ffzy-bofang.com/20261118/4930_aba22f74/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "有你的恋歌第三季 第20261019期上",
-      "url": "https://vod.ffzy-bofang.com/20261019/4079_9c9f1366/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "夏日的星星 第20261208期",
-      "url": "https://vod.ffzy-bofang.com/20261208/5580_a58337d1/index.m3u8",
-      "group": "大陆综艺",
       "tvg_id": ""
     }
   ]
