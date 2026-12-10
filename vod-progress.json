@@ -2,105 +2,105 @@
   "非凡资源": {
     "all": [
       7,
-      65
+      101
     ],
     "series": [
       1,
-      338
+      356
     ],
     "variety": [
       1,
-      348
+      374
+    ],
+    "animation": [
+      1,
+      340
+    ],
+    "action": [
+      15,
+      4
+    ],
+    "comedy": [
+      20,
+      14
+    ],
+    "romance": [
+      17,
+      0
+    ],
+    "science_fiction": [
+      35,
+      0
+    ],
+    "horror": [
+      31,
+      2
+    ],
+    "drama_films": [
+      15,
+      18
+    ],
+    "war": [
+      16,
+      18
+    ],
+    "short_series": [
+      1,
+      256
+    ],
+    "documentary": [
+      5,
+      42
+    ]
+  },
+  "光速资源": {
+    "all": [
+      7,
+      121
+    ],
+    "series": [
+      1,
+      352
+    ],
+    "variety": [
+      1,
+      313
     ],
     "animation": [
       1,
       322
     ],
     "action": [
-      14,
-      0
+      26,
+      9
     ],
     "comedy": [
-      19,
-      8
-    ],
-    "romance": [
-      14,
-      4
-    ],
-    "science_fiction": [
       32,
       0
     ],
-    "horror": [
-      29,
-      4
-    ],
-    "drama_films": [
-      14,
-      38
-    ],
-    "war": [
-      16,
-      0
-    ],
-    "short_series": [
-      1,
-      238
-    ],
-    "documentary": [
-      5,
-      24
-    ]
-  },
-  "光速资源": {
-    "all": [
-      7,
-      104
-    ],
-    "series": [
-      1,
-      335
-    ],
-    "variety": [
-      1,
-      296
-    ],
-    "animation": [
-      1,
-      305
-    ],
-    "action": [
-      24,
-      0
-    ],
-    "comedy": [
-      29,
-      5
-    ],
     "romance": [
-      20,
-      17
+      22,
+      0
     ],
     "science_fiction": [
-      34,
-      0
-    ],
-    "drama_films": [
-      24,
-      6
-    ],
-    "horror": [
       37,
       0
     ],
+    "drama_films": [
+      27,
+      0
+    ],
+    "horror": [
+      40,
+      0
+    ],
     "war": [
-      12,
-      16
+      13,
+      9
     ],
     "animated_films": [
-      32,
-      14
+      35,
+      0
     ],
     "short_series": [
       1,
@@ -108,13 +108,13 @@
     ],
     "documentary": [
       5,
-      51
+      68
     ]
   },
   "电影天堂资源": {
     "all": [
-      3,
-      1200
+      4,
+      240
     ]
   },
   "量子资源": {
@@ -126,7 +126,7 @@
   "素博资源": {
     "all": [
       9,
-      480
+      720
     ]
   }
 }
