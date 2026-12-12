@@ -8,9 +8,22 @@
       "tvg_id": "CCTV-1",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-1",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/1200/index.m3u8?msisdn=cce9bee9024554b0f3e4db57100c60c6&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261212105029&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=39.103.155.149&SecurityKey=20261212105029&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=69d4af940e724e96a5c5c6ca63bbb49d&ddCalcu=d699v4dab4ybaabf3964a0ce67c254ce59a6&sv=10004&ct=android",
+      "source": "lemonTV｜央视",
+      "tvg_id": "CCTV-1",
+      "group": "央视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -21,9 +34,9 @@
       "tvg_id": "CCTV-1",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -34,9 +47,9 @@
       "tvg_id": "CCTV-1",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -47,22 +60,22 @@
       "tvg_id": "CCTV-1",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
       "kind": "live",
-      "name": "CCTV-1",
-      "url": "http://173.208.212.130:8181/720p/cctv1.m3u8",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "CCTV-1",
+      "name": "CCTV-2",
+      "url": "https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8",
+      "source": "best-fan｜央视",
+      "tvg_id": "CCTV-2",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -73,9 +86,9 @@
       "tvg_id": "CCTV-2",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -86,9 +99,9 @@
       "tvg_id": "CCTV-2",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -99,9 +112,9 @@
       "tvg_id": "CCTV-2",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -112,22 +125,9 @@
       "tvg_id": "CCTV-3",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "CCTV-3",
-      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv3",
-      "source": "yy-niuma｜中国电视频道",
-      "tvg_id": "CCTV-3",
-      "group": "央视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -138,9 +138,9 @@
       "tvg_id": "CCTV-3",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -151,9 +151,9 @@
       "tvg_id": "CCTV-3",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -164,9 +164,9 @@
       "tvg_id": "CCTV-3",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -177,22 +177,9 @@
       "tvg_id": "CCTV-4",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "CCTV-4",
-      "url": "https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8",
-      "source": "best-fan｜央视",
-      "tvg_id": "CCTV-4",
-      "group": "央视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -203,9 +190,22 @@
       "tvg_id": "CCTV-4",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-4",
+      "url": "https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8",
+      "source": "yy-niuma｜中国电视频道",
+      "tvg_id": "CCTV-4",
+      "group": "央视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -216,9 +216,9 @@
       "tvg_id": "CCTV-4",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -229,9 +229,22 @@
       "tvg_id": "CCTV-4",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-5",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=63e9f13c1764a0c14e0fa7d2339c73f7&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261212105029&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=8.142.213.0&SecurityKey=20261212105029&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=58265d1aa40e70b4060515e13cbdbb28&ddCalcu=8528vb2ab6wd5abdc13a1ae4501e57006b04&sv=10004&ct=android",
+      "source": "lemonTV｜央视",
+      "tvg_id": "CCTV-5",
+      "group": "央视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -242,9 +255,9 @@
       "tvg_id": "CCTV-5",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -255,9 +268,9 @@
       "tvg_id": "CCTV-5",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -268,9 +281,22 @@
       "tvg_id": "CCTV-6",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-6",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv6hd/2000/index.m3u8?msisdn=f3d80d06750f302e91702d9dde9732f8&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261212105031&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=8.142.213.0&SecurityKey=20261212105031&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a02a076a4b1972748f2365a13c4047b8&ddCalcu=8ab0v72a4ab00a47c63a14ab51693722f784&sv=10004&ct=android",
+      "source": "lemonTV｜央视",
+      "tvg_id": "CCTV-6",
+      "group": "央视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -281,9 +307,9 @@
       "tvg_id": "CCTV-6",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -294,9 +320,9 @@
       "tvg_id": "CCTV-6",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -307,9 +333,9 @@
       "tvg_id": "CCTV-6",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -320,22 +346,9 @@
       "tvg_id": "CCTV-7",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "CCTV-7",
-      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv7",
-      "source": "yy-niuma｜中国电视频道",
-      "tvg_id": "CCTV-7",
-      "group": "央视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -346,9 +359,9 @@
       "tvg_id": "CCTV-7",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -359,9 +372,22 @@
       "tvg_id": "CCTV-7",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-8",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv8hd/2000/index.m3u8?msisdn=abd2b816374c97cf2d4860a1ab196357&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261212105031&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=8.142.213.0&SecurityKey=20261212105031&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8dc18b9f30a0816da15e7bd9b601d883&ddCalcu=388dv8cad1b18a0b69bf93d0ba70e85116ad&sv=10004&ct=android",
+      "source": "lemonTV｜央视",
+      "tvg_id": "CCTV-8",
+      "group": "央视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -372,9 +398,9 @@
       "tvg_id": "CCTV-8",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -385,9 +411,9 @@
       "tvg_id": "CCTV-8",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -398,9 +424,35 @@
       "tvg_id": "CCTV-8",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-9",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8",
+      "source": "best-fan｜央视",
+      "tvg_id": "CCTV-9",
+      "group": "央视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-9",
+      "url": "https://v4-702cae17a28d6e4f0c0002bba021d934.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=40e0365ee12acde026019378b3270eb0",
+      "source": "best-fan｜央视",
+      "tvg_id": "CCTV-9",
+      "group": "央视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -411,9 +463,9 @@
       "tvg_id": "CCTV-9",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -424,9 +476,9 @@
       "tvg_id": "CCTV-9",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -437,9 +489,9 @@
       "tvg_id": "CCTV-9",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -450,9 +502,22 @@
       "tvg_id": "CCTV-10",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-10",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv10hd/2000/index.m3u8?msisdn=d289cd55c06627a516bbbfc32e0c54b4&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261212105032&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=8.142.213.0&SecurityKey=20261212105032&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=84fe67ceeba028d949a940ec71120370&ddCalcu=0874v3fa0ey26a171c7eceeb0a4092a89d49&sv=10004&ct=android",
+      "source": "lemonTV｜央视",
+      "tvg_id": "CCTV-10",
+      "group": "央视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -463,9 +528,9 @@
       "tvg_id": "CCTV-10",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -476,9 +541,9 @@
       "tvg_id": "CCTV-10",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -489,9 +554,9 @@
       "tvg_id": "CCTV-11",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -502,9 +567,9 @@
       "tvg_id": "CCTV-11",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -515,9 +580,9 @@
       "tvg_id": "CCTV-11",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -528,9 +593,9 @@
       "tvg_id": "CCTV-11",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -541,9 +606,9 @@
       "tvg_id": "CCTV-12",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -554,9 +619,9 @@
       "tvg_id": "CCTV-12",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -567,9 +632,9 @@
       "tvg_id": "CCTV-12",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -580,9 +645,9 @@
       "tvg_id": "CCTV-13",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -593,22 +658,9 @@
       "tvg_id": "CCTV-13",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "CCTV-13",
-      "url": "https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8",
-      "source": "imDazui｜国内电视台",
-      "tvg_id": "CCTV-13",
-      "group": "央视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -619,9 +671,9 @@
       "tvg_id": "CCTV-13",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -632,9 +684,22 @@
       "tvg_id": "CCTV-13",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-13",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd",
+      "source": "Guovin｜IPv4",
+      "tvg_id": "CCTV-13",
+      "group": "央视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -645,9 +710,9 @@
       "tvg_id": "CCTV-14",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -658,9 +723,9 @@
       "tvg_id": "CCTV-14",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -671,9 +736,9 @@
       "tvg_id": "CCTV-14",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -684,9 +749,9 @@
       "tvg_id": "CCTV-14",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -697,9 +762,22 @@
       "tvg_id": "CCTV-14",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "CCTV-15",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv15hd/51/index.m3u8?msisdn=49c0e4f686c1124f0d9ae7e358073e00&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261212105033&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=8.142.213.0&SecurityKey=20261212105033&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=264964ad66937b5ddc8b880219816825&ddCalcu=5226v84a69a16a849a1d26068983b78bc5dd&sv=10004&ct=android",
+      "source": "lemonTV｜央视",
+      "tvg_id": "CCTV-15",
+      "group": "央视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -710,9 +788,9 @@
       "tvg_id": "CCTV-15",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -723,9 +801,9 @@
       "tvg_id": "CCTV-15",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -736,9 +814,9 @@
       "tvg_id": "CCTV-15",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -749,22 +827,9 @@
       "tvg_id": "CCTV-15",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "CCTV-15",
-      "url": "http://120.76.248.139/live/bfgd/4200000133.m3u8",
-      "source": "中国大陆｜IPv4 直播合集",
-      "tvg_id": "CCTV-15",
-      "group": "央视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -775,9 +840,9 @@
       "tvg_id": "CCTV-16",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -788,9 +853,9 @@
       "tvg_id": "CCTV-17",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -801,9 +866,9 @@
       "tvg_id": "CCTV-17",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -814,35 +879,9 @@
       "tvg_id": "CCTV-17",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "CCTV-17",
-      "url": "http://120.76.248.139/live/bfgd/4200000204.m3u8",
-      "source": "中国大陆｜IPv4 直播合集",
-      "tvg_id": "CCTV-17",
-      "group": "央视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "CCTV-5+",
-      "url": "http://120.76.248.139/live/bfgd/4200000246.m3u8",
-      "source": "中国大陆｜IPv4 直播合集",
-      "tvg_id": "CCTV-5+",
-      "group": "央视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -853,9 +892,9 @@
       "tvg_id": "CGTN",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -866,9 +905,9 @@
       "tvg_id": "CGTN",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -879,9 +918,9 @@
       "tvg_id": "CGTN",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -892,9 +931,9 @@
       "tvg_id": "CGTN",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -905,9 +944,9 @@
       "tvg_id": "CGTN",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -918,9 +957,9 @@
       "tvg_id": "CGTN 纪录",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -931,9 +970,9 @@
       "tvg_id": "CGTN 纪录",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -944,9 +983,9 @@
       "tvg_id": "CGTN 纪录",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -957,9 +996,9 @@
       "tvg_id": "CGTN 纪录",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -970,9 +1009,9 @@
       "tvg_id": "CGTN 纪录",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -983,9 +1022,9 @@
       "tvg_id": "CGTN 法语",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -996,9 +1035,9 @@
       "tvg_id": "CGTN 法语",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1009,9 +1048,9 @@
       "tvg_id": "CGTN 西语",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1022,9 +1061,9 @@
       "tvg_id": "CGTN 西语",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1035,9 +1074,9 @@
       "tvg_id": "CGTN 西语",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1048,9 +1087,22 @@
       "tvg_id": "CGTN 阿语",
       "group": "央视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "北京卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/bjws/51/20251127/index.m3u8?msisdn=da7808d91f3319b0edbabb8040e6367c&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261212105038&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=39.103.155.149&SecurityKey=20261212105038&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a354deebb320ad867707a20fba767fc7&ddCalcu=7ac3vf5a74w6da7eaebbfb0322a07a0d7876&sv=10004&ct=android",
+      "source": "lemonTV｜卫视",
+      "tvg_id": "北京卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1061,9 +1113,9 @@
       "tvg_id": "北京卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1074,22 +1126,9 @@
       "tvg_id": "北京卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "北京卫视",
-      "url": "http://120.76.248.139/live/bfgd/4200000083.m3u8",
-      "source": "中国大陆｜IPv4 直播合集",
-      "tvg_id": "北京卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1100,9 +1139,9 @@
       "tvg_id": "天津卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1113,9 +1152,9 @@
       "tvg_id": "天津卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1126,61 +1165,35 @@
       "tvg_id": "天津卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
       "kind": "live",
       "name": "河北卫视",
-      "url": "https://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/hbws/51/20251225/index.m3u8?msisdn=bcd0f130b6138b6e738ebc272b574ab2&mdspid=&spid=600725&netType=0&sid=5910022316&pid=2028597139&timestamp=20261212105039&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=962042070&ParentNodeID=-99&assertID=5910022316&client_ip=39.103.155.149&SecurityKey=20261212105039&promotionId=&mvid=5900006782&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=47d5f925115e090ef7eba0ab5e5daf49&ddCalcu=9447vfdaa5cdfa59e255b1a105aeb0e970fe&sv=10004&ct=android",
+      "source": "lemonTV｜卫视",
+      "tvg_id": "河北卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "河北卫视",
+      "url": "https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1854721069&k=ca557faf4d869ca5959ee951a3da2817",
       "source": "Supprise0901｜卫视",
       "tvg_id": "河北卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "河北卫视",
-      "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476920.m3u8",
-      "source": "CCSH｜卫视",
-      "tvg_id": "河北卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "河北卫视",
-      "url": "https://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=hebei&videoTVChannel=hebei&P2PChannelID=pd://cctv_p2p_hebei&tai=hebei&VideoName=hebei&channelID=hebei",
-      "source": "CCSH｜卫视",
-      "tvg_id": "河北卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "河北卫视",
-      "url": "https://event.pull.hebtv.com/live/live101.m3u8",
-      "source": "Guovin｜IPv6",
-      "tvg_id": "河北卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1191,9 +1204,35 @@
       "tvg_id": "河北卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "河北卫视",
+      "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476920.m3u8",
+      "source": "CCSH｜卫视",
+      "tvg_id": "河北卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "河北卫视",
+      "url": "https://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=hebei&videoTVChannel=hebei&P2PChannelID=pd://cctv_p2p_hebei&tai=hebei&VideoName=hebei&channelID=hebei",
+      "source": "CCSH｜卫视",
+      "tvg_id": "河北卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1204,9 +1243,9 @@
       "tvg_id": "山西卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1217,9 +1256,9 @@
       "tvg_id": "山西卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1230,9 +1269,9 @@
       "tvg_id": "山西卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1243,22 +1282,35 @@
       "tvg_id": "内蒙古卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
       "kind": "live",
       "name": "内蒙古卫视",
       "url": "https://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+      "source": "Supprise0901｜卫视",
+      "tvg_id": "内蒙古卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "内蒙古卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws",
       "source": "Guovin｜IPv4",
       "tvg_id": "内蒙古卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1269,22 +1321,22 @@
       "tvg_id": "内蒙古卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
       "kind": "live",
-      "name": "内蒙古卫视",
-      "url": "http://120.76.248.139/live/bfgd/4200000110.m3u8",
-      "source": "中国大陆｜IPv4 直播合集",
-      "tvg_id": "内蒙古卫视",
+      "name": "辽宁卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/liaoningwshd/2000/index.m3u8?msisdn=3697a35d69288c05c93f03ff3e726ad0&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261212105038&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=39.103.155.149&SecurityKey=20261212105038&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0db34d8818c3b3502b3a39b4d255c855&ddCalcu=505dv8bac3x54a5d28d841b89c33ab33b520&sv=10004&ct=android",
+      "source": "lemonTV｜卫视",
+      "tvg_id": "辽宁卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1295,9 +1347,9 @@
       "tvg_id": "辽宁卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1308,22 +1360,9 @@
       "tvg_id": "辽宁卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "辽宁卫视",
-      "url": "https://my9.ltd/tv/migu/?pid=630291707",
-      "source": "Supprise0901｜卫视",
-      "tvg_id": "辽宁卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-09T19:46:29+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1334,9 +1373,9 @@
       "tvg_id": "辽宁卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1347,9 +1386,22 @@
       "tvg_id": "辽宁卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "吉林卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=cf7efb6c895ccfdfc647c92455dc5f82&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261212105040&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=8.142.213.0&SecurityKey=20261212105040&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4337a19dd9bf797ccfeeac2f60ecf497&ddCalcu=7493v43af7zcaae1096dfd29cbafe7e9f7cc&sv=10004&ct=android",
+      "source": "lemonTV｜卫视",
+      "tvg_id": "吉林卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1360,9 +1412,9 @@
       "tvg_id": "吉林卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1373,22 +1425,9 @@
       "tvg_id": "吉林卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "吉林卫视",
-      "url": "https://my9.ltd/tv/migu/?pid=947472500",
-      "source": "Supprise0901｜卫视",
-      "tvg_id": "吉林卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-09T19:46:29+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1399,9 +1438,22 @@
       "tvg_id": "吉林卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "黑龙江卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/nxjj/51/20251225/index.m3u8?msisdn=e3263909e15b87b33cf770728deb97eb&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20261212105043&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=8.142.213.0&SecurityKey=20261212105043&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d5f8c3a43f82fa2d62811740ce3c1b45&ddCalcu=5d45vbfa18lcca33eac4034f78121f8a226d&sv=10004&ct=android",
+      "source": "lemonTV｜卫视",
+      "tvg_id": "黑龙江卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1412,9 +1464,9 @@
       "tvg_id": "黑龙江卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1425,9 +1477,9 @@
       "tvg_id": "黑龙江卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1440,7 +1492,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-11T08:47:34+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1451,22 +1503,22 @@
       "tvg_id": "黑龙江卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
       "kind": "live",
-      "name": "黑龙江卫视",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "黑龙江卫视",
+      "name": "东方卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r4/dfl/dongfangwshd/1200/index.m3u8?msisdn=29ecce20c3beb9e030896f9ef6c951ef&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261212105038&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=8.142.213.0&SecurityKey=20261212105038&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=38fc26397218a2d1522ca8948b0dc4bc&ddCalcu=c3b8v4faccwd2a06b389479281a8ca222d51&sv=10004&ct=android",
+      "source": "lemonTV｜卫视",
+      "tvg_id": "东方卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1477,9 +1529,9 @@
       "tvg_id": "东方卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1490,9 +1542,9 @@
       "tvg_id": "东方卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1503,9 +1555,9 @@
       "tvg_id": "东方卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1516,22 +1568,22 @@
       "tvg_id": "东方卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
       "kind": "live",
-      "name": "东方卫视",
-      "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
-      "source": "中国大陆｜IPv4 直播合集",
-      "tvg_id": "东方卫视",
+      "name": "江苏卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=29ecce20c3beb9e030896f9ef6c951ef&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261212105038&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=39.103.155.149&SecurityKey=20261212105038&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9a53f933bcf2e4a14affb224a9ba1c41&ddCalcu=194avc5a13bafab993a34b2c2fb2fef4aa41&sv=10004&ct=android",
+      "source": "lemonTV｜卫视",
+      "tvg_id": "江苏卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1542,9 +1594,9 @@
       "tvg_id": "江苏卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1555,9 +1607,9 @@
       "tvg_id": "江苏卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1568,9 +1620,9 @@
       "tvg_id": "江苏卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1581,22 +1633,22 @@
       "tvg_id": "江苏卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
       "kind": "live",
       "name": "浙江卫视",
-      "url": "https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
       "source": "vbskycn｜卫视",
       "tvg_id": "浙江卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1607,35 +1659,22 @@
       "tvg_id": "浙江卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
       "kind": "live",
       "name": "浙江卫视",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
+      "url": "https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
       "source": "中国大陆｜IPv4 直播合集",
       "tvg_id": "浙江卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-10T12:16:18+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "浙江卫视",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
-      "source": "中国大陆｜IPv4 直播合集",
-      "tvg_id": "浙江卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1646,35 +1685,22 @@
       "tvg_id": "浙江卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
       "kind": "live",
-      "name": "安徽卫视",
-      "url": "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8",
-      "source": "iptv-org｜卫视",
-      "tvg_id": "安徽卫视",
+      "name": "浙江卫视",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
+      "source": "中国大陆｜IPv4 直播合集",
+      "tvg_id": "浙江卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "安徽卫视",
-      "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708868.m3u8",
-      "source": "yy-niuma｜中国电视频道",
-      "tvg_id": "安徽卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1685,9 +1711,35 @@
       "tvg_id": "安徽卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "安徽卫视",
+      "url": "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8",
+      "source": "iptv-org｜卫视",
+      "tvg_id": "安徽卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "安徽卫视",
+      "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708868.m3u8",
+      "source": "yy-niuma｜中国电视频道",
+      "tvg_id": "安徽卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1698,9 +1750,22 @@
       "tvg_id": "安徽卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "江西卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/jxwshd/51/20190820/index.m3u8?msisdn=6503535a18db5ea6d7b15735fe4cb2e3&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261212105039&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=39.103.155.149&SecurityKey=20261212105039&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=820bc725c29f9bb864a5b084e0b3b09a&ddCalcu=a892v00abby3cab702e54c8209bf59ab4b68&sv=10004&ct=android",
+      "source": "lemonTV｜卫视",
+      "tvg_id": "江西卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1711,22 +1776,9 @@
       "tvg_id": "江西卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "江西卫视",
-      "url": "https://my9.ltd/tv/migu/?pid=783847495",
-      "source": "Supprise0901｜卫视",
-      "tvg_id": "江西卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-09T19:46:29+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1737,9 +1789,9 @@
       "tvg_id": "江西卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1750,9 +1802,9 @@
       "tvg_id": "山东卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1763,9 +1815,9 @@
       "tvg_id": "山东卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1776,9 +1828,9 @@
       "tvg_id": "山东卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1789,9 +1841,9 @@
       "tvg_id": "山东卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1802,9 +1854,48 @@
       "tvg_id": "山东卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "河南卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/wd-henanwssd-600/index.m3u8?msisdn=e0f1e796c1a1c9e33f2eb00a3449dbe9&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261212105039&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=8.142.213.0&SecurityKey=20261212105039&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=fb9c10f15937ae9a50a8e7233e994507&ddCalcu=7f0bv59a4ca91a90ef31352973e78aae095a&sv=10004&ct=android",
+      "source": "lemonTV｜卫视",
+      "tvg_id": "河南卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "河南卫视",
+      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=8347a51ad5327f34ae2c9a75feb8e2c2&wsTime=1797062587",
+      "source": "Supprise0901｜卫视",
+      "tvg_id": "河南卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "河南卫视",
+      "url": "https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=985ebb910dd1e9ad9603ffd7670bd155&wsTime=1791183481",
+      "source": "Supprise0901｜卫视",
+      "tvg_id": "河南卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1817,20 +1908,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-11T08:47:34+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "河南卫视",
-      "url": "https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=985ebb910dd1e9ad9603ffd7670bd155&wsTime=1791183481",
-      "source": "Supprise0901｜卫视",
-      "tvg_id": "河南卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1843,33 +1921,20 @@
       "tvg_name": "",
       "verified_at": "2026-12-10T12:16:18+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
       "kind": "live",
-      "name": "河南卫视",
-      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=90f6ba74ea4005e9939f3023e8cbd13a&wsTime=1796857458",
-      "source": "Supprise0901｜卫视",
-      "tvg_id": "河南卫视",
+      "name": "湖北卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/hubeiwshd/2000/index.m3u8?msisdn=89b20a40904709f7d40645c2e6bb123e&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261212105040&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=39.103.155.149&SecurityKey=20261212105040&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6c2f8c1ba4046553c13a16a87cbcf246&ddCalcu=664cv22affyc8abcc17b8aa46014a63515c3&sv=10004&ct=android",
+      "source": "lemonTV｜卫视",
+      "tvg_id": "湖北卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-09T19:46:29+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "河南卫视",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "河南卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1880,9 +1945,9 @@
       "tvg_id": "湖北卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1893,22 +1958,9 @@
       "tvg_id": "湖北卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "湖北卫视",
-      "url": "http://120.76.248.139/live/bfgd/4200000102.m3u8",
-      "source": "中国大陆｜IPv4 直播合集",
-      "tvg_id": "湖北卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1919,9 +1971,9 @@
       "tvg_id": "湖南卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1932,9 +1984,9 @@
       "tvg_id": "湖南卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1945,9 +1997,9 @@
       "tvg_id": "湖南卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1958,9 +2010,9 @@
       "tvg_id": "湖南卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1971,9 +2023,22 @@
       "tvg_id": "湖南卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "广东卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=8630ea3633922f17be8e1d6617955ff0&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261212105038&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=8.142.213.0&SecurityKey=20261212105038&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=47f56dc7c8f2f2436e8dbc040a9a9375&ddCalcu=5477v3fa95aa6a9dac074c08cfb2df82e463&sv=10004&ct=android",
+      "source": "lemonTV｜卫视",
+      "tvg_id": "广东卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1984,9 +2049,9 @@
       "tvg_id": "广东卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -1997,22 +2062,22 @@
       "tvg_id": "广东卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
       "kind": "live",
-      "name": "广东卫视",
-      "url": "http://120.76.248.139/live/bfgd/4200000092.m3u8",
-      "source": "中国大陆｜IPv4 直播合集",
-      "tvg_id": "广东卫视",
+      "name": "大湾区卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r3/2018/nfmedia/nfws/1000/index.m3u8?msisdn=00ca860c6478986c53a600112996c16f&mdspid=&spid=699054&netType=0&sid=2200322852&pid=2028597139&timestamp=20261212105039&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608917627&ParentNodeID=-99&assertID=2200322852&client_ip=39.103.155.149&SecurityKey=20261212105039&promotionId=&mvid=2200322852&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=98eb00720b4e8af47540e7a78b410670&ddCalcu=0978v6ea0bw10a40b78270ab74ee084a5f74&sv=10004&ct=android",
+      "source": "lemonTV｜卫视",
+      "tvg_id": "大湾区卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2023,22 +2088,9 @@
       "tvg_id": "大湾区卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "大湾区卫视",
-      "url": "https://my9.ltd/tv/migu/?pid=608917627",
-      "source": "Supprise0901｜卫视",
-      "tvg_id": "大湾区卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-09T19:46:29+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2049,9 +2101,9 @@
       "tvg_id": "大湾区卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2062,9 +2114,9 @@
       "tvg_id": "广西卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2075,9 +2127,9 @@
       "tvg_id": "广西卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2088,9 +2140,9 @@
       "tvg_id": "广西卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2101,9 +2153,22 @@
       "tvg_id": "广西卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "海南卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/SD/lvyou/711/index.m3u8?msisdn=33ffe577d73772fdb75419cf699a66cd&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261212105041&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=8.142.213.0&SecurityKey=20261212105041&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=01deaf3350f48e87ca8ee24a5305dae4&ddCalcu=40e1vadadez5aa0f3353a5402fe4e88ea8c7&sv=10004&ct=android",
+      "source": "lemonTV｜卫视",
+      "tvg_id": "海南卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2114,9 +2179,9 @@
       "tvg_id": "海南卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2127,9 +2192,9 @@
       "tvg_id": "海南卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2140,22 +2205,9 @@
       "tvg_id": "海南卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "海南卫视",
-      "url": "https://my9.ltd/tv/migu/?pid=947472502",
-      "source": "Supprise0901｜卫视",
-      "tvg_id": "海南卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-09T19:46:29+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2166,9 +2218,22 @@
       "tvg_id": "海南卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "重庆卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=38d5c3000606592e13af255122e53efd&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261212105042&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=39.103.155.149&SecurityKey=20261212105042&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3a3703ec22aa9c92049d78a0f0a13f56&ddCalcu=635avf3a37l10aa30efc02a28a7ad99c4902&sv=10004&ct=android",
+      "source": "lemonTV｜卫视",
+      "tvg_id": "重庆卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2179,9 +2244,9 @@
       "tvg_id": "重庆卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2192,9 +2257,9 @@
       "tvg_id": "重庆卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2205,9 +2270,9 @@
       "tvg_id": "重庆卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2218,22 +2283,22 @@
       "tvg_id": "重庆卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
       "kind": "live",
       "name": "四川卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8",
-      "source": "Supprise0901｜卫视",
+      "source": "best-fan｜卫视",
       "tvg_id": "四川卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2244,9 +2309,9 @@
       "tvg_id": "四川卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2257,9 +2322,9 @@
       "tvg_id": "四川卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2270,9 +2335,9 @@
       "tvg_id": "四川卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2283,9 +2348,9 @@
       "tvg_id": "贵州卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2296,9 +2361,9 @@
       "tvg_id": "贵州卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2309,9 +2374,9 @@
       "tvg_id": "贵州卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2322,9 +2387,9 @@
       "tvg_id": "贵州卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2335,9 +2400,9 @@
       "tvg_id": "云南卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2348,9 +2413,9 @@
       "tvg_id": "云南卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2361,22 +2426,9 @@
       "tvg_id": "云南卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "云南卫视",
-      "url": "http://120.76.248.139/live/bfgd/4200000482.m3u8",
-      "source": "中国大陆｜IPv4 直播合集",
-      "tvg_id": "云南卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2387,22 +2439,22 @@
       "tvg_id": "西藏卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
       "kind": "live",
-      "name": "西藏卫视",
-      "url": "http://120.76.248.139/live/bfgd/4200000121.m3u8",
-      "source": "中国大陆｜IPv4 直播合集",
-      "tvg_id": "西藏卫视",
+      "name": "陕西卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/shan3xiws/51/20220809/index.m3u8?msisdn=4fc460e4f70c61e98a6620c83ffa2fc9&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261212105039&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=8.142.213.0&SecurityKey=20261212105039&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=721cc511e3df67da0a66f452a9123d9b&ddCalcu=b792vd1a3ck2ca1591a12e534dff6667ad0a&sv=10004&ct=android",
+      "source": "lemonTV｜卫视",
+      "tvg_id": "陕西卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2413,22 +2465,9 @@
       "tvg_id": "陕西卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "陕西卫视",
-      "url": "https://my9.ltd/tv/migu/?pid=738910838",
-      "source": "Supprise0901｜卫视",
-      "tvg_id": "陕西卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-09T19:46:29+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2439,9 +2478,9 @@
       "tvg_id": "陕西卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2452,22 +2491,9 @@
       "tvg_id": "陕西卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "甘肃卫视",
-      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8",
-      "source": "Supprise0901｜卫视",
-      "tvg_id": "甘肃卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2480,7 +2506,20 @@
       "tvg_name": "",
       "verified_at": "2026-12-11T08:47:34+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "甘肃卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8",
+      "source": "Supprise0901｜卫视",
+      "tvg_id": "甘肃卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2491,22 +2530,22 @@
       "tvg_id": "甘肃卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
       "kind": "live",
-      "name": "甘肃卫视",
-      "url": "http://120.76.248.139/live/bfgd/4200000119.m3u8",
-      "source": "中国大陆｜IPv4 直播合集",
-      "tvg_id": "甘肃卫视",
+      "name": "青海卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=01a248900ed555ad12c64cbaab1c9bfd&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261212105040&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=8.142.213.0&SecurityKey=20261212105040&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ad538fb949f6bc670b1530e4d259e86b&ddCalcu=ba6dv85ae3z98a5f2bd944e90f365b1cb607&sv=10004&ct=android",
+      "source": "lemonTV｜卫视",
+      "tvg_id": "青海卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2517,22 +2556,9 @@
       "tvg_id": "青海卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "青海卫视",
-      "url": "https://my9.ltd/tv/migu/?pid=947472506",
-      "source": "Supprise0901｜卫视",
-      "tvg_id": "青海卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-09T19:46:29+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2543,9 +2569,9 @@
       "tvg_id": "青海卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2556,22 +2582,22 @@
       "tvg_id": "青海卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
       "kind": "live",
-      "name": "青海卫视",
-      "url": "http://120.76.248.139/live/bfgd/4200000111.m3u8",
-      "source": "中国大陆｜IPv4 直播合集",
-      "tvg_id": "青海卫视",
+      "name": "宁夏卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=9d06c084d39845d95645c3e8b650a64a&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261212105042&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=39.103.155.149&SecurityKey=20261212105042&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=416ae829bfc8ca104b13b56023158813&ddCalcu=3411v86a8az5ea1832290b6f5cb83c1ab140&sv=10004&ct=android",
+      "source": "lemonTV｜卫视",
+      "tvg_id": "宁夏卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2582,48 +2608,22 @@
       "tvg_id": "宁夏卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "宁夏卫视",
-      "url": "https://my9.ltd/tv/migu/?pid=738910535",
-      "source": "Supprise0901｜卫视",
-      "tvg_id": "宁夏卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-09T19:46:29+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "宁夏卫视",
-      "url": "http://120.76.248.139/live/bfgd/4200000118.m3u8",
-      "source": "中国大陆｜IPv4 直播合集",
-      "tvg_id": "宁夏卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
       "kind": "live",
       "name": "新疆卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8",
-      "source": "Supprise0901｜卫视",
+      "source": "best-fan｜卫视",
       "tvg_id": "新疆卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2634,9 +2634,9 @@
       "tvg_id": "新疆卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2647,9 +2647,9 @@
       "tvg_id": "新疆卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2660,9 +2660,9 @@
       "tvg_id": "新疆卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2673,9 +2673,9 @@
       "tvg_id": "深圳卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2686,9 +2686,9 @@
       "tvg_id": "深圳卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2699,22 +2699,9 @@
       "tvg_id": "深圳卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "深圳卫视",
-      "url": "http://120.76.248.139/live/bfgd/4200000100.m3u8",
-      "source": "中国大陆｜IPv4 直播合集",
-      "tvg_id": "深圳卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2725,9 +2712,9 @@
       "tvg_id": "东南卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2738,9 +2725,9 @@
       "tvg_id": "东南卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2751,9 +2738,9 @@
       "tvg_id": "东南卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2764,9 +2751,9 @@
       "tvg_id": "东南卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2777,9 +2764,9 @@
       "tvg_id": "东南卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2790,9 +2777,9 @@
       "tvg_id": "厦门卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2805,7 +2792,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-10T12:16:18+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2816,9 +2803,22 @@
       "tvg_id": "厦门卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "三沙卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/ssws/50/20251127/index.m3u8?msisdn=f53fccecf03ac36dd30acbd9c48753fa&mdspid=&spid=600697&netType=0&sid=5910022307&pid=2028597139&timestamp=20261212105043&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961023778&ParentNodeID=-99&assertID=5910022307&client_ip=8.142.213.0&SecurityKey=20261212105043&promotionId=&mvid=5900006777&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=997c56ca43b792927c4f9cbca2551a55&ddCalcu=5959va7a1cx55a562caac4b3cb97f942c972&sv=10004&ct=android",
+      "source": "lemonTV｜卫视",
+      "tvg_id": "三沙卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2829,9 +2829,9 @@
       "tvg_id": "延边卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2842,22 +2842,9 @@
       "tvg_id": "延边卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-10T12:16:18+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "延边卫视",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
-      "source": "中国大陆｜IPv4 直播合集",
-      "tvg_id": "延边卫视",
-      "group": "卫视频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2868,9 +2855,22 @@
       "tvg_id": "延边卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "延边卫视",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
+      "source": "中国大陆｜IPv4 直播合集",
+      "tvg_id": "延边卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2881,9 +2881,22 @@
       "tvg_id": "延边卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "兵团卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/btws/51/20250804/index.m3u8?msisdn=dd0926027a097918f339ed75ce92bb90&mdspid=&spid=600697&netType=0&sid=5910022192&pid=2028597139&timestamp=20261212105042&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956923145&ParentNodeID=-99&assertID=5910022192&client_ip=8.142.213.0&SecurityKey=20261212105042&promotionId=&mvid=5900006716&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3a2b5ecf74ca919d45887d45ce405fa4&ddCalcu=43aavf2a5bd05a4eeccf5744dc7a8981594d&sv=10004&ct=android",
+      "source": "lemonTV｜卫视",
+      "tvg_id": "兵团卫视",
+      "group": "卫视频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2894,9 +2907,9 @@
       "tvg_id": "安多卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2907,9 +2920,9 @@
       "tvg_id": "安多卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2920,9 +2933,9 @@
       "tvg_id": "康巴卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2933,9 +2946,9 @@
       "tvg_id": "海峡卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2946,9 +2959,9 @@
       "tvg_id": "海峡卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2959,9 +2972,9 @@
       "tvg_id": "海峡卫视",
       "group": "卫视频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2974,7 +2987,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-11T08:47:34+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2985,9 +2998,9 @@
       "tvg_id": "浙江新闻",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -2998,9 +3011,9 @@
       "tvg_id": "浙江新闻",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3011,9 +3024,22 @@
       "tvg_id": "浙江新闻",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江新闻",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8",
+      "source": "中国大陆｜IPv4 直播合集",
+      "tvg_id": "浙江新闻",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3024,22 +3050,9 @@
       "tvg_id": "浙江新闻",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "浙江新闻",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
-      "source": "ngo5 目录｜iptv_alive",
-      "tvg_id": "浙江新闻",
-      "group": "地方频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3050,9 +3063,22 @@
       "tvg_id": "浙江少儿",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江少儿",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8",
+      "source": "中国大陆｜IPv4 直播合集",
+      "tvg_id": "浙江少儿",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3063,9 +3089,22 @@
       "tvg_id": "浙江少儿",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江少儿",
+      "url": "http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8",
+      "source": "中国大陆｜IPv4 直播合集",
+      "tvg_id": "浙江少儿",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3076,9 +3115,9 @@
       "tvg_id": "浙江国际",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3089,9 +3128,9 @@
       "tvg_id": "浙江国际",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3102,9 +3141,22 @@
       "tvg_id": "浙江国际",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江国际",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
+      "source": "中国大陆｜IPv4 直播合集",
+      "tvg_id": "浙江国际",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3115,9 +3167,9 @@
       "tvg_id": "浙江国际",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3128,9 +3180,9 @@
       "tvg_id": "浙江钱江都市",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3141,9 +3193,9 @@
       "tvg_id": "浙江钱江都市",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3154,9 +3206,9 @@
       "tvg_id": "浙江钱江都市",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3167,22 +3219,22 @@
       "tvg_id": "浙江钱江都市",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
       "kind": "live",
       "name": "浙江钱江都市",
-      "url": "http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8",
+      "url": "http://ali-xwl.cztv.com/live/channel02720Plxw.m3u8",
       "source": "中国大陆｜IPv4 直播合集",
       "tvg_id": "浙江钱江都市",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3193,9 +3245,9 @@
       "tvg_id": "浙江经济生活",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3206,9 +3258,22 @@
       "tvg_id": "浙江经济生活",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江经济生活",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8",
+      "source": "中国大陆｜IPv4 直播合集",
+      "tvg_id": "浙江经济生活",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3219,9 +3284,9 @@
       "tvg_id": "浙江经济生活",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3232,9 +3297,9 @@
       "tvg_id": "浙江经济生活",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3245,9 +3310,9 @@
       "tvg_id": "浙江教科影院",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3258,9 +3323,9 @@
       "tvg_id": "浙江教科影院",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3271,9 +3336,9 @@
       "tvg_id": "浙江教科影院",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3284,9 +3349,9 @@
       "tvg_id": "浙江民生休闲",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3297,9 +3362,22 @@
       "tvg_id": "浙江民生休闲",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江民生休闲",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8",
+      "source": "中国大陆｜IPv4 直播合集",
+      "tvg_id": "浙江民生休闲",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3310,9 +3388,22 @@
       "tvg_id": "浙江民生休闲",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "浙江民生休闲",
+      "url": "http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8",
+      "source": "中国大陆｜IPv4 直播合集",
+      "tvg_id": "浙江民生休闲",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3323,9 +3414,9 @@
       "tvg_id": "中国蓝新闻",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3336,9 +3427,35 @@
       "tvg_id": "中国蓝新闻",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "义乌新闻综合",
+      "url": "https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_1796.m3u8?auth_key=4830573978-0-0-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "义乌新闻综合",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "上虞新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8",
+      "source": "imDazui｜国内电视台",
+      "tvg_id": "上虞新闻综合",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3349,9 +3466,9 @@
       "tvg_id": "上虞新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3362,9 +3479,9 @@
       "tvg_id": "上虞新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3375,9 +3492,9 @@
       "tvg_id": "上虞新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3388,9 +3505,9 @@
       "tvg_id": "萧山新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3401,9 +3518,9 @@
       "tvg_id": "萧山新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3414,9 +3531,9 @@
       "tvg_id": "萧山新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3427,9 +3544,9 @@
       "tvg_id": "萧山新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3440,22 +3557,9 @@
       "tvg_id": "嘉兴新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "嘉兴新闻综合",
-      "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
-      "source": "中国大陆｜IPv4 直播合集",
-      "tvg_id": "嘉兴新闻综合",
-      "group": "地方频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3466,9 +3570,22 @@
       "tvg_id": "嘉兴新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": ""
+    },
+    {
+      "kind": "live",
+      "name": "嘉兴新闻综合",
+      "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
+      "source": "中国大陆｜IPv4 直播合集",
+      "tvg_id": "嘉兴新闻综合",
+      "group": "地方频道",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3479,9 +3596,9 @@
       "tvg_id": "诸暨新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3492,9 +3609,9 @@
       "tvg_id": "诸暨新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3505,9 +3622,9 @@
       "tvg_id": "诸暨新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3518,9 +3635,9 @@
       "tvg_id": "嵊州新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3531,9 +3648,9 @@
       "tvg_id": "嵊州新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3544,9 +3661,9 @@
       "tvg_id": "嵊州新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3557,9 +3674,9 @@
       "tvg_id": "嵊州新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3570,9 +3687,9 @@
       "tvg_id": "嵊州新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3583,9 +3700,9 @@
       "tvg_id": "七台河新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3596,9 +3713,9 @@
       "tvg_id": "东莞新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3609,9 +3726,9 @@
       "tvg_id": "东莞新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3622,9 +3739,9 @@
       "tvg_id": "广东新闻",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3635,9 +3752,9 @@
       "tvg_id": "广东新闻",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3648,9 +3765,9 @@
       "tvg_id": "广东珠江",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3661,35 +3778,9 @@
       "tvg_id": "广东珠江",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "广东体育",
-      "url": "https://epg.pw/stream/7b470f9fc5c305db0c8622117b7b25ca00eb35ba3e93e865cf0ff9df5c736681.m3u8",
-      "source": "Guovin｜IPv6",
-      "tvg_id": "广东体育",
-      "group": "地方频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "广东体育",
-      "url": "https://cdn5.163189.xyz/163189/gdty",
-      "source": "yy-niuma｜中国电视频道",
-      "tvg_id": "广东体育",
-      "group": "地方频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3700,9 +3791,9 @@
       "tvg_id": "广东体育",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3713,9 +3804,9 @@
       "tvg_id": "广州新闻",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3726,9 +3817,9 @@
       "tvg_id": "广州新闻",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3739,9 +3830,9 @@
       "tvg_id": "苏州新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3752,9 +3843,9 @@
       "tvg_id": "南京新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3765,9 +3856,9 @@
       "tvg_id": "南京新闻综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3778,9 +3869,9 @@
       "tvg_id": "湖南经视",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3791,9 +3882,9 @@
       "tvg_id": "重庆新闻",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3804,9 +3895,9 @@
       "tvg_id": "新疆维语综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3817,9 +3908,9 @@
       "tvg_id": "新疆维语综合",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3830,9 +3921,9 @@
       "tvg_id": "江苏公共新闻",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3843,9 +3934,9 @@
       "tvg_id": "面包台",
       "group": "地方频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3856,9 +3947,9 @@
       "tvg_id": "凤凰资讯",
       "group": "港澳台频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3869,22 +3960,9 @@
       "tvg_id": "凤凰中文",
       "group": "港澳台频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "凤凰中文",
-      "url": "http://31.43.191.125:8080/restream/restream/34629",
-      "source": "Guovin｜IPv4",
-      "tvg_id": "凤凰中文",
-      "group": "港澳台频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3895,22 +3973,9 @@
       "tvg_id": "凤凰中文",
       "group": "港澳台频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "香港电台 31",
-      "url": "https://cdn5.163189.xyz/live/rthk31/stream.m3u8",
-      "source": "yy-niuma｜中国电视频道",
-      "tvg_id": "香港电台 31",
-      "group": "港澳台频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3921,9 +3986,9 @@
       "tvg_id": "香港电台 32",
       "group": "港澳台频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -3934,22 +3999,9 @@
       "tvg_id": "台湾公共电视",
       "group": "港澳台频道",
       "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
-      "title": ""
-    },
-    {
-      "kind": "live",
-      "name": "人间卫视",
-      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
-      "source": "中国大陆｜IPv4 直播合集",
-      "tvg_id": "人间卫视",
-      "group": "港澳台频道",
-      "tvg_name": "",
-      "verified_at": "2026-12-11T08:47:34+00:00",
-      "area": "",
-      "checked_at": "2026-12-11T08:47:34+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     }
   ],
@@ -6458,9 +6510,9 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-07T17:59:11+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6471,9 +6523,9 @@
       "tvg_id": "",
       "group": "大陆综艺",
       "tvg_name": "",
-      "verified_at": "2026-12-07T17:59:11+00:00",
+      "verified_at": "2026-12-12T04:53:11+00:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6486,7 +6538,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6499,7 +6551,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6512,7 +6564,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6525,7 +6577,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6538,7 +6590,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6551,7 +6603,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6564,7 +6616,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6577,7 +6629,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6590,7 +6642,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6603,7 +6655,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6616,7 +6668,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6629,7 +6681,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6642,7 +6694,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6655,7 +6707,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6668,7 +6720,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6681,7 +6733,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6694,7 +6746,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6707,7 +6759,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6720,7 +6772,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6733,7 +6785,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6746,7 +6798,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6759,7 +6811,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6772,7 +6824,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6785,7 +6837,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6798,7 +6850,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6811,7 +6863,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6824,7 +6876,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6837,7 +6889,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6850,7 +6902,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6863,7 +6915,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6876,7 +6928,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6889,7 +6941,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6902,7 +6954,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6915,7 +6967,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6928,7 +6980,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6941,7 +6993,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6954,7 +7006,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6967,7 +7019,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6980,7 +7032,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -6993,7 +7045,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7006,7 +7058,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7019,7 +7071,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7032,7 +7084,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7045,7 +7097,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7058,7 +7110,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7071,7 +7123,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7084,7 +7136,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7097,7 +7149,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7110,7 +7162,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7123,7 +7175,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7136,7 +7188,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7149,7 +7201,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7162,7 +7214,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7175,7 +7227,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7188,7 +7240,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7201,7 +7253,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7214,7 +7266,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7227,7 +7279,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7240,7 +7292,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7253,7 +7305,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -7266,7 +7318,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:44:14+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T17:59:11+00:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": ""
     },
     {
@@ -20344,7 +20396,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "都市怪谈录"
     },
     {
@@ -20357,7 +20409,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "三角洲：唐王的日常生活"
     },
     {
@@ -20370,7 +20422,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "武神主宰"
     },
     {
@@ -20383,7 +20435,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "牧神记"
     },
     {
@@ -20396,7 +20448,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "楼道惊魂夜"
     },
     {
@@ -20409,7 +20461,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "绝世武神第九季"
     },
     {
@@ -20422,7 +20474,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "诡异降临：我成了移动庇护所"
     },
     {
@@ -20435,7 +20487,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "诸天万界游：开局大圣求我加好友"
     },
     {
@@ -20448,7 +20500,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "高危禁药我却越喝越强"
     },
     {
@@ -20461,7 +20513,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "凌天独尊"
     },
     {
@@ -20474,7 +20526,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "我真没想重生啊动态漫画第一季"
     },
     {
@@ -20487,7 +20539,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "都市古仙医"
     },
     {
@@ -20500,7 +20552,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "魔道重生的女武神"
     },
     {
@@ -20513,7 +20565,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "我带超市穿到古代养丞相"
     },
     {
@@ -20526,7 +20578,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "都市怪谈录"
     },
     {
@@ -20539,7 +20591,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "三角洲：唐王的日常生活"
     },
     {
@@ -20552,7 +20604,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "武神主宰"
     },
     {
@@ -20565,7 +20617,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "牧神记"
     },
     {
@@ -20578,7 +20630,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "楼道惊魂夜"
     },
     {
@@ -20591,7 +20643,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "假戏共晚风"
     },
     {
@@ -20604,7 +20656,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "绝世武神第九季"
     },
     {
@@ -20617,7 +20669,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "诡异降临：我成了移动庇护所"
     },
     {
@@ -20630,7 +20682,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "诸天万界游：开局大圣求我加好友"
     },
     {
@@ -20643,7 +20695,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "高危禁药我却越喝越强"
     },
     {
@@ -20656,7 +20708,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "猎毒风暴2"
     },
     {
@@ -20669,7 +20721,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "盛唐无邪"
     },
     {
@@ -20682,7 +20734,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "借脸2026"
     },
     {
@@ -20695,7 +20747,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "狼蛇行动"
     },
     {
@@ -20708,7 +20760,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "寄生狂潮"
     },
     {
@@ -20721,7 +20773,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "敦煌英雄"
     },
     {
@@ -20734,7 +20786,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "疾速保镖"
     },
     {
@@ -20747,7 +20799,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "杯雪一战成名"
     },
     {
@@ -20760,7 +20812,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "重生2"
     },
     {
@@ -20773,7 +20825,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "战神戚继光之不让江山"
     },
     {
@@ -20786,7 +20838,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "学警出击"
     },
     {
@@ -20799,7 +20851,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "战无不胜2026"
     },
     {
@@ -20812,7 +20864,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "夺命狂花2026"
     },
     {
@@ -20825,7 +20877,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "惩罚者2026"
     },
     {
@@ -20838,7 +20890,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "蜂鸟行动"
     },
     {
@@ -20851,7 +20903,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "热血部落"
     },
     {
@@ -20864,7 +20916,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "山竹刀"
     },
     {
@@ -20877,7 +20929,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "男左女右"
     },
     {
@@ -20890,7 +20942,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "仰天一笑"
     },
     {
@@ -20903,7 +20955,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆 / 中国香港",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "捉妖记"
     },
     {
@@ -20916,7 +20968,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "极限逃生2026"
     },
     {
@@ -20929,7 +20981,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "昏头转向"
     },
     {
@@ -20942,7 +20994,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "偷天陷阱2026"
     },
     {
@@ -20955,7 +21007,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "燃烧吧！爸爸"
     },
     {
@@ -20968,7 +21020,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "追梦吧！青春"
     },
     {
@@ -20981,7 +21033,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "什么意思夫妇"
     },
     {
@@ -20994,7 +21046,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "一路超平安"
     },
     {
@@ -21007,7 +21059,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "珠事吉祥"
     },
     {
@@ -21020,7 +21072,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "无可替代的你"
     },
     {
@@ -21033,7 +21085,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "梁祝传说"
     },
     {
@@ -21046,7 +21098,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "半山腰的索玛花"
     },
     {
@@ -21059,7 +21111,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "冰雪猴"
     },
     {
@@ -21072,7 +21124,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "温柔2026"
     },
     {
@@ -21085,7 +21137,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "家1"
     },
     {
@@ -21098,7 +21150,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "爱是愤怒"
     },
     {
@@ -21111,7 +21163,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "错过了，遗憾吗？"
     },
     {
@@ -21124,7 +21176,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "不能错过的只有你2"
     },
     {
@@ -21137,7 +21189,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "陵水之恋"
     },
     {
@@ -21150,7 +21202,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "吞天巨蛙"
     },
     {
@@ -21163,7 +21215,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "以明天为眼"
     },
     {
@@ -21176,7 +21228,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "补天"
     },
     {
@@ -21189,7 +21241,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "超凡战队2026"
     },
     {
@@ -21202,7 +21254,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "巨蛇闯体校"
     },
     {
@@ -21215,7 +21267,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "美国,中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "钢铁侠3"
     },
     {
@@ -21228,7 +21280,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "异变：辐射"
     },
     {
@@ -21241,7 +21293,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "我看见两朵一样的云"
     },
     {
@@ -21254,7 +21306,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "深空法则"
     },
     {
@@ -21267,7 +21319,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆 / 中国香港",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "星河入梦"
     },
     {
@@ -21280,7 +21332,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "侵入"
     },
     {
@@ -21293,7 +21345,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "致命解药"
     },
     {
@@ -21306,7 +21358,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "守护游戏"
     },
     {
@@ -21319,7 +21371,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "豆巴"
     },
     {
@@ -21332,7 +21384,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "疍家风云"
     },
     {
@@ -21345,7 +21397,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "铁律破茧"
     },
     {
@@ -21358,7 +21410,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "时空渡"
     },
     {
@@ -21371,7 +21423,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "欢迎来龙餐馆"
     },
     {
@@ -21384,7 +21436,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "尘缘2026"
     },
     {
@@ -21397,7 +21449,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "大秦文公"
     },
     {
@@ -21410,7 +21462,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "短兵少年"
     },
     {
@@ -21423,7 +21475,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "生死制暴"
     },
     {
@@ -21436,7 +21488,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "苗寨秘事1935"
     },
     {
@@ -21449,7 +21501,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "快跑！孩子"
     },
     {
@@ -21462,7 +21514,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "四渡"
     },
     {
@@ -21475,7 +21527,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "战邮1942"
     },
     {
@@ -21488,7 +21540,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "关索岭"
     },
     {
@@ -21501,7 +21553,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "古寨枪声"
     },
     {
@@ -21514,7 +21566,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "烽烟未尽"
     },
     {
@@ -21527,7 +21579,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "双枪红娘子"
     },
     {
@@ -21540,7 +21592,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "斩毒行动"
     },
     {
@@ -21553,7 +21605,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "浴血困牛山"
     },
     {
@@ -21566,7 +21618,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "四渡赤水"
     },
     {
@@ -21579,7 +21631,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "浴血忠魂"
     },
     {
@@ -21592,7 +21644,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "逆行战场"
     },
     {
@@ -21605,7 +21657,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "勇者无疆"
     },
     {
@@ -21618,7 +21670,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "庄蹻演义"
     },
     {
@@ -21631,7 +21683,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "红石滩阻击战"
     },
     {
@@ -21644,7 +21696,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "拂晓计划"
     },
     {
@@ -21657,7 +21709,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "英雄无声"
     },
     {
@@ -21670,7 +21722,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "英雄三元里"
     },
     {
@@ -21683,7 +21735,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "去你的岛"
     },
     {
@@ -21696,7 +21748,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "斗破苍穹剧场版双帝之战"
     },
     {
@@ -21709,7 +21761,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "天机俑士"
     },
     {
@@ -21722,7 +21774,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "八仙"
     },
     {
@@ -21735,7 +21787,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "宝莲灯凡心问天"
     },
     {
@@ -21748,7 +21800,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "三国第一部：争洛阳"
     },
     {
@@ -21761,7 +21813,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "小猪佩奇·完美假期"
     },
     {
@@ -21774,7 +21826,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "青蛙王国之冰冻大冒险"
     },
     {
@@ -21787,7 +21839,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "大唐妖探"
     },
     {
@@ -21800,7 +21852,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "熊出没·原始时代"
     },
     {
@@ -21813,7 +21865,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "熊出没·变形记"
     },
     {
@@ -21826,7 +21878,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "团圆令"
     },
     {
@@ -21839,7 +21891,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "肖申卓"
     },
     {
@@ -21852,7 +21904,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "隐者山河"
     },
     {
@@ -21865,7 +21917,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "20岁，离岸生长"
     },
     {
@@ -21878,7 +21930,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "天真一代第一季"
     },
     {
@@ -21891,7 +21943,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "20岁，离岸生长"
     },
     {
@@ -21904,7 +21956,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "天真一代第一季"
     },
     {
@@ -21917,7 +21969,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "20岁，离岸生长"
     },
     {
@@ -21930,7 +21982,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "天真一代第一季"
     },
     {
@@ -21943,7 +21995,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "20岁，离岸生长"
     },
     {
@@ -21956,7 +22008,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "天真一代第一季"
     },
     {
@@ -21969,7 +22021,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "20岁，离岸生长"
     },
     {
@@ -21982,7 +22034,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "天真一代第一季"
     },
     {
@@ -21995,7 +22047,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "天真一代第一季"
     },
     {
@@ -22008,7 +22060,7 @@
       "tvg_name": "",
       "verified_at": "2026-12-07T09:52:38+08:00",
       "area": "中国大陆",
-      "checked_at": "2026-12-07T09:52:38+08:00",
+      "checked_at": "2026-12-12T04:53:11+00:00",
       "title": "我们的国家公园"
     },
     {
@@ -29459,6 +29511,149 @@
       "area": "大陆",
       "checked_at": "2026-12-11T08:47:34+00:00",
       "title": "超正的我们"
+    },
+    {
+      "kind": "vod",
+      "name": "爱的修学旅行第二季 第20261209期下",
+      "url": "https://vod.ffzy-bofang.com/20261209/5605_7abdfbd1/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "大陆",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": "爱的修学旅行第二季"
+    },
+    {
+      "kind": "vod",
+      "name": "音乐缘计划3 第20261201期",
+      "url": "https://vod.ffzy-bofang.com/20261202/5383_c778a2d8/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "大陆",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": "音乐缘计划3"
+    },
+    {
+      "kind": "vod",
+      "name": "现在就出发第四季 第20261031期",
+      "url": "https://vod.ffzy-bofang.com/20261031/4406_ae87a54e/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "大陆",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": "现在就出发第四季"
+    },
+    {
+      "kind": "vod",
+      "name": "偏爱之恋2 第20261111期日记",
+      "url": "https://vod.ffzy-bofang.com/20261111/4730_13d7dc09/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "大陆",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": "偏爱之恋2"
+    },
+    {
+      "kind": "vod",
+      "name": "普法剧场 20260813期",
+      "url": "https://vod.ffzy-bofang.com/20260815/2005_d47268e9/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "大陆",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": "普法剧场"
+    },
+    {
+      "kind": "vod",
+      "name": "后会友期 第20261204期加更",
+      "url": "https://vod.ffzy-bofang.com/20261204/5456_a89b71bb/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "大陆",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": "后会友期"
+    },
+    {
+      "kind": "vod",
+      "name": "爱的修学旅行第二季 第20261210期",
+      "url": "https://vod.ffzy-bofang.com/20261210/5634_72bcba98/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "大陆",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": "爱的修学旅行第二季"
+    },
+    {
+      "kind": "vod",
+      "name": "音乐缘计划3 第20261202期",
+      "url": "https://vod.ffzy-bofang.com/20261202/5384_543bec10/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "大陆",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": "音乐缘计划3"
+    },
+    {
+      "kind": "vod",
+      "name": "现在就出发第四季 第20261031期纯享上",
+      "url": "https://vod.ffzy-bofang.com/20261031/4407_0307fec2/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "大陆",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": "现在就出发第四季"
+    },
+    {
+      "kind": "vod",
+      "name": "喜人奇妙夜3 第20261211期",
+      "url": "https://vod.ffzy-bofang.com/20261211/5703_f7dd39d4/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "大陆",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": "喜人奇妙夜3"
+    },
+    {
+      "kind": "vod",
+      "name": "喜人奇妙夜3 第20261211期纯享",
+      "url": "https://vod.ffzy-bofang.com/20261211/5704_ce11641e/index.m3u8",
+      "source": "非凡资源",
+      "tvg_id": "",
+      "group": "大陆综艺",
+      "tvg_name": "",
+      "verified_at": "2026-12-12T04:53:11+00:00",
+      "area": "大陆",
+      "checked_at": "2026-12-12T04:53:11+00:00",
+      "title": "喜人奇妙夜3"
     }
   ]
 }
