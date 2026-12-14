@@ -92,6 +92,12 @@
     },
     {
       "name": "CCTV-6",
+      "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476890.m3u8",
+      "group": "央视频道",
+      "tvg_id": "CCTV-6"
+    },
+    {
+      "name": "CCTV-6",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8",
       "group": "央视频道",
       "tvg_id": "CCTV-6"
@@ -301,12 +307,6 @@
       "tvg_id": "CGTN"
     },
     {
-      "name": "CGTN",
-      "url": "https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8",
-      "group": "央视频道",
-      "tvg_id": "CGTN"
-    },
-    {
       "name": "CGTN 纪录",
       "url": "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8",
       "group": "央视频道",
@@ -315,12 +315,6 @@
     {
       "name": "CGTN 纪录",
       "url": "https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8",
-      "group": "央视频道",
-      "tvg_id": "CGTN 纪录"
-    },
-    {
-      "name": "CGTN 纪录",
-      "url": "https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8",
       "group": "央视频道",
       "tvg_id": "CGTN 纪录"
     },
@@ -392,6 +386,12 @@
     },
     {
       "name": "河北卫视",
+      "url": "https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1854721069&k=ca557faf4d869ca5959ee951a3da2817",
+      "group": "卫视频道",
+      "tvg_id": "河北卫视"
+    },
+    {
+      "name": "河北卫视",
       "url": "https://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=hebei&videoTVChannel=hebei&P2PChannelID=pd://cctv_p2p_hebei&tai=hebei&VideoName=hebei&channelID=hebei",
       "group": "卫视频道",
       "tvg_id": "河北卫视"
@@ -399,12 +399,6 @@
     {
       "name": "河北卫视",
       "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476920.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "河北卫视"
-    },
-    {
-      "name": "河北卫视",
-      "url": "https://event.pull.hebtv.com/live/live101.m3u8",
       "group": "卫视频道",
       "tvg_id": "河北卫视"
     },
@@ -428,6 +422,12 @@
     },
     {
       "name": "辽宁卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "辽宁卫视"
+    },
+    {
+      "name": "辽宁卫视",
       "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708828.m3u8",
       "group": "卫视频道",
       "tvg_id": "辽宁卫视"
@@ -435,12 +435,6 @@
     {
       "name": "辽宁卫视",
       "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/liaoningwshd/2000/index.m3u8?msisdn=5f80f5077ca8aedcb9b018b23203e85b&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261213025040&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=39.103.155.149&SecurityKey=20261213025040&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=780cc05d3acdf7edb7f41abbb4c37331&ddCalcu=1738v30a7cx3cac045bdb3baac1d4ff77ebd&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "辽宁卫视"
-    },
-    {
-      "name": "辽宁卫视",
-      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8",
       "group": "卫视频道",
       "tvg_id": "辽宁卫视"
     },
@@ -512,13 +506,13 @@
     },
     {
       "name": "东方卫视",
-      "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
+      "url": "https://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
       "group": "卫视频道",
       "tvg_id": "东方卫视"
     },
     {
       "name": "东方卫视",
-      "url": "https://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
+      "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
       "group": "卫视频道",
       "tvg_id": "东方卫视"
     },
@@ -566,12 +560,6 @@
     },
     {
       "name": "浙江卫视",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "浙江卫视"
-    },
-    {
-      "name": "浙江卫视",
       "url": "https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
@@ -579,6 +567,12 @@
     {
       "name": "浙江卫视",
       "url": "https://ali-xwl.cztv.com/live/channel4k2160p.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "浙江卫视"
+    },
+    {
+      "name": "浙江卫视",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
@@ -620,6 +614,12 @@
     },
     {
       "name": "山东卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "山东卫视"
+    },
+    {
+      "name": "山东卫视",
       "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
       "group": "卫视频道",
       "tvg_id": "山东卫视"
@@ -632,7 +632,7 @@
     },
     {
       "name": "河南卫视",
-      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=ca2dc923af62fb8f28d1268712c26bc3&wsTime=1797170662",
+      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=342b9555d4e07e1987624a5a22f4bf7b&wsTime=1797228257",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
     },
@@ -644,19 +644,19 @@
     },
     {
       "name": "河南卫视",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "河南卫视"
+    },
+    {
+      "name": "河南卫视",
+      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=ca2dc923af62fb8f28d1268712c26bc3&wsTime=1797170662",
+      "group": "卫视频道",
+      "tvg_id": "河南卫视"
+    },
+    {
+      "name": "河南卫视",
       "url": "https://gslbmgsplive.miguvideo.com/wd-henanwssd-600/index.m3u8?msisdn=0766ed9bf1137b6557cf17f832fd4108&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261213025042&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=39.103.155.149&SecurityKey=20261213025042&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2405149a60ed651758a7757ceac089ab&ddCalcu=b2a4v90a85a01ac4a9eac6705e7d76a58157&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "河南卫视"
-    },
-    {
-      "name": "河南卫视",
-      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=ed94f97d868706c42d892c401bc1cd0b&wsTime=1797123799",
-      "group": "卫视频道",
-      "tvg_id": "河南卫视"
-    },
-    {
-      "name": "河南卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/wd-henanwssd-600/index.m3u8?msisdn=e0f1e796c1a1c9e33f2eb00a3449dbe9&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261212105039&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=8.142.213.0&SecurityKey=20261212105039&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=fb9c10f15937ae9a50a8e7233e994507&ddCalcu=7f0bv59a4ca91a90ef31352973e78aae095a&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
     },
@@ -746,6 +746,12 @@
     },
     {
       "name": "广西卫视",
+      "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708864.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "广西卫视"
+    },
+    {
+      "name": "广西卫视",
       "url": "https://hlscdn.liangtv.cn/live/0c4ef3a44b934cacb8b47121dfada66c/d7e04258157b480dae53883cc6f8123b.m3u8",
       "group": "卫视频道",
       "tvg_id": "广西卫视"
@@ -753,12 +759,6 @@
     {
       "name": "广西卫视",
       "url": "https://hlscdn.liangtv.cn/live/de0f97348eb84f62aa6b7d8cf0430770/dd505d87880c478f901f38560ca4d4e6.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "广西卫视"
-    },
-    {
-      "name": "广西卫视",
-      "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708864.m3u8",
       "group": "卫视频道",
       "tvg_id": "广西卫视"
     },
@@ -878,13 +878,13 @@
     },
     {
       "name": "甘肃卫视",
-      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8",
+      "url": "https://live.gstv.com.cn/live/oxfhvoy.m3u8",
       "group": "卫视频道",
       "tvg_id": "甘肃卫视"
     },
     {
       "name": "甘肃卫视",
-      "url": "https://live.gstv.com.cn/live/oxfhvoy.m3u8",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8",
       "group": "卫视频道",
       "tvg_id": "甘肃卫视"
     },
@@ -979,6 +979,12 @@
       "tvg_id": "厦门卫视"
     },
     {
+      "name": "厦门卫视",
+      "url": "https://epg.pw/stream/aa65dd411565991ace44f9e5934bd018fdd52122e052d471a363b6ee839e1079.ctv",
+      "group": "卫视频道",
+      "tvg_id": "厦门卫视"
+    },
+    {
       "name": "三沙卫视",
       "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/ssws/50/20251127/index.m3u8?msisdn=3722ed043cf0adb3d0d0a0dd89f1b012&mdspid=&spid=600697&netType=0&sid=5910022307&pid=2028597139&timestamp=20261213025047&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961023778&ParentNodeID=-99&assertID=5910022307&client_ip=39.103.155.149&SecurityKey=20261213025047&promotionId=&mvid=5900006777&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d28745271d61f2ec5f2b9cd832bd6d6f&ddCalcu=fd62vd8a67xd4ab5223781ddc691bf22fe5c&sv=10004&ct=android",
       "group": "卫视频道",
@@ -992,13 +998,13 @@
     },
     {
       "name": "延边卫视",
-      "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
+      "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
       "group": "卫视频道",
       "tvg_id": "延边卫视"
     },
     {
       "name": "延边卫视",
-      "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
+      "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
       "group": "卫视频道",
       "tvg_id": "延边卫视"
     },
@@ -1083,12 +1089,6 @@
     {
       "name": "浙江新闻",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江新闻"
-    },
-    {
-      "name": "浙江新闻",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江新闻"
     },
@@ -1201,10 +1201,10 @@
       "tvg_id": "中国蓝新闻"
     },
     {
-      "name": "萧山新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed",
+      "name": "义乌新闻综合",
+      "url": "https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_1796.m3u8?auth_key=4830573978-0-0-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine",
       "group": "地方频道",
-      "tvg_id": "萧山新闻综合"
+      "tvg_id": "义乌新闻综合"
     },
     {
       "name": "嘉兴新闻综合",
@@ -1213,20 +1213,20 @@
       "tvg_id": "嘉兴新闻综合"
     },
     {
-      "name": "诸暨新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
+      "name": "嵊州新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
       "group": "地方频道",
-      "tvg_id": "诸暨新闻综合"
+      "tvg_id": "嵊州新闻综合"
     },
     {
       "name": "东莞新闻综合",
-      "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
+      "url": "https://stream.sun0769.com/dgrtv1/mp4tv1/index.m3u8",
       "group": "地方频道",
       "tvg_id": "东莞新闻综合"
     },
     {
       "name": "东莞新闻综合",
-      "url": "https://stream.sun0769.com/dgrtv1/mp4tv1/index.m3u8",
+      "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
       "group": "地方频道",
       "tvg_id": "东莞新闻综合"
     },
@@ -1313,12 +1313,24 @@
       "url": "https://cdn5.163189.xyz/live/rthk32/stream.m3u8",
       "group": "港澳台频道",
       "tvg_id": "香港电台 32"
+    },
+    {
+      "name": "台湾公共电视",
+      "url": "https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8",
+      "group": "港澳台频道",
+      "tvg_id": "台湾公共电视"
+    },
+    {
+      "name": "人间卫视",
+      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
+      "group": "港澳台频道",
+      "tvg_id": "人间卫视"
     }
   ],
   "vod": [
     {
-      "name": "走马上任 第01集",
-      "url": "https://super.ffzy-online6.com/20261102/44636_3df77411/index.m3u8",
+      "name": "走马上任 第22集",
+      "url": "https://super.ffzy-online6.com/20261111/45328_3216f719/index.m3u8",
       "group": "国产剧",
       "tvg_id": ""
     },
@@ -1905,296 +1917,86 @@
       "tvg_id": ""
     },
     {
-      "name": "从邪恶中拯救我 第1集",
-      "url": "https://v.gsuus.com/play/dNk7mqme/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "岁岁沉香 第4-5集",
-      "url": "https://v.gsuus.com/play/axko0l3e/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "岁岁沉香 第6集",
-      "url": "https://v.gsuus.com/play/bYEV3V2b/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "家乡美食大赛 湖南站第1集",
-      "url": "https://v.gsuus.com/play/e1wGOJPb/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "现在就出发第四季 260905回顾特辑",
-      "url": "https://v.gsuus.com/play/aOY8Vzpd/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "钱塘老娘舅 第20260515期",
-      "url": "https://v.gsuus.com/play/bkR8ELNa/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "先出发再说 景迈山好友聊天局",
-      "url": "https://v.gsuus.com/play/axko0Nne/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "2026爱奇艺尖叫之夜 红毯上",
-      "url": "https://v.gsuus.com/play/bkR6qrva/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "职来职往2026 第1期",
-      "url": "https://v.gsuus.com/play/bmZQEE0d/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "周游记第四季 第1期",
-      "url": "https://v.gsuus.com/play/e9r3z8za/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "打歌2026·X舞台 第1期",
-      "url": "https://v.gsuus.com/play/aM89jDPe/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "戏宇宙海外季 第20261121期",
-      "url": "https://v.gsuus.com/play/e0RAD05b/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "群英会2026 第260107期",
-      "url": "https://v.gsuus.com/play/dL9gDqge/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "梅绽芳华·中国戏剧梅花奖艺术家口述史 第20260711期",
-      "url": "https://v.gsuus.com/play/e5yRW4Be/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "你好，星期六 2022 第20220101期",
-      "url": "https://v.gsuus.com/play/Pe98oJZd/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "当家爸爸的聚会第二季 第1期",
-      "url": "https://v.gsuus.com/play/dwpERKMe/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "快乐老家2之直播聚会 直播聚会第1期",
-      "url": "https://v.gsuus.com/play/e0R2Lj5b/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "家乡美食大赛 湖南站第2集",
-      "url": "https://v.gsuus.com/play/e1wGJn0b/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "现在就出发第四季 260906回顾特辑",
-      "url": "https://v.gsuus.com/play/dG68yo7b/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "先出发再说 惊喜加更第1期",
-      "url": "https://v.gsuus.com/play/azpqGBrd/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "2026爱奇艺尖叫之夜 红毯中",
-      "url": "https://v.gsuus.com/play/e73DPpBe/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "好好生活 正片加码第1期",
-      "url": "https://v.gsuus.com/play/dBB1m5od/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "名侦探学院第十季 学院普拉斯第1期",
-      "url": "https://v.gsuus.com/play/dyPp9qEb/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "快乐老家2之直播聚会 超前企划",
-      "url": "https://v.gsuus.com/play/dyPp296b/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "家乡美食大赛 湖南站第3集",
-      "url": "https://v.gsuus.com/play/dJ6NGqJd/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "现在就出发第四季 260913回顾特辑",
-      "url": "https://v.gsuus.com/play/eZ6WZyve/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "先出发再说 第1期",
-      "url": "https://v.gsuus.com/play/e5yA5Axe/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "2026爱奇艺尖叫之夜 红毯下",
-      "url": "https://v.gsuus.com/play/e1wVJGqb/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "当家爸爸的聚会第二季 萌娃纯享版第1期",
-      "url": "https://v.gsuus.com/play/aM8EqBme/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "好好生活 好好聊天第1期",
-      "url": "https://v.gsuus.com/play/dNk7rx8e/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "快乐老家2之直播聚会 第1期",
-      "url": "https://v.gsuus.com/play/e5yA01Xe/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "家乡美食大赛 湖南站第4集",
-      "url": "https://v.gsuus.com/play/aQW7Ng0d/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "现在就出发第四季 260919回顾特辑",
-      "url": "https://v.gsuus.com/play/b680Yy7e/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "先出发再说 先玩再说第1期",
-      "url": "https://v.gsuus.com/play/e73D4NGe/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "2026爱奇艺尖叫之夜 综艺单元",
-      "url": "https://v.gsuus.com/play/bqxAzlya/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "魔道重生的女武神 第1集",
-      "url": "https://v.gsuus.com/play/elYxOKJa/index.m3u8",
+      "name": "魔道重生的女武神 第3集",
+      "url": "https://v.gsuus.com/play/dG6v5nrb/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "反派大师兄 师妹们不按套路出牌·动态漫画 第1集",
-      "url": "https://v.gsuus.com/play/vbmmwpnb/index.m3u8",
+      "name": "反派大师兄 师妹们不按套路出牌·动态漫画 第3集",
+      "url": "https://v.gsuus.com/play/zbqq6Epb/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "我带超市穿到古代养丞相 第1集",
-      "url": "https://v.gsuus.com/play/bo2jJ7Ba/index.m3u8",
+      "name": "我带超市穿到古代养丞相 第3集",
+      "url": "https://v.gsuus.com/play/bkRrMKXa/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "都市怪谈录 第1集",
-      "url": "https://v.gsuus.com/play/ejRvxO5e/index.m3u8",
+      "name": "都市怪谈录 第3集",
+      "url": "https://v.gsuus.com/play/b4xk542b/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "三角洲：唐王的日常生活 第1集",
-      "url": "https://v.gsuus.com/play/dPN6Ak6a/index.m3u8",
+      "name": "三角洲：唐王的日常生活 第3集",
+      "url": "https://v.gsuus.com/play/dJ6ErMyd/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "楼道惊魂夜 第1集",
-      "url": "https://v.gsuus.com/play/bo2ALxja/index.m3u8",
+      "name": "楼道惊魂夜 第3集",
+      "url": "https://v.gsuus.com/play/eERK43va/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "假戏共晚风 第1集",
-      "url": "https://v.gsuus.com/play/bW6W4xga/index.m3u8",
+      "name": "假戏共晚风 第3集",
+      "url": "https://v.gsuus.com/play/bmZ7JK0d/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "绝世武神第九季 第1集",
-      "url": "https://v.gsuus.com/play/aM89xQGe/index.m3u8",
+      "name": "绝世武神第九季 第3集",
+      "url": "https://v.gsuus.com/play/bDk0nOqa/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "诡异降临：我成了移动庇护所 第1集",
-      "url": "https://v.gsuus.com/play/e73DmBwe/index.m3u8",
+      "name": "诡异降临：我成了移动庇护所 第3集",
+      "url": "https://v.gsuus.com/play/bYEVwD9b/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "诸天万界游：开局大圣求我加好友 第1集",
-      "url": "https://v.gsuus.com/play/aQWAvR9d/index.m3u8",
+      "name": "诸天万界游：开局大圣求我加好友 第3集",
+      "url": "https://v.gsuus.com/play/eZ6ZpR5e/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "高危禁药我却越喝越强 第1集",
-      "url": "https://v.gsuus.com/play/b82ogW3e/index.m3u8",
+      "name": "高危禁药我却越喝越强 第3集",
+      "url": "https://v.gsuus.com/play/dwpExZ8e/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "我真没想重生啊动态漫画第一季 第1集",
-      "url": "https://v.gsuus.com/play/bmZwDkOd/index.m3u8",
+      "name": "我真没想重生啊动态漫画第一季 第3集",
+      "url": "https://v.gsuus.com/play/axkGRz9e/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "苍绝剑尊 第1集",
-      "url": "https://v.gsuus.com/play/e739LZje/index.m3u8",
+      "name": "苍绝剑尊 第3集",
+      "url": "https://v.gsuus.com/play/bo2ZQkYa/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "一家三口闯仙域 第1集",
-      "url": "https://v.gsuus.com/play/bo2jnwLa/index.m3u8",
+      "name": "一家三口闯仙域 第3集",
+      "url": "https://v.gsuus.com/play/e5yRwOXe/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -2214,6 +2016,12 @@
       "name": "命案现场 第1集",
       "url": "https://v.gsuus.com/play/b2kgLrjd/index.m3u8",
       "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "岁岁沉香 第01集",
+      "url": "https://super.ffzy-online6.com/20261122/46225_28f36aa8/index.m3u8",
+      "group": "台湾剧",
       "tvg_id": ""
     },
     {
@@ -3057,8 +2865,62 @@
       "tvg_id": ""
     },
     {
+      "name": "从邪恶中拯救我 第5集",
+      "url": "https://v.gsuus.com/play/bmZ7pJEd/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "快乐老家2之直播聚会 加更版第1期",
+      "url": "https://v.gsuus.com/play/e1wVp43b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "钱塘老娘舅 第20260519期",
+      "url": "https://v.gsuus.com/play/bo2VD8ja/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "2026爱奇艺尖叫之夜 海外单元",
       "url": "https://v.gsuus.com/play/dBB13Pod/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "职来职往2026 第5期",
+      "url": "https://v.gsuus.com/play/dBBLwyQd/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "打歌2026·X舞台 第2期纯享版",
+      "url": "https://v.gsuus.com/play/elYp8mJa/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "群英会2026 第260121期",
+      "url": "https://v.gsuus.com/play/bW6nvJga/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "梅绽芳华·中国戏剧梅花奖艺术家口述史 第20260815期",
+      "url": "https://v.gsuus.com/play/eVOQk7va/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好，星期六 2022 第20220129期",
+      "url": "https://v.gsuus.com/play/kazmD1me/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "当家爸爸的聚会第二季 萌娃纯享版第2期",
+      "url": "https://v.gsuus.com/play/b4xkNy7b/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3927,8 +3789,26 @@
       "tvg_id": ""
     },
     {
-      "name": "走马上任 第02集",
-      "url": "https://super.ffzy-online6.com/20261102/44637_e5218ff8/index.m3u8",
+      "name": "我推的歌 第20261114期",
+      "url": "https://vod.ffzy-bofang.com/20261211/5720_e3437693/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "瞬间喜剧挑战赛 第20261106期",
+      "url": "https://vod.ffzy-bofang.com/20261212/5759_bff624c3/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "宇宙闪烁请注意第2季 第20261212期上",
+      "url": "https://vod.ffzy-bofang.com/20261212/5778_ca7be830/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "走马上任 第23集",
+      "url": "https://super.ffzy-online6.com/20261111/45343_f0285c1d/index.m3u8",
       "group": "国产剧",
       "tvg_id": ""
     },
@@ -3975,8 +3855,8 @@
       "tvg_id": ""
     },
     {
-      "name": "哈哈哈哈哈特别篇 第1期上",
-      "url": "https://v.gsuus.com/play/e73DPLOe/index.m3u8",
+      "name": "哈哈哈哈哈特别篇 第20261207期",
+      "url": "https://vod.ffzy-bofang.com/20261207/5547_80f2f159/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -4335,176 +4215,104 @@
       "tvg_id": ""
     },
     {
-      "name": "庶女2026 第02集",
-      "url": "https://v.gsuus.com/play/dNk71p2e/index.m3u8",
+      "name": "庶女2026 第05集",
+      "url": "https://v.gsuus.com/play/e31YJOAb/index.m3u8",
       "group": "大陆剧",
       "tvg_id": ""
     },
     {
-      "name": "对家和我 第2集",
-      "url": "https://v.gsuus.com/play/b2kgBpjd/index.m3u8",
+      "name": "对家和我 第5集",
+      "url": "https://v.gsuus.com/play/b4xkgkVb/index.m3u8",
       "group": "大陆剧",
       "tvg_id": ""
     },
     {
-      "name": "偶然回来的一天 第2集",
-      "url": "https://v.gsuus.com/play/e73DRoye/index.m3u8",
+      "name": "偶然回来的一天 第5集",
+      "url": "https://v.gsuus.com/play/bYEV82nb/index.m3u8",
       "group": "大陆剧",
       "tvg_id": ""
     },
     {
-      "name": "从邪恶中拯救我 第2集",
-      "url": "https://v.gsuus.com/play/eERKM5ma/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "岁岁沉香 第7集",
-      "url": "https://v.gsuus.com/play/e5yAN18e/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "钱塘老娘舅 第20260516期",
-      "url": "https://v.gsuus.com/play/e9r1kpza/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "职来职往2026 第2期",
-      "url": "https://v.gsuus.com/play/bW67okJa/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "周游记第四季 第2期",
-      "url": "https://v.gsuus.com/play/dJ6E3qvd/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "打歌2026·X舞台 第1期纯享",
-      "url": "https://v.gsuus.com/play/eXDMDm8e/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "戏宇宙海外季 第20261205期",
-      "url": "https://v.gsuus.com/play/bqxAzYka/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "群英会2026 第260113期",
-      "url": "https://v.gsuus.com/play/bmZw65pd/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "梅绽芳华·中国戏剧梅花奖艺术家口述史 第20260718期",
-      "url": "https://v.gsuus.com/play/azp7A68d/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "你好，星期六 2022 第20220108期",
-      "url": "https://v.gsuus.com/play/mbk5kYEe/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "当家爸爸的聚会第二季 第2期",
-      "url": "https://v.gsuus.com/play/eVO591Wa/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "快乐老家2之直播聚会 加更版第1期",
-      "url": "https://v.gsuus.com/play/e1wVp43b/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "魔道重生的女武神 第2集",
-      "url": "https://v.gsuus.com/play/bDk1RMYa/index.m3u8",
+      "name": "魔道重生的女武神 第4集",
+      "url": "https://v.gsuus.com/play/dwpVmpze/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "反派大师兄 师妹们不按套路出牌·动态漫画 第2集",
-      "url": "https://v.gsuus.com/play/9avyR3me/index.m3u8",
+      "name": "反派大师兄 师妹们不按套路出牌·动态漫画 第4集",
+      "url": "https://v.gsuus.com/play/NbWrRrva/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "我带超市穿到古代养丞相 第2集",
-      "url": "https://v.gsuus.com/play/dBBPEvJd/index.m3u8",
+      "name": "我带超市穿到古代养丞相 第4集",
+      "url": "https://v.gsuus.com/play/bYEyXXKb/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "都市怪谈录 第2集",
-      "url": "https://v.gsuus.com/play/aM8EME3e/index.m3u8",
+      "name": "都市怪谈录 第4集",
+      "url": "https://v.gsuus.com/play/aKrY09ze/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "三角洲：唐王的日常生活 第2集",
-      "url": "https://v.gsuus.com/play/bYEVNwYb/index.m3u8",
+      "name": "三角洲：唐王的日常生活 第4集",
+      "url": "https://v.gsuus.com/play/e5yAXkXe/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "楼道惊魂夜 第2集",
-      "url": "https://v.gsuus.com/play/axkoXK9e/index.m3u8",
+      "name": "楼道惊魂夜 第4集",
+      "url": "https://v.gsuus.com/play/dNk7436e/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "假戏共晚风 第2集",
-      "url": "https://v.gsuus.com/play/e31YWkQb/index.m3u8",
+      "name": "假戏共晚风 第4集",
+      "url": "https://v.gsuus.com/play/dJ6E5LDd/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "绝世武神第九季 第2集",
-      "url": "https://v.gsuus.com/play/bDk0l9Ka/index.m3u8",
+      "name": "绝世武神第九季 第4集",
+      "url": "https://v.gsuus.com/play/erkY1LKa/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "诡异降临：我成了移动庇护所 第2集",
-      "url": "https://v.gsuus.com/play/dPN6kqla/index.m3u8",
+      "name": "诡异降临：我成了移动庇护所 第4集",
+      "url": "https://v.gsuus.com/play/dJ6EMkld/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "诸天万界游：开局大圣求我加好友 第2集",
-      "url": "https://v.gsuus.com/play/ejRALNve/index.m3u8",
+      "name": "诸天万界游：开局大圣求我加好友 第4集",
+      "url": "https://v.gsuus.com/play/aKrAmRxe/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "高危禁药我却越喝越强 第2集",
-      "url": "https://v.gsuus.com/play/elYv0XMa/index.m3u8",
+      "name": "高危禁药我却越喝越强 第4集",
+      "url": "https://v.gsuus.com/play/dwpExZre/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "我真没想重生啊动态漫画第一季 第2集",
-      "url": "https://v.gsuus.com/play/av2gPwma/index.m3u8",
+      "name": "我真没想重生啊动态漫画第一季 第4集",
+      "url": "https://v.gsuus.com/play/e9r8kAxa/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "苍绝剑尊 第2集",
-      "url": "https://v.gsuus.com/play/bqxQYkpa/index.m3u8",
+      "name": "苍绝剑尊 第4集",
+      "url": "https://v.gsuus.com/play/bYE7vRAb/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "一家三口闯仙域 第2集",
-      "url": "https://v.gsuus.com/play/dPNzKB6a/index.m3u8",
+      "name": "一家三口闯仙域 第4集",
+      "url": "https://v.gsuus.com/play/bYEyYOYb/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4524,6 +4332,12 @@
       "name": "命案现场 第2集",
       "url": "https://v.gsuus.com/play/ejRvokBe/index.m3u8",
       "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "岁岁沉香 第02集",
+      "url": "https://super.ffzy-online6.com/20261122/46226_fc274888/index.m3u8",
+      "group": "台湾剧",
       "tvg_id": ""
     },
     {
@@ -4971,8 +4785,62 @@
       "tvg_id": ""
     },
     {
+      "name": "从邪恶中拯救我 第6集",
+      "url": "https://v.gsuus.com/play/av2mBVLa/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "快乐老家2之直播聚会 超前营业第1期",
+      "url": "https://v.gsuus.com/play/dPN6wN6a/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "钱塘老娘舅 第20260520期",
+      "url": "https://v.gsuus.com/play/axknP89e/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "2026爱奇艺尖叫之夜 戏剧单元",
       "url": "https://v.gsuus.com/play/dPN63QAa/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "职来职往2026 第6期",
+      "url": "https://v.gsuus.com/play/aADNDJje/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "打歌2026·X舞台 第2期精编版",
+      "url": "https://v.gsuus.com/play/aKr653Ge/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "群英会2026 第260127期",
+      "url": "https://v.gsuus.com/play/dNkxjwze/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "梅绽芳华·中国戏剧梅花奖艺术家口述史 第20260822期",
+      "url": "https://v.gsuus.com/play/b2kWo71d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好，星期六 2022 第20220205期",
+      "url": "https://v.gsuus.com/play/oeElEJ0d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "当家爸爸的聚会第二季 第4期",
+      "url": "https://v.gsuus.com/play/aKrYMgRe/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -5103,8 +4971,20 @@
       "tvg_id": ""
     },
     {
-      "name": "走马上任 第03集",
-      "url": "https://super.ffzy-online6.com/20261102/44638_0bbeb62d/index.m3u8",
+      "name": "我推的歌 第20261114期纯享",
+      "url": "https://vod.ffzy-bofang.com/20261211/5721_5a66b920/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "瞬间喜剧挑战赛 第20261106期纯享",
+      "url": "https://vod.ffzy-bofang.com/20261212/5760_9ec51f6e/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "走马上任 第24集",
+      "url": "https://super.ffzy-online6.com/20261112/45416_24584682/index.m3u8",
       "group": "国产剧",
       "tvg_id": ""
     },
@@ -5147,12 +5027,6 @@
     {
       "name": "家乡美食大赛 第20260823期",
       "url": "https://vod.ffzy-bofang.com/20260823/2342_2321994d/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "哈哈哈哈哈特别篇 第20261207期",
-      "url": "https://vod.ffzy-bofang.com/20261207/5547_80f2f159/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -5505,170 +5379,104 @@
       "tvg_id": ""
     },
     {
-      "name": "庶女2026 第03集",
-      "url": "https://v.gsuus.com/play/bW6WBmEa/index.m3u8",
+      "name": "庶女2026 第06集",
+      "url": "https://v.gsuus.com/play/axkoj9le/index.m3u8",
       "group": "大陆剧",
       "tvg_id": ""
     },
     {
-      "name": "对家和我 第3集",
-      "url": "https://v.gsuus.com/play/erkE4rBa/index.m3u8",
+      "name": "对家和我 第6集",
+      "url": "https://v.gsuus.com/play/aAD8Nlle/index.m3u8",
       "group": "大陆剧",
       "tvg_id": ""
     },
     {
-      "name": "偶然回来的一天 第3集",
-      "url": "https://v.gsuus.com/play/bqxA1OGa/index.m3u8",
+      "name": "偶然回来的一天 第6集",
+      "url": "https://v.gsuus.com/play/eERKwD0a/index.m3u8",
       "group": "大陆剧",
       "tvg_id": ""
     },
     {
-      "name": "从邪恶中拯救我 第3集",
-      "url": "https://v.gsuus.com/play/bW6WyD4a/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "岁岁沉香 第01集",
-      "url": "https://super.ffzy-online6.com/20261122/46225_28f36aa8/index.m3u8",
-      "group": "台湾剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "钱塘老娘舅 第20260517期",
-      "url": "https://v.gsuus.com/play/e1wWXVZb/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "职来职往2026 第3期",
-      "url": "https://v.gsuus.com/play/dR6oJ8wd/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "打歌2026·X舞台 第1期精编版",
-      "url": "https://v.gsuus.com/play/b680R67e/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "戏宇宙海外季 第20261206期",
-      "url": "https://v.gsuus.com/play/bkR6qZKa/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "群英会2026 第260114期",
-      "url": "https://v.gsuus.com/play/av2g51ra/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "梅绽芳华·中国戏剧梅花奖艺术家口述史 第20260725期",
-      "url": "https://v.gsuus.com/play/e1wGO7jb/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "你好，星期六 2022 第20220115期",
-      "url": "https://v.gsuus.com/play/xboYo33e/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "当家爸爸的聚会第二季 第3期",
-      "url": "https://v.gsuus.com/play/epYR3zNa/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "快乐老家2之直播聚会 超前营业第1期",
-      "url": "https://v.gsuus.com/play/dPN6wN6a/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "魔道重生的女武神 第3集",
-      "url": "https://v.gsuus.com/play/dG6v5nrb/index.m3u8",
+      "name": "魔道重生的女武神 第5集",
+      "url": "https://v.gsuus.com/play/b4xQRmgb/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "反派大师兄 师妹们不按套路出牌·动态漫画 第3集",
-      "url": "https://v.gsuus.com/play/zbqq6Epb/index.m3u8",
+      "name": "反派大师兄 师妹们不按套路出牌·动态漫画 第5集",
+      "url": "https://v.gsuus.com/play/Pe9oMZ3b/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "我带超市穿到古代养丞相 第3集",
-      "url": "https://v.gsuus.com/play/bkRrMKXa/index.m3u8",
+      "name": "我带超市穿到古代养丞相 第5集",
+      "url": "https://v.gsuus.com/play/av28Jwma/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "都市怪谈录 第3集",
-      "url": "https://v.gsuus.com/play/b4xk542b/index.m3u8",
+      "name": "都市怪谈录 第5集",
+      "url": "https://v.gsuus.com/play/aQWNQAYd/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "三角洲：唐王的日常生活 第3集",
-      "url": "https://v.gsuus.com/play/dJ6ErMyd/index.m3u8",
+      "name": "三角洲：唐王的日常生活 第5集",
+      "url": "https://v.gsuus.com/play/e9r3oRxa/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "楼道惊魂夜 第3集",
-      "url": "https://v.gsuus.com/play/eERK43va/index.m3u8",
+      "name": "楼道惊魂夜 第5集",
+      "url": "https://v.gsuus.com/play/bW6W43Ja/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "假戏共晚风 第3集",
-      "url": "https://v.gsuus.com/play/bmZ7JK0d/index.m3u8",
+      "name": "假戏共晚风 第6集",
+      "url": "https://v.gsuus.com/play/dBB14Dxd/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "绝世武神第九季 第3集",
-      "url": "https://v.gsuus.com/play/bDk0nOqa/index.m3u8",
+      "name": "绝世武神第九季 第5集",
+      "url": "https://v.gsuus.com/play/b680rjOe/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "诡异降临：我成了移动庇护所 第3集",
-      "url": "https://v.gsuus.com/play/bYEVwD9b/index.m3u8",
+      "name": "诡异降临：我成了移动庇护所 第5集",
+      "url": "https://v.gsuus.com/play/bkR6k0xa/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "诸天万界游：开局大圣求我加好友 第3集",
-      "url": "https://v.gsuus.com/play/eZ6ZpR5e/index.m3u8",
+      "name": "诸天万界游：开局大圣求我加好友 第5集",
+      "url": "https://v.gsuus.com/play/b68Y24Re/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "高危禁药我却越喝越强 第3集",
-      "url": "https://v.gsuus.com/play/dwpExZ8e/index.m3u8",
+      "name": "高危禁药我却越喝越强 第5集",
+      "url": "https://v.gsuus.com/play/b2kgXOzd/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "我真没想重生啊动态漫画第一季 第3集",
-      "url": "https://v.gsuus.com/play/axkGRz9e/index.m3u8",
+      "name": "我真没想重生啊动态漫画第一季 第5集",
+      "url": "https://v.gsuus.com/play/bo2YGnja/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "苍绝剑尊 第3集",
-      "url": "https://v.gsuus.com/play/bo2ZQkYa/index.m3u8",
+      "name": "苍绝剑尊 第16集",
+      "url": "https://v.gsuus.com/play/e9r9QzBa/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
     {
-      "name": "一家三口闯仙域 第3集",
-      "url": "https://v.gsuus.com/play/e5yRwOXe/index.m3u8",
+      "name": "一家三口闯仙域 第16集",
+      "url": "https://v.gsuus.com/play/e1wGynjb/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5688,6 +5496,12 @@
       "name": "命案现场 第3集",
       "url": "https://v.gsuus.com/play/epYRxqma/index.m3u8",
       "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "岁岁沉香 第03集",
+      "url": "https://super.ffzy-online6.com/20261122/46227_af49ca97/index.m3u8",
+      "group": "台湾剧",
       "tvg_id": ""
     },
     {
@@ -5730,6 +5544,18 @@
       "name": "灵武大陆 第03集",
       "url": "https://vip.ffzy-plays.com/20240726/30644_f716794a/index.m3u8",
       "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "从邪恶中拯救我 第18集",
+      "url": "https://v.gsuus.com/play/bo2Ax2Aa/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "钱塘老娘舅 第20260602期",
+      "url": "https://v.gsuus.com/play/bkR2o3Ea/index.m3u8",
+      "group": "大陆综艺",
       "tvg_id": ""
     },
     {
@@ -5835,8 +5661,26 @@
       "tvg_id": ""
     },
     {
-      "name": "走马上任 第04集",
-      "url": "https://super.ffzy-online6.com/20261102/44639_b4994d80/index.m3u8",
+      "name": "喜人奇妙夜3 第20261212期",
+      "url": "https://vod.ffzy-bofang.com/20261212/5755_840d68cb/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "我推的歌 第20261114期精编",
+      "url": "https://vod.ffzy-bofang.com/20261211/5722_c94a589b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "瞬间喜剧挑战赛 第20261113期",
+      "url": "https://vod.ffzy-bofang.com/20261212/5761_81cacbb4/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "走马上任 第25集",
+      "url": "https://super.ffzy-online6.com/20261112/45452_ec37ce15/index.m3u8",
       "group": "国产剧",
       "tvg_id": ""
     },
@@ -6000,6 +5844,162 @@
       "name": "不夜港 第04集",
       "url": "https://super.ffzy-online6.com/20261203/47163_045ce2e6/index.m3u8",
       "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "冒牌王妃 第04集",
+      "url": "https://super.ffzy-online6.com/20261205/47363_55e666f6/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "折金枝AI版 第04集",
+      "url": "https://svip.feifei-play.com/20261205/48439_d7abe7b2/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "笑有新生2026 第20261205期",
+      "url": "https://vod.ffzy-bofang.com/20261205/5499_d149231f/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20221112期",
+      "url": "https://vip.ffzy-play5.com/20221112/2213_67928f23/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "奔跑吧·大湾区篇 第20261128期",
+      "url": "https://vod.ffzy-bofang.com/20261129/5293_7967cc8e/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "一路前行第三季 第04集",
+      "url": "https://vod.ffzy-bofang.com/20261115/4849_ec1f7645/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "声生不息·天涯共此时 第20261120期下",
+      "url": "https://vod.ffzy-bofang.com/20261121/5050_8977ecbb/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 第20261021期日记",
+      "url": "https://vod.ffzy-bofang.com/20261021/4123_92fde850/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "花儿与少年第八季 第20260906期",
+      "url": "https://vod.ffzy-bofang.com/20260907/2882_2ef35a8b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "音乐缘计划3 第20261106期下",
+      "url": "https://vod.ffzy-bofang.com/20261106/4589_4ef1477d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "超正的我们 第20261029期上",
+      "url": "https://vod.ffzy-bofang.com/20261112/4765_cfe795a0/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "仙逆 第04集",
+      "url": "https://vip.ffzy-plays.com/20231002/17408_b308fcb3/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "牧神记 第04集",
+      "url": "https://vip.ffzy-plays.com/20241110/34669_17cb0fd7/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "武神主宰 第04集",
+      "url": "https://vod.feifei-kan.com/20221109/2977_569c6f49/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "动态漫画·全民诡异：开局掌握零元购 第04集",
+      "url": "https://vip.ffzy-plays.com/20250415/40279_124ef391/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "凌天独尊 第04集",
+      "url": "https://vip.ffzy-plays.com/20250702/42700_ae922cf5/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "都市古仙医 第04集",
+      "url": "https://vip.ffzy-plays.com/20241002/33066_9739d184/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "傲风 第04集",
+      "url": "https://svip.feifei-play.com/20261203/48268_b5641cd5/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "武动乾坤第七季 第04集",
+      "url": "https://svip.feifei-play.com/20261205/48454_292e9b17/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "凡人修仙传 第04集",
+      "url": "https://vip.ffzy-play9.com/20230104/32918_6ec362e4/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "万界独尊 第04集",
+      "url": "https://vip.ffzy-play5.com/20221108/1679_9e063840/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "光阴之外 第04集",
+      "url": "https://vip.ffzy-plays.com/20260111/49383_c224804e/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "穹顶之上 第04集",
+      "url": "https://svip.feifei-play.com/20261126/47996_ea7436bc/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "炼气十万年 第04集",
+      "url": "https://vod.feifei-kan.com/20230218/7816_0b54d9f3/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "逆天至尊 第04集",
+      "url": "https://vod.feifei-kan.com/20221108/2538_32eb6c5c/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "择日飞升 第04集",
+      "url": "https://vip.ffzy-plays.com/20260725/56211_d2142608/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     }
   ]
