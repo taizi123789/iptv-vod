@@ -50,7 +50,7 @@ https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-13" group-title="央视频道",CCTV-13
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-13" group-title="央视频道",CCTV-13
-https://epg.pw/stream/5d3d047c64e44d0a24dc33e5700e579457201d2960036b43819bd930a0bb76a7.m3u8
+https://10.fast.hidns.vip/163189/cctv13/
 #EXTINF:-1 tvg-id="CCTV-14" group-title="央视频道",CCTV-14
 https://event.pull.hebtv.com/jishi/cp2.m3u8
 #EXTINF:-1 tvg-id="CCTV-14" group-title="央视频道",CCTV-14
@@ -71,14 +71,10 @@ https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
 #EXTINF:-1 tvg-id="CGTN" group-title="央视频道",CGTN
 https://0472.org/hls/cgtn.m3u8
-#EXTINF:-1 tvg-id="CGTN" group-title="央视频道",CGTN
-https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 #EXTINF:-1 tvg-id="CGTN 纪录" group-title="央视频道",CGTN 纪录
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="CGTN 纪录" group-title="央视频道",CGTN 纪录
 https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
-#EXTINF:-1 tvg-id="CGTN 纪录" group-title="央视频道",CGTN 纪录
-https://0472.org/hls/cgtnd.m3u8
 #EXTINF:-1 tvg-id="CGTN 纪录" group-title="央视频道",CGTN 纪录
 https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 #EXTINF:-1 tvg-id="CGTN 纪录" group-title="央视频道",CGTN 纪录
@@ -136,15 +132,15 @@ https://stream2.jlntv.cn/sytv/sd/live.m3u8
 #EXTINF:-1 tvg-id="江苏卫视" group-title="卫视频道",江苏卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
-https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
-https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8
+https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
 https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
 https://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
-https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
+https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8
 #EXTINF:-1 tvg-id="安徽卫视" group-title="卫视频道",安徽卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8
 #EXTINF:-1 tvg-id="安徽卫视" group-title="卫视频道",安徽卫视
@@ -158,6 +154,8 @@ https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u
 #EXTINF:-1 tvg-id="山东卫视" group-title="卫视频道",山东卫视
 https://stream2.jlntv.cn/sptv/sd/live.m3u8
 #EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
+https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=b1fc5e81ea8c5f2ca30bd4d3b9e564df&wsTime=1797465863
+#EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
 https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=26299c304b4e773891e9b7db6a374df9&wsTime=1797429852
 #EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
 https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=fcdc16b79ed862eaf607d2d17d4e0869&wsTime=1797372236
@@ -165,8 +163,6 @@ https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/play
 https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=3c9375121fff7772ea7b8bb218d04f79&wsTime=1797303818
 #EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=985ebb910dd1e9ad9603ffd7670bd155&wsTime=1791183481
-#EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
 #EXTINF:-1 tvg-id="湖南卫视" group-title="卫视频道",湖南卫视
 https://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-id="湖南卫视" group-title="卫视频道",湖南卫视
@@ -259,8 +255,6 @@ https://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8
 https://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8
 #EXTINF:-1 tvg-id="浙江新闻" group-title="地方频道",浙江新闻
 https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
-#EXTINF:-1 tvg-id="浙江新闻" group-title="地方频道",浙江新闻
-https://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8
 #EXTINF:-1 tvg-id="浙江少儿" group-title="地方频道",浙江少儿
 https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江少儿" group-title="地方频道",浙江少儿
@@ -270,9 +264,9 @@ https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江国际" group-title="地方频道",浙江国际
 https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江国际" group-title="地方频道",浙江国际
-https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8
-#EXTINF:-1 tvg-id="浙江国际" group-title="地方频道",浙江国际
 https://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8
+#EXTINF:-1 tvg-id="浙江国际" group-title="地方频道",浙江国际
+https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8
 #EXTINF:-1 tvg-id="浙江钱江都市" group-title="地方频道",浙江钱江都市
 https://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
 #EXTINF:-1 tvg-id="浙江钱江都市" group-title="地方频道",浙江钱江都市
@@ -295,16 +289,22 @@ https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
 https://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8
 #EXTINF:-1 tvg-id="中国蓝新闻" group-title="地方频道",中国蓝新闻
 https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
-#EXTINF:-1 tvg-id="上虞新闻综合" group-title="地方频道",上虞新闻综合
-https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
+#EXTINF:-1 tvg-id="义乌新闻综合" group-title="地方频道",义乌新闻综合
+https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_1796.m3u8?auth_key=4830573978-0-0-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine
+#EXTINF:-1 tvg-id="萧山新闻综合" group-title="地方频道",萧山新闻综合
+https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
+#EXTINF:-1 tvg-id="萧山新闻综合" group-title="地方频道",萧山新闻综合
+https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-id="萧山新闻综合" group-title="地方频道",萧山新闻综合
+https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl
 #EXTINF:-1 tvg-id="嘉兴新闻综合" group-title="地方频道",嘉兴新闻综合
 https://live.zohi.tv/video/s10001-fztv-1/index.m3u8
-#EXTINF:-1 tvg-id="诸暨新闻综合" group-title="地方频道",诸暨新闻综合
-https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
 #EXTINF:-1 tvg-id="东莞新闻综合" group-title="地方频道",东莞新闻综合
 https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 #EXTINF:-1 tvg-id="东莞新闻综合" group-title="地方频道",东莞新闻综合
 https://stream.sun0769.com/dgrtv1/mp4tv1/index.m3u8
+#EXTINF:-1 tvg-id="广东体育" group-title="地方频道",广东体育
+https://epg.pw/stream/7b470f9fc5c305db0c8622117b7b25ca00eb35ba3e93e865cf0ff9df5c736681.m3u8
 #EXTINF:-1 tvg-id="广东体育" group-title="地方频道",广东体育
 https://cdn5.163189.xyz/163189/gdty
 #EXTINF:-1 tvg-id="广州新闻" group-title="地方频道",广州新闻
@@ -325,12 +325,8 @@ https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8
 https://cdn5.163189.xyz/163189/fhzx
 #EXTINF:-1 tvg-id="凤凰中文" group-title="港澳台频道",凤凰中文
 https://cdn5.163189.xyz/163189/fhzw
-#EXTINF:-1 tvg-id="香港电台 31" group-title="港澳台频道",香港电台 31
-https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-id="香港电台 32" group-title="港澳台频道",香港电台 32
 https://cdn5.163189.xyz/live/rthk32/stream.m3u8
-#EXTINF:-1 tvg-id="人间卫视" group-title="港澳台频道",人间卫视
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
 #EXTINF:-1 group-title="大陆综艺",听，谁在唱歌2 第20261011期
 https://vod.ffzy-bofang.com/20261014/3929_79f69230/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",家乡美食大赛 第20260726期
@@ -521,8 +517,8 @@ https://v.gsuus.com/play/b82oLn2e/index.m3u8
 https://v.gsuus.com/play/av2m1n0a/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",普法剧场 20260725期
 https://vod.ffzy-bofang.com/20260729/1330_fe51510c/index.m3u8
-#EXTINF:-1 group-title="国产动漫",灵武大陆 第12集
-https://vip.ffzy-plays.com/20240823/31701_95133894/index.m3u8
+#EXTINF:-1 group-title="国产动漫",灵武大陆 第18集
+https://vip.ffzy-plays.com/20240913/32416_496ad113/index.m3u8
 #EXTINF:-1 group-title="大陆剧",从邪恶中拯救我 第5集
 https://v.gsuus.com/play/bmZ7pJEd/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",快乐老家2之直播聚会 加更版第1期
@@ -1105,8 +1101,8 @@ https://v.gsuus.com/play/b4xkgkVb/index.m3u8
 https://v.gsuus.com/play/bYEV82nb/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",普法剧场 20260726期
 https://vod.ffzy-bofang.com/20260729/1331_e077e1a5/index.m3u8
-#EXTINF:-1 group-title="国产动漫",灵武大陆 第13集
-https://vip.ffzy-plays.com/20240826/31826_7e0a4d11/index.m3u8
+#EXTINF:-1 group-title="国产动漫",灵武大陆 第19集
+https://vip.ffzy-plays.com/20240916/32504_bf851291/index.m3u8
 #EXTINF:-1 group-title="大陆剧",从邪恶中拯救我 第6集
 https://v.gsuus.com/play/av2mBVLa/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",快乐老家2之直播聚会 超前营业第1期
@@ -1333,8 +1329,8 @@ https://v.gsuus.com/play/aAD8Nlle/index.m3u8
 https://v.gsuus.com/play/eERKwD0a/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",普法剧场 20260727期
 https://vod.ffzy-bofang.com/20260729/1332_28e209b6/index.m3u8
-#EXTINF:-1 group-title="国产动漫",灵武大陆 第14集
-https://vip.ffzy-plays.com/20240830/31959_689b243e/index.m3u8
+#EXTINF:-1 group-title="国产动漫",灵武大陆 第20集
+https://vip.ffzy-plays.com/20240920/32628_7c294b26/index.m3u8
 #EXTINF:-1 group-title="大陆剧",从邪恶中拯救我 第18集
 https://v.gsuus.com/play/bo2Ax2Aa/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",钱塘老娘舅 第20260602期
@@ -1497,8 +1493,8 @@ https://super.ffzy-online6.com/20260814/38726_4157e307/index.m3u8
 https://v.gsuus.com/play/bkR6j7xa/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",普法剧场 20260728期
 https://vod.ffzy-bofang.com/20260729/1333_ff49cc40/index.m3u8
-#EXTINF:-1 group-title="国产动漫",灵武大陆 第15集
-https://vip.ffzy-plays.com/20240902/32075_2e8829c4/index.m3u8
+#EXTINF:-1 group-title="国产动漫",灵武大陆 第21集
+https://vip.ffzy-plays.com/20240923/32745_960e22c0/index.m3u8
 #EXTINF:-1 group-title="记录片",20岁，离岸生长 第4集
 https://v.gsuus.com/play/eZ6wrGge/index.m3u8
 #EXTINF:-1 group-title="记录片",天真一代第一季 第4集
@@ -1627,8 +1623,8 @@ https://vod.ffzy-plays50.com/20261126/76486_34dabb2f/index.m3u8
 https://super.ffzy-online6.com/20260814/38727_0e09236d/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",普法剧场 20260729期
 https://vod.ffzy-bofang.com/20260729/1367_a223c6b3/index.m3u8
-#EXTINF:-1 group-title="国产动漫",灵武大陆 第16集
-https://vip.ffzy-plays.com/20240906/32204_26e49cf5/index.m3u8
+#EXTINF:-1 group-title="国产动漫",灵武大陆 第22集
+https://vip.ffzy-plays.com/20240927/32902_1532b681/index.m3u8
 #EXTINF:-1 group-title="记录片",20岁，离岸生长 第5集已完结
 https://v.gsuus.com/play/b68mKxNe/index.m3u8
 #EXTINF:-1 group-title="记录片",天真一代第一季 第5集
@@ -1745,8 +1741,8 @@ https://vip.ffzy-play9.com/20261126/54060_43f6fe17/index.m3u8
 https://vod.ffzy-plays50.com/20261126/76487_42044595/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",普法剧场 20260730期
 https://vod.ffzy-bofang.com/20260731/1450_c5cc17e3/index.m3u8
-#EXTINF:-1 group-title="国产动漫",灵武大陆 第17集
-https://vip.ffzy-plays.com/20240909/32295_e7010b16/index.m3u8
+#EXTINF:-1 group-title="国产动漫",灵武大陆 第23集
+https://vip.ffzy-plays.com/20240930/33011_9eee7857/index.m3u8
 #EXTINF:-1 group-title="记录片",天真一代第一季 第6集
 https://v.gsuus.com/play/e0R9lv3b/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",日落时分说爱你2 第20261119期
@@ -1839,8 +1835,8 @@ https://vip.ffzy-play9.com/20261126/54061_970731af/index.m3u8
 https://vod.ffzy-plays50.com/20261126/76488_0a978a0c/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",普法剧场 20260731期
 https://vod.ffzy-bofang.com/20260731/1451_80a8155e/index.m3u8
-#EXTINF:-1 group-title="国产动漫",灵武大陆 第18集
-https://vip.ffzy-plays.com/20240913/32416_496ad113/index.m3u8
+#EXTINF:-1 group-title="国产动漫",灵武大陆 第24集
+https://vip.ffzy-plays.com/20241004/33166_b9c72b87/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",日落时分说爱你2 第20261123期
 https://vod.ffzy-bofang.com/20261123/5108_4eff0720/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",有你的恋歌第三季 第20261022期
@@ -1919,8 +1915,8 @@ https://v.gsuus.com/play/lejDOzPb/index.m3u8
 https://v.gsuus.com/play/av2mVJVa/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",普法剧场 20260801期
 https://vod.ffzy-bofang.com/20260802/1517_81c8727c/index.m3u8
-#EXTINF:-1 group-title="国产动漫",灵武大陆 第19集
-https://vip.ffzy-plays.com/20240916/32504_bf851291/index.m3u8
+#EXTINF:-1 group-title="国产动漫",灵武大陆 第25集
+https://vip.ffzy-plays.com/20241007/33279_0c0f5df3/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",日落时分说爱你2 第20261124期
 https://vod.ffzy-bofang.com/20261124/5131_8744cf92/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",有你的恋歌第三季 第20261026期上
@@ -1989,8 +1985,8 @@ https://vod.ffzy-bofang.com/20261112/4770_dcf9082a/index.m3u8
 https://v.gsuus.com/play/negEBMrb/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",普法剧场 20260802期
 https://vod.ffzy-bofang.com/20260802/1518_42d6c7d6/index.m3u8
-#EXTINF:-1 group-title="国产动漫",灵武大陆 第20集
-https://vip.ffzy-plays.com/20240920/32628_7c294b26/index.m3u8
+#EXTINF:-1 group-title="国产动漫",灵武大陆 第26集
+https://vip.ffzy-plays.com/20241011/33462_00aab6ea/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",日落时分说爱你2 第20261202期老友
 https://vod.ffzy-bofang.com/20261202/5381_484a231d/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",有你的恋歌第三季 第20261123期上
@@ -1999,3 +1995,7 @@ https://vod.ffzy-bofang.com/20261123/5110_3f1656d9/index.m3u8
 https://vod.ffzy-bofang.com/20261023/4192_cd474f63/index.m3u8
 #EXTINF:-1 group-title="中国动漫",九州牧云录2 第16集
 https://v.gsuus.com/play/egJ7rxjd/index.m3u8
+#EXTINF:-1 group-title="中国动漫",诛仙最终季 第08集
+https://v.gsuus.com/play/en5zX5pd/index.m3u8
+#EXTINF:-1 group-title="中国动漫",原来我早就无敌了 动态漫画 第52集
+https://play.xluuss.com/play/QdJp4wDa/index.m3u8
