@@ -22,8 +22,6 @@ https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV-5" group-title="央视频道",CCTV-5
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-6" group-title="央视频道",CCTV-6
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476890.m3u8
-#EXTINF:-1 tvg-id="CCTV-6" group-title="央视频道",CCTV-6
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-7" group-title="央视频道",CCTV-7
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
@@ -52,7 +50,7 @@ https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-13" group-title="央视频道",CCTV-13
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-13" group-title="央视频道",CCTV-13
-https://10.fast.hidns.vip/163189/cctv13/
+https://epg.pw/stream/5d3d047c64e44d0a24dc33e5700e579457201d2960036b43819bd930a0bb76a7.m3u8
 #EXTINF:-1 tvg-id="CCTV-14" group-title="央视频道",CCTV-14
 https://event.pull.hebtv.com/jishi/cp2.m3u8
 #EXTINF:-1 tvg-id="CCTV-14" group-title="央视频道",CCTV-14
@@ -61,8 +59,6 @@ https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 https://cdn5.163189.xyz/163189/cctv14
 #EXTINF:-1 tvg-id="CCTV-15" group-title="央视频道",CCTV-15
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
-#EXTINF:-1 tvg-id="CCTV-16" group-title="央视频道",CCTV-16
-https://epg.pw/stream/c1beb2abcba5aef09c2f58efc3ca84b76de2c7b9cf60762b0d79772d9e70d454.m3u8
 #EXTINF:-1 tvg-id="CCTV-16" group-title="央视频道",CCTV-16
 https://cdn5.163189.xyz/163189/cctv16
 #EXTINF:-1 tvg-id="CCTV-17" group-title="央视频道",CCTV-17
@@ -75,6 +71,8 @@ https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
 #EXTINF:-1 tvg-id="CGTN" group-title="央视频道",CGTN
 https://0472.org/hls/cgtn.m3u8
+#EXTINF:-1 tvg-id="CGTN" group-title="央视频道",CGTN
+https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 #EXTINF:-1 tvg-id="CGTN 纪录" group-title="央视频道",CGTN 纪录
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="CGTN 纪录" group-title="央视频道",CGTN 纪录
@@ -96,15 +94,15 @@ https://0472.org/hls/cgtna.m3u8
 #EXTINF:-1 tvg-id="天津卫视" group-title="卫视频道",天津卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8
 #EXTINF:-1 tvg-id="河北卫视" group-title="卫视频道",河北卫视
-https://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
-#EXTINF:-1 tvg-id="河北卫视" group-title="卫视频道",河北卫视
-https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1854721069&k=ca557faf4d869ca5959ee951a3da2817
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
 #EXTINF:-1 tvg-id="河北卫视" group-title="卫视频道",河北卫视
 https://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=hebei&videoTVChannel=hebei&P2PChannelID=pd://cctv_p2p_hebei&tai=hebei&VideoName=hebei&channelID=hebei
 #EXTINF:-1 tvg-id="河北卫视" group-title="卫视频道",河北卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476920.m3u8
 #EXTINF:-1 tvg-id="河北卫视" group-title="卫视频道",河北卫视
 https://event.pull.hebtv.com/live/live101.m3u8
+#EXTINF:-1 tvg-id="河北卫视" group-title="卫视频道",河北卫视
+https://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
 #EXTINF:-1 tvg-id="山西卫视" group-title="卫视频道",山西卫视
 https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 #EXTINF:-1 tvg-id="内蒙古卫视" group-title="卫视频道",内蒙古卫视
@@ -116,11 +114,11 @@ https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u
 #EXTINF:-1 tvg-id="辽宁卫视" group-title="卫视频道",辽宁卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708828.m3u8
 #EXTINF:-1 tvg-id="吉林卫视" group-title="卫视频道",吉林卫视
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
-#EXTINF:-1 tvg-id="吉林卫视" group-title="卫视频道",吉林卫视
 https://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=jilin&videoTVChannel=jilin&P2PChannelID=pd://cctv_p2p_hdjilin&tai=jilin&VideoName=jilin&channelID=jilin
 #EXTINF:-1 tvg-id="吉林卫视" group-title="卫视频道",吉林卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708844.m3u8
+#EXTINF:-1 tvg-id="吉林卫视" group-title="卫视频道",吉林卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视" group-title="卫视频道",黑龙江卫视
 https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视" group-title="卫视频道",黑龙江卫视
@@ -140,19 +138,17 @@ https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
 https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
-https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
-#EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
 https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8
+#EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
+https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
 https://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
 https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
 #EXTINF:-1 tvg-id="安徽卫视" group-title="卫视频道",安徽卫视
-https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" group-title="卫视频道",安徽卫视
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708868.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" group-title="卫视频道",安徽卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8
+#EXTINF:-1 tvg-id="安徽卫视" group-title="卫视频道",安徽卫视
+https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
 #EXTINF:-1 tvg-id="江西卫视" group-title="卫视频道",江西卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
 #EXTINF:-1 tvg-id="山东卫视" group-title="卫视频道",山东卫视
@@ -162,11 +158,11 @@ https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u
 #EXTINF:-1 tvg-id="山东卫视" group-title="卫视频道",山东卫视
 https://stream2.jlntv.cn/sptv/sd/live.m3u8
 #EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
+https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=26299c304b4e773891e9b7db6a374df9&wsTime=1797429852
+#EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
 https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=fcdc16b79ed862eaf607d2d17d4e0869&wsTime=1797372236
 #EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
 https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=3c9375121fff7772ea7b8bb218d04f79&wsTime=1797303818
-#EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
-https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=342b9555d4e07e1987624a5a22f4bf7b&wsTime=1797228257
 #EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=985ebb910dd1e9ad9603ffd7670bd155&wsTime=1791183481
 #EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
@@ -179,10 +175,6 @@ https://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02
 https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
 #EXTINF:-1 tvg-id="广东卫视" group-title="卫视频道",广东卫视
 https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
-#EXTINF:-1 tvg-id="大湾区卫视" group-title="卫视频道",大湾区卫视
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708866.m3u8
-#EXTINF:-1 tvg-id="大湾区卫视" group-title="卫视频道",大湾区卫视
-https://iptv.raind.fun/608917627
 #EXTINF:-1 tvg-id="大湾区卫视" group-title="卫视频道",大湾区卫视
 https://ysp.lml1971.ccwu.cc/gd_dawanquweishi_haiwai/playlist.m3u8
 #EXTINF:-1 tvg-id="广西卫视" group-title="卫视频道",广西卫视
@@ -201,8 +193,6 @@ https://kavencat01.kodview.com/live/hnntv.php?id=hnws
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708822.m3u8
 #EXTINF:-1 tvg-id="重庆卫视" group-title="卫视频道",重庆卫视
 https://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=chongqing&videoTVChannel=chongqing&P2PChannelID=pd://cctv_p2p_hdchongqing&tai=chongqing&VideoName=chongqing&channelID=chongqing
-#EXTINF:-1 tvg-id="重庆卫视" group-title="卫视频道",重庆卫视
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476918.m3u8
 #EXTINF:-1 tvg-id="四川卫视" group-title="卫视频道",四川卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
 #EXTINF:-1 tvg-id="四川卫视" group-title="卫视频道",四川卫视
@@ -234,11 +224,11 @@ https://live.wjyanghu.com/live/CH1.m3u8
 #EXTINF:-1 tvg-id="深圳卫视" group-title="卫视频道",深圳卫视
 https://cdn6.bkpcp.top/tl/tuiliu.php?id=szws
 #EXTINF:-1 tvg-id="东南卫视" group-title="卫视频道",东南卫视
-https://live.zohi.tv/video/s10001-fztv-3/index.m3u8
-#EXTINF:-1 tvg-id="东南卫视" group-title="卫视频道",东南卫视
 https://player.cntv.cn/standard/live_HLSDRM20180606.swf?ChannelID=dongnan&P2PChannelID=pd://cctv_p2p_dongnan
 #EXTINF:-1 tvg-id="东南卫视" group-title="卫视频道",东南卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708823.m3u8
+#EXTINF:-1 tvg-id="东南卫视" group-title="卫视频道",东南卫视
+https://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 tvg-id="东南卫视" group-title="卫视频道",东南卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
 #EXTINF:-1 tvg-id="厦门卫视" group-title="卫视频道",厦门卫视
@@ -246,15 +236,13 @@ https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIAMEN/G_XIAMEN.m3u8
 #EXTINF:-1 tvg-id="厦门卫视" group-title="卫视频道",厦门卫视
 https://epg.pw/stream/aa65dd411565991ace44f9e5934bd018fdd52122e052d471a363b6ee839e1079.ctv
 #EXTINF:-1 tvg-id="延边卫视" group-title="卫视频道",延边卫视
-https://srs.iyb983.cn:443/video/CYS/index.m3u8
+https://stream2.jlntv.cn/jlyb/sd/live.m3u8
 #EXTINF:-1 tvg-id="延边卫视" group-title="卫视频道",延边卫视
 https://srs.iyb983.cn/video/CYS/index.m3u8
 #EXTINF:-1 tvg-id="延边卫视" group-title="卫视频道",延边卫视
-https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
+https://srs.iyb983.cn:443/video/CYS/index.m3u8
 #EXTINF:-1 tvg-id="延边卫视" group-title="卫视频道",延边卫视
-https://stream2.jlntv.cn/jlyb/sd/live.m3u8
-#EXTINF:-1 tvg-id="兵团卫视" group-title="卫视频道",兵团卫视
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476943.m3u8
+https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
 #EXTINF:-1 tvg-id="安多卫视" group-title="卫视频道",安多卫视
 https://play.kankanlive.com/live/1711956137852982.m3u8
 #EXTINF:-1 tvg-id="海峡卫视" group-title="卫视频道",海峡卫视
@@ -265,8 +253,6 @@ https://cdn5.163189.xyz/163189/hxws
 https://cdn.qd.je/163189.php?id=hxws2
 #EXTINF:-1 tvg-id="海峡卫视" group-title="卫视频道",海峡卫视
 https://10.fast.hidns.vip/163189/hxws/
-#EXTINF:-1 tvg-id="海峡卫视" group-title="卫视频道",海峡卫视
-https://r.jdshipin.com/WtYt3
 #EXTINF:-1 tvg-id="浙江新闻" group-title="地方频道",浙江新闻
 https://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8
 #EXTINF:-1 tvg-id="浙江新闻" group-title="地方频道",浙江新闻
@@ -284,9 +270,9 @@ https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江国际" group-title="地方频道",浙江国际
 https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江国际" group-title="地方频道",浙江国际
-https://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8
-#EXTINF:-1 tvg-id="浙江国际" group-title="地方频道",浙江国际
 https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8
+#EXTINF:-1 tvg-id="浙江国际" group-title="地方频道",浙江国际
+https://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8
 #EXTINF:-1 tvg-id="浙江钱江都市" group-title="地方频道",浙江钱江都市
 https://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
 #EXTINF:-1 tvg-id="浙江钱江都市" group-title="地方频道",浙江钱江都市
@@ -296,9 +282,9 @@ https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江经济生活" group-title="地方频道",浙江经济生活
 https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江经济生活" group-title="地方频道",浙江经济生活
-https://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8
-#EXTINF:-1 tvg-id="浙江经济生活" group-title="地方频道",浙江经济生活
 https://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8
+#EXTINF:-1 tvg-id="浙江经济生活" group-title="地方频道",浙江经济生活
+https://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8
 #EXTINF:-1 tvg-id="浙江教科影院" group-title="地方频道",浙江教科影院
 https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江教科影院" group-title="地方频道",浙江教科影院
@@ -311,24 +297,14 @@ https://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8
 https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
 #EXTINF:-1 tvg-id="上虞新闻综合" group-title="地方频道",上虞新闻综合
 https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
-#EXTINF:-1 tvg-id="上虞新闻综合" group-title="地方频道",上虞新闻综合
-https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
-#EXTINF:-1 tvg-id="萧山新闻综合" group-title="地方频道",萧山新闻综合
-https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
-#EXTINF:-1 tvg-id="萧山新闻综合" group-title="地方频道",萧山新闻综合
-https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-id="嘉兴新闻综合" group-title="地方频道",嘉兴新闻综合
 https://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 #EXTINF:-1 tvg-id="诸暨新闻综合" group-title="地方频道",诸暨新闻综合
-https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed
-#EXTINF:-1 tvg-id="嵊州新闻综合" group-title="地方频道",嵊州新闻综合
-https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed
+https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
 #EXTINF:-1 tvg-id="东莞新闻综合" group-title="地方频道",东莞新闻综合
 https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 #EXTINF:-1 tvg-id="东莞新闻综合" group-title="地方频道",东莞新闻综合
 https://stream.sun0769.com/dgrtv1/mp4tv1/index.m3u8
-#EXTINF:-1 tvg-id="广东体育" group-title="地方频道",广东体育
-https://epg.pw/stream/7b470f9fc5c305db0c8622117b7b25ca00eb35ba3e93e865cf0ff9df5c736681.m3u8
 #EXTINF:-1 tvg-id="广东体育" group-title="地方频道",广东体育
 https://cdn5.163189.xyz/163189/gdty
 #EXTINF:-1 tvg-id="广州新闻" group-title="地方频道",广州新闻
@@ -353,8 +329,6 @@ https://cdn5.163189.xyz/163189/fhzw
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-id="香港电台 32" group-title="港澳台频道",香港电台 32
 https://cdn5.163189.xyz/live/rthk32/stream.m3u8
-#EXTINF:-1 tvg-id="台湾公共电视" group-title="港澳台频道",台湾公共电视
-https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8
 #EXTINF:-1 tvg-id="人间卫视" group-title="港澳台频道",人间卫视
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
 #EXTINF:-1 group-title="大陆综艺",听，谁在唱歌2 第20261011期
@@ -547,278 +521,8 @@ https://v.gsuus.com/play/b82oLn2e/index.m3u8
 https://v.gsuus.com/play/av2m1n0a/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",普法剧场 20260725期
 https://vod.ffzy-bofang.com/20260729/1330_fe51510c/index.m3u8
-#EXTINF:-1 group-title="动作片",借脸2026 HD国语
-https://super.ffzy-online6.com/20261130/46878_b764fcd2/index.m3u8
-#EXTINF:-1 group-title="动作片",尘缘2026 HD国语
-https://super.ffzy-online6.com/20261124/46338_0d0e8e5e/index.m3u8
-#EXTINF:-1 group-title="动作片",短兵少年 HD国语
-https://super.ffzy-online6.com/20261119/46003_98b8bfc1/index.m3u8
-#EXTINF:-1 group-title="动作片",狼蛇行动 HD国语
-https://super.ffzy-online6.com/20261119/46002_dbcdb943/index.m3u8
-#EXTINF:-1 group-title="动作片",生死制暴 HD国语
-https://super.ffzy-online6.com/20261117/45837_4e8c6d5e/index.m3u8
-#EXTINF:-1 group-title="动作片",诡岭迷窟 HD国语
-https://super.ffzy-online6.com/20261112/45462_8a152128/index.m3u8
-#EXTINF:-1 group-title="动作片",极限逃生2026 HD国语
-https://super.ffzy-online6.com/20261112/45463_0dacbbb6/index.m3u8
-#EXTINF:-1 group-title="动作片",寄生狂潮 HD国语
-https://super.ffzy-online6.com/20261111/45324_0c28423a/index.m3u8
-#EXTINF:-1 group-title="动作片",敦煌英雄 HD国语
-https://super.ffzy-online6.com/20261029/44293_23dd0dfb/index.m3u8
-#EXTINF:-1 group-title="动作片",毒战囚笼 HD国语
-https://super.ffzy-online6.com/20261027/44190_ca78c448/index.m3u8
-#EXTINF:-1 group-title="动作片",狄仁杰之不死军 HD国语
-https://super.ffzy-online6.com/20261020/43636_37086104/index.m3u8
-#EXTINF:-1 group-title="动作片",丛林野人 HD国语
-https://super.ffzy-online6.com/20261018/43555_790d8fa5/index.m3u8
-#EXTINF:-1 group-title="动作片",杯雪·一战成名 HD国语
-https://super.ffzy-online6.com/20261016/43382_10b56f27/index.m3u8
-#EXTINF:-1 group-title="动作片",重生2 TC国语
-https://vod.ffzy-plays50.com/20261015/73753_048333a7/index.m3u8
-#EXTINF:-1 group-title="动作片",战神戚继光之不让江山 HD国语
-https://super.ffzy-online6.com/20261013/43183_e1eb0dc6/index.m3u8
-#EXTINF:-1 group-title="动作片",学警出击 HD国语
-https://super.ffzy-online6.com/20261012/43126_0b81962e/index.m3u8
-#EXTINF:-1 group-title="动作片",战无不胜2026 HD国语
-https://super.ffzy-online6.com/20261005/42578_01fa234d/index.m3u8
-#EXTINF:-1 group-title="动作片",铁笼斗士 HD国语
-https://super.ffzy-online6.com/20260929/42111_cb805649/index.m3u8
-#EXTINF:-1 group-title="动作片",替身2026 HD国语
-https://super.ffzy-online6.com/20260928/42020_21dd2bb7/index.m3u8
-#EXTINF:-1 group-title="动作片",夺命狂花2026 HD国语
-https://super.ffzy-online6.com/20260926/41855_0a30984c/index.m3u8
-#EXTINF:-1 group-title="动作片",八面埋伏2026 HD国语
-https://super.ffzy-online6.com/20260924/41735_f253583b/index.m3u8
-#EXTINF:-1 group-title="喜剧片",仰天一笑 HD国语
-https://super.ffzy-online6.com/20261124/46339_42abb461/index.m3u8
-#EXTINF:-1 group-title="喜剧片",无可替代的你 TC国语
-https://vip.ffzy-play9.com/20261112/53804_267aa80d/index.m3u8
-#EXTINF:-1 group-title="喜剧片",昏头转向 HD国语
-https://super.ffzy-online6.com/20261109/45232_098a1f7a/index.m3u8
-#EXTINF:-1 group-title="喜剧片",矛山九叔 HD国语
-https://super.ffzy-online6.com/20261031/44540_5160bab0/index.m3u8
-#EXTINF:-1 group-title="喜剧片",燃烧吧！爸爸 HD国语
-https://vod.ffzy-plays50.com/20261028/74930_0a921a53/index.m3u8
-#EXTINF:-1 group-title="喜剧片",追梦吧！青春 HD国语
-https://super.ffzy-online6.com/20261027/44192_77256f6a/index.m3u8
-#EXTINF:-1 group-title="喜剧片",战邮1942 HD国语
-https://super.ffzy-online6.com/20261025/44040_f9639421/index.m3u8
-#EXTINF:-1 group-title="喜剧片",老江湖 HD国语
-https://super.ffzy-online6.com/20261021/43763_bb36fd8f/index.m3u8
-#EXTINF:-1 group-title="喜剧片",珠事吉祥 HD国语
-https://vip.ffzy-plays.com/20261012/59407_89334959/index.m3u8
-#EXTINF:-1 group-title="喜剧片",一路超平安 HD国语
-https://vip.ffzy-plays.com/20261012/59406_2c68139e/index.m3u8
-#EXTINF:-1 group-title="喜剧片",什么意思夫妇 TC国语
-https://vod.ffzy-plays50.com/20261012/73497_b72e37e9/index.m3u8
-#EXTINF:-1 group-title="喜剧片",冒牌暴徒 HD国语
-https://super.ffzy-online6.com/20260927/41953_71d2f46b/index.m3u8
-#EXTINF:-1 group-title="喜剧片",年会不能停！2 HD国语
-https://super.ffzy-online6.com/20260918/41271_af5f1871/index.m3u8
-#EXTINF:-1 group-title="喜剧片",蓝蓝的天上白云飘 HD国语
-https://vod.ffzy-plays50.com/20260912/71549_e7696fba/index.m3u8
-#EXTINF:-1 group-title="喜剧片",不成功穿越指南 HD国语
-https://vod.ffzy-plays50.com/20260910/71546_e9a5fa82/index.m3u8
-#EXTINF:-1 group-title="喜剧片",奇门遁甲：逢凶化吉 HD中字
-https://super.ffzy-online6.com/20260908/40526_5815383d/index.m3u8
-#EXTINF:-1 group-title="喜剧片",霸道总裁蓝百万 HD国语
-https://vod.ffzy-plays50.com/20260906/71501_b10ec5bd/index.m3u8
-#EXTINF:-1 group-title="喜剧片",特立独行 HD国语
-https://super.ffzy-online6.com/20260904/40259_ea1acb55/index.m3u8
-#EXTINF:-1 group-title="爱情片",男左女右 HD国语
-https://svip.feifei-play.com/20261205/48429_1ff69bc1/index.m3u8
-#EXTINF:-1 group-title="爱情片",时空渡 HD国语
-https://svip.feifei-play.com/20261203/48304_8122ef54/index.m3u8
-#EXTINF:-1 group-title="爱情片",我想留在你身边 HD国语
-https://vip.ffzy-play9.com/20261105/52338_91bb2710/index.m3u8
-#EXTINF:-1 group-title="爱情片",空门迷影 HD国语
-https://super.ffzy-online6.com/20261018/43554_71d8c7b3/index.m3u8
-#EXTINF:-1 group-title="爱情片",四重心影 HD国语
-https://super.ffzy-online6.com/20260921/41536_391853e9/index.m3u8
-#EXTINF:-1 group-title="爱情片",家1 HD国语
-https://super.ffzy-online6.com/20260901/40061_cba85cf9/index.m3u8
-#EXTINF:-1 group-title="爱情片",我看见两朵一样的云 HD国语
-https://super.ffzy-online6.com/20260830/39920_9f40f8ee/index.m3u8
-#EXTINF:-1 group-title="爱情片",爱是愤怒 HD国语
-https://vod.ffzy-plays50.com/20260821/70513_ac1fc3f1/index.m3u8
-#EXTINF:-1 group-title="爱情片",我们的老电影 HD国语
-https://super.ffzy-online6.com/20260813/38688_18c968e3/index.m3u8
-#EXTINF:-1 group-title="爱情片",错过了，遗憾吗？ HD国语
-https://vip.ffzy-play9.com/20260808/47259_adf61af6/index.m3u8
-#EXTINF:-1 group-title="爱情片",不能错过的只有你2 HD国语
-https://vod.ffzy-plays50.com/20260803/69793_aa13379d/index.m3u8
-#EXTINF:-1 group-title="爱情片",陵水之恋 HD国语
-https://super.ffzy-online6.com/20260802/37925_6349238d/index.m3u8
-#EXTINF:-1 group-title="爱情片",阿颖 HD国语
-https://super.ffzy-online6.com/20260802/37922_8bb136fd/index.m3u8
-#EXTINF:-1 group-title="爱情片",相爱在西双版纳 HD国语
-https://vod.ffzy-plays50.com/20260724/69694_a884b53a/index.m3u8
-#EXTINF:-1 group-title="爱情片",爱上透明的你 HD国语
-https://super.ffzy-online6.com/20260720/36977_aa22671a/index.m3u8
-#EXTINF:-1 group-title="爱情片",九尾狐 HD中字
-https://super.ffzy-online6.com/20260705/36063_cf265152/index.m3u8
-#EXTINF:-1 group-title="爱情片",昆仑的回声 HD国语
-https://vip.ffzy-plays.com/20260701/55315_6986bd1d/index.m3u8
-#EXTINF:-1 group-title="爱情片",情人假日酒店 HD国语
-https://vod.ffzy-plays50.com/20260630/69290_22653045/index.m3u8
-#EXTINF:-1 group-title="爱情片",不是为了爱情 HD国语
-https://vod.ffzy-plays50.com/20260620/68781_b7881acc/index.m3u8
-#EXTINF:-1 group-title="科幻片",吞天巨蛙 HD国语
-https://svip.feifei-play.com/20261205/48430_f5a1d0cc/index.m3u8
-#EXTINF:-1 group-title="科幻片",以明天为眼 HD国语
-https://svip.feifei-play.com/20261203/48307_3b864667/index.m3u8
-#EXTINF:-1 group-title="科幻片",补天2026 HD国语
-https://super.ffzy-online6.com/20261117/45825_86ebc434/index.m3u8
-#EXTINF:-1 group-title="科幻片",超凡战队2026 HD国语
-https://super.ffzy-online6.com/20261106/45018_7723b516/index.m3u8
-#EXTINF:-1 group-title="科幻片",异变：辐射 HD国语
-https://super.ffzy-online6.com/20261027/44191_438a2387/index.m3u8
-#EXTINF:-1 group-title="科幻片",深空法则 HD国语
-https://super.ffzy-online6.com/20260824/39461_d7779e62/index.m3u8
-#EXTINF:-1 group-title="科幻片",荒漠异形 HD国语
-https://super.ffzy-online6.com/20260720/36978_4828decb/index.m3u8
-#EXTINF:-1 group-title="科幻片",星河入梦 HD国语
-https://vip.ffzy-plays.com/20260502/53064_6199aeed/index.m3u8
-#EXTINF:-1 group-title="科幻片",不可触碰 HD国语
-https://svip.feifei-play.com/20260420/41982_9af79ea3/index.m3u8
-#EXTINF:-1 group-title="科幻片",侵入 HD国语
-https://svip.feifei-play.com/20260418/41877_b6094ce2/index.m3u8
-#EXTINF:-1 group-title="科幻片",完美的一天 HD国语
-https://svip.feifei-play.com/20260416/41733_5c27c063/index.m3u8
-#EXTINF:-1 group-title="科幻片",我的学姐是青蛇 HD中字
-https://svip.feifei-play.com/20260414/41568_099c0edd/index.m3u8
-#EXTINF:-1 group-title="科幻片",最优路径 HD国语
-https://vip.ffzy-plays.com/20260413/52348_fde7db93/index.m3u8
-#EXTINF:-1 group-title="科幻片",致命解药 HD国语
-https://svip.feifei-play.com/20260409/41248_c1e59876/index.m3u8
-#EXTINF:-1 group-title="科幻片",守护游戏 HD国语
-https://svip.feifei-play.com/20260408/41181_0c43763b/index.m3u8
-#EXTINF:-1 group-title="科幻片",天问 HD国语
-https://svip.feifei-play.com/20260331/40638_aad30043/index.m3u8
-#EXTINF:-1 group-title="科幻片",比如父子2025 HD国语
-https://svip.feifei-play.com/20260317/39661_eda866dc/index.m3u8
-#EXTINF:-1 group-title="科幻片",未来之心 HD国语
-https://svip.feifei-play.com/20260305/38838_92ef030b/index.m3u8
-#EXTINF:-1 group-title="科幻片",太空异种2026 HD国语
-https://svip.feifei-play.com/20260304/38742_1bf50b1a/index.m3u8
-#EXTINF:-1 group-title="科幻片",狂野时代 HD国语
-https://svip.feifei-play.com/20260225/38275_4ee3a0ca/index.m3u8
-#EXTINF:-1 group-title="科幻片",星际变种 HD国语
-https://vip.ffzy-plays.com/20260214/50559_58b05a2a/index.m3u8
-#EXTINF:-1 group-title="科幻片",孤岛巨蟒 HD国语
-https://svip.feifei-play.com/20260126/36404_e4df7614/index.m3u8
-#EXTINF:-1 group-title="剧情片",铁律破茧 HD国语
-https://svip.feifei-play.com/20261203/48305_48b0c1e7/index.m3u8
-#EXTINF:-1 group-title="剧情片",迷雾无边 HD国语
-https://svip.feifei-play.com/20261203/48302_d63c989b/index.m3u8
-#EXTINF:-1 group-title="剧情片",奇妙连接 HD国语
-https://vod.ffzy-plays50.com/20261202/76532_3335282c/index.m3u8
-#EXTINF:-1 group-title="战争片",大秦文公 HD国语
-https://super.ffzy-online6.com/20261123/46312_c4b5d00f/index.m3u8
-#EXTINF:-1 group-title="战争片",关索岭 HD国语
-https://vip.ffzy-play9.com/20260917/49390_e327949a/index.m3u8
-#EXTINF:-1 group-title="战争片",四渡 HD国语
-https://vip.ffzy-play9.com/20260908/49240_d374d0c1/index.m3u8
-#EXTINF:-1 group-title="战争片",欢迎来龙餐馆 HD国语
-https://vod.ffzy-plays50.com/20260830/71497_6ff26823/index.m3u8
-#EXTINF:-1 group-title="战争片",烟烽未尽 HD国语
-https://super.ffzy-online6.com/20260824/39457_5db1ffc1/index.m3u8
-#EXTINF:-1 group-title="战争片",浴血忠魂 HD国语
-https://super.ffzy-online6.com/20260728/37566_1d6f9e1c/index.m3u8
-#EXTINF:-1 group-title="战争片",小城春秋 HD国语
-https://vod.ffzy-plays50.com/20260724/69695_7168e8c7/index.m3u8
-#EXTINF:-1 group-title="战争片",无影侦察队 HD国语
-https://vod.ffzy-plays50.com/20260724/69688_5dbeb59d/index.m3u8
-#EXTINF:-1 group-title="战争片",仗义英雄 HD国语
-https://vip.ffzy-play9.com/20260703/44954_1b889d77/index.m3u8
-#EXTINF:-1 group-title="战争片",朱德与史沫特莱 HD国语
-https://vip.ffzy-play9.com/20260703/44962_00701bfa/index.m3u8
-#EXTINF:-1 group-title="战争片",逆行战场 HD国语
-https://super.ffzy-online6.com/20260718/36874_27ddb8d5/index.m3u8
-#EXTINF:-1 group-title="战争片",勇者无疆 HD国语
-https://super.ffzy-online6.com/20260707/36177_d72a3078/index.m3u8
-#EXTINF:-1 group-title="战争片",车轮滚滚 HD国语
-https://vod.ffzy-plays50.com/20260628/69193_c4ffe703/index.m3u8
-#EXTINF:-1 group-title="战争片",战地之星 HD国语
-https://vod.ffzy-plays50.com/20260628/69213_67b1f8c9/index.m3u8
-#EXTINF:-1 group-title="战争片",贺龙军长 HD国语
-https://vip.ffzy-play9.com/20260627/44852_7da2f6b5/index.m3u8
-#EXTINF:-1 group-title="战争片",南海风云 HD国语
-https://vip.ffzy-play9.com/20260626/44834_98826328/index.m3u8
-#EXTINF:-1 group-title="战争片",花枝俏 HD国语
-https://vip.ffzy-play9.com/20260621/44767_933beb9e/index.m3u8
-#EXTINF:-1 group-title="战争片",血誓1990 HD国语
-https://vod.ffzy-plays50.com/20260620/68801_efb98336/index.m3u8
-#EXTINF:-1 group-title="战争片",破袭战 HD国语
-https://vod.ffzy-plays50.com/20260620/68795_979a7853/index.m3u8
-#EXTINF:-1 group-title="战争片",拂晓的爆炸 HD国语
-https://vod.ffzy-plays50.com/20260620/68784_eb98a974/index.m3u8
-#EXTINF:-1 group-title="战争片",我的长征 HD国语
-https://vod.ffzy-plays50.com/20260620/68799_a2b0b375/index.m3u8
-#EXTINF:-1 group-title="战争片",枪访要塞 HD国语
-https://vip.ffzy-play9.com/20260618/44700_70f17f00/index.m3u8
-#EXTINF:-1 group-title="战争片",无形的战线 HD国语
-https://vip.ffzy-play9.com/20260618/44703_27ce438e/index.m3u8
-#EXTINF:-1 group-title="战争片",巴山儿女 HD国语
-https://vip.ffzy-play9.com/20260618/44684_283189e6/index.m3u8
-#EXTINF:-1 group-title="战争片",九死一生——把一切献给党 HD国语
-https://vip.ffzy-play9.com/20260617/44663_1ae78e32/index.m3u8
-#EXTINF:-1 group-title="战争片",浴血疆城 HD国语
-https://vod.ffzy-plays50.com/20260615/68579_c2a95de4/index.m3u8
-#EXTINF:-1 group-title="战争片",愤怒的孤岛 HD国语
-https://vod.ffzy-plays50.com/20260615/68565_6ad200fb/index.m3u8
-#EXTINF:-1 group-title="短剧",狄仁杰之通天令 第01集
-https://vip.ffzy-play9.com/20261206/54253_759916a0/index.m3u8
-#EXTINF:-1 group-title="短剧",我真得控制你了 第01集
-https://vip.ffzy-play9.com/20261027/51635_b91f9a80/index.m3u8
-#EXTINF:-1 group-title="短剧",囚鸟之恋 第01集
-https://vip.ffzy-play9.com/20260912/49257_c7f32eb1/index.m3u8
-#EXTINF:-1 group-title="短剧",在雪融化之前 第01集
-https://vod.ffzy-plays50.com/20260829/71263_0fa82e56/index.m3u8
-#EXTINF:-1 group-title="短剧",错认暗恋，校霸偏爱我 第01集
-https://vip.ffzy-play9.com/20260818/47369_d2625d00/index.m3u8
-#EXTINF:-1 group-title="短剧",系统逼我当悍妻，相公却听见了我的心声 第01集
-https://vip.ffzy-play9.com/20260818/47997_907f872f/index.m3u8
-#EXTINF:-1 group-title="短剧",别人逃生死我却把日子过得飘香 第01集
-https://vip.ffzy-play9.com/20260818/47935_8a550e68/index.m3u8
-#EXTINF:-1 group-title="短剧",穿越侍郎千金，上朝心声全网公开第三季 第001集
-https://vip.ffzy-play9.com/20260818/47608_13e388b2/index.m3u8
-#EXTINF:-1 group-title="短剧",穿越侍郎千金，上朝心声全网公开第二季 第001集
-https://vip.ffzy-play9.com/20260818/47454_dedf106c/index.m3u8
-#EXTINF:-1 group-title="短剧",穿越侍郎千金，上朝心声全网公开 第01集
-https://vip.ffzy-play9.com/20260818/47727_7a2af65d/index.m3u8
-#EXTINF:-1 group-title="短剧",我在修仙界开超市第二季 第01集
-https://vip.ffzy-play9.com/20260818/47885_4d9687c6/index.m3u8
-#EXTINF:-1 group-title="短剧",我在修仙界开超市第一季 第01集
-https://vip.ffzy-play9.com/20260818/47851_ae51a9b8/index.m3u8
-#EXTINF:-1 group-title="短剧",篮神重生顶流女友有点甜 第01集
-https://vip.ffzy-play9.com/20260818/47820_44c6cc91/index.m3u8
-#EXTINF:-1 group-title="短剧",三年网缘，终见真心 第01集
-https://vip.ffzy-play9.com/20260818/47332_ea09e5ee/index.m3u8
-#EXTINF:-1 group-title="短剧",默默守护顶流女星 第01集
-https://vod.ffzy-plays50.com/20260818/70138_53a9ab5e/index.m3u8
-#EXTINF:-1 group-title="短剧",醉宿迷情 第01集
-https://vod.ffzy-plays50.com/20260811/69913_1f4deb77/index.m3u8
-#EXTINF:-1 group-title="短剧",龙日一，你死定了(短剧) 第01集
-https://vod.ffzy-plays50.com/20260806/69825_f4cbd7ef/index.m3u8
-#EXTINF:-1 group-title="短剧",我只想种地，修仙界却奉我为神 第01集
-https://vod.ffzy-plays50.com/20260717/69563_cc06959c/index.m3u8
-#EXTINF:-1 group-title="短剧",闪婚总裁契约妻 第01集
-https://vip.ffzy-play9.com/20260713/45032_49cd1601/index.m3u8
-#EXTINF:-1 group-title="记录片",命运与人 HD国语
-https://vod.ffzy-plays50.com/20260829/71401_29854b16/index.m3u8
-#EXTINF:-1 group-title="记录片",守护解放西·探案季 第01集
-https://svip.feifei-play.com/20260313/39404_83227bdc/index.m3u8
-#EXTINF:-1 group-title="记录片",闪闪的儿科医生第四季 第01集
-https://svip.feifei-play.com/20260619/45544_795614ab/index.m3u8
-#EXTINF:-1 group-title="记录片",北京小妞 HD中字
-https://vod.ffzy-plays50.com/20260629/69215_474890c8/index.m3u8
-#EXTINF:-1 group-title="记录片",731实录：日本731部队新罪证披露 第01集
-https://vod.ffzy-plays50.com/20260629/69235_afa2575a/index.m3u8
-#EXTINF:-1 group-title="记录片",窗外是蓝星 HD国语
-https://vod.ffzy-plays50.com/20260623/68853_c44d6d3e/index.m3u8
-#EXTINF:-1 group-title="国产动漫",灵武大陆 第01集
-https://vip.ffzy-plays.com/20240726/30646_1e19e9a1/index.m3u8
+#EXTINF:-1 group-title="国产动漫",灵武大陆 第12集
+https://vip.ffzy-plays.com/20240823/31701_95133894/index.m3u8
 #EXTINF:-1 group-title="大陆剧",从邪恶中拯救我 第5集
 https://v.gsuus.com/play/bmZ7pJEd/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",快乐老家2之直播聚会 加更版第1期
@@ -871,10 +575,28 @@ https://v.gsuus.com/play/dBB14Dxd/index.m3u8
 https://v.gsuus.com/play/eERKjDga/index.m3u8
 #EXTINF:-1 group-title="动作片",盛唐无邪
 https://v.gsuus.com/play/dBB1Zpnd/index.m3u8
+#EXTINF:-1 group-title="动作片",借脸2026
+https://v.gsuus.com/play/dNk7gxme/index.m3u8
+#EXTINF:-1 group-title="动作片",狼蛇行动
+https://v.gsuus.com/play/dyPpJ1Eb/index.m3u8
+#EXTINF:-1 group-title="动作片",寄生狂潮
+https://v.gsuus.com/play/aOYJYPrd/index.m3u8
+#EXTINF:-1 group-title="动作片",敦煌英雄
+https://v.gsuus.com/play/e0R2nG3b/index.m3u8
 #EXTINF:-1 group-title="动作片",疾速保镖
 https://v.gsuus.com/play/b4xkrMkb/index.m3u8
 #EXTINF:-1 group-title="动作片",杯雪一战成名
 https://v.gsuus.com/play/eVO5QL1a/index.m3u8
+#EXTINF:-1 group-title="动作片",重生2 抢先版
+https://v.gsuus.com/play/aOYEP6Qd/index.m3u8
+#EXTINF:-1 group-title="动作片",战神戚继光之不让江山
+https://v.gsuus.com/play/eXD7ovve/index.m3u8
+#EXTINF:-1 group-title="动作片",学警出击
+https://v.gsuus.com/play/b68moJze/index.m3u8
+#EXTINF:-1 group-title="动作片",战无不胜2026
+https://v.gsuus.com/play/dwpkBQge/index.m3u8
+#EXTINF:-1 group-title="动作片",夺命狂花2026
+https://v.gsuus.com/play/aOYZ2WRd/index.m3u8
 #EXTINF:-1 group-title="动作片",惩罚者2026
 https://v.gsuus.com/play/b2k9x0Jd/index.m3u8
 #EXTINF:-1 group-title="动作片",蜂鸟行动
@@ -883,10 +605,30 @@ https://v.gsuus.com/play/aADmDRBe/index.m3u8
 https://v.gsuus.com/play/dwprP01e/index.m3u8
 #EXTINF:-1 group-title="动作片",山竹刀
 https://v.gsuus.com/play/eVOQ17va/index.m3u8
+#EXTINF:-1 group-title="喜剧片",男左女右
+https://v.gsuus.com/play/dNk7vPve/index.m3u8
+#EXTINF:-1 group-title="喜剧片",仰天一笑
+https://v.gsuus.com/play/dNk7Krpe/index.m3u8
 #EXTINF:-1 group-title="喜剧片",捉妖记
 https://v.gsuus.com/play/bYEVYXWb/index.m3u8
+#EXTINF:-1 group-title="喜剧片",极限逃生2026
+https://v.gsuus.com/play/erkgREBa/index.m3u8
+#EXTINF:-1 group-title="喜剧片",昏头转向
+https://v.gsuus.com/play/b4xkg07b/index.m3u8
 #EXTINF:-1 group-title="喜剧片",偷天陷阱2026
 https://v.gsuus.com/play/aADQZR9e/index.m3u8
+#EXTINF:-1 group-title="喜剧片",燃烧吧！爸爸
+https://v.gsuus.com/play/eXD7G8oe/index.m3u8
+#EXTINF:-1 group-title="喜剧片",追梦吧！青春
+https://v.gsuus.com/play/eXD7BYge/index.m3u8
+#EXTINF:-1 group-title="喜剧片",什么意思夫妇 抢先版
+https://v.gsuus.com/play/dwpEpzJe/index.m3u8
+#EXTINF:-1 group-title="喜剧片",一路超平安
+https://v.gsuus.com/play/bDk0zn5a/index.m3u8
+#EXTINF:-1 group-title="喜剧片",珠事吉祥
+https://v.gsuus.com/play/eXDM1wWe/index.m3u8
+#EXTINF:-1 group-title="爱情片",无可替代的你 抢先版
+https://v.gsuus.com/play/ejRAqQRe/index.m3u8
 #EXTINF:-1 group-title="爱情片",梁祝传说
 https://v.gsuus.com/play/eXDYDrge/index.m3u8
 #EXTINF:-1 group-title="爱情片",半山腰的索玛花
@@ -895,20 +637,70 @@ https://v.gsuus.com/play/eZ6wPzRe/index.m3u8
 https://v.gsuus.com/play/erkYRYWa/index.m3u8
 #EXTINF:-1 group-title="爱情片",温柔2026
 https://v.gsuus.com/play/dG68l90b/index.m3u8
+#EXTINF:-1 group-title="爱情片",家1
+https://v.gsuus.com/play/dyPX3mWb/index.m3u8
+#EXTINF:-1 group-title="爱情片",爱是愤怒
+https://v.gsuus.com/play/eXD5P5ve/index.m3u8
+#EXTINF:-1 group-title="爱情片",错过了，遗憾吗？
+https://v.gsuus.com/play/dL9vNnDe/index.m3u8
+#EXTINF:-1 group-title="爱情片",不能错过的只有你2
+https://v.gsuus.com/play/dR6PE8Ed/index.m3u8
+#EXTINF:-1 group-title="爱情片",陵水之恋
+https://v.gsuus.com/play/egJnzBDd/index.m3u8
+#EXTINF:-1 group-title="科幻片",吞天巨蛙
+https://v.gsuus.com/play/bkR614Ka/index.m3u8
+#EXTINF:-1 group-title="科幻片",以明天为眼
+https://v.gsuus.com/play/azpqDrZd/index.m3u8
 #EXTINF:-1 group-title="科幻片",补天
 https://v.gsuus.com/play/eZ6Z8VQe/index.m3u8
+#EXTINF:-1 group-title="科幻片",超凡战队2026
+https://v.gsuus.com/play/dwpEOEwe/index.m3u8
 #EXTINF:-1 group-title="科幻片",巨蛇闯体校
 https://v.gsuus.com/play/b68mPBle/index.m3u8
 #EXTINF:-1 group-title="科幻片",钢铁侠3
 https://v.gsuus.com/play/eZ6wLB5e/index.m3u8
+#EXTINF:-1 group-title="科幻片",异变：辐射
+https://v.gsuus.com/play/epYRq72a/index.m3u8
+#EXTINF:-1 group-title="科幻片",我看见两朵一样的云
+https://v.gsuus.com/play/erk9xyBa/index.m3u8
+#EXTINF:-1 group-title="科幻片",深空法则
+https://v.gsuus.com/play/ejR8B04e/index.m3u8
+#EXTINF:-1 group-title="科幻片",星河入梦
+https://v.gsuus.com/play/e0RYm25b/index.m3u8
+#EXTINF:-1 group-title="科幻片",侵入
+https://v.gsuus.com/play/b82121me/index.m3u8
+#EXTINF:-1 group-title="科幻片",致命解药
+https://v.gsuus.com/play/dBBL4OXd/index.m3u8
+#EXTINF:-1 group-title="科幻片",守护游戏
+https://v.gsuus.com/play/dNk9qjNe/index.m3u8
 #EXTINF:-1 group-title="剧情片",豆巴
 https://v.gsuus.com/play/egJ7zmYd/index.m3u8
 #EXTINF:-1 group-title="剧情片",疍家风云
 https://v.gsuus.com/play/bW6WG2xa/index.m3u8
+#EXTINF:-1 group-title="剧情片",铁律破茧
+https://v.gsuus.com/play/dPN6k01a/index.m3u8
+#EXTINF:-1 group-title="剧情片",时空渡
+https://v.gsuus.com/play/dJ6EM4Jd/index.m3u8
+#EXTINF:-1 group-title="剧情片",欢迎来龙餐馆
+https://v.gsuus.com/play/egJ7N2kd/index.m3u8
+#EXTINF:-1 group-title="剧情片",尘缘2026
+https://v.gsuus.com/play/av2mxMXa/index.m3u8
+#EXTINF:-1 group-title="剧情片",大秦文公
+https://v.gsuus.com/play/aOYJ5VYd/index.m3u8
+#EXTINF:-1 group-title="剧情片",短兵少年
+https://v.gsuus.com/play/dG6wQPLb/index.m3u8
+#EXTINF:-1 group-title="剧情片",生死制暴
+https://v.gsuus.com/play/b2kGG4jd/index.m3u8
 #EXTINF:-1 group-title="战争片",苗寨秘事1935
 https://v.gsuus.com/play/egJ7zz3d/index.m3u8
 #EXTINF:-1 group-title="战争片",快跑！孩子
 https://v.gsuus.com/play/bo2ALL3a/index.m3u8
+#EXTINF:-1 group-title="战争片",四渡
+https://v.gsuus.com/play/b4xWYEVb/index.m3u8
+#EXTINF:-1 group-title="战争片",战邮1942
+https://v.gsuus.com/play/eXD7RNge/index.m3u8
+#EXTINF:-1 group-title="战争片",关索岭
+https://v.gsuus.com/play/dG69QZQb/index.m3u8
 #EXTINF:-1 group-title="战争片",古寨枪声
 https://v.gsuus.com/play/en5OM4pd/index.m3u8
 #EXTINF:-1 group-title="战争片",烽烟未尽
@@ -921,6 +713,12 @@ https://v.gsuus.com/play/e1wG0qqb/index.m3u8
 https://v.gsuus.com/play/e73p5DOe/index.m3u8
 #EXTINF:-1 group-title="战争片",四渡赤水
 https://v.gsuus.com/play/e9rDWLxa/index.m3u8
+#EXTINF:-1 group-title="战争片",浴血忠魂
+https://v.gsuus.com/play/dPNzDPAa/index.m3u8
+#EXTINF:-1 group-title="战争片",逆行战场
+https://v.gsuus.com/play/dBBPEqQd/index.m3u8
+#EXTINF:-1 group-title="战争片",勇者无疆
+https://v.gsuus.com/play/dBBPNAJd/index.m3u8
 #EXTINF:-1 group-title="战争片",庄蹻演义
 https://v.gsuus.com/play/bqxQyMRa/index.m3u8
 #EXTINF:-1 group-title="战争片",红石滩阻击战
@@ -1087,6 +885,8 @@ https://v.gsuus.com/play/bmZYq9Gd/index.m3u8
 https://v.gsuus.com/play/egJpBv6d/index.m3u8
 #EXTINF:-1 group-title="剧情片",嘉陵江上
 https://v.gsuus.com/play/bmZqK9pd/index.m3u8
+#EXTINF:-1 group-title="剧情片",昆仑的回声
+https://v.gsuus.com/play/bmZqK90d/index.m3u8
 #EXTINF:-1 group-title="剧情片",九叔之离奇命案
 https://v.gsuus.com/play/av2QWpra/index.m3u8
 #EXTINF:-1 group-title="剧情片",水乡春晓
@@ -1305,148 +1105,8 @@ https://v.gsuus.com/play/b4xkgkVb/index.m3u8
 https://v.gsuus.com/play/bYEV82nb/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",普法剧场 20260726期
 https://vod.ffzy-bofang.com/20260729/1331_e077e1a5/index.m3u8
-#EXTINF:-1 group-title="动作片",借脸2026
-https://v.gsuus.com/play/dNk7gxme/index.m3u8
-#EXTINF:-1 group-title="剧情片",尘缘2026
-https://v.gsuus.com/play/av2mxMXa/index.m3u8
-#EXTINF:-1 group-title="剧情片",短兵少年
-https://v.gsuus.com/play/dG6wQPLb/index.m3u8
-#EXTINF:-1 group-title="动作片",狼蛇行动
-https://v.gsuus.com/play/dyPpJ1Eb/index.m3u8
-#EXTINF:-1 group-title="剧情片",生死制暴
-https://v.gsuus.com/play/b2kGG4jd/index.m3u8
-#EXTINF:-1 group-title="喜剧片",极限逃生2026
-https://v.gsuus.com/play/erkgREBa/index.m3u8
-#EXTINF:-1 group-title="动作片",寄生狂潮
-https://v.gsuus.com/play/aOYJYPrd/index.m3u8
-#EXTINF:-1 group-title="动作片",敦煌英雄
-https://v.gsuus.com/play/e0R2nG3b/index.m3u8
-#EXTINF:-1 group-title="动作片",重生2 抢先版
-https://v.gsuus.com/play/aOYEP6Qd/index.m3u8
-#EXTINF:-1 group-title="动作片",战神戚继光之不让江山
-https://v.gsuus.com/play/eXD7ovve/index.m3u8
-#EXTINF:-1 group-title="动作片",学警出击
-https://v.gsuus.com/play/b68moJze/index.m3u8
-#EXTINF:-1 group-title="动作片",战无不胜2026
-https://v.gsuus.com/play/dwpkBQge/index.m3u8
-#EXTINF:-1 group-title="动作片",夺命狂花2026
-https://v.gsuus.com/play/aOYZ2WRd/index.m3u8
-#EXTINF:-1 group-title="喜剧片",仰天一笑
-https://v.gsuus.com/play/dNk7Krpe/index.m3u8
-#EXTINF:-1 group-title="爱情片",无可替代的你 抢先版
-https://v.gsuus.com/play/ejRAqQRe/index.m3u8
-#EXTINF:-1 group-title="喜剧片",昏头转向
-https://v.gsuus.com/play/b4xkg07b/index.m3u8
-#EXTINF:-1 group-title="喜剧片",燃烧吧！爸爸
-https://v.gsuus.com/play/eXD7G8oe/index.m3u8
-#EXTINF:-1 group-title="喜剧片",追梦吧！青春
-https://v.gsuus.com/play/eXD7BYge/index.m3u8
-#EXTINF:-1 group-title="战争片",战邮1942
-https://v.gsuus.com/play/eXD7RNge/index.m3u8
-#EXTINF:-1 group-title="喜剧片",珠事吉祥
-https://v.gsuus.com/play/eXDM1wWe/index.m3u8
-#EXTINF:-1 group-title="喜剧片",一路超平安
-https://v.gsuus.com/play/bDk0zn5a/index.m3u8
-#EXTINF:-1 group-title="喜剧片",什么意思夫妇 抢先版
-https://v.gsuus.com/play/dwpEpzJe/index.m3u8
-#EXTINF:-1 group-title="喜剧片",男左女右
-https://v.gsuus.com/play/dNk7vPve/index.m3u8
-#EXTINF:-1 group-title="剧情片",时空渡
-https://v.gsuus.com/play/dJ6EM4Jd/index.m3u8
-#EXTINF:-1 group-title="爱情片",家1
-https://v.gsuus.com/play/dyPX3mWb/index.m3u8
-#EXTINF:-1 group-title="科幻片",我看见两朵一样的云
-https://v.gsuus.com/play/erk9xyBa/index.m3u8
-#EXTINF:-1 group-title="爱情片",爱是愤怒
-https://v.gsuus.com/play/eXD5P5ve/index.m3u8
-#EXTINF:-1 group-title="爱情片",错过了，遗憾吗？
-https://v.gsuus.com/play/dL9vNnDe/index.m3u8
-#EXTINF:-1 group-title="爱情片",不能错过的只有你2
-https://v.gsuus.com/play/dR6PE8Ed/index.m3u8
-#EXTINF:-1 group-title="爱情片",陵水之恋
-https://v.gsuus.com/play/egJnzBDd/index.m3u8
-#EXTINF:-1 group-title="剧情片",昆仑的回声
-https://v.gsuus.com/play/bmZqK90d/index.m3u8
-#EXTINF:-1 group-title="科幻片",吞天巨蛙
-https://v.gsuus.com/play/bkR614Ka/index.m3u8
-#EXTINF:-1 group-title="科幻片",以明天为眼
-https://v.gsuus.com/play/azpqDrZd/index.m3u8
-#EXTINF:-1 group-title="科幻片",超凡战队2026
-https://v.gsuus.com/play/dwpEOEwe/index.m3u8
-#EXTINF:-1 group-title="科幻片",异变：辐射
-https://v.gsuus.com/play/epYRq72a/index.m3u8
-#EXTINF:-1 group-title="科幻片",深空法则
-https://v.gsuus.com/play/ejR8B04e/index.m3u8
-#EXTINF:-1 group-title="科幻片",星河入梦
-https://v.gsuus.com/play/e0RYm25b/index.m3u8
-#EXTINF:-1 group-title="科幻片",侵入
-https://v.gsuus.com/play/b82121me/index.m3u8
-#EXTINF:-1 group-title="科幻片",致命解药
-https://v.gsuus.com/play/dBBL4OXd/index.m3u8
-#EXTINF:-1 group-title="科幻片",守护游戏
-https://v.gsuus.com/play/dNk9qjNe/index.m3u8
-#EXTINF:-1 group-title="剧情片",铁律破茧
-https://v.gsuus.com/play/dPN6k01a/index.m3u8
-#EXTINF:-1 group-title="剧情片",大秦文公
-https://v.gsuus.com/play/aOYJ5VYd/index.m3u8
-#EXTINF:-1 group-title="战争片",关索岭
-https://v.gsuus.com/play/dG69QZQb/index.m3u8
-#EXTINF:-1 group-title="战争片",四渡
-https://v.gsuus.com/play/b4xWYEVb/index.m3u8
-#EXTINF:-1 group-title="剧情片",欢迎来龙餐馆
-https://v.gsuus.com/play/egJ7N2kd/index.m3u8
-#EXTINF:-1 group-title="战争片",浴血忠魂
-https://v.gsuus.com/play/dPNzDPAa/index.m3u8
-#EXTINF:-1 group-title="战争片",逆行战场
-https://v.gsuus.com/play/dBBPEqQd/index.m3u8
-#EXTINF:-1 group-title="战争片",勇者无疆
-https://v.gsuus.com/play/dBBPNAJd/index.m3u8
-#EXTINF:-1 group-title="短剧",狄仁杰之通天令 第02集
-https://vip.ffzy-play9.com/20261206/54254_684bb92f/index.m3u8
-#EXTINF:-1 group-title="短剧",我真得控制你了 第02集
-https://vip.ffzy-play9.com/20261027/51636_e8d9c0dc/index.m3u8
-#EXTINF:-1 group-title="短剧",囚鸟之恋 第02集
-https://vip.ffzy-play9.com/20260912/49258_0fcbf0a2/index.m3u8
-#EXTINF:-1 group-title="短剧",在雪融化之前 第02集
-https://vod.ffzy-plays50.com/20260829/71265_4152564e/index.m3u8
-#EXTINF:-1 group-title="短剧",错认暗恋，校霸偏爱我 第02集
-https://vip.ffzy-play9.com/20260818/47375_d91942b1/index.m3u8
-#EXTINF:-1 group-title="短剧",系统逼我当悍妻，相公却听见了我的心声 第02集
-https://vip.ffzy-play9.com/20260818/48000_3f1cd3d5/index.m3u8
-#EXTINF:-1 group-title="短剧",别人逃生死我却把日子过得飘香 第02集
-https://vip.ffzy-play9.com/20260818/47934_4ff499e4/index.m3u8
-#EXTINF:-1 group-title="短剧",穿越侍郎千金，上朝心声全网公开第三季 第002集
-https://vip.ffzy-play9.com/20260818/47607_56ecdfc0/index.m3u8
-#EXTINF:-1 group-title="短剧",穿越侍郎千金，上朝心声全网公开第二季 第002集
-https://vip.ffzy-play9.com/20260818/47457_68730bb2/index.m3u8
-#EXTINF:-1 group-title="短剧",穿越侍郎千金，上朝心声全网公开 第02集
-https://vip.ffzy-play9.com/20260818/47732_59c9d333/index.m3u8
-#EXTINF:-1 group-title="短剧",我在修仙界开超市第二季 第02集
-https://vip.ffzy-play9.com/20260818/47884_c05a1a7e/index.m3u8
-#EXTINF:-1 group-title="短剧",我在修仙界开超市第一季 第02集
-https://vip.ffzy-play9.com/20260818/47854_c13451d9/index.m3u8
-#EXTINF:-1 group-title="短剧",篮神重生顶流女友有点甜 第02集
-https://vip.ffzy-play9.com/20260818/47819_854af0d8/index.m3u8
-#EXTINF:-1 group-title="短剧",三年网缘，终见真心 第02集
-https://vip.ffzy-play9.com/20260818/47331_d2c1295f/index.m3u8
-#EXTINF:-1 group-title="短剧",默默守护顶流女星 第02集
-https://vod.ffzy-plays50.com/20260818/70140_3f11327c/index.m3u8
-#EXTINF:-1 group-title="短剧",醉宿迷情 第02集
-https://vod.ffzy-plays50.com/20260811/69912_7cbf2e74/index.m3u8
-#EXTINF:-1 group-title="短剧",龙日一，你死定了(短剧) 第02集
-https://vod.ffzy-plays50.com/20260806/69826_d08a4fc9/index.m3u8
-#EXTINF:-1 group-title="短剧",我只想种地，修仙界却奉我为神 第02集
-https://vod.ffzy-plays50.com/20260717/69564_e9738a48/index.m3u8
-#EXTINF:-1 group-title="短剧",闪婚总裁契约妻 第02集
-https://vip.ffzy-play9.com/20260713/45036_abb2e494/index.m3u8
-#EXTINF:-1 group-title="记录片",守护解放西·探案季 第02集
-https://svip.feifei-play.com/20260313/39405_a3badea6/index.m3u8
-#EXTINF:-1 group-title="记录片",闪闪的儿科医生第四季 第02集
-https://svip.feifei-play.com/20260619/45545_17c7fa4c/index.m3u8
-#EXTINF:-1 group-title="记录片",731实录：日本731部队新罪证披露 第02集
-https://vod.ffzy-plays50.com/20260629/69236_9fb7d328/index.m3u8
-#EXTINF:-1 group-title="国产动漫",灵武大陆 第02集
-https://vip.ffzy-plays.com/20240726/30645_211a1fef/index.m3u8
+#EXTINF:-1 group-title="国产动漫",灵武大陆 第13集
+https://vip.ffzy-plays.com/20240826/31826_7e0a4d11/index.m3u8
 #EXTINF:-1 group-title="大陆剧",从邪恶中拯救我 第6集
 https://v.gsuus.com/play/av2mBVLa/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",快乐老家2之直播聚会 超前营业第1期
@@ -1537,6 +1197,8 @@ https://vod.ffzy-bofang.com/20261211/5704_ce11641e/index.m3u8
 https://vod.ffzy-bofang.com/20261211/5721_5a66b920/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",瞬间喜剧挑战赛 第20261106期纯享
 https://vod.ffzy-bofang.com/20261212/5760_9ec51f6e/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",宇宙闪烁请注意第2季 第20261210期
+https://vod.ffzy-bofang.com/20261212/5777_89abe98d/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",听，谁在唱歌2 第20261018期
 https://vod.ffzy-bofang.com/20261018/4059_75806e8a/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",家乡美食大赛 第20260823期
@@ -1671,18 +1333,8 @@ https://v.gsuus.com/play/aAD8Nlle/index.m3u8
 https://v.gsuus.com/play/eERKwD0a/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",普法剧场 20260727期
 https://vod.ffzy-bofang.com/20260729/1332_28e209b6/index.m3u8
-#EXTINF:-1 group-title="短剧",狄仁杰之通天令 第03集
-https://vip.ffzy-play9.com/20261206/54255_a481ce16/index.m3u8
-#EXTINF:-1 group-title="短剧",我真得控制你了 第03集
-https://vip.ffzy-play9.com/20261027/51634_741b6f7d/index.m3u8
-#EXTINF:-1 group-title="记录片",守护解放西·探案季 第03集
-https://svip.feifei-play.com/20260313/39406_44ccfe39/index.m3u8
-#EXTINF:-1 group-title="记录片",闪闪的儿科医生第四季 第03集
-https://svip.feifei-play.com/20260619/45546_d276fd6b/index.m3u8
-#EXTINF:-1 group-title="记录片",731实录：日本731部队新罪证披露 第03集
-https://vod.ffzy-plays50.com/20260629/69237_48a86736/index.m3u8
-#EXTINF:-1 group-title="国产动漫",灵武大陆 第03集
-https://vip.ffzy-plays.com/20240726/30644_f716794a/index.m3u8
+#EXTINF:-1 group-title="国产动漫",灵武大陆 第14集
+https://vip.ffzy-plays.com/20240830/31959_689b243e/index.m3u8
 #EXTINF:-1 group-title="大陆剧",从邪恶中拯救我 第18集
 https://v.gsuus.com/play/bo2Ax2Aa/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",钱塘老娘舅 第20260602期
@@ -1735,6 +1387,8 @@ https://vod.ffzy-bofang.com/20261212/5755_840d68cb/index.m3u8
 https://vod.ffzy-bofang.com/20261211/5722_c94a589b/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",瞬间喜剧挑战赛 第20261113期
 https://vod.ffzy-bofang.com/20261212/5761_81cacbb4/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",宇宙闪烁请注意第2季 第20261212期下
+https://vod.ffzy-bofang.com/20261212/5779_7d3d5bca/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",听，谁在唱歌2 第20261021期
 https://vod.ffzy-bofang.com/20261021/4124_7dc3338d/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",家乡美食大赛 第20260830期
@@ -1843,14 +1497,8 @@ https://super.ffzy-online6.com/20260814/38726_4157e307/index.m3u8
 https://v.gsuus.com/play/bkR6j7xa/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",普法剧场 20260728期
 https://vod.ffzy-bofang.com/20260729/1333_ff49cc40/index.m3u8
-#EXTINF:-1 group-title="记录片",守护解放西·探案季 第04集
-https://svip.feifei-play.com/20260327/40429_49b2e211/index.m3u8
-#EXTINF:-1 group-title="记录片",闪闪的儿科医生第四季 第04集
-https://svip.feifei-play.com/20260619/45547_b30e7997/index.m3u8
-#EXTINF:-1 group-title="记录片",731实录：日本731部队新罪证披露 第04集
-https://vod.ffzy-plays50.com/20260629/69238_f267fef5/index.m3u8
-#EXTINF:-1 group-title="国产动漫",灵武大陆 第04集
-https://vip.ffzy-plays.com/20240726/30643_7b1f021d/index.m3u8
+#EXTINF:-1 group-title="国产动漫",灵武大陆 第15集
+https://vip.ffzy-plays.com/20240902/32075_2e8829c4/index.m3u8
 #EXTINF:-1 group-title="记录片",20岁，离岸生长 第4集
 https://v.gsuus.com/play/eZ6wrGge/index.m3u8
 #EXTINF:-1 group-title="记录片",天真一代第一季 第4集
@@ -1885,6 +1533,8 @@ https://play.xluuss.com/play/e1w40njb/index.m3u8
 https://play.xluuss.com/play/dwpKqyMe/index.m3u8
 #EXTINF:-1 group-title="大陆剧",云初令 第4集
 https://play.xluuss.com/play/b82XpEje/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",宇宙闪烁请注意第2季 第20261213期上
+https://vod.ffzy-bofang.com/20261213/5823_658bbbde/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",听，谁在唱歌2 第20261025期
 https://vod.ffzy-bofang.com/20261025/4254_29c0c0ee/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",家乡美食大赛 第20260906期
@@ -1977,14 +1627,8 @@ https://vod.ffzy-plays50.com/20261126/76486_34dabb2f/index.m3u8
 https://super.ffzy-online6.com/20260814/38727_0e09236d/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",普法剧场 20260729期
 https://vod.ffzy-bofang.com/20260729/1367_a223c6b3/index.m3u8
-#EXTINF:-1 group-title="记录片",守护解放西·探案季 第05集
-https://svip.feifei-play.com/20260327/40430_f9990943/index.m3u8
-#EXTINF:-1 group-title="记录片",闪闪的儿科医生第四季 第05集
-https://svip.feifei-play.com/20260626/45968_5a48316d/index.m3u8
-#EXTINF:-1 group-title="记录片",731实录：日本731部队新罪证披露 第05集
-https://vod.ffzy-plays50.com/20260629/69239_e5124d49/index.m3u8
-#EXTINF:-1 group-title="国产动漫",灵武大陆 第05集
-https://vip.ffzy-plays.com/20240731/30833_c2db41e3/index.m3u8
+#EXTINF:-1 group-title="国产动漫",灵武大陆 第16集
+https://vip.ffzy-plays.com/20240906/32204_26e49cf5/index.m3u8
 #EXTINF:-1 group-title="记录片",20岁，离岸生长 第5集已完结
 https://v.gsuus.com/play/b68mKxNe/index.m3u8
 #EXTINF:-1 group-title="记录片",天真一代第一季 第5集
@@ -1999,3 +1643,359 @@ https://vod.ffzy-bofang.com/20261208/5580_a58337d1/index.m3u8
 https://v.cdnlz18.com/20240111/9125_5146ed4c/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",爱的修学旅行第二季 第20261111期下
 https://vod.ffzy-bofang.com/20261111/4726_f9ff6540/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",后会友期 第20261203期下
+https://vod.ffzy-bofang.com/20261203/5412_56dc0997/index.m3u8
+#EXTINF:-1 group-title="中国动漫",九州牧云录2 第57集
+https://v.gsuus.com/play/e5yA6lAe/index.m3u8
+#EXTINF:-1 group-title="中国动漫",诛仙最终季 第04集
+https://v.gsuus.com/play/aOY84opd/index.m3u8
+#EXTINF:-1 group-title="记录片",普法栏目剧2011年 第18期爱的代价下
+https://v.gsuus.com/play/aADmqKpe/index.m3u8
+#EXTINF:-1 group-title="中国动漫",原来我早就无敌了 动态漫画 第48集
+https://play.xluuss.com/play/YaOxD1Bb/index.m3u8
+#EXTINF:-1 group-title="中国动漫",盘龙斗罗 第48集
+https://play.xluuss.com/play/b82XAl5e/index.m3u8
+#EXTINF:-1 group-title="中国动漫",打入精神小妹内部：我觉醒了返利人生 第49集
+https://play.xluuss.com/play/eXDY00ge/index.m3u8
+#EXTINF:-1 group-title="中国动漫",璇镖振乱世 第49集
+https://play.xluuss.com/play/e1w4mvob/index.m3u8
+#EXTINF:-1 group-title="中国动漫",太玄胎珠传 第50集
+https://play.xluuss.com/play/e0R0rELb/index.m3u8
+#EXTINF:-1 group-title="大陆剧",云初令 第5集
+https://play.xluuss.com/play/erkgPY2a/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",宇宙闪烁请注意第2季 第20261213期下
+https://vod.ffzy-bofang.com/20261213/5822_fd2ae8ec/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",听，谁在唱歌2 第20261028期
+https://vod.ffzy-bofang.com/20261028/4320_e0640c93/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",家乡美食大赛 第20260913期
+https://vod.ffzy-bofang.com/20260913/3096_60792d85/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261012期
+https://vod.ffzy-bofang.com/20261013/3897_b957d475/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",好好生活 好好聊天第2期
+https://v.gsuus.com/play/bkR6E9Ya/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",打歌2026 第20260926期
+https://vod.ffzy-bofang.com/20260926/3444_758be1f9/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",我家那闺女2026 第20260829期企划
+https://vod.ffzy-bofang.com/20260829/2567_dda04f9d/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",快乐老家2 第20261201期
+https://vod.ffzy-bofang.com/20261201/5356_7ec0dbee/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",名侦探学院第十季 第20261129期
+https://vod.ffzy-bofang.com/20261129/5296_fd9dd764/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",当家爸爸的聚会2 第20261111期
+https://vod.ffzy-bofang.com/20261111/4723_53420bd6/index.m3u8
+#EXTINF:-1 group-title="国产剧",文成传奇 第06集
+https://super.ffzy-online6.com/20261121/46132_3f54048b/index.m3u8
+#EXTINF:-1 group-title="大陆剧",驯养守则 第1集
+https://v.gsuus.com/play/b68mQ8le/index.m3u8
+#EXTINF:-1 group-title="大陆剧",多喜一家人 第06集
+https://v.gsuus.com/play/b68YmEVe/index.m3u8
+#EXTINF:-1 group-title="大陆剧",此刻的生活 第06集
+https://v.gsuus.com/play/dR68zBVd/index.m3u8
+#EXTINF:-1 group-title="大陆剧",古乐风华录 第06集
+https://v.gsuus.com/play/bqxAqMpa/index.m3u8
+#EXTINF:-1 group-title="大陆剧",天命在我手 第06集
+https://v.gsuus.com/play/e5yAYKRe/index.m3u8
+#EXTINF:-1 group-title="大陆剧",疾风劲草 第05集
+https://v.gsuus.com/play/bmZ7vwnd/index.m3u8
+#EXTINF:-1 group-title="大陆剧",谜局鉴宝 第5集
+https://v.gsuus.com/play/azpqjjmd/index.m3u8
+#EXTINF:-1 group-title="大陆剧",笑探太平镇 第6集
+https://v.gsuus.com/play/bmZ7zQRd/index.m3u8
+#EXTINF:-1 group-title="大陆剧",她似巫山 第06集
+https://v.gsuus.com/play/bkR64nEa/index.m3u8
+#EXTINF:-1 group-title="大陆剧",反诈对决 第06集
+https://v.gsuus.com/play/axkoxKle/index.m3u8
+#EXTINF:-1 group-title="大陆剧",黑境 第06集
+https://v.gsuus.com/play/e73DwQ8e/index.m3u8
+#EXTINF:-1 group-title="大陆剧",不夜港 第5集
+https://v.gsuus.com/play/azpqkBqd/index.m3u8
+#EXTINF:-1 group-title="大陆剧",第五名发家 第19集
+https://v.gsuus.com/play/bW6WxJQa/index.m3u8
+#EXTINF:-1 group-title="大陆剧",不为人知的故事 第07集
+https://v.gsuus.com/play/e31YXA9b/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",奔跑吧·大湾区篇 第20261201期
+https://vod.ffzy-bofang.com/20261201/5360_4c4e5249/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",一路前行第三季 第06集
+https://vod.ffzy-bofang.com/20261205/5495_b05bf587/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",声生不息·天涯共此时 第20261121期加更
+https://vod.ffzy-bofang.com/20261121/5052_86b48b56/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",偏爱之恋2 第20261022期岛民
+https://vod.ffzy-bofang.com/20261022/4156_bba6bca0/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",花儿与少年第八季 第20260908期
+https://vod.ffzy-bofang.com/20260908/2917_dfb84a11/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",音乐缘计划3 第20261110期
+https://vod.ffzy-bofang.com/20261111/4732_fd1d83de/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",超正的我们 第20261030期
+https://vod.ffzy-bofang.com/20261112/4767_a3f61f3a/index.m3u8
+#EXTINF:-1 group-title="中国动漫",仙逆 第06集
+https://v.gsuus.com/play/Pe9N1GJa/index.m3u8
+#EXTINF:-1 group-title="中国动漫",牧神记 第6集
+https://v.gsuus.com/play/YaO3pAYa/index.m3u8
+#EXTINF:-1 group-title="中国动漫",武神主宰 第06集
+https://v.gsuus.com/play/oeEDj4d0/index.m3u8
+#EXTINF:-1 group-title="中国动漫",都市古仙医 第5集
+https://v.gsuus.com/play/1aM4NEQe/index.m3u8
+#EXTINF:-1 group-title="中国动漫",武动乾坤第七季 第02集
+https://v.gsuus.com/play/dNk7ov6e/index.m3u8
+#EXTINF:-1 group-title="记录片",舌尖上的中国第四季 第06集
+https://vip.ffzy-play9.com/20261126/54062_847f6431/index.m3u8
+#EXTINF:-1 group-title="记录片",舌尖上的中国第二季 第06集
+https://vip.ffzy-play9.com/20261126/54060_43f6fe17/index.m3u8
+#EXTINF:-1 group-title="记录片",舌尖上的中国第一季 第06集
+https://vod.ffzy-plays50.com/20261126/76487_42044595/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",普法剧场 20260730期
+https://vod.ffzy-bofang.com/20260731/1450_c5cc17e3/index.m3u8
+#EXTINF:-1 group-title="国产动漫",灵武大陆 第17集
+https://vip.ffzy-plays.com/20240909/32295_e7010b16/index.m3u8
+#EXTINF:-1 group-title="记录片",天真一代第一季 第6集
+https://v.gsuus.com/play/e0R9lv3b/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",日落时分说爱你2 第20261119期
+https://vod.ffzy-bofang.com/20261119/4967_77d2afcb/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",有你的恋歌第三季 第20261019期下
+https://vod.ffzy-bofang.com/20261019/4080_3b9be7e1/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱的修学旅行第二季 第20261209期上
+https://vod.ffzy-bofang.com/20261209/5604_2f4ccb0f/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",后会友期 第20261022期上
+https://vod.ffzy-bofang.com/20261023/4189_09e7655f/index.m3u8
+#EXTINF:-1 group-title="中国动漫",九州牧云录2 第58集
+https://v.gsuus.com/play/bkR6y2ra/index.m3u8
+#EXTINF:-1 group-title="中国动漫",诛仙最终季 第05集
+https://v.gsuus.com/play/eXD54lke/index.m3u8
+#EXTINF:-1 group-title="记录片",普法栏目剧2011年 第19期一个家庭的毁灭上
+https://v.gsuus.com/play/eXDMxXoe/index.m3u8
+#EXTINF:-1 group-title="中国动漫",原来我早就无敌了 动态漫画 第49集
+https://play.xluuss.com/play/QeZMnAvd/index.m3u8
+#EXTINF:-1 group-title="中国动漫",盘龙斗罗 第49集
+https://play.xluuss.com/play/e0RApm7b/index.m3u8
+#EXTINF:-1 group-title="中国动漫",打入精神小妹内部：我觉醒了返利人生 第50集
+https://play.xluuss.com/play/b4xWqJxb/index.m3u8
+#EXTINF:-1 group-title="中国动漫",璇镖振乱世 第50集
+https://play.xluuss.com/play/egJ2BN9d/index.m3u8
+#EXTINF:-1 group-title="中国动漫",太玄胎珠传 第51集
+https://play.xluuss.com/play/eXDr9Nve/index.m3u8
+#EXTINF:-1 group-title="大陆剧",云初令 第6集
+https://play.xluuss.com/play/b82Xkroe/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",宇宙闪烁请注意第2季 第20261214期
+https://vod.ffzy-bofang.com/20261214/5844_f9322b14/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",听，谁在唱歌2 第20261101期
+https://vod.ffzy-bofang.com/20261108/4647_250dd568/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",家乡美食大赛 第20260920期
+https://vod.ffzy-bofang.com/20260920/3294_7a430339/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261013期
+https://vod.ffzy-bofang.com/20261013/3898_37db6bb5/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",打歌2026 第20260927期
+https://vod.ffzy-bofang.com/20260927/3477_6d6968d8/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",我家那闺女2026 第20260830期上
+https://vod.ffzy-bofang.com/20260830/2603_92f54963/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",快乐老家2 第20261206期
+https://vod.ffzy-bofang.com/20261206/5513_44e6b86a/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",名侦探学院第十季 第20261205期
+https://vod.ffzy-bofang.com/20261205/5484_03b2ceb7/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",当家爸爸的聚会2 第20261115期
+https://vod.ffzy-bofang.com/20261115/4848_3e9f0fc9/index.m3u8
+#EXTINF:-1 group-title="国产剧",文成传奇 第07集
+https://super.ffzy-online6.com/20261121/46196_e64b5017/index.m3u8
+#EXTINF:-1 group-title="大陆剧",驯养守则 第2集
+https://v.gsuus.com/play/b68mQzQe/index.m3u8
+#EXTINF:-1 group-title="大陆剧",多喜一家人 第07集
+https://v.gsuus.com/play/erkggWBa/index.m3u8
+#EXTINF:-1 group-title="大陆剧",此刻的生活 第07集
+https://v.gsuus.com/play/e31YWJrb/index.m3u8
+#EXTINF:-1 group-title="大陆剧",古乐风华录 第07集
+https://v.gsuus.com/play/bW6Wykxa/index.m3u8
+#EXTINF:-1 group-title="大陆剧",谜局鉴宝 第6集
+https://v.gsuus.com/play/av2m4yXa/index.m3u8
+#EXTINF:-1 group-title="大陆剧",笑探太平镇 第19集
+https://v.gsuus.com/play/bkR6qQra/index.m3u8
+#EXTINF:-1 group-title="大陆剧",她似巫山 第19集
+https://v.gsuus.com/play/dJ6E4Vld/index.m3u8
+#EXTINF:-1 group-title="大陆剧",反诈对决 第07集
+https://v.gsuus.com/play/bW6WAkna/index.m3u8
+#EXTINF:-1 group-title="大陆剧",不夜港 第6集
+https://v.gsuus.com/play/dPN6LMAa/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",奔跑吧·大湾区篇 第20261205期
+https://vod.ffzy-bofang.com/20261205/5496_d47619b9/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",一路前行第三季 第07集
+https://vod.ffzy-bofang.com/20261212/5783_634841a6/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",声生不息·天涯共此时 第20261122期
+https://vod.ffzy-bofang.com/20261122/5071_78573683/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",偏爱之恋2 第20261023期
+https://vod.ffzy-bofang.com/20261023/4180_96b250a9/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",花儿与少年第八季 第20260909期
+https://vod.ffzy-bofang.com/20260909/2935_b6617980/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",音乐缘计划3 第20261111期
+https://vod.ffzy-bofang.com/20261111/4733_901797ae/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",超正的我们 第20261105期上
+https://vod.ffzy-bofang.com/20261112/4768_1a77befc/index.m3u8
+#EXTINF:-1 group-title="中国动漫",仙逆 第07集
+https://v.gsuus.com/play/mbkL6k6d/index.m3u8
+#EXTINF:-1 group-title="中国动漫",武动乾坤第七季 第03集
+https://v.gsuus.com/play/axkoW39e/index.m3u8
+#EXTINF:-1 group-title="记录片",舌尖上的中国第四季 第07集
+https://vip.ffzy-play9.com/20261126/54063_9ef931b0/index.m3u8
+#EXTINF:-1 group-title="记录片",舌尖上的中国第二季 第07集
+https://vip.ffzy-play9.com/20261126/54061_970731af/index.m3u8
+#EXTINF:-1 group-title="记录片",舌尖上的中国第一季 第07集
+https://vod.ffzy-plays50.com/20261126/76488_0a978a0c/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",普法剧场 20260731期
+https://vod.ffzy-bofang.com/20260731/1451_80a8155e/index.m3u8
+#EXTINF:-1 group-title="国产动漫",灵武大陆 第18集
+https://vip.ffzy-plays.com/20240913/32416_496ad113/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",日落时分说爱你2 第20261123期
+https://vod.ffzy-bofang.com/20261123/5108_4eff0720/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",有你的恋歌第三季 第20261022期
+https://vod.ffzy-bofang.com/20261022/4154_bd22c2ef/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱的修学旅行第二季 第20261209期下
+https://vod.ffzy-bofang.com/20261209/5605_7abdfbd1/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",后会友期 第20261022期下
+https://vod.ffzy-bofang.com/20261023/4190_77cdfc1e/index.m3u8
+#EXTINF:-1 group-title="中国动漫",九州牧云录2 第59集
+https://v.gsuus.com/play/av2mNZLa/index.m3u8
+#EXTINF:-1 group-title="中国动漫",诛仙最终季 第06集
+https://v.gsuus.com/play/b689Lp9e/index.m3u8
+#EXTINF:-1 group-title="记录片",普法栏目剧2011年 第20期一个家庭的毁灭下
+https://v.gsuus.com/play/erkY0xWa/index.m3u8
+#EXTINF:-1 group-title="中国动漫",原来我早就无敌了 动态漫画 第50集
+https://play.xluuss.com/play/Pe9ZZYza/index.m3u8
+#EXTINF:-1 group-title="中国动漫",盘龙斗罗 第50集
+https://play.xluuss.com/play/en5GXoDd/index.m3u8
+#EXTINF:-1 group-title="中国动漫",打入精神小妹内部：我觉醒了返利人生 第51集
+https://play.xluuss.com/play/aOYJ22rd/index.m3u8
+#EXTINF:-1 group-title="中国动漫",璇镖振乱世 第51集
+https://play.xluuss.com/play/egJ2BNld/index.m3u8
+#EXTINF:-1 group-title="中国动漫",太玄胎珠传 第52集
+https://play.xluuss.com/play/b4xzyN7b/index.m3u8
+#EXTINF:-1 group-title="大陆剧",云初令 第7集
+https://play.xluuss.com/play/b2kG3lvd/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",宇宙闪烁请注意第2季 第20261215期
+https://vod.ffzy-bofang.com/20261215/5888_0a54b19a/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",听，谁在唱歌2 第20261104期
+https://vod.ffzy-bofang.com/20261108/4648_8f4576ad/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",家乡美食大赛 江苏站第1集
+https://v.gsuus.com/play/dyPX5vWb/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 260920回顾特辑
+https://v.gsuus.com/play/aADmxype/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",打歌2026 第20261002期
+https://vod.ffzy-bofang.com/20261002/3604_c254e775/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",我家那闺女2026 第4期
+https://v.gsuus.com/play/aQW7Xj0d/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",快乐老家2 第20261207期
+https://vod.ffzy-bofang.com/20261207/5544_97785e05/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",名侦探学院第十季 学院普拉斯第2期
+https://v.gsuus.com/play/eXDYprve/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",当家爸爸的聚会2 第20261118期
+https://vod.ffzy-bofang.com/20261118/4927_50d2d226/index.m3u8
+#EXTINF:-1 group-title="国产剧",文成传奇 第08集
+https://super.ffzy-online6.com/20261121/46197_1074afbd/index.m3u8
+#EXTINF:-1 group-title="大陆剧",驯养守则 第3集
+https://v.gsuus.com/play/aKrYpWze/index.m3u8
+#EXTINF:-1 group-title="大陆剧",多喜一家人 第08集
+https://v.gsuus.com/play/en5GG0Pd/index.m3u8
+#EXTINF:-1 group-title="大陆剧",此刻的生活 第08集
+https://v.gsuus.com/play/dNk741Le/index.m3u8
+#EXTINF:-1 group-title="大陆剧",古乐风华录 第08集
+https://v.gsuus.com/play/av2m4q5a/index.m3u8
+#EXTINF:-1 group-title="大陆剧",谜局鉴宝 第7集
+https://v.gsuus.com/play/dPN6DDWa/index.m3u8
+#EXTINF:-1 group-title="大陆剧",反诈对决 第19集
+https://v.gsuus.com/play/dPN6vywa/index.m3u8
+#EXTINF:-1 group-title="大陆剧",不夜港 第19集
+https://v.gsuus.com/play/bqxAKLka/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",奔跑吧·大湾区篇 第20261207期
+https://vod.ffzy-bofang.com/20261207/5549_f3f1fa1e/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",声生不息·天涯共此时 第20261126期
+https://vod.ffzy-bofang.com/20261127/5228_5a0b8489/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",偏爱之恋2 第20261024期
+https://vod.ffzy-bofang.com/20261024/4213_872dd316/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",花儿与少年第八季 第20260910期上
+https://vod.ffzy-bofang.com/20260910/2989_5848ad95/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",音乐缘计划3 第20261112期
+https://vod.ffzy-bofang.com/20261112/4759_d914a6c6/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",超正的我们 第20261105期下
+https://vod.ffzy-bofang.com/20261112/4769_dab10c50/index.m3u8
+#EXTINF:-1 group-title="中国动漫",仙逆 第08集
+https://v.gsuus.com/play/lejDOzPb/index.m3u8
+#EXTINF:-1 group-title="中国动漫",武动乾坤第七季 第04集
+https://v.gsuus.com/play/av2mVJVa/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",普法剧场 20260801期
+https://vod.ffzy-bofang.com/20260802/1517_81c8727c/index.m3u8
+#EXTINF:-1 group-title="国产动漫",灵武大陆 第19集
+https://vip.ffzy-plays.com/20240916/32504_bf851291/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",日落时分说爱你2 第20261124期
+https://vod.ffzy-bofang.com/20261124/5131_8744cf92/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",有你的恋歌第三季 第20261026期上
+https://vod.ffzy-bofang.com/20261026/4273_b1b0ef5b/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱的修学旅行第二季 第20261210期
+https://vod.ffzy-bofang.com/20261210/5634_72bcba98/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",后会友期 第20261023期加更
+https://vod.ffzy-bofang.com/20261023/4191_331cc28f/index.m3u8
+#EXTINF:-1 group-title="中国动漫",九州牧云录2 第60集已完结
+https://v.gsuus.com/play/bYEV2QWb/index.m3u8
+#EXTINF:-1 group-title="中国动漫",诛仙最终季 第07集
+https://v.gsuus.com/play/erkY9rka/index.m3u8
+#EXTINF:-1 group-title="中国动漫",原来我早就无敌了 动态漫画 第51集
+https://play.xluuss.com/play/xboz5EKa/index.m3u8
+#EXTINF:-1 group-title="中国动漫",盘龙斗罗 第51集
+https://play.xluuss.com/play/dwpn5xwe/index.m3u8
+#EXTINF:-1 group-title="中国动漫",打入精神小妹内部：我觉醒了返利人生 第52集
+https://play.xluuss.com/play/dG6wEJLb/index.m3u8
+#EXTINF:-1 group-title="中国动漫",璇镖振乱世 第52集
+https://play.xluuss.com/play/azpnKO5d/index.m3u8
+#EXTINF:-1 group-title="中国动漫",太玄胎珠传 第53集
+https://play.xluuss.com/play/dwpKqQre/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",宇宙闪烁请注意第2季 第20261216期上
+https://vod.ffzy-bofang.com/20261216/5918_15ae3b9d/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",听，谁在唱歌2 第20261108期
+https://vod.ffzy-bofang.com/20261108/4649_205c3608/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",家乡美食大赛 江苏站第2集
+https://v.gsuus.com/play/dwprDXme/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 260926回顾特辑
+https://v.gsuus.com/play/erkY6KWa/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",打歌2026 第20261003期
+https://vod.ffzy-bofang.com/20261003/3615_d8c9d05e/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",我家那闺女2026 EP00上
+https://v.gsuus.com/play/ejR8M95e/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",快乐老家2 第20261208期
+https://vod.ffzy-bofang.com/20261208/5579_36f4d832/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",名侦探学院第十季 第3期
+https://v.gsuus.com/play/e1wVN8qb/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",当家爸爸的聚会2 第20261122期
+https://vod.ffzy-bofang.com/20261122/5076_4a64d913/index.m3u8
+#EXTINF:-1 group-title="国产剧",文成传奇 第09集
+https://super.ffzy-online6.com/20261122/46251_9be89cc9/index.m3u8
+#EXTINF:-1 group-title="大陆剧",驯养守则 第4集
+https://v.gsuus.com/play/erkEyYka/index.m3u8
+#EXTINF:-1 group-title="大陆剧",多喜一家人 第09集
+https://v.gsuus.com/play/aOYJ5pNd/index.m3u8
+#EXTINF:-1 group-title="大陆剧",此刻的生活 第09集
+https://v.gsuus.com/play/dR683J0d/index.m3u8
+#EXTINF:-1 group-title="大陆剧",古乐风华录 第9集
+https://v.gsuus.com/play/dL9AyNje/index.m3u8
+#EXTINF:-1 group-title="大陆剧",反诈对决 第01集
+https://v.gsuus.com/play/e31YXLAb/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",奔跑吧·大湾区篇 第20261208期
+https://vod.ffzy-bofang.com/20261208/5577_ac53fab4/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",声生不息·天涯共此时 第20261127期
+https://vod.ffzy-bofang.com/20261127/5229_080acdcc/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",偏爱之恋2 第20261027期
+https://vod.ffzy-bofang.com/20261027/4294_11d86779/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",花儿与少年第八季 第20260910期下
+https://vod.ffzy-bofang.com/20260910/2990_f6b5f8c3/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",音乐缘计划3 第20261113期上
+https://vod.ffzy-bofang.com/20261113/4803_2912bbee/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",超正的我们 第20261112期上
+https://vod.ffzy-bofang.com/20261112/4770_dcf9082a/index.m3u8
+#EXTINF:-1 group-title="中国动漫",仙逆 第09集
+https://v.gsuus.com/play/negEBMrb/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",普法剧场 20260802期
+https://vod.ffzy-bofang.com/20260802/1518_42d6c7d6/index.m3u8
+#EXTINF:-1 group-title="国产动漫",灵武大陆 第20集
+https://vip.ffzy-plays.com/20240920/32628_7c294b26/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",日落时分说爱你2 第20261202期老友
+https://vod.ffzy-bofang.com/20261202/5381_484a231d/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",有你的恋歌第三季 第20261123期上
+https://vod.ffzy-bofang.com/20261123/5110_3f1656d9/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",后会友期 第20261023期抢鲜
+https://vod.ffzy-bofang.com/20261023/4192_cd474f63/index.m3u8
+#EXTINF:-1 group-title="中国动漫",九州牧云录2 第16集
+https://v.gsuus.com/play/egJ7rxjd/index.m3u8
