@@ -8,13 +8,19 @@
     },
     {
       "name": "CCTV-1",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/1200/index.m3u8?msisdn=af29ebc42fc85a2ed5d9071323f8da70&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261218085033&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=39.103.155.149&SecurityKey=20261218085033&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1b53f5de30f950287a2865cfcc6f81b4&ddCalcu=41bbv15a83yffa65cdcef3c05f698520a278&sv=10004&ct=android",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/1200/index.m3u8?msisdn=23b4bff4fd1978fff76c3fedb75efec8&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261218165115&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=8.142.213.0&SecurityKey=20261218165115&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c42a8c972d4def7673d5a9f6dbcb178d&ddCalcu=dc84v72a1ayb8accb9d762fd94ad5edf3776&sv=10004&ct=android",
       "group": "央视频道",
       "tvg_id": "CCTV-1"
     },
     {
       "name": "CCTV-1",
       "url": "https://cdn5.163189.xyz/163189/cctv1",
+      "group": "央视频道",
+      "tvg_id": "CCTV-1"
+    },
+    {
+      "name": "CCTV-1",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/1200/index.m3u8?msisdn=af29ebc42fc85a2ed5d9071323f8da70&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261218085033&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=39.103.155.149&SecurityKey=20261218085033&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1b53f5de30f950287a2865cfcc6f81b4&ddCalcu=41bbv15a83yffa65cdcef3c05f698520a278&sv=10004&ct=android",
       "group": "央视频道",
       "tvg_id": "CCTV-1"
     },
@@ -62,6 +68,12 @@
     },
     {
       "name": "CCTV-5",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=60aac83521bdaaa162aa4917ea84eb8a&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261218165113&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=39.103.155.149&SecurityKey=20261218165113&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6d95774be6f0aeb6bc4ab9cb548b7ac3&ddCalcu=36cdva9a75wb7a87445bbec69fb0aa4ecbb6&sv=10004&ct=android",
+      "group": "央视频道",
+      "tvg_id": "CCTV-5"
+    },
+    {
+      "name": "CCTV-5",
       "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=b706bfe18b9057407b9f2a8a7aef052f&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261218085036&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=8.142.213.0&SecurityKey=20261218085036&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e1a2428b43da43bb97b546b42dd780c8&ddCalcu=8ec1v0aa82w74ad2d82b44b36d4a54b37b9b&sv=10004&ct=android",
       "group": "央视频道",
       "tvg_id": "CCTV-5"
@@ -74,13 +86,19 @@
     },
     {
       "name": "CCTV-6",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv6hd/2000/index.m3u8?msisdn=3da8778143e3eeb1fe8a1bcbdafab5fa&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261218085036&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=39.103.155.149&SecurityKey=20261218085036&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=48e694d71f3bdf4d51f13b04ba392e08&ddCalcu=8408veea26b99a34adb7410fb33b1dff145d&sv=10004&ct=android",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv6hd/2000/index.m3u8?msisdn=5ec89b87255cadc55bb5d30cc9062ff9&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261218165116&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=39.103.155.149&SecurityKey=20261218165116&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=31a8513932f4ab5044c0861deb991f99&ddCalcu=9391vfaa18b95a91b3e9d3126f840acb4540&sv=10004&ct=android",
       "group": "央视频道",
       "tvg_id": "CCTV-6"
     },
     {
       "name": "CCTV-6",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8",
+      "group": "央视频道",
+      "tvg_id": "CCTV-6"
+    },
+    {
+      "name": "CCTV-6",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv6hd/2000/index.m3u8?msisdn=3da8778143e3eeb1fe8a1bcbdafab5fa&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261218085036&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=39.103.155.149&SecurityKey=20261218085036&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=48e694d71f3bdf4d51f13b04ba392e08&ddCalcu=8408veea26b99a34adb7410fb33b1dff145d&sv=10004&ct=android",
       "group": "央视频道",
       "tvg_id": "CCTV-6"
     },
@@ -92,13 +110,19 @@
     },
     {
       "name": "CCTV-8",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv8hd/2000/index.m3u8?msisdn=adfa0ce74dac84308f9b59e465e92d83&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261218085038&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=39.103.155.149&SecurityKey=20261218085038&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=38113905445078322f261082391e03dc&ddCalcu=c3d8v31a01be3a199035248405106728f322&sv=10004&ct=android",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv8hd/2000/index.m3u8?msisdn=e63e88f26dfdbcf28a7d445a1b70ba73&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261218165119&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=8.142.213.0&SecurityKey=20261218165119&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=436d2139618c908b0876350bac3c9bba&ddCalcu=a4b3vb6a9dbc2a31c3a9b601583c6970880b&sv=10004&ct=android",
       "group": "央视频道",
       "tvg_id": "CCTV-8"
     },
     {
       "name": "CCTV-8",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8",
+      "group": "央视频道",
+      "tvg_id": "CCTV-8"
+    },
+    {
+      "name": "CCTV-8",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv8hd/2000/index.m3u8?msisdn=adfa0ce74dac84308f9b59e465e92d83&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261218085038&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=39.103.155.149&SecurityKey=20261218085038&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=38113905445078322f261082391e03dc&ddCalcu=c3d8v31a01be3a199035248405106728f322&sv=10004&ct=android",
       "group": "央视频道",
       "tvg_id": "CCTV-8"
     },
@@ -122,6 +146,12 @@
     },
     {
       "name": "CCTV-10",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv10hd/2000/index.m3u8?msisdn=589697de7b3d4803de7591a1cfd95783&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261218165119&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=39.103.155.149&SecurityKey=20261218165119&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9d218171c350e019c3727247bef683e7&ddCalcu=79edv32a81y68af1e7b17c4325702e7031c9&sv=10004&ct=android",
+      "group": "央视频道",
+      "tvg_id": "CCTV-10"
+    },
+    {
+      "name": "CCTV-10",
       "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv10hd/2000/index.m3u8?msisdn=ef1f8e4d357f39201d8ad6e41abc1322&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261218085039&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=39.103.155.149&SecurityKey=20261218085039&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7d68c04ef949e031523c94638e0641f6&ddCalcu=67fdv16a48y6ca00e48e3f694499ce302351&sv=10004&ct=android",
       "group": "央视频道",
       "tvg_id": "CCTV-10"
@@ -129,12 +159,6 @@
     {
       "name": "CCTV-11",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
-      "group": "央视频道",
-      "tvg_id": "CCTV-11"
-    },
-    {
-      "name": "CCTV-11",
-      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv11",
       "group": "央视频道",
       "tvg_id": "CCTV-11"
     },
@@ -188,13 +212,19 @@
     },
     {
       "name": "CCTV-15",
-      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv15hd/51/index.m3u8?msisdn=2731453dfc901c23ca3e6a8f4f54d5c9&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261218085041&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=39.103.155.149&SecurityKey=20261218085041&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6eeb44ee47c5ea1b4e6e289135b50678&ddCalcu=867ev6ea0ba54ab45e3e14978c25ee6ae14b&sv=10004&ct=android",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv15hd/51/index.m3u8?msisdn=764f9b4c5e8df42755f9689fed34df0f&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261218165121&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=39.103.155.149&SecurityKey=20261218165121&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a57706b7afb75c23a00979d13eb06e43&ddCalcu=3a45ve7a67a00ab6eb371adf9b77950c02a3&sv=10004&ct=android",
       "group": "央视频道",
       "tvg_id": "CCTV-15"
     },
     {
       "name": "CCTV-15",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8",
+      "group": "央视频道",
+      "tvg_id": "CCTV-15"
+    },
+    {
+      "name": "CCTV-15",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv15hd/51/index.m3u8?msisdn=2731453dfc901c23ca3e6a8f4f54d5c9&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261218085041&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=39.103.155.149&SecurityKey=20261218085041&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6eeb44ee47c5ea1b4e6e289135b50678&ddCalcu=867ev6ea0ba54ab45e3e14978c25ee6ae14b&sv=10004&ct=android",
       "group": "央视频道",
       "tvg_id": "CCTV-15"
     },
@@ -302,6 +332,12 @@
     },
     {
       "name": "北京卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/bjws/51/20251127/index.m3u8?msisdn=34d63e0b0e5af1dc6fff0511298b13f5&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261218165133&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=8.142.213.0&SecurityKey=20261218165133&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=cf82c788b2ab3bad157862a5d0d5e1e8&ddCalcu=8cefv18ae2w5cad708d85ba22a6b837b5a1d&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "北京卫视"
+    },
+    {
+      "name": "北京卫视",
       "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/bjws/51/20251127/index.m3u8?msisdn=fab97d060e5acc57b2583e41bc69b2fc&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261218085051&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=8.142.213.0&SecurityKey=20261218085051&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=76b9f75c88679a991e1ca2b7481dfba3&ddCalcu=37a6vbbaf9wdfa17854c78b826a7c91ae919&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "北京卫视"
@@ -314,7 +350,7 @@
     },
     {
       "name": "河北卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/hbws/51/20251225/index.m3u8?msisdn=64248a98b31ced91fdf9671665bfc37d&mdspid=&spid=600725&netType=0&sid=5910022316&pid=2028597139&timestamp=20261218085053&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=962042070&ParentNodeID=-99&assertID=5910022316&client_ip=8.142.213.0&SecurityKey=20261218085053&promotionId=&mvid=5900006782&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=50ced8f15bf05df1e2754252ef11a371&ddCalcu=1570v3caaec1da18ffe1255b2f40557d2fe1&sv=10004&ct=android",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/hbws/51/20251225/index.m3u8?msisdn=0229ce9782cb515baf230c88ec160bf2&mdspid=&spid=600725&netType=0&sid=5910022316&pid=2028597139&timestamp=20261218165133&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=962042070&ParentNodeID=-99&assertID=5910022316&client_ip=39.103.155.149&SecurityKey=20261218165133&promotionId=&mvid=5900006782&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e495d52ed4766ddf5544c4e47ac0928f&ddCalcu=fe84v29a95c0dac5a27e4de447c6464d5d5f&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "河北卫视"
     },
@@ -362,6 +398,12 @@
     },
     {
       "name": "辽宁卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/liaoningwshd/2000/index.m3u8?msisdn=927b28b891bc38de272cf2e8eb3e3f61&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261218165131&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=39.103.155.149&SecurityKey=20261218165131&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0f8890b4ade9c77f703794e5ebfcb9c6&ddCalcu=60cfv98ab8xc9af0bbe45aed4e997c37077f&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "辽宁卫视"
+    },
+    {
+      "name": "辽宁卫视",
       "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/liaoningwshd/2000/index.m3u8?msisdn=40b75db8b048933f1e8337a5abeca35d&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261218085050&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=8.142.213.0&SecurityKey=20261218085050&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0446d86b4aed5e8a49f040507163559d&ddCalcu=d094v54a56x3da68167b045a0e4d05fe984a&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "辽宁卫视"
@@ -374,7 +416,7 @@
     },
     {
       "name": "吉林卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=adfc45a1f38eb35e1bb9e1e40e865d30&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261218085054&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=39.103.155.149&SecurityKey=20261218085054&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=bf11a89fab6b7c3d38f59f75027026c4&ddCalcu=4bcfv61a21z0aa78290f5a7bf69b57fc833d&sv=10004&ct=android",
+      "url": "https://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=2e4b88370430db77004c656a33db29c8&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261218165136&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=39.103.155.149&SecurityKey=20261218165136&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f9ffb9b4da29ca9d6fb5bbff2686d8db&ddCalcu=bfd9v8fadfz6ba896b24fdfab2b95cbaf96d&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "吉林卫视"
     },
@@ -397,8 +439,14 @@
       "tvg_id": "吉林卫视"
     },
     {
+      "name": "吉林卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=adfc45a1f38eb35e1bb9e1e40e865d30&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261218085054&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=39.103.155.149&SecurityKey=20261218085054&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=bf11a89fab6b7c3d38f59f75027026c4&ddCalcu=4bcfv61a21z0aa78290f5a7bf69b57fc833d&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "吉林卫视"
+    },
+    {
       "name": "黑龙江卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/nxjj/51/20251225/index.m3u8?msisdn=f60556ec7a367cc58b932997b005bb19&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20261218085059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=8.142.213.0&SecurityKey=20261218085059&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6b4c4aa3f40dce4afee3d7aaba070123&ddCalcu=362bv14a0cl74a0aaab3afa470dd3ceee4fa&sv=10004&ct=android",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/nxjj/51/20251225/index.m3u8?msisdn=3dfe334644705e3d82df898d6bad7dc2&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20261218165145&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=39.103.155.149&SecurityKey=20261218165145&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d61225a0ec54677d5463cc6d733f2000&ddCalcu=0d06v01a22lf2a353a70de6cc5c43667475d&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "黑龙江卫视"
     },
@@ -428,7 +476,7 @@
     },
     {
       "name": "东方卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r4/dfl/dongfangwshd/1200/index.m3u8?msisdn=ea2e3dcc172f0092d149d0526ad56c65&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261218085050&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=39.103.155.149&SecurityKey=20261218085050&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=bcba345aabdcdb63e6b46a67aa0330cd&ddCalcu=dbccv0ba3aw33a04a5aa7a6bad6c4dbb66e3&sv=10004&ct=android",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r4/dfl/dongfangwshd/1200/index.m3u8?msisdn=c07ea2ee65c1ef1e5c559003199a892e&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261218165132&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=8.142.213.0&SecurityKey=20261218165132&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=698b9ec21c764d24bdf5b8c4efc40ceb&ddCalcu=b6e9vc8a0bw49acefce241cc87b654fdd2b4&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "东方卫视"
     },
@@ -445,8 +493,14 @@
       "tvg_id": "东方卫视"
     },
     {
+      "name": "东方卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r4/dfl/dongfangwshd/1200/index.m3u8?msisdn=ea2e3dcc172f0092d149d0526ad56c65&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261218085050&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=39.103.155.149&SecurityKey=20261218085050&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=bcba345aabdcdb63e6b46a67aa0330cd&ddCalcu=dbccv0ba3aw33a04a5aa7a6bad6c4dbb66e3&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "东方卫视"
+    },
+    {
       "name": "江苏卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=8300acd7c9f9416b8140621370d619a3&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261218085051&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=39.103.155.149&SecurityKey=20261218085051&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=92be2d570d3e15f8253b89da3a852f5c&ddCalcu=c952vfba2eb52a8da537a0dd938eb1355f28&sv=10004&ct=android",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=7483a5454d4fd30528815811f9effec4&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261218165131&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=39.103.155.149&SecurityKey=20261218165131&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2906939f613617723574f12cea785f51&ddCalcu=1259vf0a56b89a73a9efc62113f641775732&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "江苏卫视"
     },
@@ -458,9 +512,21 @@
     },
     {
       "name": "江苏卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=8300acd7c9f9416b8140621370d619a3&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261218085051&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=39.103.155.149&SecurityKey=20261218085051&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=92be2d570d3e15f8253b89da3a852f5c&ddCalcu=c952vfba2eb52a8da537a0dd938eb1355f28&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "江苏卫视"
+    },
+    {
+      "name": "江苏卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8",
       "group": "卫视频道",
       "tvg_id": "江苏卫视"
+    },
+    {
+      "name": "浙江卫视",
+      "url": "https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "浙江卫视"
     },
     {
       "name": "浙江卫视",
@@ -487,12 +553,6 @@
       "tvg_id": "浙江卫视"
     },
     {
-      "name": "浙江卫视",
-      "url": "https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "浙江卫视"
-    },
-    {
       "name": "安徽卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8",
       "group": "卫视频道",
@@ -506,13 +566,19 @@
     },
     {
       "name": "江西卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/jxwshd/51/20190820/index.m3u8?msisdn=a92a348279d341f53a4d9cc08b89fa1a&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261218085053&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=8.142.213.0&SecurityKey=20261218085053&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5cc31d01a54736f6fcb612a36ede4fd5&ddCalcu=55dcvfca43ye1adde0613aa5241763b6cff6&sv=10004&ct=android",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/jxwshd/51/20190820/index.m3u8?msisdn=5b9e38eec568165ac4d51a2f761854d1&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261218165134&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=8.142.213.0&SecurityKey=20261218165134&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=454983b82a5bf6991fd79fa1d12ed3a3&ddCalcu=34a5v34ad9ye8a231bd812aaf59b7fd6f919&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "江西卫视"
     },
     {
       "name": "江西卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "江西卫视"
+    },
+    {
+      "name": "江西卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/jxwshd/51/20190820/index.m3u8?msisdn=a92a348279d341f53a4d9cc08b89fa1a&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261218085053&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=8.142.213.0&SecurityKey=20261218085053&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5cc31d01a54736f6fcb612a36ede4fd5&ddCalcu=55dcvfca43ye1adde0613aa5241763b6cff6&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "江西卫视"
     },
@@ -536,13 +602,13 @@
     },
     {
       "name": "河南卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/wd-henanwssd-600/index.m3u8?msisdn=eceacd8b9d7c1ff209ae85f12e88becc&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261218085052&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=39.103.155.149&SecurityKey=20261218085052&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4a3809bec3c8c5ccb43e8d69dc0c8c70&ddCalcu=047avc3a88ac0a09cbde9c63dc88ec354cbc&sv=10004&ct=android",
+      "url": "https://gslbmgsplive.miguvideo.com/wd-henanwssd-600/index.m3u8?msisdn=8e5693080aa7bc081eb6449c6e387133&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261218165135&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=39.103.155.149&SecurityKey=20261218165135&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1f4614ab8d896865387abec00bb42a8f&ddCalcu=f18fva4a26a41ab4ba0b08cde8b9a6788635&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
     },
     {
       "name": "河南卫视",
-      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=8005dc4dfad910a3f6f931991aa79b8b&wsTime=1797577460",
+      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=229df6b21dce1e2df3a8b9c97839ad05&wsTime=1797606242",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
     },
@@ -560,9 +626,15 @@
     },
     {
       "name": "河南卫视",
-      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=d6995007a2c30dd1a7346684ba984d4e&wsTime=1797555784",
+      "url": "https://gslbmgsplive.miguvideo.com/wd-henanwssd-600/index.m3u8?msisdn=eceacd8b9d7c1ff209ae85f12e88becc&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261218085052&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=39.103.155.149&SecurityKey=20261218085052&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4a3809bec3c8c5ccb43e8d69dc0c8c70&ddCalcu=047avc3a88ac0a09cbde9c63dc88ec354cbc&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
+    },
+    {
+      "name": "湖北卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/hubeiwshd/2000/index.m3u8?msisdn=76e1723656a77b50bfa6eddb5020927b&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261218165137&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=8.142.213.0&SecurityKey=20261218165137&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=af12cd97d63eaae6d2ddfa22e874a3a3&ddCalcu=3aafv31aa2y4ca7d89e72d26a3fedada2ed6&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "湖北卫视"
     },
     {
       "name": "湖北卫视",
@@ -590,7 +662,7 @@
     },
     {
       "name": "广东卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=fab97d060e5acc57b2583e41bc69b2fc&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261218085051&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=39.103.155.149&SecurityKey=20261218085051&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3eaabd15e1964f1a6acb36ad611a0773&ddCalcu=337ev7aa0aaaba1d1165dea16936b4cfa16a&sv=10004&ct=android",
+      "url": "https://gslbmgsplive.miguvideo.com/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=7483a5454d4fd30528815811f9effec4&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261218165132&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=8.142.213.0&SecurityKey=20261218165132&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=aedfd2887ec596780cde231622dfb447&ddCalcu=7a4ev4dabfafdad22828671e3c25e9d6c708&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "广东卫视"
     },
@@ -599,6 +671,18 @@
       "url": "https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4",
       "group": "卫视频道",
       "tvg_id": "广东卫视"
+    },
+    {
+      "name": "广东卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=fab97d060e5acc57b2583e41bc69b2fc&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261218085051&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=39.103.155.149&SecurityKey=20261218085051&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3eaabd15e1964f1a6acb36ad611a0773&ddCalcu=337ev7aa0aaaba1d1165dea16936b4cfa16a&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "广东卫视"
+    },
+    {
+      "name": "大湾区卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r3/2018/nfmedia/nfws/1000/index.m3u8?msisdn=c23389c676f3b8dbe9580a8da31187e6&mdspid=&spid=699054&netType=0&sid=2200322852&pid=2028597139&timestamp=20261218165136&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608917627&ParentNodeID=-99&assertID=2200322852&client_ip=8.142.213.0&SecurityKey=20261218165136&promotionId=&mvid=2200322852&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9f984b4d24cd382262e956e2611d24f7&ddCalcu=79ffv49a28wd4a1b146d22e46c5d93e82262&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "大湾区卫视"
     },
     {
       "name": "大湾区卫视",
@@ -632,7 +716,7 @@
     },
     {
       "name": "海南卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/SD/lvyou/711/index.m3u8?msisdn=53115b2026c5d2da49007726da9ceb5e&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261218085055&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=8.142.213.0&SecurityKey=20261218085055&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7249c43251294dc2f2ae4da3f8d0ba86&ddCalcu=6782va4ab9z0cad483f235a1d249e4ad2cf2&sv=10004&ct=android",
+      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/SD/lvyou/711/index.m3u8?msisdn=8125c4999bc5d7ac5463645495ce4069&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261218165141&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=8.142.213.0&SecurityKey=20261218165141&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=88ff8adaecf1530239b6431024005cb2&ddCalcu=28b8vcfa5fz08a0a4d2a0e1c3f4165b39032&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "海南卫视"
     },
@@ -644,19 +728,31 @@
     },
     {
       "name": "海南卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/SD/lvyou/711/index.m3u8?msisdn=53115b2026c5d2da49007726da9ceb5e&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261218085055&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=8.142.213.0&SecurityKey=20261218085055&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7249c43251294dc2f2ae4da3f8d0ba86&ddCalcu=6782va4ab9z0cad483f235a1d249e4ad2cf2&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "海南卫视"
+    },
+    {
+      "name": "海南卫视",
       "url": "https://kavencat01.kodview.com/live/hnntv.php?id=hnws",
       "group": "卫视频道",
       "tvg_id": "海南卫视"
     },
     {
       "name": "重庆卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=037d563ee767506458cef09962579ac1&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261218085057&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=8.142.213.0&SecurityKey=20261218085057&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c53401da0d8fe3e89059e81d2050e46f&ddCalcu=fc65v43ae4l00a510d2ad01d88ef9e530e98&sv=10004&ct=android",
+      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=50c94aa25f93badf8d3c28600a4e4191&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261218165145&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=8.142.213.0&SecurityKey=20261218165145&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ca818e0631279617e3460307bf8acedc&ddCalcu=ccdave8ac1la8a8ef0b673013207694631e7&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "重庆卫视"
     },
     {
       "name": "重庆卫视",
       "url": "https://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=chongqing&videoTVChannel=chongqing&P2PChannelID=pd://cctv_p2p_hdchongqing&tai=chongqing&VideoName=chongqing&channelID=chongqing",
+      "group": "卫视频道",
+      "tvg_id": "重庆卫视"
+    },
+    {
+      "name": "重庆卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=037d563ee767506458cef09962579ac1&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261218085057&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=8.142.213.0&SecurityKey=20261218085057&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c53401da0d8fe3e89059e81d2050e46f&ddCalcu=fc65v43ae4l00a510d2ad01d88ef9e530e98&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "重庆卫视"
     },
@@ -704,13 +800,19 @@
     },
     {
       "name": "陕西卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/shan3xiws/51/20220809/index.m3u8?msisdn=88ce1e5da353a2574ec4a87071ffec48&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261218085052&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=39.103.155.149&SecurityKey=20261218085052&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=52fe513c5d30005c1f7f7ed8e61267dc&ddCalcu=c5d2v7fa6ek25a1163ec85dde370f070f51c&sv=10004&ct=android",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/shan3xiws/51/20220809/index.m3u8?msisdn=d4b53a4bd89dbcadce98df4cff120b0c&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261218165136&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=8.142.213.0&SecurityKey=20261218165136&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=db6a43a5eb1a3f91ed2b037afcf7f3a9&ddCalcu=9dabv36afak74af3caf5ae7b310ab32fd9e1&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "陕西卫视"
     },
     {
       "name": "陕西卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "陕西卫视"
+    },
+    {
+      "name": "陕西卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/shan3xiws/51/20220809/index.m3u8?msisdn=88ce1e5da353a2574ec4a87071ffec48&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261218085052&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=39.103.155.149&SecurityKey=20261218085052&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=52fe513c5d30005c1f7f7ed8e61267dc&ddCalcu=c5d2v7fa6ek25a1163ec85dde370f070f51c&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "陕西卫视"
     },
@@ -728,7 +830,7 @@
     },
     {
       "name": "青海卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=869b743e135f4b1b4228d3254671f660&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261218085054&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=39.103.155.149&SecurityKey=20261218085054&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=11d478e6752e3821cd356bb678f67ee7&ddCalcu=71e1veda74z67af88e7667b5b26e5338d2c1&sv=10004&ct=android",
+      "url": "https://gslbmgsplive.miguvideo.com/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=5fd99862b2299af8c0662b928e9128c9&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261218165138&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=8.142.213.0&SecurityKey=20261218165138&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=36cec9cd4e6ad527e2904fe67ac39741&ddCalcu=1346v7ca9ez3cac9ac7d64eef64a0d9522e7&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "青海卫视"
     },
@@ -740,19 +842,31 @@
     },
     {
       "name": "青海卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=869b743e135f4b1b4228d3254671f660&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261218085054&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=39.103.155.149&SecurityKey=20261218085054&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=11d478e6752e3821cd356bb678f67ee7&ddCalcu=71e1veda74z67af88e7667b5b26e5338d2c1&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "青海卫视"
+    },
+    {
+      "name": "青海卫视",
       "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708825.m3u8",
       "group": "卫视频道",
       "tvg_id": "青海卫视"
     },
     {
       "name": "宁夏卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=8debaec68102c371cf45338a19c6995e&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261218085056&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=39.103.155.149&SecurityKey=20261218085056&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f3156be3bd091128337fea85e00eb390&ddCalcu=0f93v31ab5ze6a0b0ee35b8da0e9f1713238&sv=10004&ct=android",
+      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=47024e96b04de6cb8180cc8031b580ff&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261218165145&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=8.142.213.0&SecurityKey=20261218165145&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3ed8735ce77e9cbf72229a75fdad357f&ddCalcu=f37ev5da38zd7aa3d5fc5e77a79e292c2b7f&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "宁夏卫视"
     },
     {
       "name": "宁夏卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "宁夏卫视"
+    },
+    {
+      "name": "宁夏卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=8debaec68102c371cf45338a19c6995e&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261218085056&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=39.103.155.149&SecurityKey=20261218085056&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f3156be3bd091128337fea85e00eb390&ddCalcu=0f93v31ab5ze6a0b0ee35b8da0e9f1713238&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "宁夏卫视"
     },
@@ -812,6 +926,12 @@
     },
     {
       "name": "三沙卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/ssws/50/20251127/index.m3u8?msisdn=ee47ce29f74b9eb464071672cfc0ace2&mdspid=&spid=600697&netType=0&sid=5910022307&pid=2028597139&timestamp=20261218165144&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961023778&ParentNodeID=-99&assertID=5910022307&client_ip=39.103.155.149&SecurityKey=20261218165144&promotionId=&mvid=5900006777&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=77ce6a41c6d0803ec7fadf520e241839&ddCalcu=9737v8ca1ex46a2ae4012c56fdd0a8f073ce&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "三沙卫视"
+    },
+    {
+      "name": "三沙卫视",
       "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/ssws/50/20251127/index.m3u8?msisdn=bdfaf47d84ee5d261c5c58ab636b45e9&mdspid=&spid=600697&netType=0&sid=5910022307&pid=2028597139&timestamp=20261218085059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961023778&ParentNodeID=-99&assertID=5910022307&client_ip=8.142.213.0&SecurityKey=20261218085059&promotionId=&mvid=5900006777&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0c1b26e58f6e25fd1e2fd5af218f2eb9&ddCalcu=90bcve1a2bxf2a861e25f8af56def225ef1d&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "三沙卫视"
@@ -839,6 +959,12 @@
       "url": "https://stream2.jlntv.cn/jlyb/sd/live.m3u8",
       "group": "卫视频道",
       "tvg_id": "延边卫视"
+    },
+    {
+      "name": "兵团卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/btws/51/20250804/index.m3u8?msisdn=5f50e46cba97ff707c9fc376e2f3e051&mdspid=&spid=600697&netType=0&sid=5910022192&pid=2028597139&timestamp=20261218165144&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956923145&ParentNodeID=-99&assertID=5910022192&client_ip=8.142.213.0&SecurityKey=20261218165144&promotionId=&mvid=5900006716&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=12886eaf51c57bff7dfe61686def55d9&ddCalcu=91d2v58a58df6aeeda6f85611c65e7fbdf7f&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "兵团卫视"
     },
     {
       "name": "兵团卫视",
@@ -895,20 +1021,8 @@
       "tvg_id": "浙江新闻"
     },
     {
-      "name": "浙江新闻",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江新闻"
-    },
-    {
       "name": "浙江少儿",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江少儿"
-    },
-    {
-      "name": "浙江少儿",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江少儿"
     },
@@ -921,12 +1035,6 @@
     {
       "name": "浙江国际",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江国际"
-    },
-    {
-      "name": "浙江国际",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江国际"
     },
@@ -961,12 +1069,6 @@
       "tvg_id": "浙江经济生活"
     },
     {
-      "name": "浙江经济生活",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江经济生活"
-    },
-    {
       "name": "浙江教科影院",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
       "group": "地方频道",
@@ -985,22 +1087,10 @@
       "tvg_id": "浙江民生休闲"
     },
     {
-      "name": "浙江民生休闲",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江民生休闲"
-    },
-    {
       "name": "中国蓝新闻",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8",
       "group": "地方频道",
       "tvg_id": "中国蓝新闻"
-    },
-    {
-      "name": "义乌新闻综合",
-      "url": "https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_1796.m3u8?auth_key=4830573978-0-0-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine",
-      "group": "地方频道",
-      "tvg_id": "义乌新闻综合"
     },
     {
       "name": "上虞新闻综合",
@@ -1025,12 +1115,6 @@
       "url": "https://stream.sun0769.com/dgrtv1/mp4tv1/index.m3u8",
       "group": "地方频道",
       "tvg_id": "东莞新闻综合"
-    },
-    {
-      "name": "广东体育",
-      "url": "https://epg.pw/stream/7b470f9fc5c305db0c8622117b7b25ca00eb35ba3e93e865cf0ff9df5c736681.m3u8",
-      "group": "地方频道",
-      "tvg_id": "广东体育"
     },
     {
       "name": "广东体育",
@@ -1069,6 +1153,12 @@
       "tvg_id": "新疆维语综合"
     },
     {
+      "name": "新疆维语综合",
+      "url": "https://infolive.hongshannet.cn/RedHillEye/1781077833267957853648adb1cc9957853648adb1cc9.m3u8?auth_key=1812613833-0-0-4dabcc60fbe41e40712b37dbf24dc877",
+      "group": "地方频道",
+      "tvg_id": "新疆维语综合"
+    },
+    {
       "name": "江苏公共新闻",
       "url": "https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8",
       "group": "地方频道",
@@ -1088,7 +1178,7 @@
     },
     {
       "name": "香港电台 31",
-      "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
+      "url": "https://cdn5.163189.xyz/live/rthk31/stream.m3u8",
       "group": "港澳台频道",
       "tvg_id": "香港电台 31"
     },
@@ -1097,12 +1187,6 @@
       "url": "https://cdn5.163189.xyz/live/rthk32/stream.m3u8",
       "group": "港澳台频道",
       "tvg_id": "香港电台 32"
-    },
-    {
-      "name": "台湾公共电视",
-      "url": "https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8",
-      "group": "港澳台频道",
-      "tvg_id": "台湾公共电视"
     },
     {
       "name": "人间卫视",
@@ -1239,128 +1323,8 @@
       "tvg_id": ""
     },
     {
-      "name": "万界独尊 第02集",
-      "url": "https://vip.ffzy-play5.com/20221108/1677_37160bca/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "光阴之外 第02集",
-      "url": "https://vip.ffzy-plays.com/20251228/48973_791ce193/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "穹顶之上 第02集",
-      "url": "https://svip.feifei-play.com/20261126/47994_ca03af88/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "炼气十万年 第02集",
-      "url": "https://vod.feifei-kan.com/20230218/7814_f5728416/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "逆天至尊 第02集",
-      "url": "https://vod.feifei-kan.com/20221108/2536_6133ce34/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "择日飞升 第02集",
-      "url": "https://vip.ffzy-plays.com/20260718/55891_b9488e8d/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆2：绝世唐门 第02集",
-      "url": "https://vip.ffzy-plays.com/20230624/12998_56569df0/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "开心锤锤世界 第02集",
-      "url": "https://vip.ffzy-plays.com/20250516/41355_5797dcaf/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "罗小黑战记 第02集",
-      "url": "https://vip.ffzy-play2.com/20230103/19468_cba85371/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "仙逆 第03集",
-      "url": "https://vip.ffzy-plays.com/20230925/17086_265c9d5e/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "牧神记 第03集",
-      "url": "https://vip.ffzy-plays.com/20241103/34410_11eed2e8/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "武神主宰 第03集",
-      "url": "https://vod.feifei-kan.com/20221109/2976_1a12af4e/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "动态漫画·全民诡异：开局掌握零元购 第03集",
-      "url": "https://vip.ffzy-plays.com/20250415/40278_e633c6ab/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "凌天独尊 第03集",
-      "url": "https://vip.ffzy-plays.com/20250702/42699_c6e98355/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "都市古仙医 第03集",
-      "url": "https://vip.ffzy-plays.com/20241002/33065_70d5c573/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "傲风 第03集",
-      "url": "https://svip.feifei-play.com/20261127/48030_e00747f1/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "武动乾坤第七季 第03集",
-      "url": "https://svip.feifei-play.com/20261129/48111_25a66e13/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "火旺 第03集",
-      "url": "https://svip.feifei-play.com/20261205/48453_d4be5395/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "凡人修仙传 第03集",
-      "url": "https://vip.ffzy-play9.com/20230104/32916_b0c09a03/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "守护解放西·传承季 第01集",
       "url": "https://vod.ffzy-bofang.com/20261121/5042_ba6d843e/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舞向巅峰 HD国语",
-      "url": "https://svip.feifei-play.com/20261203/48306_e49d2c55/index.m3u8",
       "group": "记录片",
       "tvg_id": ""
     },
@@ -1371,243 +1335,9 @@
       "tvg_id": ""
     },
     {
-      "name": "舌尖上的中国第四季 第01集",
-      "url": "https://vod.feifei-kan.com/20250208/35686_822d2e6c/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第二季 第01集",
-      "url": "https://vip.ffzy-play9.com/20261126/54055_98fc7d51/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第一季 第01集",
-      "url": "https://vod.ffzy-plays50.com/20261126/76482_87d655b3/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
       "name": "看见豹之地·寻护者第二季 第01集",
       "url": "https://vod.ffzy-bofang.com/20261103/4493_438124b4/index.m3u8",
       "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "中国救护2 第01集",
-      "url": "https://vod.ffzy-plays50.com/20261012/73505_e4bcca53/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "走近这片海 第01集",
-      "url": "https://super.ffzy-online6.com/20260814/38723_73ea60cd/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "驯养守则 第1集",
-      "url": "https://v.gsuus.com/play/b68mQ8le/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "八零换嫁：冷面工程师偏爱我 全集完结",
-      "url": "https://v.gsuus.com/play/e9r30MYa/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "白月光回国我连夜备好离婚协议2026 全集完结",
-      "url": "https://v.gsuus.com/play/e31YLD9b/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "我家仙妻不太正经第五季 全集完结",
-      "url": "https://v.gsuus.com/play/eERK3M4a/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "被长姐换亲之后我穿越遇到重生长姐第五季 全集完结",
-      "url": "https://v.gsuus.com/play/bo2Axrka/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "渡君心第三季 全集完结",
-      "url": "https://v.gsuus.com/play/axkoKEEe/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "闯遍副本，每关解锁男友新形态 全集完结",
-      "url": "https://v.gsuus.com/play/bYEV3AWb/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "团宠狗师妹，我的师门全是大妖第四季 全集完结",
-      "url": "https://v.gsuus.com/play/dPN63k2a/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "拉胯女侯：小夫郎偏要送她上青云 全集完结",
-      "url": "https://v.gsuus.com/play/azpqMDOd/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "副本boss竟是失忆男友 全集完结",
-      "url": "https://v.gsuus.com/play/dJ6E3Mvd/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "变美神豪：我逆袭成万人迷 全集完结",
-      "url": "https://v.gsuus.com/play/bkR6qkra/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "被弃养的怪物Boss盯上了第二季 全集完结",
-      "url": "https://v.gsuus.com/play/e73DPm8e/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "浓雾深处有客来 全集完结",
-      "url": "https://v.gsuus.com/play/dL9A3ppe/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "薄总太太要和你离婚第二季 全集完结",
-      "url": "https://v.gsuus.com/play/bmZ7v4nd/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "奔跑的音符——新就业形态劳动者歌手大赛总决赛 第20261206期",
-      "url": "https://v.gsuus.com/play/bmZ7v43d/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "相思难渡 全集完结",
-      "url": "https://v.gsuus.com/play/bW6W3A4a/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "盛夏予你偏爱 全集完结",
-      "url": "https://v.gsuus.com/play/eERK3Lma/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "笼中雀先下手为强 全集完结",
-      "url": "https://v.gsuus.com/play/dNk73ome/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "多喜一家人 第01集",
-      "url": "https://v.gsuus.com/play/en5GzyRd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第01集",
-      "url": "https://v.gsuus.com/play/e1wVL7Pb/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第01集",
-      "url": "https://v.gsuus.com/play/bo2ABKNa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "我的傲娇少年满眼都是我 全集完结",
-      "url": "https://v.gsuus.com/play/eERK3Q0a/index.m3u8",
-      "group": "言情总裁",
-      "tvg_id": ""
-    },
-    {
-      "name": "我的诊断书，是他们所有人的判决书 全集完结",
-      "url": "https://v.gsuus.com/play/axkoKjqe/index.m3u8",
-      "group": "现代都市",
-      "tvg_id": ""
-    },
-    {
-      "name": "不为人知的故事 第01集",
-      "url": "https://v.gsuus.com/play/e9r3yJYa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "反诈对决 第01集",
-      "url": "https://v.gsuus.com/play/e31YXLAb/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "谜局鉴宝 第1集",
-      "url": "https://v.gsuus.com/play/bmZ74m9d/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "岁岁沉香 第1-3集",
-      "url": "https://v.gsuus.com/play/azpqYw5d/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "庶女2026 第01集",
-      "url": "https://v.gsuus.com/play/eERKQGWa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "对家和我 第1集",
-      "url": "https://v.gsuus.com/play/b82oLn2e/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "第五名发家 第01集",
-      "url": "https://v.gsuus.com/play/dL9Ak4pe/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "疾风劲草 第1集",
-      "url": "https://v.gsuus.com/play/dPN6x91a/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "你好，我是警察 第1集",
-      "url": "https://v.gsuus.com/play/bqxA3j3a/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "偶然回来的一天 第1集",
-      "url": "https://v.gsuus.com/play/av2m1n0a/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "不夜港 第1集",
-      "url": "https://v.gsuus.com/play/axkogoBe/index.m3u8",
-      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -1695,14 +1425,38 @@
       "tvg_id": ""
     },
     {
+      "name": "古乐风华录 第19集",
+      "url": "https://v.gsuus.com/play/e5yAOBYe/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
       "name": "她似巫山 第19集",
       "url": "https://v.gsuus.com/play/dJ6E4Vld/index.m3u8",
       "group": "大陆剧",
       "tvg_id": ""
     },
     {
+      "name": "反诈对决 第19集",
+      "url": "https://v.gsuus.com/play/dPN6vywa/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "第五名发家 第19集",
+      "url": "https://v.gsuus.com/play/bW6WxJQa/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
       "name": "拔刺 第19集",
       "url": "https://v.gsuus.com/play/egJ7R4Gd/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "不夜港 第19集",
+      "url": "https://v.gsuus.com/play/bqxAKLka/index.m3u8",
       "group": "大陆剧",
       "tvg_id": ""
     },
@@ -2199,6 +1953,12 @@
       "tvg_id": ""
     },
     {
+      "name": "此刻的生活 第11集",
+      "url": "https://v.gsuus.com/play/egJ7lRrd/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
       "name": "原来我早就无敌了 动态漫画 第44集",
       "url": "https://play.xluuss.com/play/BeXK6QAd/index.m3u8",
       "group": "中国动漫",
@@ -2391,140 +2151,8 @@
       "tvg_id": ""
     },
     {
-      "name": "万界独尊 第03集",
-      "url": "https://vip.ffzy-play5.com/20221108/1678_277a5eea/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "光阴之外 第03集",
-      "url": "https://vip.ffzy-plays.com/20260104/49167_14b315ad/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "穹顶之上 第03集",
-      "url": "https://svip.feifei-play.com/20261126/47995_7f9943df/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "炼气十万年 第03集",
-      "url": "https://vod.feifei-kan.com/20230218/7815_11927950/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "逆天至尊 第03集",
-      "url": "https://vod.feifei-kan.com/20221108/2534_9b6b9963/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "择日飞升 第03集",
-      "url": "https://vip.ffzy-plays.com/20260718/55892_f9cf4213/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆2：绝世唐门 第03集",
-      "url": "https://vip.ffzy-plays.com/20230701/13324_960c3ccd/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "开心锤锤世界 第03集",
-      "url": "https://vip.ffzy-plays.com/20250516/41356_c0ae985f/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "罗小黑战记 第03集",
-      "url": "https://vip.ffzy-play2.com/20230103/19470_e3d4a416/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "仙逆 第04集",
-      "url": "https://vip.ffzy-plays.com/20231002/17408_b308fcb3/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "牧神记 第04集",
-      "url": "https://vip.ffzy-plays.com/20241110/34669_17cb0fd7/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "武神主宰 第04集",
-      "url": "https://vod.feifei-kan.com/20221109/2977_569c6f49/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "动态漫画·全民诡异：开局掌握零元购 第04集",
-      "url": "https://vip.ffzy-plays.com/20250415/40279_124ef391/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "凌天独尊 第04集",
-      "url": "https://vip.ffzy-plays.com/20250702/42700_ae922cf5/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "都市古仙医 第04集",
-      "url": "https://vip.ffzy-plays.com/20241002/33066_9739d184/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "傲风 第04集",
-      "url": "https://svip.feifei-play.com/20261203/48268_b5641cd5/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "武动乾坤第七季 第04集",
-      "url": "https://svip.feifei-play.com/20261205/48454_292e9b17/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "凡人修仙传 第04集",
-      "url": "https://vip.ffzy-play9.com/20230104/32918_6ec362e4/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "守护解放西·传承季 第02集",
-      "url": "https://super.ffzy-online6.com/20261127/46708_e39c7820/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
       "name": "人生一串第四季 第02集",
       "url": "https://vod.ffzy-bofang.com/20261119/4965_2c6a0bae/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第四季 第02集",
-      "url": "https://vod.feifei-kan.com/20250208/35687_bf5a56c4/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第二季 第02集",
-      "url": "https://vip.ffzy-play9.com/20261126/54056_8c2c4ddc/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第一季 第02集",
-      "url": "https://vod.ffzy-plays50.com/20261126/76483_f14314bf/index.m3u8",
       "group": "记录片",
       "tvg_id": ""
     },
@@ -2532,60 +2160,6 @@
       "name": "看见豹之地·寻护者第二季 第02集",
       "url": "https://vod.ffzy-bofang.com/20261103/4494_1731592a/index.m3u8",
       "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "中国救护2 第02集",
-      "url": "https://vod.ffzy-plays50.com/20261012/73506_6da8b99d/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "走近这片海 第02集",
-      "url": "https://super.ffzy-online6.com/20260814/38724_ac4f918b/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "驯养守则 第2集",
-      "url": "https://v.gsuus.com/play/b68mQzQe/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "多喜一家人 第02集",
-      "url": "https://v.gsuus.com/play/aOYJZBpd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第02集",
-      "url": "https://v.gsuus.com/play/dL9AEBAe/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第02集",
-      "url": "https://v.gsuus.com/play/bo2ABKza/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "反诈对决 第19集",
-      "url": "https://v.gsuus.com/play/dPN6vywa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "第五名发家 第19集",
-      "url": "https://v.gsuus.com/play/bW6WxJQa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "不夜港 第19集",
-      "url": "https://v.gsuus.com/play/bqxAKLka/index.m3u8",
-      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -2643,6 +2217,12 @@
       "tvg_id": ""
     },
     {
+      "name": "古乐风华录 第14集",
+      "url": "https://v.gsuus.com/play/bkR63Dva/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
       "name": "日落时分说爱你第二季 加更第3期",
       "url": "https://v.gsuus.com/play/av2m0VXa/index.m3u8",
       "group": "大陆综艺",
@@ -2664,6 +2244,12 @@
       "name": "普法栏目剧2011年 第15期危情玫瑰上",
       "url": "https://v.gsuus.com/play/eZ6WOmEe/index.m3u8",
       "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第12集",
+      "url": "https://v.gsuus.com/play/dNk7zV2e/index.m3u8",
+      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -2829,81 +2415,9 @@
       "tvg_id": ""
     },
     {
-      "name": "万界独尊 第04集",
-      "url": "https://vip.ffzy-play5.com/20221108/1679_9e063840/index.m3u8",
-      "group": "国产动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "仙逆 第01集",
-      "url": "https://v.gsuus.com/play/vbmg9j9e/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "武动乾坤第七季 第01集",
-      "url": "https://v.gsuus.com/play/eERKLjva/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "守护解放西·传承季 第03集",
-      "url": "https://super.ffzy-online6.com/20261204/47321_b7f57beb/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
       "name": "人生一串第四季 第03集",
       "url": "https://vod.ffzy-bofang.com/20261119/4966_30d4e642/index.m3u8",
       "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第四季 第03集",
-      "url": "https://vod.feifei-kan.com/20250208/35688_6172a70b/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第二季 第03集",
-      "url": "https://vip.ffzy-play9.com/20261126/54057_b8631b66/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第一季 第03集",
-      "url": "https://vod.ffzy-plays50.com/20261126/76484_c4882334/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "中国救护2 第03集",
-      "url": "https://vod.ffzy-plays50.com/20261012/73507_468aa3cc/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "走近这片海 第03集",
-      "url": "https://vod.ffzy-plays50.com/20260829/71492_98212844/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "驯养守则 第3集",
-      "url": "https://v.gsuus.com/play/aKrYpWze/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第11集",
-      "url": "https://v.gsuus.com/play/egJ7lRrd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第19集",
-      "url": "https://v.gsuus.com/play/e5yAOBYe/index.m3u8",
-      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -2955,6 +2469,12 @@
       "tvg_id": ""
     },
     {
+      "name": "古乐风华录 第15集",
+      "url": "https://v.gsuus.com/play/egJ7zM6d/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
       "name": "诛仙最终季 第02集",
       "url": "https://v.gsuus.com/play/aAD1Ogle/index.m3u8",
       "group": "中国动漫",
@@ -2964,6 +2484,12 @@
       "name": "普法栏目剧2011年 第16期危情玫瑰下",
       "url": "https://v.gsuus.com/play/ejRnQJBe/index.m3u8",
       "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第13集",
+      "url": "https://v.gsuus.com/play/bo2A3YYa/index.m3u8",
+      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -3129,69 +2655,9 @@
       "tvg_id": ""
     },
     {
-      "name": "仙逆 第02集",
-      "url": "https://v.gsuus.com/play/Pe9PENBd/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "武动乾坤第七季 第02集",
-      "url": "https://v.gsuus.com/play/dNk7ov6e/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "人生一串第四季 第04集",
       "url": "https://vod.ffzy-bofang.com/20261126/5188_988dce18/index.m3u8",
       "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第四季 第04集",
-      "url": "https://vod.feifei-kan.com/20250208/35689_3761f194/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第二季 第04集",
-      "url": "https://vip.ffzy-play9.com/20261126/54058_4d0d9e07/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第一季 第04集",
-      "url": "https://vod.ffzy-plays50.com/20261126/76485_d3f1b378/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "中国救护2 第04集",
-      "url": "https://vod.ffzy-plays50.com/20261012/73508_ba5a3d29/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "走近这片海 第04集",
-      "url": "https://super.ffzy-online6.com/20260814/38726_4157e307/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "驯养守则 第4集",
-      "url": "https://v.gsuus.com/play/erkEyYka/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第12集",
-      "url": "https://v.gsuus.com/play/dNk7zV2e/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第14集",
-      "url": "https://v.gsuus.com/play/bkR63Dva/index.m3u8",
-      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -3243,6 +2709,12 @@
       "tvg_id": ""
     },
     {
+      "name": "古乐风华录 第16集",
+      "url": "https://v.gsuus.com/play/bo2ALXKa/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
       "name": "诛仙最终季 第03集",
       "url": "https://v.gsuus.com/play/aQW7LB9d/index.m3u8",
       "group": "中国动漫",
@@ -3252,6 +2724,12 @@
       "name": "普法栏目剧2011年 第17期爱的代价上",
       "url": "https://v.gsuus.com/play/b4x9m4gb/index.m3u8",
       "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第14集",
+      "url": "https://v.gsuus.com/play/dPN6nj1a/index.m3u8",
+      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -3288,6 +2766,12 @@
       "name": "云初令 第4集",
       "url": "https://play.xluuss.com/play/b82XpEje/index.m3u8",
       "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "我推的歌 第20261121期",
+      "url": "https://vod.ffzy-bofang.com/20261211/5723_d94fd74d/index.m3u8",
+      "group": "大陆综艺",
       "tvg_id": ""
     },
     {
@@ -3387,57 +2871,9 @@
       "tvg_id": ""
     },
     {
-      "name": "武动乾坤第七季 第03集",
-      "url": "https://v.gsuus.com/play/axkoW39e/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "人生一串第四季 第05集",
       "url": "https://vod.ffzy-bofang.com/20261203/5404_c4098249/index.m3u8",
       "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第四季 第05集",
-      "url": "https://vod.feifei-kan.com/20250208/35690_266c29a5/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第二季 第05集",
-      "url": "https://vip.ffzy-play9.com/20261126/54059_69c627fd/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第一季 第05集",
-      "url": "https://vod.ffzy-plays50.com/20261126/76486_34dabb2f/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "走近这片海 第05集",
-      "url": "https://super.ffzy-online6.com/20260814/38727_0e09236d/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "驯养守则 第5集",
-      "url": "https://v.gsuus.com/play/aKrA65ze/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第13集",
-      "url": "https://v.gsuus.com/play/bo2A3YYa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第15集",
-      "url": "https://v.gsuus.com/play/egJ7zM6d/index.m3u8",
-      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -3489,6 +2925,12 @@
       "tvg_id": ""
     },
     {
+      "name": "古乐风华录 第17集",
+      "url": "https://v.gsuus.com/play/e73DP0Ge/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
       "name": "诛仙最终季 第04集",
       "url": "https://v.gsuus.com/play/aOY84opd/index.m3u8",
       "group": "中国动漫",
@@ -3498,6 +2940,12 @@
       "name": "普法栏目剧2011年 第18期爱的代价下",
       "url": "https://v.gsuus.com/play/aADmqKpe/index.m3u8",
       "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第15集",
+      "url": "https://v.gsuus.com/play/azpq1nyd/index.m3u8",
+      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -3534,6 +2982,12 @@
       "name": "云初令 第5集",
       "url": "https://play.xluuss.com/play/erkgPY2a/index.m3u8",
       "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "我推的歌 第20261121期纯享",
+      "url": "https://vod.ffzy-bofang.com/20261211/5724_e49eb652/index.m3u8",
+      "group": "大陆综艺",
       "tvg_id": ""
     },
     {
@@ -3633,51 +3087,9 @@
       "tvg_id": ""
     },
     {
-      "name": "武动乾坤第七季 第04集",
-      "url": "https://v.gsuus.com/play/av2mVJVa/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "人生一串第四季 第06集",
       "url": "https://vod.ffzy-bofang.com/20261210/5632_a2232b5b/index.m3u8",
       "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第四季 第06集",
-      "url": "https://vip.ffzy-play9.com/20261126/54062_847f6431/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第二季 第06集",
-      "url": "https://vip.ffzy-play9.com/20261126/54060_43f6fe17/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第一季 第06集",
-      "url": "https://vod.ffzy-plays50.com/20261126/76487_42044595/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "驯养守则 第6集",
-      "url": "https://v.gsuus.com/play/e31YJPMb/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第14集",
-      "url": "https://v.gsuus.com/play/dPN6nj1a/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第16集",
-      "url": "https://v.gsuus.com/play/bo2ALXKa/index.m3u8",
-      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -3717,6 +3129,12 @@
       "tvg_id": ""
     },
     {
+      "name": "古乐风华录 第18集",
+      "url": "https://v.gsuus.com/play/e1wVJNob/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
       "name": "诛仙最终季 第05集",
       "url": "https://v.gsuus.com/play/eXD54lke/index.m3u8",
       "group": "中国动漫",
@@ -3726,6 +3144,12 @@
       "name": "普法栏目剧2011年 第19期一个家庭的毁灭上",
       "url": "https://v.gsuus.com/play/eXDMxXoe/index.m3u8",
       "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第16集",
+      "url": "https://v.gsuus.com/play/av2mWm5a/index.m3u8",
+      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -3762,6 +3186,12 @@
       "name": "云初令 第6集",
       "url": "https://play.xluuss.com/play/b82Xkroe/index.m3u8",
       "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "我推的歌 第20261121期精编",
+      "url": "https://vod.ffzy-bofang.com/20261211/5725_21097372/index.m3u8",
+      "group": "大陆综艺",
       "tvg_id": ""
     },
     {
@@ -3867,42 +3297,6 @@
       "tvg_id": ""
     },
     {
-      "name": "舌尖上的中国第四季 第07集",
-      "url": "https://vip.ffzy-play9.com/20261126/54063_9ef931b0/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第二季 第07集",
-      "url": "https://vip.ffzy-play9.com/20261126/54061_970731af/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "舌尖上的中国第一季 第07集",
-      "url": "https://vod.ffzy-plays50.com/20261126/76488_0a978a0c/index.m3u8",
-      "group": "记录片",
-      "tvg_id": ""
-    },
-    {
-      "name": "驯养守则 第7集",
-      "url": "https://v.gsuus.com/play/bo2ABkAa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第15集",
-      "url": "https://v.gsuus.com/play/azpq1nyd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第17集",
-      "url": "https://v.gsuus.com/play/e73DP0Ge/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20260731期",
       "url": "https://vod.ffzy-bofang.com/20260731/1451_80a8155e/index.m3u8",
       "group": "大陆综艺",
@@ -3939,6 +3333,12 @@
       "tvg_id": ""
     },
     {
+      "name": "古乐风华录 第20集",
+      "url": "https://v.gsuus.com/play/egJ7RJrd/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
       "name": "诛仙最终季 第06集",
       "url": "https://v.gsuus.com/play/b689Lp9e/index.m3u8",
       "group": "中国动漫",
@@ -3948,6 +3348,12 @@
       "name": "普法栏目剧2011年 第20期一个家庭的毁灭下",
       "url": "https://v.gsuus.com/play/erkY0xWa/index.m3u8",
       "group": "记录片",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第17集",
+      "url": "https://v.gsuus.com/play/bkR6yWXa/index.m3u8",
+      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -3984,6 +3390,12 @@
       "name": "云初令 第7集",
       "url": "https://play.xluuss.com/play/b2kG3lvd/index.m3u8",
       "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "我推的歌 第20261128期",
+      "url": "https://vod.ffzy-bofang.com/20261211/5726_2c8ed858/index.m3u8",
+      "group": "大陆综艺",
       "tvg_id": ""
     },
     {
@@ -4077,24 +3489,6 @@
       "tvg_id": ""
     },
     {
-      "name": "驯养守则 第8集",
-      "url": "https://v.gsuus.com/play/dBB13Zod/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第16集",
-      "url": "https://v.gsuus.com/play/av2mWm5a/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第18集",
-      "url": "https://v.gsuus.com/play/e1wVJNob/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20260801期",
       "url": "https://vod.ffzy-bofang.com/20260802/1517_81c8727c/index.m3u8",
       "group": "大陆综艺",
@@ -4131,9 +3525,21 @@
       "tvg_id": ""
     },
     {
+      "name": "古乐风华录 第21集",
+      "url": "https://v.gsuus.com/play/av2mWoMa/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
       "name": "诛仙最终季 第07集",
       "url": "https://v.gsuus.com/play/erkY9rka/index.m3u8",
       "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第18集",
+      "url": "https://v.gsuus.com/play/bW6WZrWa/index.m3u8",
+      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -4164,6 +3570,12 @@
       "name": "太玄胎珠传 第53集",
       "url": "https://play.xluuss.com/play/dwpKqQre/index.m3u8",
       "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "我推的歌 第20261128期纯享",
+      "url": "https://vod.ffzy-bofang.com/20261211/5727_dc363817/index.m3u8",
+      "group": "大陆综艺",
       "tvg_id": ""
     },
     {
@@ -4251,18 +3663,6 @@
       "tvg_id": ""
     },
     {
-      "name": "此刻的生活 第17集",
-      "url": "https://v.gsuus.com/play/bkR6yWXa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第20集",
-      "url": "https://v.gsuus.com/play/egJ7RJrd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20260802期",
       "url": "https://vod.ffzy-bofang.com/20260802/1518_42d6c7d6/index.m3u8",
       "group": "大陆综艺",
@@ -4293,9 +3693,21 @@
       "tvg_id": ""
     },
     {
+      "name": "古乐风华录 第01集",
+      "url": "https://play.xluuss.com/play/epY9DKra/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
       "name": "诛仙最终季 第08集",
       "url": "https://v.gsuus.com/play/en5zX5pd/index.m3u8",
       "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第01集",
+      "url": "https://play.xluuss.com/play/b2kGMJNd/index.m3u8",
+      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -4326,6 +3738,12 @@
       "name": "太玄胎珠传 第54集",
       "url": "https://play.xluuss.com/play/e0R0rJ5b/index.m3u8",
       "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "我推的歌 第20261128期精编",
+      "url": "https://vod.ffzy-bofang.com/20261211/5728_80b618eb/index.m3u8",
+      "group": "大陆综艺",
       "tvg_id": ""
     },
     {
@@ -4407,18 +3825,6 @@
       "tvg_id": ""
     },
     {
-      "name": "此刻的生活 第18集",
-      "url": "https://v.gsuus.com/play/bW6WZrWa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第21集",
-      "url": "https://v.gsuus.com/play/av2mWoMa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20260803期",
       "url": "https://vod.ffzy-bofang.com/20260803/1550_6b8eba43/index.m3u8",
       "group": "大陆综艺",
@@ -4443,9 +3849,21 @@
       "tvg_id": ""
     },
     {
+      "name": "古乐风华录 第02集",
+      "url": "https://play.xluuss.com/play/epY9DK1a/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
       "name": "诛仙最终季 第09集",
       "url": "https://v.gsuus.com/play/dG69J18b/index.m3u8",
       "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第02集",
+      "url": "https://play.xluuss.com/play/aM87GB5e/index.m3u8",
+      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -4476,6 +3894,18 @@
       "name": "太玄胎珠传 第55集",
       "url": "https://play.xluuss.com/play/en5g9E5d/index.m3u8",
       "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "我推的歌 第20261211期",
+      "url": "https://vod.ffzy-bofang.com/20261211/5729_024677ef/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "宇宙闪烁请注意第2季 第20261217期",
+      "url": "https://vod.ffzy-bofang.com/20261218/5990_3cba81c5/index.m3u8",
+      "group": "大陆综艺",
       "tvg_id": ""
     },
     {
@@ -4551,18 +3981,6 @@
       "tvg_id": ""
     },
     {
-      "name": "此刻的生活 第03集",
-      "url": "https://play.xluuss.com/play/eVOJRZWa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第03集",
-      "url": "https://play.xluuss.com/play/ejRAwMze/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20260804期",
       "url": "https://vod.ffzy-bofang.com/20260805/1619_d1dc3a82/index.m3u8",
       "group": "大陆综艺",
@@ -4587,9 +4005,21 @@
       "tvg_id": ""
     },
     {
+      "name": "古乐风华录 第03集",
+      "url": "https://play.xluuss.com/play/ejRAwMze/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
       "name": "诛仙最终季 第10集",
       "url": "https://v.gsuus.com/play/elYpzvja/index.m3u8",
       "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第03集",
+      "url": "https://play.xluuss.com/play/eVOJRZWa/index.m3u8",
+      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -4620,6 +4050,18 @@
       "name": "太玄胎珠传 第56集",
       "url": "https://play.xluuss.com/play/en5g9E7d/index.m3u8",
       "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "我推的歌 第20261211期纯享",
+      "url": "https://vod.ffzy-bofang.com/20261211/5730_3ce257b3/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "宇宙闪烁请注意第2季 第20261218期陪看",
+      "url": "https://vod.ffzy-bofang.com/20261218/5991_c0356641/index.m3u8",
+      "group": "大陆综艺",
       "tvg_id": ""
     },
     {
@@ -4689,18 +4131,6 @@
       "tvg_id": ""
     },
     {
-      "name": "此刻的生活 第04集",
-      "url": "https://play.xluuss.com/play/aKrAD7Ye/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第04集",
-      "url": "https://play.xluuss.com/play/elY8ymJa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20260805期",
       "url": "https://vod.ffzy-bofang.com/20260805/1620_806beafe/index.m3u8",
       "group": "大陆综艺",
@@ -4725,9 +4155,21 @@
       "tvg_id": ""
     },
     {
+      "name": "古乐风华录 第04集",
+      "url": "https://play.xluuss.com/play/elY8ymJa/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
       "name": "诛仙最终季 第11集",
       "url": "https://v.gsuus.com/play/e0R2LP3b/index.m3u8",
       "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第04集",
+      "url": "https://play.xluuss.com/play/aKrAD7Ye/index.m3u8",
+      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -4758,6 +4200,18 @@
       "name": "太玄胎珠传 第57集",
       "url": "https://play.xluuss.com/play/aOYP0ARd/index.m3u8",
       "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "我推的歌 第20261211期精编",
+      "url": "https://vod.ffzy-bofang.com/20261211/5731_164bf317/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "宇宙闪烁请注意第2季 第20261218期上",
+      "url": "https://vod.ffzy-bofang.com/20261218/5992_675f9820/index.m3u8",
+      "group": "大陆综艺",
       "tvg_id": ""
     },
     {
@@ -4821,18 +4275,6 @@
       "tvg_id": ""
     },
     {
-      "name": "此刻的生活 第05集",
-      "url": "https://play.xluuss.com/play/ejRA354e/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第05集",
-      "url": "https://play.xluuss.com/play/e0RAN25b/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20260806期",
       "url": "https://vod.ffzy-bofang.com/20260808/1751_b3bbccd6/index.m3u8",
       "group": "大陆综艺",
@@ -4857,9 +4299,21 @@
       "tvg_id": ""
     },
     {
+      "name": "古乐风华录 第05集",
+      "url": "https://play.xluuss.com/play/e0RAN25b/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
       "name": "诛仙最终季 第12集",
       "url": "https://v.gsuus.com/play/b2kgrqMd/index.m3u8",
       "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第05集",
+      "url": "https://play.xluuss.com/play/ejRA354e/index.m3u8",
+      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -4947,18 +4401,6 @@
       "tvg_id": ""
     },
     {
-      "name": "此刻的生活 第06集",
-      "url": "https://play.xluuss.com/play/eVOJEZza/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第06集",
-      "url": "https://play.xluuss.com/play/erkgrMpa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20260807期",
       "url": "https://vod.ffzy-bofang.com/20260808/1752_11c484ea/index.m3u8",
       "group": "大陆综艺",
@@ -4983,9 +4425,21 @@
       "tvg_id": ""
     },
     {
+      "name": "古乐风华录 第06集",
+      "url": "https://play.xluuss.com/play/erkgrMpa/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
       "name": "诛仙最终季 第13集",
       "url": "https://v.gsuus.com/play/dG6YOvJb/index.m3u8",
       "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第06集",
+      "url": "https://play.xluuss.com/play/eVOJEZza/index.m3u8",
+      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -5073,18 +4527,6 @@
       "tvg_id": ""
     },
     {
-      "name": "此刻的生活 第07集",
-      "url": "https://play.xluuss.com/play/b4xWXK2b/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第07集",
-      "url": "https://play.xluuss.com/play/eXDYzmge/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20260809期",
       "url": "https://vod.ffzy-bofang.com/20260811/1826_f442d33f/index.m3u8",
       "group": "大陆综艺",
@@ -5103,9 +4545,21 @@
       "tvg_id": ""
     },
     {
+      "name": "古乐风华录 第07集",
+      "url": "https://play.xluuss.com/play/eXDYzmge/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
       "name": "诛仙最终季 第14集",
       "url": "https://v.gsuus.com/play/aKrYgzxe/index.m3u8",
       "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第07集",
+      "url": "https://play.xluuss.com/play/b4xWXK2b/index.m3u8",
+      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -5187,18 +4641,6 @@
       "tvg_id": ""
     },
     {
-      "name": "此刻的生活 第08集",
-      "url": "https://play.xluuss.com/play/aOYJ49gd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第08集",
-      "url": "https://play.xluuss.com/play/dwpn498e/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20260810期",
       "url": "https://vod.ffzy-bofang.com/20260811/1827_fface838/index.m3u8",
       "group": "大陆综艺",
@@ -5217,9 +4659,21 @@
       "tvg_id": ""
     },
     {
+      "name": "古乐风华录 第08集",
+      "url": "https://play.xluuss.com/play/dwpn498e/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
       "name": "诛仙最终季 第15集",
       "url": "https://v.gsuus.com/play/ejRA2xle/index.m3u8",
       "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第08集",
+      "url": "https://play.xluuss.com/play/aOYJ49gd/index.m3u8",
+      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -5295,18 +4749,6 @@
       "tvg_id": ""
     },
     {
-      "name": "此刻的生活 第09集",
-      "url": "https://play.xluuss.com/play/eVOJ3j9a/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第9集",
-      "url": "https://play.xluuss.com/play/aM87z0Re/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20260811期",
       "url": "https://vod.ffzy-bofang.com/20260812/1907_77369e37/index.m3u8",
       "group": "大陆综艺",
@@ -5325,9 +4767,21 @@
       "tvg_id": ""
     },
     {
+      "name": "古乐风华录 第9集",
+      "url": "https://play.xluuss.com/play/aM87z0Re/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
       "name": "诛仙最终季 第16集",
       "url": "https://v.gsuus.com/play/aM875PQe/index.m3u8",
       "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第09集",
+      "url": "https://play.xluuss.com/play/eVOJ3j9a/index.m3u8",
+      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -5397,18 +4851,6 @@
       "tvg_id": ""
     },
     {
-      "name": "此刻的生活 第10集",
-      "url": "https://play.xluuss.com/play/e0RAGnVb/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第10集",
-      "url": "https://play.xluuss.com/play/eVOJM8Oa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20260813期",
       "url": "https://vod.ffzy-bofang.com/20260815/2005_d47268e9/index.m3u8",
       "group": "大陆综艺",
@@ -5427,9 +4869,21 @@
       "tvg_id": ""
     },
     {
+      "name": "古乐风华录 第10集",
+      "url": "https://play.xluuss.com/play/eVOJM8Oa/index.m3u8",
+      "group": "大陆剧",
+      "tvg_id": ""
+    },
+    {
       "name": "诛仙最终季 第18集",
       "url": "https://v.gsuus.com/play/e73DRJre/index.m3u8",
       "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "此刻的生活 第10集",
+      "url": "https://play.xluuss.com/play/e0RAGnVb/index.m3u8",
+      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -5484,18 +4938,6 @@
       "name": "音乐缘计划3 第20261201期",
       "url": "https://vod.ffzy-bofang.com/20261202/5383_c778a2d8/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第01集",
-      "url": "https://play.xluuss.com/play/b2kGMJNd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第01集",
-      "url": "https://play.xluuss.com/play/epY9DKra/index.m3u8",
-      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -5568,18 +5010,6 @@
       "name": "音乐缘计划3 第20261202期",
       "url": "https://vod.ffzy-bofang.com/20261202/5384_543bec10/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第02集",
-      "url": "https://play.xluuss.com/play/aM87GB5e/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第02集",
-      "url": "https://play.xluuss.com/play/epY9DK1a/index.m3u8",
-      "group": "大陆剧",
       "tvg_id": ""
     },
     {
@@ -6000,6 +5430,576 @@
       "name": "现在就出发第四季 第20261031期纯享下",
       "url": "https://vod.ffzy-bofang.com/20261031/4408_c793b3be/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 第20261121期",
+      "url": "https://vod.ffzy-bofang.com/20261121/5046_8cea559c/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "音乐缘计划3 第20261211期中",
+      "url": "https://vod.ffzy-bofang.com/20261211/5718_25daeb9b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20260825期",
+      "url": "https://vod.ffzy-bofang.com/20260826/2426_c65d7bd7/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "诛仙最终季 第08集",
+      "url": "https://play.xluuss.com/play/bo2OK2La/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "原来我早就无敌了 动态漫画 第70集",
+      "url": "https://play.xluuss.com/play/ZdPx8KAd/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "盘龙斗罗 第70集",
+      "url": "https://play.xluuss.com/play/aAD8ooBe/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "璇镖振乱世 第71集",
+      "url": "https://play.xluuss.com/play/bmZEoyAd/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "太玄胎珠传 第72集",
+      "url": "https://play.xluuss.com/play/eXDrzYve/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 第20261101期",
+      "url": "https://vod.ffzy-bofang.com/20261101/4430_ce052ea9/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 第20261124期",
+      "url": "https://vod.ffzy-bofang.com/20261124/5130_c64a9829/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "音乐缘计划3 第20261211期下",
+      "url": "https://vod.ffzy-bofang.com/20261211/5717_dae3312c/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20260826期",
+      "url": "https://vod.ffzy-bofang.com/20260827/2465_1e0a8405/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "诛仙最终季 第09集",
+      "url": "https://play.xluuss.com/play/dJ6PM4Pd/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "原来我早就无敌了 动态漫画 第71集",
+      "url": "https://play.xluuss.com/play/QdJoxMKe/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "盘龙斗罗 第71集",
+      "url": "https://play.xluuss.com/play/e0RApMXb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "璇镖振乱世 第72集",
+      "url": "https://play.xluuss.com/play/av2jAjga/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "太玄胎珠传 第73集",
+      "url": "https://play.xluuss.com/play/dwpKDR8e/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 第20261106期",
+      "url": "https://vod.ffzy-bofang.com/20261106/4582_f1298750/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 第20261125期",
+      "url": "https://vod.ffzy-bofang.com/20261125/5163_3b8c6dc0/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "音乐缘计划3 第20261212期",
+      "url": "https://vod.ffzy-bofang.com/20261212/5757_a13e00b0/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20260827期",
+      "url": "https://vod.ffzy-bofang.com/20260828/2502_696b35cc/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "诛仙最终季 第10集",
+      "url": "https://play.xluuss.com/play/bmZEA7Rd/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "原来我早就无敌了 动态漫画 第72集",
+      "url": "https://play.xluuss.com/play/oeEjMpKa/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "盘龙斗罗 第72集",
+      "url": "https://play.xluuss.com/play/b82XAAoe/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "璇镖振乱世 第73集",
+      "url": "https://play.xluuss.com/play/e5yWBpKe/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "太玄胎珠传 第74集",
+      "url": "https://play.xluuss.com/play/en5gqN7d/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 第20261107期",
+      "url": "https://vod.ffzy-bofang.com/20261107/4611_14f2ebea/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 第20261125期日记",
+      "url": "https://vod.ffzy-bofang.com/20261125/5164_eb30fa42/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "音乐缘计划3 第20261215期",
+      "url": "https://vod.ffzy-bofang.com/20261215/5879_927e838a/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20260828期",
+      "url": "https://vod.ffzy-bofang.com/20260829/2551_921c2dc4/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "原来我早就无敌了 动态漫画 第73集",
+      "url": "https://play.xluuss.com/play/xbo51QXe/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "盘龙斗罗 第73集",
+      "url": "https://play.xluuss.com/play/elY8LL6a/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "璇镖振乱世 第74集",
+      "url": "https://play.xluuss.com/play/e1w90OVb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "太玄胎珠传 第75集",
+      "url": "https://play.xluuss.com/play/b4xzoW7b/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 第20261108期",
+      "url": "https://vod.ffzy-bofang.com/20261108/4626_d3f93e77/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 第20261126期纯享",
+      "url": "https://vod.ffzy-bofang.com/20261126/5192_9d033331/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "音乐缘计划3 第20261216期",
+      "url": "https://vod.ffzy-bofang.com/20261216/5910_79385312/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20260829期",
+      "url": "https://vod.ffzy-bofang.com/20260830/2581_309a8e73/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "原来我早就无敌了 动态漫画 第74集",
+      "url": "https://play.xluuss.com/play/xe7GQ88e/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "盘龙斗罗 第74集",
+      "url": "https://play.xluuss.com/play/eXDYw0ke/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "璇镖振乱世 第75集",
+      "url": "https://play.xluuss.com/play/e73AEmye/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "太玄胎珠传 第76集",
+      "url": "https://play.xluuss.com/play/en5gqN5d/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 第20261108期纯享上",
+      "url": "https://vod.ffzy-bofang.com/20261108/4627_0d1a9651/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 第20261126期岛民",
+      "url": "https://vod.ffzy-bofang.com/20261126/5193_84d5711e/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "音乐缘计划3 第20261217期",
+      "url": "https://vod.ffzy-bofang.com/20261217/5942_b0dd033c/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20260830期",
+      "url": "https://vod.ffzy-bofang.com/20260831/2621_cc709032/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "原来我早就无敌了 动态漫画 第75集",
+      "url": "https://play.xluuss.com/play/Le3Akr4b/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "盘龙斗罗 第75集",
+      "url": "https://play.xluuss.com/play/b4xWw26b/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "璇镖振乱世 第76集",
+      "url": "https://play.xluuss.com/play/e73n358e/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "太玄胎珠传 第77集",
+      "url": "https://play.xluuss.com/play/dwpKDRre/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 第20261108期纯享下",
+      "url": "https://vod.ffzy-bofang.com/20261108/4628_73634c1d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 第20261127期",
+      "url": "https://vod.ffzy-bofang.com/20261127/5230_28b9f8aa/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20260831期",
+      "url": "https://vod.ffzy-bofang.com/20260901/2648_eb06b9db/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "原来我早就无敌了 动态漫画 第76集",
+      "url": "https://play.xluuss.com/play/wdLo9Zjb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "盘龙斗罗 第76集",
+      "url": "https://play.xluuss.com/play/eVOJr99a/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "璇镖振乱世 第77集",
+      "url": "https://play.xluuss.com/play/bqxVxvDa/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "太玄胎珠传 第78集",
+      "url": "https://play.xluuss.com/play/e0R0kA5b/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 第20261109期",
+      "url": "https://vod.ffzy-bofang.com/20261109/4663_c82a7178/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 第20261128期",
+      "url": "https://vod.ffzy-bofang.com/20261128/5262_04da4aea/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20260901期",
+      "url": "https://vod.ffzy-bofang.com/20260902/2684_7c4bf50b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "原来我早就无敌了 动态漫画 第77集",
+      "url": "https://play.xluuss.com/play/QbYGv8Ke/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "盘龙斗罗 第77集",
+      "url": "https://play.xluuss.com/play/aM87gX3e/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "璇镖振乱世 第78集",
+      "url": "https://play.xluuss.com/play/bkRwRmra/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "太玄胎珠传 第79集",
+      "url": "https://play.xluuss.com/play/dyP9gYzb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 第20261110期",
+      "url": "https://vod.ffzy-bofang.com/20261110/4685_5265d33c/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 第20261201期",
+      "url": "https://vod.ffzy-bofang.com/20261201/5357_82debd8a/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20260902期",
+      "url": "https://vod.ffzy-bofang.com/20260903/2726_b1c00bcd/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "原来我早就无敌了 动态漫画 第78集",
+      "url": "https://play.xluuss.com/play/Pe952nPe/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "盘龙斗罗 第78集",
+      "url": "https://play.xluuss.com/play/erkg55wa/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "璇镖振乱世 第79集",
+      "url": "https://play.xluuss.com/play/dNkEYn2e/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "太玄胎珠传 第80集",
+      "url": "https://play.xluuss.com/play/dG6Mq4rb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 第20261112期",
+      "url": "https://vod.ffzy-bofang.com/20261112/4758_0bfce127/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 第20261202期",
+      "url": "https://vod.ffzy-bofang.com/20261202/5376_0cd6a40a/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "原来我早就无敌了 动态漫画 第79集",
+      "url": "https://play.xluuss.com/play/vbmoGwGe/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "盘龙斗罗 第79集",
+      "url": "https://play.xluuss.com/play/b2kGrrvd/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "璇镖振乱世 第80集",
+      "url": "https://play.xluuss.com/play/e9rpD7Ja/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "太玄胎珠传 第81集",
+      "url": "https://play.xluuss.com/play/aQW6EwMd/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 第20261102期",
+      "url": "https://vod.ffzy-bofang.com/20261102/4473_f8151fdd/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 第20261202期日记",
+      "url": "https://vod.ffzy-bofang.com/20261202/5377_23451391/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "原来我早就无敌了 动态漫画 第80集",
+      "url": "https://play.xluuss.com/play/PdRxXjqa/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "盘龙斗罗 第80集",
+      "url": "https://play.xluuss.com/play/dG6wxX0b/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "璇镖振乱世 第81集",
+      "url": "https://play.xluuss.com/play/egJxnKrd/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "太玄胎珠传 第82集",
+      "url": "https://play.xluuss.com/play/eZ6zQJ2e/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 第20261103期",
+      "url": "https://vod.ffzy-bofang.com/20261103/4489_ef0eff60/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "原来我早就无敌了 动态漫画 第81集",
+      "url": "https://play.xluuss.com/play/xe75MVjb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "盘龙斗罗 第81集",
+      "url": "https://play.xluuss.com/play/e0RAprVb/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "璇镖振乱世 第82集",
+      "url": "https://play.xluuss.com/play/dNkEpW6e/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "太玄胎珠传 第83集",
+      "url": "https://play.xluuss.com/play/ejR04DYe/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 第20261105期",
+      "url": "https://vod.ffzy-bofang.com/20261105/4549_3eb2f1a0/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "原来我早就无敌了 动态漫画 第82集",
+      "url": "https://play.xluuss.com/play/oeE52xve/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "盘龙斗罗 第82集",
+      "url": "https://play.xluuss.com/play/b68Yy4Qe/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "璇镖振乱世 第83集",
+      "url": "https://play.xluuss.com/play/eERZGWva/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "太玄胎珠传 第84集",
+      "url": "https://play.xluuss.com/play/b68BJ5Le/index.m3u8",
+      "group": "中国动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 第20261113期",
+      "url": "https://vod.ffzy-bofang.com/20261113/4793_b28d8e3c/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "原来我早就无敌了 动态漫画 第83集",
+      "url": "https://play.xluuss.com/play/mbkml2Ee/index.m3u8",
+      "group": "中国动漫",
       "tvg_id": ""
     }
   ]
