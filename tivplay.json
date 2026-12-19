@@ -236,12 +236,6 @@
     },
     {
       "name": "CCTV-13",
-      "url": "https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8",
-      "group": "央视频道",
-      "tvg_id": "CCTV-13"
-    },
-    {
-      "name": "CCTV-13",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8",
       "group": "央视频道",
       "tvg_id": "CCTV-13"
@@ -632,19 +626,13 @@
     },
     {
       "name": "浙江卫视",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "浙江卫视"
-    },
-    {
-      "name": "浙江卫视",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
     {
       "name": "浙江卫视",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
@@ -657,6 +645,12 @@
     {
       "name": "浙江卫视",
       "url": "https://ali-xwl.cztv.com/live/channel4k2160p.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "浙江卫视"
+    },
+    {
+      "name": "浙江卫视",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
@@ -722,6 +716,12 @@
     },
     {
       "name": "河南卫视",
+      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=04ecfc923216180324932134a3ea44bb&wsTime=1797692645",
+      "group": "卫视频道",
+      "tvg_id": "河南卫视"
+    },
+    {
+      "name": "河南卫视",
       "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=f31e1b5e3bad0f05a7e201ec78eba7d3&wsTime=1797663863",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
@@ -741,12 +741,6 @@
     {
       "name": "河南卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "河南卫视"
-    },
-    {
-      "name": "河南卫视",
-      "url": "https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=985ebb910dd1e9ad9603ffd7670bd155&wsTime=1791183481",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
     },
@@ -1345,58 +1339,22 @@
       "tvg_id": "浙江民生休闲"
     },
     {
+      "name": "浙江民生休闲",
+      "url": "https://ali-xwl.cztv.com/live/channel06720Pnew.m3u8",
+      "group": "地方频道",
+      "tvg_id": "浙江民生休闲"
+    },
+    {
       "name": "中国蓝新闻",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8",
       "group": "地方频道",
       "tvg_id": "中国蓝新闻"
     },
     {
-      "name": "上虞新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "上虞新闻综合"
-    },
-    {
-      "name": "上虞新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed",
-      "group": "地方频道",
-      "tvg_id": "上虞新闻综合"
-    },
-    {
-      "name": "萧山新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed",
-      "group": "地方频道",
-      "tvg_id": "萧山新闻综合"
-    },
-    {
-      "name": "萧山新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl",
-      "group": "地方频道",
-      "tvg_id": "萧山新闻综合"
-    },
-    {
       "name": "嘉兴新闻综合",
       "url": "https://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
       "group": "地方频道",
       "tvg_id": "嘉兴新闻综合"
-    },
-    {
-      "name": "诸暨新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed",
-      "group": "地方频道",
-      "tvg_id": "诸暨新闻综合"
-    },
-    {
-      "name": "诸暨新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "诸暨新闻综合"
-    },
-    {
-      "name": "嵊州新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
-      "group": "地方频道",
-      "tvg_id": "嵊州新闻综合"
     },
     {
       "name": "东莞新闻综合",
@@ -1409,12 +1367,6 @@
       "url": "https://stream.sun0769.com/dgrtv1/mp4tv1/index.m3u8",
       "group": "地方频道",
       "tvg_id": "东莞新闻综合"
-    },
-    {
-      "name": "广东体育",
-      "url": "https://epg.pw/stream/7b470f9fc5c305db0c8622117b7b25ca00eb35ba3e93e865cf0ff9df5c736681.m3u8",
-      "group": "地方频道",
-      "tvg_id": "广东体育"
     },
     {
       "name": "广东体育",
@@ -1487,6 +1439,12 @@
       "url": "https://cdn5.163189.xyz/live/rthk32/stream.m3u8",
       "group": "港澳台频道",
       "tvg_id": "香港电台 32"
+    },
+    {
+      "name": "人间卫视",
+      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
+      "group": "港澳台频道",
+      "tvg_id": "人间卫视"
     }
   ],
   "vod": [
@@ -1689,42 +1647,6 @@
       "tvg_id": ""
     },
     {
-      "name": "夜下藏不住心动 全集完结",
-      "url": "https://play.xluuss.com/play/bDkwzVna/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "只想和你在一起 全集完结",
-      "url": "https://play.xluuss.com/play/aOYJODNd/index.m3u8",
-      "group": "AI漫剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "诛仙最终季 第02集",
-      "url": "https://play.xluuss.com/play/dBB6EjYd/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第02集",
-      "url": "https://play.xluuss.com/play/aM87GB5e/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第02集",
-      "url": "https://play.xluuss.com/play/epY9DK1a/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "云初令 第2集",
-      "url": "https://play.xluuss.com/play/elY8JpMa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
       "name": "喜人奇妙夜3 第20261211期",
       "url": "https://vod.ffzy-bofang.com/20261211/5703_f7dd39d4/index.m3u8",
       "group": "大陆综艺",
@@ -1751,6 +1673,24 @@
     {
       "name": "中国唱将2026 第20261116期",
       "url": "https://vod.ffzy-bofang.com/20261211/5732_c19af480/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "闪光的创始人第三季 第20261119期",
+      "url": "https://vod.ffzy-bofang.com/20261119/4970_f1ea154c/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "趁热打铁 第20261202期",
+      "url": "https://vod.ffzy-bofang.com/20261202/5375_bf764716/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "旷野地图加载中 第20261105期",
+      "url": "https://vod.ffzy-bofang.com/20261219/6034_78421a2e/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -1923,30 +1863,6 @@
       "tvg_id": ""
     },
     {
-      "name": "诛仙最终季 第03集",
-      "url": "https://play.xluuss.com/play/dR61BDEd/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第03集",
-      "url": "https://play.xluuss.com/play/eVOJRZWa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第03集",
-      "url": "https://play.xluuss.com/play/ejRAwMze/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "云初令 第3集",
-      "url": "https://play.xluuss.com/play/elY8J7ja/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
       "name": "喜人奇妙夜3 第20261211期纯享",
       "url": "https://vod.ffzy-bofang.com/20261211/5704_ce11641e/index.m3u8",
       "group": "大陆综艺",
@@ -1973,6 +1889,24 @@
     {
       "name": "中国唱将2026 第20261117期",
       "url": "https://vod.ffzy-bofang.com/20261211/5733_0a988fc2/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "闪光的创始人第三季 第20261126期",
+      "url": "https://vod.ffzy-bofang.com/20261126/5195_0b96d81f/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "趁热打铁 第20261203期",
+      "url": "https://vod.ffzy-bofang.com/20261203/5406_ee389847/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "旷野地图加载中 第20261118期",
+      "url": "https://vod.ffzy-bofang.com/20261219/6035_4639475d/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -2127,30 +2061,6 @@
       "tvg_id": ""
     },
     {
-      "name": "诛仙最终季 第04集",
-      "url": "https://play.xluuss.com/play/dPNQ4pwa/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第04集",
-      "url": "https://play.xluuss.com/play/aKrAD7Ye/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第04集",
-      "url": "https://play.xluuss.com/play/elY8ymJa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "云初令 第4集",
-      "url": "https://play.xluuss.com/play/b82XpEje/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
       "name": "喜人奇妙夜3 第20261212期",
       "url": "https://vod.ffzy-bofang.com/20261212/5755_840d68cb/index.m3u8",
       "group": "大陆综艺",
@@ -2177,6 +2087,18 @@
     {
       "name": "中国唱将2026 第20261118期",
       "url": "https://vod.ffzy-bofang.com/20261211/5734_860052df/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "闪光的创始人第三季 第20261203期",
+      "url": "https://vod.ffzy-bofang.com/20261203/5409_e17a886e/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "旷野地图加载中 第20261219期",
+      "url": "https://vod.ffzy-bofang.com/20261219/6036_567b8f5f/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -2331,32 +2253,20 @@
       "tvg_id": ""
     },
     {
-      "name": "诛仙最终季 第05集",
-      "url": "https://play.xluuss.com/play/bYE5gm0b/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第05集",
-      "url": "https://play.xluuss.com/play/ejRA354e/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第05集",
-      "url": "https://play.xluuss.com/play/e0RAN25b/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "云初令 第5集",
-      "url": "https://play.xluuss.com/play/erkgPY2a/index.m3u8",
-      "group": "大陆剧",
+      "name": "喜人奇妙夜3 第20261217期",
+      "url": "https://vod.ffzy-bofang.com/20261218/5982_c23497bd/index.m3u8",
+      "group": "大陆综艺",
       "tvg_id": ""
     },
     {
       "name": "我推的歌 第20261121期",
       "url": "https://vod.ffzy-bofang.com/20261211/5723_d94fd74d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "瞬间喜剧挑战赛 第20261113期纯享",
+      "url": "https://vod.ffzy-bofang.com/20261212/5762_d384dec9/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -2387,6 +2297,12 @@
     {
       "name": "现在就出发第四季 第20261011期纯享",
       "url": "https://vod.ffzy-bofang.com/20261011/3833_65b1e92c/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "好好生活 第20261212期",
+      "url": "https://vod.ffzy-bofang.com/20261212/5753_23f09b21/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -2511,32 +2427,20 @@
       "tvg_id": ""
     },
     {
-      "name": "诛仙最终季 第06集",
-      "url": "https://play.xluuss.com/play/e73XNqAe/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第06集",
-      "url": "https://play.xluuss.com/play/eVOJEZza/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第06集",
-      "url": "https://play.xluuss.com/play/erkgrMpa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "云初令 第6集",
-      "url": "https://play.xluuss.com/play/b82Xkroe/index.m3u8",
-      "group": "大陆剧",
+      "name": "喜人奇妙夜3 第20261218期",
+      "url": "https://vod.ffzy-bofang.com/20261218/5983_0cb82dbd/index.m3u8",
+      "group": "大陆综艺",
       "tvg_id": ""
     },
     {
       "name": "我推的歌 第20261121期纯享",
       "url": "https://vod.ffzy-bofang.com/20261211/5724_e49eb652/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "瞬间喜剧挑战赛 第20261120期",
+      "url": "https://vod.ffzy-bofang.com/20261212/5763_1819020b/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -2567,6 +2471,12 @@
     {
       "name": "现在就出发第四季 第20261012期",
       "url": "https://vod.ffzy-bofang.com/20261013/3897_b957d475/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "好好生活 第20261213期",
+      "url": "https://vod.ffzy-bofang.com/20261213/5817_d1588e68/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -2679,32 +2589,20 @@
       "tvg_id": ""
     },
     {
-      "name": "诛仙最终季 第07集",
-      "url": "https://play.xluuss.com/play/av2jZyga/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第07集",
-      "url": "https://play.xluuss.com/play/b4xWXK2b/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第07集",
-      "url": "https://play.xluuss.com/play/eXDYzmge/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "云初令 第7集",
-      "url": "https://play.xluuss.com/play/b2kG3lvd/index.m3u8",
-      "group": "大陆剧",
+      "name": "喜人奇妙夜3 第20261218期特辑",
+      "url": "https://vod.ffzy-bofang.com/20261218/5984_7f2cba89/index.m3u8",
+      "group": "大陆综艺",
       "tvg_id": ""
     },
     {
       "name": "我推的歌 第20261121期精编",
       "url": "https://vod.ffzy-bofang.com/20261211/5725_21097372/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "瞬间喜剧挑战赛 第20261120期纯享",
+      "url": "https://vod.ffzy-bofang.com/20261212/5764_9715d044/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -2735,6 +2633,12 @@
     {
       "name": "现在就出发第四季 第20261013期",
       "url": "https://vod.ffzy-bofang.com/20261013/3898_37db6bb5/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "好好生活 第20261219期",
+      "url": "https://vod.ffzy-bofang.com/20261219/6033_317d17f1/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -2835,32 +2739,32 @@
       "tvg_id": ""
     },
     {
+      "name": "爱的修学旅行第二季 第20261028期",
+      "url": "https://vod.ffzy-bofang.com/20261028/4318_3e6ad89f/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "后会友期 第20261023期加更",
       "url": "https://vod.ffzy-bofang.com/20261023/4191_331cc28f/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
     {
-      "name": "诛仙最终季 第08集",
-      "url": "https://play.xluuss.com/play/bo2OK2La/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第08集",
-      "url": "https://play.xluuss.com/play/aOYJ49gd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第08集",
-      "url": "https://play.xluuss.com/play/dwpn498e/index.m3u8",
-      "group": "大陆剧",
+      "name": "喜人奇妙夜3 第20261219期",
+      "url": "https://vod.ffzy-bofang.com/20261219/6043_2e9777b9/index.m3u8",
+      "group": "大陆综艺",
       "tvg_id": ""
     },
     {
       "name": "我推的歌 第20261128期",
       "url": "https://vod.ffzy-bofang.com/20261211/5726_2c8ed858/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "瞬间喜剧挑战赛 第20261127期",
+      "url": "https://vod.ffzy-bofang.com/20261212/5765_8b10a928/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -2979,32 +2883,32 @@
       "tvg_id": ""
     },
     {
+      "name": "爱的修学旅行第二季 第20261029期",
+      "url": "https://vod.ffzy-bofang.com/20261029/4337_583cf6a4/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "后会友期 第20261023期抢鲜",
       "url": "https://vod.ffzy-bofang.com/20261023/4192_cd474f63/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
     {
-      "name": "诛仙最终季 第09集",
-      "url": "https://play.xluuss.com/play/dJ6PM4Pd/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第09集",
-      "url": "https://play.xluuss.com/play/eVOJ3j9a/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第9集",
-      "url": "https://play.xluuss.com/play/aM87z0Re/index.m3u8",
-      "group": "大陆剧",
+      "name": "喜人奇妙夜3 第20261219期纯享",
+      "url": "https://vod.ffzy-bofang.com/20261219/6044_6b39183e/index.m3u8",
+      "group": "大陆综艺",
       "tvg_id": ""
     },
     {
       "name": "我推的歌 第20261128期纯享",
       "url": "https://vod.ffzy-bofang.com/20261211/5727_dc363817/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "瞬间喜剧挑战赛 第20261127期纯享",
+      "url": "https://vod.ffzy-bofang.com/20261212/5766_3465ab6e/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3117,32 +3021,26 @@
       "tvg_id": ""
     },
     {
+      "name": "爱的修学旅行第二季 第20261104期上",
+      "url": "https://vod.ffzy-bofang.com/20261104/4525_9f1f64b5/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "后会友期 第20261029期",
       "url": "https://vod.ffzy-bofang.com/20261029/4334_da6cb383/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
     {
-      "name": "诛仙最终季 第10集",
-      "url": "https://play.xluuss.com/play/bmZEA7Rd/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "此刻的生活 第10集",
-      "url": "https://play.xluuss.com/play/e0RAGnVb/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "古乐风华录 第10集",
-      "url": "https://play.xluuss.com/play/eVOJM8Oa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
       "name": "我推的歌 第20261128期精编",
       "url": "https://vod.ffzy-bofang.com/20261211/5728_80b618eb/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "瞬间喜剧挑战赛 第20261204期",
+      "url": "https://vod.ffzy-bofang.com/20261212/5767_b8b12f94/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -4515,6 +4413,12 @@
       "tvg_id": ""
     },
     {
+      "name": "普法剧场 20260909期",
+      "url": "https://vod.ffzy-bofang.com/20260910/2979_2d71b2ae/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261117期",
       "url": "https://vod.ffzy-bofang.com/20261117/4908_1b33d16f/index.m3u8",
       "group": "大陆综艺",
@@ -4533,8 +4437,20 @@
       "tvg_id": ""
     },
     {
+      "name": "普法剧场 20260910期",
+      "url": "https://vod.ffzy-bofang.com/20260911/3013_4110a199/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261119期",
       "url": "https://vod.ffzy-bofang.com/20261119/4959_0e64a7b0/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 第20261209期日记",
+      "url": "https://vod.ffzy-bofang.com/20261209/5609_828c3938/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -4547,6 +4463,12 @@
     {
       "name": "现在就出发第四季 第20261120期",
       "url": "https://vod.ffzy-bofang.com/20261120/4990_1f8fe28e/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 第20261210期纯享",
+      "url": "https://vod.ffzy-bofang.com/20261210/5635_6b493230/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -4565,6 +4487,18 @@
     {
       "name": "现在就出发第四季 第20261122期纯享",
       "url": "https://vod.ffzy-bofang.com/20261122/5087_043c2ec6/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 第20261124期",
+      "url": "https://vod.ffzy-bofang.com/20261124/5133_99064ba6/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "现在就出发第四季 第20261126期",
+      "url": "https://vod.ffzy-bofang.com/20261126/5189_2e9f978b/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     }
