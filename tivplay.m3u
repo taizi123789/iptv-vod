@@ -120,8 +120,6 @@ https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.
 #EXTINF:-1 tvg-id="CGTN 纪录" group-title="央视频道",CGTN 纪录
 https://0472.org/hls/cgtnd.m3u8
 #EXTINF:-1 tvg-id="CGTN 纪录" group-title="央视频道",CGTN 纪录
-https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
-#EXTINF:-1 tvg-id="CGTN 纪录" group-title="央视频道",CGTN 纪录
 https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 #EXTINF:-1 tvg-id="CGTN 法语" group-title="央视频道",CGTN 法语
 https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
@@ -210,9 +208,9 @@ https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
 https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
-https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
-#EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
 https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+#EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
+https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
 https://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
@@ -238,6 +236,8 @@ https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u
 #EXTINF:-1 tvg-id="山东卫视" group-title="卫视频道",山东卫视
 https://stream2.jlntv.cn/sptv/sd/live.m3u8
 #EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
+https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=70cf3ccf06c499ffe57b36a701068e9f&wsTime=1797710601
+#EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
 https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=04ecfc923216180324932134a3ea44bb&wsTime=1797692645
 #EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
 https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=f31e1b5e3bad0f05a7e201ec78eba7d3&wsTime=1797663863
@@ -245,8 +245,6 @@ https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/play
 https://gslbmgsplive.miguvideo.com/wd-henanwssd-600/index.m3u8?msisdn=4ef86bf9a6d17442ac0c5d0d2b68ff42&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261219045052&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=39.103.155.149&SecurityKey=20261219045052&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e6ad6b7743e9a4b574cac7f802fedf18&ddCalcu=8e16vfaaddae6afb270784f37ec9aac44b75&sv=10004&ct=android
 #EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
 https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=b3999fcea0d945a2d0d4f190a2e60880&wsTime=1797642189
-#EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
 #EXTINF:-1 tvg-id="湖北卫视" group-title="卫视频道",湖北卫视
 https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/hubeiwshd/2000/index.m3u8?msisdn=52171ec8c00d45b93bb4f128d12332ee&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261219045054&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=39.103.155.149&SecurityKey=20261219045054&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=270da8e3d1f41c7e6578edbbf4eab697&ddCalcu=7297v60abdyaaae84ef3bdb1dfe4817c576e&sv=10004&ct=android
 #EXTINF:-1 tvg-id="湖北卫视" group-title="卫视频道",湖北卫视
@@ -411,18 +409,12 @@ https://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8
 https://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8
 #EXTINF:-1 tvg-id="浙江新闻" group-title="地方频道",浙江新闻
 https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
-#EXTINF:-1 tvg-id="浙江新闻" group-title="地方频道",浙江新闻
-https://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8
 #EXTINF:-1 tvg-id="浙江少儿" group-title="地方频道",浙江少儿
 https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
-#EXTINF:-1 tvg-id="浙江少儿" group-title="地方频道",浙江少儿
-https://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8
 #EXTINF:-1 tvg-id="浙江国际" group-title="地方频道",浙江国际
 https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江国际" group-title="地方频道",浙江国际
 https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
-#EXTINF:-1 tvg-id="浙江国际" group-title="地方频道",浙江国际
-https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8
 #EXTINF:-1 tvg-id="浙江国际" group-title="地方频道",浙江国际
 https://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8
 #EXTINF:-1 tvg-id="浙江钱江都市" group-title="地方频道",浙江钱江都市
@@ -435,8 +427,6 @@ https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
 https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江经济生活" group-title="地方频道",浙江经济生活
 https://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8
-#EXTINF:-1 tvg-id="浙江经济生活" group-title="地方频道",浙江经济生活
-https://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8
 #EXTINF:-1 tvg-id="浙江教科影院" group-title="地方频道",浙江教科影院
 https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江教科影院" group-title="地方频道",浙江教科影院
@@ -444,17 +434,31 @@ https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8?zzhed
 #EXTINF:-1 tvg-id="浙江民生休闲" group-title="地方频道",浙江民生休闲
 https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江民生休闲" group-title="地方频道",浙江民生休闲
-https://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8
-#EXTINF:-1 tvg-id="浙江民生休闲" group-title="地方频道",浙江民生休闲
 https://ali-xwl.cztv.com/live/channel06720Pnew.m3u8
 #EXTINF:-1 tvg-id="中国蓝新闻" group-title="地方频道",中国蓝新闻
 https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
+#EXTINF:-1 tvg-id="上虞新闻综合" group-title="地方频道",上虞新闻综合
+https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
+#EXTINF:-1 tvg-id="上虞新闻综合" group-title="地方频道",上虞新闻综合
+https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-id="萧山新闻综合" group-title="地方频道",萧山新闻综合
+https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
+#EXTINF:-1 tvg-id="萧山新闻综合" group-title="地方频道",萧山新闻综合
+https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-id="嘉兴新闻综合" group-title="地方频道",嘉兴新闻综合
 https://live.zohi.tv/video/s10001-fztv-1/index.m3u8
+#EXTINF:-1 tvg-id="诸暨新闻综合" group-title="地方频道",诸暨新闻综合
+https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed
+#EXTINF:-1 tvg-id="诸暨新闻综合" group-title="地方频道",诸暨新闻综合
+https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
+#EXTINF:-1 tvg-id="嵊州新闻综合" group-title="地方频道",嵊州新闻综合
+https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-id="东莞新闻综合" group-title="地方频道",东莞新闻综合
 https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 #EXTINF:-1 tvg-id="东莞新闻综合" group-title="地方频道",东莞新闻综合
 https://stream.sun0769.com/dgrtv1/mp4tv1/index.m3u8
+#EXTINF:-1 tvg-id="广东体育" group-title="地方频道",广东体育
+https://epg.pw/stream/7b470f9fc5c305db0c8622117b7b25ca00eb35ba3e93e865cf0ff9df5c736681.m3u8
 #EXTINF:-1 tvg-id="广东体育" group-title="地方频道",广东体育
 https://cdn5.163189.xyz/163189/gdty
 #EXTINF:-1 tvg-id="广州新闻" group-title="地方频道",广州新闻
@@ -479,8 +483,8 @@ https://cdn5.163189.xyz/163189/fhzw
 https://cdn5.163189.xyz/live/rthk31/stream.m3u8
 #EXTINF:-1 tvg-id="香港电台 32" group-title="港澳台频道",香港电台 32
 https://cdn5.163189.xyz/live/rthk32/stream.m3u8
-#EXTINF:-1 tvg-id="人间卫视" group-title="港澳台频道",人间卫视
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
+#EXTINF:-1 tvg-id="台湾公共电视" group-title="港澳台频道",台湾公共电视
+https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8
 #EXTINF:-1 group-title="大陆综艺",听，谁在唱歌2 第20261011期
 https://vod.ffzy-bofang.com/20261014/3929_79f69230/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",家乡美食大赛 第20260726期
@@ -563,6 +567,8 @@ https://vod.ffzy-bofang.com/20261119/4970_f1ea154c/index.m3u8
 https://vod.ffzy-bofang.com/20261202/5375_bf764716/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",旷野地图加载中 第20261105期
 https://vod.ffzy-bofang.com/20261219/6034_78421a2e/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",老有意思群友会 第20261216期
+https://vod.ffzy-bofang.com/20261216/5915_9ba196c7/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",听，谁在唱歌2 第20261014期
 https://vod.ffzy-bofang.com/20261014/3930_679d8bbd/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",家乡美食大赛 第20260802期
@@ -697,6 +703,8 @@ https://vod.ffzy-bofang.com/20261212/5779_7d3d5bca/index.m3u8
 https://vod.ffzy-bofang.com/20261211/5734_860052df/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",闪光的创始人第三季 第20261203期
 https://vod.ffzy-bofang.com/20261203/5409_e17a886e/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",趁热打铁 第20261111期
+https://vod.ffzy-bofang.com/20261111/4727_6fb52e71/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",旷野地图加载中 第20261219期
 https://vod.ffzy-bofang.com/20261219/6036_567b8f5f/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",听，谁在唱歌2 第20261021期
@@ -759,6 +767,10 @@ https://vod.ffzy-bofang.com/20261212/5762_d384dec9/index.m3u8
 https://vod.ffzy-bofang.com/20261213/5823_658bbbde/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",中国唱将2026 第20261119期
 https://vod.ffzy-bofang.com/20261211/5735_6d34d468/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",闪光的创始人第三季 第20261015期
+https://vod.ffzy-bofang.com/20261015/3946_71a8b2ff/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",趁热打铁 第20261112期
+https://vod.ffzy-bofang.com/20261112/4755_a7c628dc/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",听，谁在唱歌2 第20261025期
 https://vod.ffzy-bofang.com/20261025/4254_29c0c0ee/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",家乡美食大赛 第20260906期
@@ -817,6 +829,8 @@ https://vod.ffzy-bofang.com/20261212/5763_1819020b/index.m3u8
 https://vod.ffzy-bofang.com/20261213/5822_fd2ae8ec/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",中国唱将2026 第20261120期
 https://vod.ffzy-bofang.com/20261211/5736_105e8224/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",闪光的创始人第三季 第20261022期
+https://vod.ffzy-bofang.com/20261022/4152_26ff6f4c/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",听，谁在唱歌2 第20261028期
 https://vod.ffzy-bofang.com/20261028/4320_e0640c93/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",家乡美食大赛 第20260913期
@@ -943,6 +957,8 @@ https://vod.ffzy-bofang.com/20261206/5512_517f24c0/index.m3u8
 https://vod.ffzy-bofang.com/20261118/4927_50d2d226/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",奔跑吧·大湾区篇 第20261207期
 https://vod.ffzy-bofang.com/20261207/5549_f3f1fa1e/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",一路前行第三季 第08集
+https://vod.ffzy-bofang.com/20261219/6051_1d0932d7/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",声生不息·天涯共此时 第20261126期
 https://vod.ffzy-bofang.com/20261127/5228_5a0b8489/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",偏爱之恋2 第20261024期
@@ -1031,6 +1047,8 @@ https://vod.ffzy-bofang.com/20260904/2756_9a118833/index.m3u8
 https://vod.ffzy-bofang.com/20261213/5818_ed23fbf1/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",当家爸爸的聚会2 第20261125期
 https://vod.ffzy-bofang.com/20261125/5157_fb642b78/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",奔跑吧·大湾区篇 第20261213期
+https://vod.ffzy-bofang.com/20261213/5811_bdc8b08c/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",声生不息·天涯共此时 第20261128期
 https://vod.ffzy-bofang.com/20261128/5263_cc638784/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",偏爱之恋2 第20261028期
@@ -1047,6 +1065,8 @@ https://vod.ffzy-bofang.com/20260803/1550_6b8eba43/index.m3u8
 https://vod.ffzy-bofang.com/20261203/5414_d3e2e8f6/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",有你的恋歌第三季 第20261123期下
 https://vod.ffzy-bofang.com/20261123/5111_250b164d/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱的修学旅行第二季 第20261021期
+https://vod.ffzy-bofang.com/20261021/4131_0314c9b1/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261030期加更
 https://vod.ffzy-bofang.com/20261030/4360_b74084f6/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",我推的歌 第20261211期
@@ -1067,6 +1087,8 @@ https://vod.ffzy-bofang.com/20260904/2777_b4a721cf/index.m3u8
 https://vod.ffzy-bofang.com/20261214/5839_f610a13d/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",当家爸爸的聚会2 第20261129期
 https://vod.ffzy-bofang.com/20261129/5302_b7046757/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",奔跑吧·大湾区篇 第20261214期
+https://vod.ffzy-bofang.com/20261214/5837_d1e39c9b/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",声生不息·天涯共此时 第20261203期
 https://vod.ffzy-bofang.com/20261203/5419_e531e258/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",偏爱之恋2 第20261028期日记
@@ -1083,6 +1105,8 @@ https://vod.ffzy-bofang.com/20260805/1619_d1dc3a82/index.m3u8
 https://vod.ffzy-bofang.com/20261203/5415_3891b14b/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",有你的恋歌第三季 第20261130期上
 https://vod.ffzy-bofang.com/20261130/5326_ac27b772/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱的修学旅行第二季 第20261022期
+https://vod.ffzy-bofang.com/20261022/4157_b837305e/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261030期抢鲜
 https://vod.ffzy-bofang.com/20261030/4361_9c72e0c8/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",我推的歌 第20261211期纯享
@@ -1103,6 +1127,8 @@ https://vod.ffzy-bofang.com/20260905/2813_39d352b0/index.m3u8
 https://vod.ffzy-bofang.com/20261215/5873_7ee6f2b3/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",当家爸爸的聚会2 第20261202期
 https://vod.ffzy-bofang.com/20261202/5378_543e8374/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",奔跑吧·大湾区篇 第20261215期
+https://vod.ffzy-bofang.com/20261215/5872_94f192de/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",声生不息·天涯共此时 第20261204期
 https://vod.ffzy-bofang.com/20261204/5455_211b3925/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",偏爱之恋2 第20261029期纯享
@@ -1139,6 +1165,8 @@ https://vod.ffzy-bofang.com/20260906/2858_42a6845a/index.m3u8
 https://vod.ffzy-bofang.com/20261216/5921_b5944208/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",当家爸爸的聚会2 第20261206期
 https://vod.ffzy-bofang.com/20261206/5511_3cc69741/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",奔跑吧·大湾区篇 第20261219期
+https://vod.ffzy-bofang.com/20261219/6053_4e55139e/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",声生不息·天涯共此时 第20261205期
 https://vod.ffzy-bofang.com/20261205/5483_d72a7ed3/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",偏爱之恋2 第20261103期
@@ -1485,17 +1513,75 @@ https://vod.ffzy-bofang.com/20261119/4959_0e64a7b0/index.m3u8
 https://vod.ffzy-bofang.com/20261209/5609_828c3938/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",音乐缘计划3 第20261218期下
 https://vod.ffzy-bofang.com/20261218/6013_8fd7f981/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",普法剧场 20260912期
+https://vod.ffzy-bofang.com/20260913/3077_663fd3c5/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261120期
 https://vod.ffzy-bofang.com/20261120/4990_1f8fe28e/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",偏爱之恋2 第20261210期纯享
 https://vod.ffzy-bofang.com/20261210/5635_6b493230/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",普法剧场 20260913期
+https://vod.ffzy-bofang.com/20260914/3113_532b7cbe/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261121期
 https://vod.ffzy-bofang.com/20261121/5045_56bd37d3/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",偏爱之恋2 第20261211期
+https://vod.ffzy-bofang.com/20261212/5749_0e98aeeb/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261122期
 https://vod.ffzy-bofang.com/20261122/5082_fe663a72/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",偏爱之恋2 第20261212期
+https://vod.ffzy-bofang.com/20261212/5750_e347c514/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261122期纯享
 https://vod.ffzy-bofang.com/20261122/5087_043c2ec6/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",偏爱之恋2 第20261215期
+https://vod.ffzy-bofang.com/20261215/5874_85d6e9c8/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261124期
 https://vod.ffzy-bofang.com/20261124/5133_99064ba6/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261126期
 https://vod.ffzy-bofang.com/20261126/5189_2e9f978b/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261130期
+https://vod.ffzy-bofang.com/20261130/5329_00003e3b/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261201期
+https://vod.ffzy-bofang.com/20261201/5359_662a2e96/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261025期
+https://vod.ffzy-bofang.com/20261025/4247_f40ee694/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261030期
+https://vod.ffzy-bofang.com/20261030/4368_ae0909a3/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261123期
+https://vod.ffzy-bofang.com/20261123/5104_6a6610fe/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261127期
+https://vod.ffzy-bofang.com/20261127/5227_b91f4f4d/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261128期
+https://vod.ffzy-bofang.com/20261128/5268_02a3c7fb/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261129期
+https://vod.ffzy-bofang.com/20261129/5297_bf5a1d90/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261203期
+https://vod.ffzy-bofang.com/20261203/5410_4ff6fa96/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261204期
+https://vod.ffzy-bofang.com/20261204/5464_b426b300/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261205期
+https://vod.ffzy-bofang.com/20261205/5485_d7b431b1/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261206期
+https://vod.ffzy-bofang.com/20261206/5518_add5aebf/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261206期纯享上
+https://vod.ffzy-bofang.com/20261206/5519_7b6982e5/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261206期纯享下
+https://vod.ffzy-bofang.com/20261206/5520_3557a86d/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261207期
+https://vod.ffzy-bofang.com/20261207/5551_38685413/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261208期
+https://vod.ffzy-bofang.com/20261208/5574_6fe6a8a6/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261210期
+https://vod.ffzy-bofang.com/20261210/5638_78b91366/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261211期
+https://vod.ffzy-bofang.com/20261211/5705_af87f7cd/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261212期
+https://vod.ffzy-bofang.com/20261212/5756_7ecd070e/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261213期
+https://vod.ffzy-bofang.com/20261213/5814_f93486bf/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261213期纯享上
+https://vod.ffzy-bofang.com/20261213/5815_2835acf1/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261213期纯享下
+https://vod.ffzy-bofang.com/20261213/5816_ff1ced30/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261214期
+https://vod.ffzy-bofang.com/20261214/5852_805163a0/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261215期
+https://vod.ffzy-bofang.com/20261215/5887_7cfd5df4/index.m3u8
