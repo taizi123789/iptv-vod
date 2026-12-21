@@ -602,13 +602,13 @@
     },
     {
       "name": "东方卫视",
-      "url": "https://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
+      "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
       "group": "卫视频道",
       "tvg_id": "东方卫视"
     },
     {
       "name": "东方卫视",
-      "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
+      "url": "https://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
       "group": "卫视频道",
       "tvg_id": "东方卫视"
     },
@@ -740,25 +740,25 @@
     },
     {
       "name": "山东卫视",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "山东卫视"
-    },
-    {
-      "name": "山东卫视",
       "url": "https://stream2.jlntv.cn/sptv/sd/live.m3u8",
       "group": "卫视频道",
       "tvg_id": "山东卫视"
     },
     {
       "name": "河南卫视",
-      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=df1a3ba3ba6b1a17ee5cfe391069cae3&wsTime=1797836661",
+      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=d6da70f96cbd3c854905cd6187cf995e&wsTime=1797872668",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
     },
     {
       "name": "河南卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "河南卫视"
+    },
+    {
+      "name": "河南卫视",
+      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=df1a3ba3ba6b1a17ee5cfe391069cae3&wsTime=1797836661",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
     },
@@ -771,12 +771,6 @@
     {
       "name": "河南卫视",
       "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=68e9c316e187fc038bf9fea64dca9c04&wsTime=1797811457",
-      "group": "卫视频道",
-      "tvg_id": "河南卫视"
-    },
-    {
-      "name": "河南卫视",
-      "url": "https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=985ebb910dd1e9ad9603ffd7670bd155&wsTime=1791183481",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
     },
@@ -1298,13 +1292,13 @@
     },
     {
       "name": "浙江国际",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江国际"
     },
     {
       "name": "浙江国际",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江国际"
     },
@@ -1381,8 +1375,26 @@
       "tvg_id": "上虞新闻综合"
     },
     {
+      "name": "上虞新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed",
+      "group": "地方频道",
+      "tvg_id": "上虞新闻综合"
+    },
+    {
+      "name": "萧山新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "萧山新闻综合"
+    },
+    {
       "name": "萧山新闻综合",
       "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed",
+      "group": "地方频道",
+      "tvg_id": "萧山新闻综合"
+    },
+    {
+      "name": "萧山新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl",
       "group": "地方频道",
       "tvg_id": "萧山新闻综合"
     },
@@ -1397,6 +1409,24 @@
       "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed",
       "group": "地方频道",
       "tvg_id": "诸暨新闻综合"
+    },
+    {
+      "name": "诸暨新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "诸暨新闻综合"
+    },
+    {
+      "name": "嵊州新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "嵊州新闻综合"
+    },
+    {
+      "name": "嵊州新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
+      "group": "地方频道",
+      "tvg_id": "嵊州新闻综合"
     },
     {
       "name": "东莞新闻综合",
@@ -1487,12 +1517,6 @@
       "url": "https://cdn5.163189.xyz/live/rthk32/stream.m3u8",
       "group": "港澳台频道",
       "tvg_id": "香港电台 32"
-    },
-    {
-      "name": "台湾公共电视",
-      "url": "https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8",
-      "group": "港澳台频道",
-      "tvg_id": "台湾公共电视"
     },
     {
       "name": "人间卫视",
@@ -5976,30 +6000,6 @@
       "name": "普法剧场 20261009期",
       "url": "https://vod.ffzy-bofang.com/20261010/3796_41c542df/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第62集",
-      "url": "https://play.xluuss.com/play/dyPrw0Wb/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "现在就出发第四季 第20261127期",
-      "url": "https://vod.ffzy-bofang.com/20261127/5227_b91f4f4d/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "普法剧场 20261010期",
-      "url": "https://vod.ffzy-bofang.com/20261011/3822_0e57098d/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第63集",
-      "url": "https://play.xluuss.com/play/b4xRVE0b/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     }
   ]
