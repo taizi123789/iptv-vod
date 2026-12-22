@@ -2,75 +2,55 @@
 #EXTINF:-1 tvg-id="CCTV-1" group-title="央视频道",CCTV-1
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-1" group-title="央视频道",CCTV-1
-https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/1200/index.m3u8?msisdn=d355e52e5c9419b882b6d11955f94094&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261222185032&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=39.103.155.149&SecurityKey=20261222185032&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a8a2d5eb789ebde94c6858799ce4b9e1&ddCalcu=1ae8v9aab2y4dae5ce9b9778895e8b6dce49&sv=10004&ct=android
-#EXTINF:-1 tvg-id="CCTV-1" group-title="央视频道",CCTV-1
 https://cdn5.163189.xyz/163189/cctv1
 #EXTINF:-1 tvg-id="CCTV-1" group-title="央视频道",CCTV-1
-https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/1200/index.m3u8?msisdn=58150b81e33efce2546b4cc9ba669456&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261222105032&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=39.103.155.149&SecurityKey=20261222105032&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c5b4c1424fc2850f27c0f404e13dd7be&ddCalcu=ecb5v7bad4ydca3114e2440f4cf208c5702f&sv=10004&ct=android
+https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/1200/index.m3u8?msisdn=d355e52e5c9419b882b6d11955f94094&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261222185032&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=39.103.155.149&SecurityKey=20261222185032&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a8a2d5eb789ebde94c6858799ce4b9e1&ddCalcu=1ae8v9aab2y4dae5ce9b9778895e8b6dce49&sv=10004&ct=android
 #EXTINF:-1 tvg-id="CCTV-1" group-title="央视频道",CCTV-1
-https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/1200/index.m3u8?msisdn=a1f063963b92e304e8b9fdc96dfa98e3&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261221025032&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=8.142.213.0&SecurityKey=20261221025032&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=94465689e8b5c4b7b255aa58896061b1&ddCalcu=19b4v14a66y05a6698898e58aba55c542bb7&sv=10004&ct=android
-#EXTINF:-1 tvg-id="CCTV-2" group-title="央视频道",CCTV-2
-https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8
-#EXTINF:-1 tvg-id="CCTV-2" group-title="央视频道",CCTV-2
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
+https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/1200/index.m3u8?msisdn=58150b81e33efce2546b4cc9ba669456&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261222105032&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=39.103.155.149&SecurityKey=20261222105032&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c5b4c1424fc2850f27c0f404e13dd7be&ddCalcu=ecb5v7bad4ydca3114e2440f4cf208c5702f&sv=10004&ct=android
 #EXTINF:-1 tvg-id="CCTV-2" group-title="央视频道",CCTV-2
 https://cdn5.163189.xyz/163189/cctv2
-#EXTINF:-1 tvg-id="CCTV-3" group-title="央视频道",CCTV-3
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
+#EXTINF:-1 tvg-id="CCTV-2" group-title="央视频道",CCTV-2
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-3" group-title="央视频道",CCTV-3
 https://cdn5.163189.xyz/163189/cctv3
-#EXTINF:-1 tvg-id="CCTV-4" group-title="央视频道",CCTV-4
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-4" group-title="央视频道",CCTV-4
 https://cdn5.163189.xyz/163189/cctv4
 #EXTINF:-1 tvg-id="CCTV-4" group-title="央视频道",CCTV-4
 https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV-5" group-title="央视频道",CCTV-5
-https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=05650016cd155ca6a524572c4d6d7011&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261222185034&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=8.142.213.0&SecurityKey=20261222185034&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0739f37324b8b7d0bf42dab7bf82fd64&ddCalcu=4067vd3af9w2fa83f7b372b4abd82b47fdb0&sv=10004&ct=android
-#EXTINF:-1 tvg-id="CCTV-5" group-title="央视频道",CCTV-5
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-5" group-title="央视频道",CCTV-5
+https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=05650016cd155ca6a524572c4d6d7011&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261222185034&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=8.142.213.0&SecurityKey=20261222185034&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0739f37324b8b7d0bf42dab7bf82fd64&ddCalcu=4067vd3af9w2fa83f7b372b4abd82b47fdb0&sv=10004&ct=android
+#EXTINF:-1 tvg-id="CCTV-5" group-title="央视频道",CCTV-5
 https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=719b6108d0277eef49437f0c4413eb62&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261222105036&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=8.142.213.0&SecurityKey=20261222105036&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d93cc0ea7c1308276be6c9f348d8ece1&ddCalcu=1de9vc3aecw8cad08e4a37fc91c360e8b267&sv=10004&ct=android
-#EXTINF:-1 tvg-id="CCTV-5" group-title="央视频道",CCTV-5
-https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=a5677ce3739f6f24f72bcb10d0509c17&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261221025033&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=8.142.213.0&SecurityKey=20261221025033&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0e415b67cd08914a81cafdf3aca4cf2b&ddCalcu=b02evf4ac1w45aabc6a73cfdd0f8a9c1148a&sv=10004&ct=android
-#EXTINF:-1 tvg-id="CCTV-5" group-title="央视频道",CCTV-5
-https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=96e5968e85b4e5d196f1a2789d27c0bf&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261220225033&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=39.103.155.149&SecurityKey=20261220225033&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=823918fe12f38e9469058812ce722813&ddCalcu=3812v83a29w21a78efce21128f83580e9964&sv=10004&ct=android
-#EXTINF:-1 tvg-id="CCTV-6" group-title="央视频道",CCTV-6
-https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv6hd/2000/index.m3u8?msisdn=4a833488a507c46a640377829e0a0e6a&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261222185035&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=8.142.213.0&SecurityKey=20261222185035&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d9eaabfd7d57f663a98f7bb6cb08e78b&ddCalcu=bd89v7eaeab8aa0bbfcd67bdb577ff8696a3&sv=10004&ct=android
 #EXTINF:-1 tvg-id="CCTV-6" group-title="央视频道",CCTV-6
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-6" group-title="央视频道",CCTV-6
+https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv6hd/2000/index.m3u8?msisdn=4a833488a507c46a640377829e0a0e6a&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261222185035&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=8.142.213.0&SecurityKey=20261222185035&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d9eaabfd7d57f663a98f7bb6cb08e78b&ddCalcu=bd89v7eaeab8aa0bbfcd67bdb577ff8696a3&sv=10004&ct=android
+#EXTINF:-1 tvg-id="CCTV-6" group-title="央视频道",CCTV-6
 https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv6hd/2000/index.m3u8?msisdn=5a07886296a3c9f5ba9c23df8ea6ec16&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261222105037&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=8.142.213.0&SecurityKey=20261222105037&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8134d69ed6756e046cf56a900b2f335d&ddCalcu=d851v33a34bfda26b90e0d96a76556fec064&sv=10004&ct=android
-#EXTINF:-1 tvg-id="CCTV-6" group-title="央视频道",CCTV-6
-https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv6hd/2000/index.m3u8?msisdn=86570a9f544d59da729075c5c785513c&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261221025036&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=8.142.213.0&SecurityKey=20261221025036&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7312bbcf475dd9d7ca0655978a4272ca&ddCalcu=a7c3v21a72b2ba4bac8f7497555d6d09adc7&sv=10004&ct=android
-#EXTINF:-1 tvg-id="CCTV-6" group-title="央视频道",CCTV-6
-https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv6hd/2000/index.m3u8?msisdn=cb0a7760b9d2c73d65f7b8aea1ad1f46&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261220225036&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=8.142.213.0&SecurityKey=20261220225036&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e81e074aa38d6a274713a12ad1f2b90f&ddCalcu=fe08v91abeb20af714daaa2318ad361a7247&sv=10004&ct=android
 #EXTINF:-1 tvg-id="CCTV-7" group-title="央视频道",CCTV-7
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-8" group-title="央视频道",CCTV-8
-https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv8hd/2000/index.m3u8?msisdn=1dc50be3092d64b8c87a5fc02546df75&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261222185036&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=39.103.155.149&SecurityKey=20261222185036&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=831ac7511b11215b0355b965898a826a&ddCalcu=a863v21a8abaca879581516b91b15251350b&sv=10004&ct=android
-#EXTINF:-1 tvg-id="CCTV-8" group-title="央视频道",CCTV-8
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
+#EXTINF:-1 tvg-id="CCTV-8" group-title="央视频道",CCTV-8
+https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv8hd/2000/index.m3u8?msisdn=1dc50be3092d64b8c87a5fc02546df75&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261222185036&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=39.103.155.149&SecurityKey=20261222185036&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=831ac7511b11215b0355b965898a826a&ddCalcu=a863v21a8abaca879581516b91b15251350b&sv=10004&ct=android
 #EXTINF:-1 tvg-id="CCTV-8" group-title="央视频道",CCTV-8
 https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv8hd/2000/index.m3u8?msisdn=08196751dbcbc0395ab3838ed153a27e&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261222105036&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=39.103.155.149&SecurityKey=20261222105036&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1a4206b545851f71d6bc78d6b066114d&ddCalcu=d14av14a12b60a660bb564d58875c1bf67d1&sv=10004&ct=android
 #EXTINF:-1 tvg-id="CCTV-8" group-title="央视频道",CCTV-8
 https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcctv8_1_hd.m3u8
-#EXTINF:-1 tvg-id="CCTV-8" group-title="央视频道",CCTV-8
-https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv8hd/2000/index.m3u8?msisdn=5a79e6eeae626e2aaa55124927e9975c&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261221025035&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=39.103.155.149&SecurityKey=20261221025035&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=39e86138d99c02ffd411c8aef604d38a&ddCalcu=a389v3ead8b46a0163f8eda989cc10124fdf&sv=10004&ct=android
 #EXTINF:-1 tvg-id="CCTV-9" group-title="央视频道",CCTV-9
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
+https://play.kankanlive.com/live/1698423397390920.m3u8
 #EXTINF:-1 tvg-id="CCTV-9" group-title="央视频道",CCTV-9
 https://cdn5.163189.xyz/163189/cctv9
+#EXTINF:-1 tvg-id="CCTV-9" group-title="央视频道",CCTV-9
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-10" group-title="央视频道",CCTV-10
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-10" group-title="央视频道",CCTV-10
 https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv10hd/2000/index.m3u8?msisdn=f72fae95e02b8d0c2cc37f54b0c1cd6a&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261222185036&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=39.103.155.149&SecurityKey=20261222185036&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=79b7666f7d3b245d9ae07d3eb96d6d9e&ddCalcu=e799vdba67yd6a6696bfe73dd37b02e4a59d&sv=10004&ct=android
 #EXTINF:-1 tvg-id="CCTV-10" group-title="央视频道",CCTV-10
 https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv10hd/2000/index.m3u8?msisdn=b06b999e4d5dc2ae085471a6993a4dfb&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261222105039&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=39.103.155.149&SecurityKey=20261222105039&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9f863c1c454bda30b5959aac10978e1e&ddCalcu=e91fve8a86y73a9c011cc4a5a49b5d9a53b0&sv=10004&ct=android
-#EXTINF:-1 tvg-id="CCTV-10" group-title="央视频道",CCTV-10
-https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv10hd/2000/index.m3u8?msisdn=5623da32f11829a454010e279c99c6ec&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261221025038&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=8.142.213.0&SecurityKey=20261221025038&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=da37f94631a090bc0c09f12c410d3d16&ddCalcu=6d1avd3a37ydfa091446c3211af09900cb0c&sv=10004&ct=android
-#EXTINF:-1 tvg-id="CCTV-10" group-title="央视频道",CCTV-10
-https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv10hd/2000/index.m3u8?msisdn=a4d8439327ec39d5f1fbc070f3c36693&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261220225037&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=39.103.155.149&SecurityKey=20261220225037&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=787d81cc2c3b695a6e8cce2714e06dc7&ddCalcu=77c8vd7a6dy08ae14c1c722ce3cbc689e56a&sv=10004&ct=android
 #EXTINF:-1 tvg-id="CCTV-11" group-title="央视频道",CCTV-11
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-12" group-title="央视频道",CCTV-12
@@ -82,33 +62,31 @@ https://event.pull.hebtv.com/jishi/cp1.m3u8
 #EXTINF:-1 tvg-id="CCTV-13" group-title="央视频道",CCTV-13
 https://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
 #EXTINF:-1 tvg-id="CCTV-13" group-title="央视频道",CCTV-13
+https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-13" group-title="央视频道",CCTV-13
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-13" group-title="央视频道",CCTV-13
 https://10.fast.hidns.vip/163189/cctv13/
 #EXTINF:-1 tvg-id="CCTV-14" group-title="央视频道",CCTV-14
 https://event.pull.hebtv.com/jishi/cp2.m3u8
 #EXTINF:-1 tvg-id="CCTV-14" group-title="央视频道",CCTV-14
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
-#EXTINF:-1 tvg-id="CCTV-14" group-title="央视频道",CCTV-14
 https://cdn5.163189.xyz/163189/cctv14
-#EXTINF:-1 tvg-id="CCTV-15" group-title="央视频道",CCTV-15
-https://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv15hd/51/index.m3u8?msisdn=b96550a392ca4ec3b17f9404f74511df&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261222185039&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=8.142.213.0&SecurityKey=20261222185039&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c622586f548b768c262eaf8f149f9c59&ddCalcu=9c56vc2a92af5a98461ff584f8abe726682c&sv=10004&ct=android
+#EXTINF:-1 tvg-id="CCTV-14" group-title="央视频道",CCTV-14
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-15" group-title="央视频道",CCTV-15
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-15" group-title="央视频道",CCTV-15
+https://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv15hd/51/index.m3u8?msisdn=b96550a392ca4ec3b17f9404f74511df&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261222185039&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=8.142.213.0&SecurityKey=20261222185039&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c622586f548b768c262eaf8f149f9c59&ddCalcu=9c56vc2a92af5a98461ff584f8abe726682c&sv=10004&ct=android
+#EXTINF:-1 tvg-id="CCTV-15" group-title="央视频道",CCTV-15
 https://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv15hd/51/index.m3u8?msisdn=9dae9561f18c30007a6f5769d5b182ee&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261222105041&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=39.103.155.149&SecurityKey=20261222105041&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9b180b5cf643b33a59acde6e421bf641&ddCalcu=194bv61af8ab0a1b254cef66e4d3cba3935a&sv=10004&ct=android
-#EXTINF:-1 tvg-id="CCTV-15" group-title="央视频道",CCTV-15
-https://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv15hd/51/index.m3u8?msisdn=8b05fa3cf18f35c622bbd0d8811c6c02&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261221025039&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=39.103.155.149&SecurityKey=20261221025039&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1157e1a71268f376bc9f5cde482c2b89&ddCalcu=9181vb5a27acea218a47e1d2c658ff93c7b6&sv=10004&ct=android
-#EXTINF:-1 tvg-id="CCTV-15" group-title="央视频道",CCTV-15
-https://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv15hd/51/index.m3u8?msisdn=657d1bb209886701cee02b6e3bbf1ce7&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261220225039&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=39.103.155.149&SecurityKey=20261220225039&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5f4d978c059276f40727a1dec4041051&ddCalcu=155fv04a1da49a0748cce0d519a277267f04&sv=10004&ct=android
+#EXTINF:-1 tvg-id="CCTV-16" group-title="央视频道",CCTV-16
+https://epg.pw/stream/c1beb2abcba5aef09c2f58efc3ca84b76de2c7b9cf60762b0d79772d9e70d454.m3u8
 #EXTINF:-1 tvg-id="CCTV-16" group-title="央视频道",CCTV-16
 https://cdn5.163189.xyz/163189/cctv16
 #EXTINF:-1 tvg-id="CCTV-17" group-title="央视频道",CCTV-17
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-17" group-title="央视频道",CCTV-17
 https://cdn5.163189.xyz/163189/cctv17
-#EXTINF:-1 tvg-id="CCTV-5+" group-title="央视频道",CCTV-5+
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8
 #EXTINF:-1 tvg-id="CGTN" group-title="央视频道",CGTN
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="CGTN" group-title="央视频道",CGTN
@@ -139,16 +117,10 @@ https://0472.org/hls/cgtna.m3u8
 https://gslbmgsplive.miguvideo.com/migu/kailu/bjws/51/20251127/index.m3u8?msisdn=3a3df9585e89dbbb2a469a859bf82300&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261222185051&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=8.142.213.0&SecurityKey=20261222185051&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=05cce4afc99afd6976f274cb14deda8e&ddCalcu=e085vacadcweead44a1fbcc9497a2ffd6679&sv=10004&ct=android
 #EXTINF:-1 tvg-id="北京卫视" group-title="卫视频道",北京卫视
 https://gslbmgsplive.miguvideo.com/migu/kailu/bjws/51/20251127/index.m3u8?msisdn=da627666f18eced502e789725e3dcce9&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261222105059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=39.103.155.149&SecurityKey=20261222105059&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=26184dfcd7f5ae46eb5dc935345432ae&ddCalcu=e2a6v21a38w44a5d4f3c5d379fc5da5eb4e6&sv=10004&ct=android
-#EXTINF:-1 tvg-id="北京卫视" group-title="卫视频道",北京卫视
-https://gslbmgsplive.miguvideo.com/migu/kailu/bjws/51/20251127/index.m3u8?msisdn=801a69b933387ab2e72bf9c238d53812&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261221025048&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=39.103.155.149&SecurityKey=20261221025048&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1ff20e4cfac4b9a201a3409152fae349&ddCalcu=914fv3fae2wa0afe245c1f9a0c443ba91a02&sv=10004&ct=android
-#EXTINF:-1 tvg-id="北京卫视" group-title="卫视频道",北京卫视
-https://gslbmgsplive.miguvideo.com/migu/kailu/bjws/51/20251127/index.m3u8?msisdn=ee23936043a5d0d7c21e69cde4f61e28&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261220225051&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=39.103.155.149&SecurityKey=20261220225051&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=010e55d137208721bd3ed7abba0dc7f9&ddCalcu=90f1v70acewd5a05adb1b3a772d0e837d2b1&sv=10004&ct=android
-#EXTINF:-1 tvg-id="天津卫视" group-title="卫视频道",天津卫视
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8
 #EXTINF:-1 tvg-id="天津卫视" group-title="卫视频道",天津卫视
 https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8
-#EXTINF:-1 tvg-id="河北卫视" group-title="卫视频道",河北卫视
-https://gslbmgsplive.miguvideo.com/migu/kailu/hbws/51/20251225/index.m3u8?msisdn=f7691ddcb5b732eee7c08635775d3360&mdspid=&spid=600725&netType=0&sid=5910022316&pid=2028597139&timestamp=20261222185053&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=962042070&ParentNodeID=-99&assertID=5910022316&client_ip=8.142.213.0&SecurityKey=20261222185053&promotionId=&mvid=5900006782&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=562f58fbd6325cf97bc988f8f53f5772&ddCalcu=2576v72a5fcf5a385ffb8df6838295ccbf79&sv=10004&ct=android
+#EXTINF:-1 tvg-id="天津卫视" group-title="卫视频道",天津卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8
 #EXTINF:-1 tvg-id="河北卫视" group-title="卫视频道",河北卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
 #EXTINF:-1 tvg-id="河北卫视" group-title="卫视频道",河北卫视
@@ -157,6 +129,8 @@ https://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&Ch
 https://event.pull.hebtv.com/live/live101.m3u8
 #EXTINF:-1 tvg-id="河北卫视" group-title="卫视频道",河北卫视
 https://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
+#EXTINF:-1 tvg-id="河北卫视" group-title="卫视频道",河北卫视
+https://gslbmgsplive.miguvideo.com/migu/kailu/hbws/51/20251225/index.m3u8?msisdn=f7691ddcb5b732eee7c08635775d3360&mdspid=&spid=600725&netType=0&sid=5910022316&pid=2028597139&timestamp=20261222185053&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=962042070&ParentNodeID=-99&assertID=5910022316&client_ip=8.142.213.0&SecurityKey=20261222185053&promotionId=&mvid=5900006782&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=562f58fbd6325cf97bc988f8f53f5772&ddCalcu=2576v72a5fcf5a385ffb8df6838295ccbf79&sv=10004&ct=android
 #EXTINF:-1 tvg-id="山西卫视" group-title="卫视频道",山西卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
 #EXTINF:-1 tvg-id="山西卫视" group-title="卫视频道",山西卫视
@@ -166,17 +140,11 @@ https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8
 #EXTINF:-1 tvg-id="内蒙古卫视" group-title="卫视频道",内蒙古卫视
 https://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 #EXTINF:-1 tvg-id="辽宁卫视" group-title="卫视频道",辽宁卫视
-https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/liaoningwshd/2000/index.m3u8?msisdn=3a3df9585e89dbbb2a469a859bf82300&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261222185050&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=8.142.213.0&SecurityKey=20261222185050&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3b59486aa4bee374b6f9d457930b33e4&ddCalcu=43ebv35a39xb4a08369a7a544bde9ef367b4&sv=10004&ct=android
-#EXTINF:-1 tvg-id="辽宁卫视" group-title="卫视频道",辽宁卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
 #EXTINF:-1 tvg-id="辽宁卫视" group-title="卫视频道",辽宁卫视
+https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/liaoningwshd/2000/index.m3u8?msisdn=3a3df9585e89dbbb2a469a859bf82300&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261222185050&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=8.142.213.0&SecurityKey=20261222185050&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3b59486aa4bee374b6f9d457930b33e4&ddCalcu=43ebv35a39xb4a08369a7a544bde9ef367b4&sv=10004&ct=android
+#EXTINF:-1 tvg-id="辽宁卫视" group-title="卫视频道",辽宁卫视
 https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/liaoningwshd/2000/index.m3u8?msisdn=a3c20650335ced6415ec02ada2a11661&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261222105057&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=8.142.213.0&SecurityKey=20261222105057&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e908360eb5a98bc57d320cc00680e962&ddCalcu=2e69v90ae8x03a86600e0bc5ca09283bdc75&sv=10004&ct=android
-#EXTINF:-1 tvg-id="辽宁卫视" group-title="卫视频道",辽宁卫视
-https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/liaoningwshd/2000/index.m3u8?msisdn=9ee47cf1ef4e01bc4bbccd5a9741cc5a&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261221025048&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=8.142.213.0&SecurityKey=20261221025048&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b6d3d5303aec4247840cd5f8e59afb72&ddCalcu=2b76vbdaf3xada9553e083fa5edcc4024487&sv=10004&ct=android
-#EXTINF:-1 tvg-id="辽宁卫视" group-title="卫视频道",辽宁卫视
-https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/liaoningwshd/2000/index.m3u8?msisdn=c688ec0d7a0654d3239966a8f0e70bf6&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261220225052&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=8.142.213.0&SecurityKey=20261220225052&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=62f50354cf2f60aa38dc34dbad303faf&ddCalcu=f6a2vffa35x00a33d5a4bcdf423fc6d08a3a&sv=10004&ct=android
-#EXTINF:-1 tvg-id="吉林卫视" group-title="卫视频道",吉林卫视
-https://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=1a1f3db82da528415de3f8ca2fa32d0b&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261222185056&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=8.142.213.0&SecurityKey=20261222185056&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f32ee398f06d280b8d18a69045126d8d&ddCalcu=df83vd2a6ez2ea1359480f9066ad8218d08b&sv=10004&ct=android
 #EXTINF:-1 tvg-id="吉林卫视" group-title="卫视频道",吉林卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
 #EXTINF:-1 tvg-id="吉林卫视" group-title="卫视频道",吉林卫视
@@ -184,9 +152,9 @@ https://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&Ch
 #EXTINF:-1 tvg-id="吉林卫视" group-title="卫视频道",吉林卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708844.m3u8
 #EXTINF:-1 tvg-id="吉林卫视" group-title="卫视频道",吉林卫视
+https://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=1a1f3db82da528415de3f8ca2fa32d0b&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261222185056&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=8.142.213.0&SecurityKey=20261222185056&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f32ee398f06d280b8d18a69045126d8d&ddCalcu=df83vd2a6ez2ea1359480f9066ad8218d08b&sv=10004&ct=android
+#EXTINF:-1 tvg-id="吉林卫视" group-title="卫视频道",吉林卫视
 https://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=2267d0da27d6777448139adeab98ac5e&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261222105102&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=39.103.155.149&SecurityKey=20261222105102&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c7459a982aa27e668332c7f531c08c6a&ddCalcu=ac67vc4a85z09aca193852fa7ac2273e3686&sv=10004&ct=android
-#EXTINF:-1 tvg-id="黑龙江卫视" group-title="卫视频道",黑龙江卫视
-https://gslbmgsplive.miguvideo.com/migu/kailu/nxjj/51/20251225/index.m3u8?msisdn=b00aaf96ae546fce34acfe37efb0efd0&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20261222185100&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=8.142.213.0&SecurityKey=20261222185100&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=90c5f7db0175269842cd8eb55b285d34&ddCalcu=4930vdca55l8fa27bd5b50b1e785d2c62948&sv=10004&ct=android
 #EXTINF:-1 tvg-id="黑龙江卫视" group-title="卫视频道",黑龙江卫视
 https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视" group-title="卫视频道",黑龙江卫视
@@ -194,33 +162,31 @@ https://epg.pw/stream/c6c1262d0b35e59eac22bf513395f00f8b60cc5eab41f598412cdf8269
 #EXTINF:-1 tvg-id="黑龙江卫视" group-title="卫视频道",黑龙江卫视
 https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/chunks.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视" group-title="卫视频道",黑龙江卫视
+https://gslbmgsplive.miguvideo.com/migu/kailu/nxjj/51/20251225/index.m3u8?msisdn=b00aaf96ae546fce34acfe37efb0efd0&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20261222185100&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=8.142.213.0&SecurityKey=20261222185100&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=90c5f7db0175269842cd8eb55b285d34&ddCalcu=4930vdca55l8fa27bd5b50b1e785d2c62948&sv=10004&ct=android
+#EXTINF:-1 tvg-id="黑龙江卫视" group-title="卫视频道",黑龙江卫视
 https://gslbmgsplive.miguvideo.com/migu/kailu/nxjj/51/20251225/index.m3u8?msisdn=223b881e8fa291cc2476b8e23835be06&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20261222105109&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=8.142.213.0&SecurityKey=20261222105109&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=57b932b0cab1047cc53d473a80a9e49b&ddCalcu=b597v4bae9l93aa20b80ac3a7b41d03457cc&sv=10004&ct=android
-#EXTINF:-1 tvg-id="东方卫视" group-title="卫视频道",东方卫视
-https://gslbmgsplive.miguvideo.com/wd_r4/dfl/dongfangwshd/1200/index.m3u8?msisdn=f53181fe88952eeac5e7b3f474d0cea5&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261222185050&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=8.142.213.0&SecurityKey=20261222185050&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0082ed62e4d1aba9e0ba905d208144f7&ddCalcu=70f0v48a42w1ea8d0622de540d91aabb0ae9&sv=10004&ct=android
-#EXTINF:-1 tvg-id="东方卫视" group-title="卫视频道",东方卫视
-https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 #EXTINF:-1 tvg-id="东方卫视" group-title="卫视频道",东方卫视
 https://bp-resource-dfl.bestv.cn/155/3/video.m3u8
 #EXTINF:-1 tvg-id="东方卫视" group-title="卫视频道",东方卫视
-https://gslbmgsplive.miguvideo.com/wd_r4/dfl/dongfangwshd/1200/index.m3u8?msisdn=1d1337e5aa6583a96bac17e6e46963a5&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261222105057&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=8.142.213.0&SecurityKey=20261222105057&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a5e097f6377daa8948abf13ff0f8632d&ddCalcu=da25v3ea60w89af70ff6f33717fdbaaa8849&sv=10004&ct=android
+https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 #EXTINF:-1 tvg-id="东方卫视" group-title="卫视频道",东方卫视
-https://gslbmgsplive.miguvideo.com/wd_r4/dfl/dongfangwshd/1200/index.m3u8?msisdn=fa1f9711d94f92fd7b60dbd1d231ace4&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261221025048&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=39.103.155.149&SecurityKey=20261221025048&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e0356959625fcfa6c1724c7881a588b9&ddCalcu=9eb0v83a85w56aa915898672c54f2c7f1ac6&sv=10004&ct=android
-#EXTINF:-1 tvg-id="江苏卫视" group-title="卫视频道",江苏卫视
-https://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=d321a67cfe7700f3953e0c1e007d8fd6&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261222185049&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=39.103.155.149&SecurityKey=20261222185049&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=179adefd57d597f30d0df63dcfcf9966&ddCalcu=6167v99a9abfdaceffcdd5376df5d907df03&sv=10004&ct=android
+https://gslbmgsplive.miguvideo.com/wd_r4/dfl/dongfangwshd/1200/index.m3u8?msisdn=f53181fe88952eeac5e7b3f474d0cea5&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261222185050&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=8.142.213.0&SecurityKey=20261222185050&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0082ed62e4d1aba9e0ba905d208144f7&ddCalcu=70f0v48a42w1ea8d0622de540d91aabb0ae9&sv=10004&ct=android
+#EXTINF:-1 tvg-id="东方卫视" group-title="卫视频道",东方卫视
+https://gslbmgsplive.miguvideo.com/wd_r4/dfl/dongfangwshd/1200/index.m3u8?msisdn=1d1337e5aa6583a96bac17e6e46963a5&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261222105057&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=8.142.213.0&SecurityKey=20261222105057&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a5e097f6377daa8948abf13ff0f8632d&ddCalcu=da25v3ea60w89af70ff6f33717fdbaaa8849&sv=10004&ct=android
 #EXTINF:-1 tvg-id="江苏卫视" group-title="卫视频道",江苏卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
 #EXTINF:-1 tvg-id="江苏卫视" group-title="卫视频道",江苏卫视
 https://stream2.jlntv.cn/sytv/sd/live.m3u8
 #EXTINF:-1 tvg-id="江苏卫视" group-title="卫视频道",江苏卫视
-https://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=1d1337e5aa6583a96bac17e6e46963a5&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261222105059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=39.103.155.149&SecurityKey=20261222105059&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a204d3d85f03ba1dc0f03d5d0d914117&ddCalcu=7a12v10a44b1da93dd08d55fd0330bfa01cd&sv=10004&ct=android
+https://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=d321a67cfe7700f3953e0c1e007d8fd6&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261222185049&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=39.103.155.149&SecurityKey=20261222185049&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=179adefd57d597f30d0df63dcfcf9966&ddCalcu=6167v99a9abfdaceffcdd5376df5d907df03&sv=10004&ct=android
 #EXTINF:-1 tvg-id="江苏卫视" group-title="卫视频道",江苏卫视
-https://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=fa1f9711d94f92fd7b60dbd1d231ace4&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261221025048&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=8.142.213.0&SecurityKey=20261221025048&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e4793788053069ed85d8f12fb9522587&ddCalcu=7e84v57a29b23a5798b8f02513f086d95e8d&sv=10004&ct=android
-#EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
-https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+https://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=1d1337e5aa6583a96bac17e6e46963a5&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261222105059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=39.103.155.149&SecurityKey=20261222105059&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a204d3d85f03ba1dc0f03d5d0d914117&ddCalcu=7a12v10a44b1da93dd08d55fd0330bfa01cd&sv=10004&ct=android
 #EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
 https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
 https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
+#EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
+https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
 https://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
@@ -230,15 +196,11 @@ https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8
 #EXTINF:-1 tvg-id="安徽卫视" group-title="卫视频道",安徽卫视
 https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
 #EXTINF:-1 tvg-id="江西卫视" group-title="卫视频道",江西卫视
-https://gslbmgsplive.miguvideo.com/migu/kailu/jxwshd/51/20190820/index.m3u8?msisdn=582dff3b8474a2f283330add508b6fbc&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261222185053&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=8.142.213.0&SecurityKey=20261222185053&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=db74b7c034e8e9e2905a289b5cc644d6&ddCalcu=6ddbv47a44y6bac7cc50b3948e28ae590e92&sv=10004&ct=android
-#EXTINF:-1 tvg-id="江西卫视" group-title="卫视频道",江西卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
 #EXTINF:-1 tvg-id="江西卫视" group-title="卫视频道",江西卫视
+https://gslbmgsplive.miguvideo.com/migu/kailu/jxwshd/51/20190820/index.m3u8?msisdn=582dff3b8474a2f283330add508b6fbc&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261222185053&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=8.142.213.0&SecurityKey=20261222185053&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=db74b7c034e8e9e2905a289b5cc644d6&ddCalcu=6ddbv47a44y6bac7cc50b3948e28ae590e92&sv=10004&ct=android
+#EXTINF:-1 tvg-id="江西卫视" group-title="卫视频道",江西卫视
 https://gslbmgsplive.miguvideo.com/migu/kailu/jxwshd/51/20190820/index.m3u8?msisdn=74652473b61dc69575a72c73ea3d10fd&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261222105100&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=39.103.155.149&SecurityKey=20261222105100&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a7ed92c27a09a218a16468e4cbd406a5&ddCalcu=5aa7v6ea0dy49ad2bcc247ea80694a6211a8&sv=10004&ct=android
-#EXTINF:-1 tvg-id="江西卫视" group-title="卫视频道",江西卫视
-https://gslbmgsplive.miguvideo.com/migu/kailu/jxwshd/51/20190820/index.m3u8?msisdn=aedc716747b33b256a0940a30a27799b&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261221025050&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=8.142.213.0&SecurityKey=20261221025050&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ec596c3d10f1545e6dfeabf04ff07e1d&ddCalcu=de1cve5a79y06afcf34d01f0bfa1e5f4d56e&sv=10004&ct=android
-#EXTINF:-1 tvg-id="江西卫视" group-title="卫视频道",江西卫视
-https://gslbmgsplive.miguvideo.com/migu/kailu/jxwshd/51/20190820/index.m3u8?msisdn=85e48921b891a844c0dad7284706ea70&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261220225053&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=39.103.155.149&SecurityKey=20261220225053&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c21487bbb38e2d7e0ba4ef24a4272d82&ddCalcu=2c82vd1a24y78a274bab4b23f8ee42adb70e&sv=10004&ct=android
 #EXTINF:-1 tvg-id="山东卫视" group-title="卫视频道",山东卫视
 https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
 #EXTINF:-1 tvg-id="山东卫视" group-title="卫视频道",山东卫视
@@ -246,23 +208,19 @@ https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u
 #EXTINF:-1 tvg-id="山东卫视" group-title="卫视频道",山东卫视
 https://stream2.jlntv.cn/sptv/sd/live.m3u8
 #EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
+https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=5d7c65676730107a04843f1f5f16e5ad&wsTime=1797991399
+#EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
+#EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
 https://gslbmgsplive.miguvideo.com/wd-henanwssd-600/index.m3u8?msisdn=e389dd0078d968c0bc69f6a94d4f0e4c&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261222185053&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=39.103.155.149&SecurityKey=20261222185053&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=67a6a76c5fe7be4702983f53e6119d01&ddCalcu=1607vdaa96a1aa1766ec355ffe378b9e2407&sv=10004&ct=android
 #EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
 https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=4d04b20ceffda712d7df2eb55684310d&wsTime=1797959003
 #EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
-#EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
 https://gslbmgsplive.miguvideo.com/wd-henanwssd-600/index.m3u8?msisdn=4850c00bf6f28dd4a4c2167306b42911&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261222105102&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=8.142.213.0&SecurityKey=20261222105102&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=10a5cca46604e64e1a7c04cb03472ea7&ddCalcu=71a0veaa25a7ca4c3a04b6c64004ce76a41e&sv=10004&ct=android
-#EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道",河南卫视
-https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=dcb664401ec5b33295f1649ed9df89b4&wsTime=1797930209
 #EXTINF:-1 tvg-id="湖北卫视" group-title="卫视频道",湖北卫视
 https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/hubeiwshd/2000/index.m3u8?msisdn=090dd2ec98efec3150864f80eed062f3&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261222185055&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=8.142.213.0&SecurityKey=20261222185055&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2987afda35985451235f1551f3134a8c&ddCalcu=c289va8a47y3aa1f3dfa13555918f5543521&sv=10004&ct=android
 #EXTINF:-1 tvg-id="湖北卫视" group-title="卫视频道",湖北卫视
 https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/hubeiwshd/2000/index.m3u8?msisdn=ba41edeaf0414693f0f535b369cfd1c5&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261222105102&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=39.103.155.149&SecurityKey=20261222105102&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=110fb0a315c4e484566821a4281ab104&ddCalcu=4101v10abfyaba108a2341a51c248e646854&sv=10004&ct=android
-#EXTINF:-1 tvg-id="湖北卫视" group-title="卫视频道",湖北卫视
-https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/hubeiwshd/2000/index.m3u8?msisdn=8f41a1dc460a699da4271657a2e280d3&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261221025052&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=8.142.213.0&SecurityKey=20261221025052&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=56049911f4e993f6b9082c22a3e82ae8&ddCalcu=85e6va0a24y89ae931a12f24ce2989039fb6&sv=10004&ct=android
-#EXTINF:-1 tvg-id="湖北卫视" group-title="卫视频道",湖北卫视
-https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/hubeiwshd/2000/index.m3u8?msisdn=26823b6b62dc3430198908847da20b7c&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261220225055&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=39.103.155.149&SecurityKey=20261220225055&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=62096b46b3e722994040a28db5d26ffa&ddCalcu=a6f2vf0a69y26adb54b6db832ea702420949&sv=10004&ct=android
 #EXTINF:-1 tvg-id="湖南卫视" group-title="卫视频道",湖南卫视
 https://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-id="湖南卫视" group-title="卫视频道",湖南卫视
@@ -270,21 +228,17 @@ https://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02
 #EXTINF:-1 tvg-id="湖南卫视" group-title="卫视频道",湖南卫视
 https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
 #EXTINF:-1 tvg-id="广东卫视" group-title="卫视频道",广东卫视
-https://gslbmgsplive.miguvideo.com/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=05433e854300715e243dc1344cb63ec6&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261222185049&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=39.103.155.149&SecurityKey=20261222185049&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8a6897a1aca7124b35f31350e096fa10&ddCalcu=081ava6af8a69a970ae10a5c3a1731f2543b&sv=10004&ct=android
-#EXTINF:-1 tvg-id="广东卫视" group-title="卫视频道",广东卫视
 https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
 #EXTINF:-1 tvg-id="广东卫视" group-title="卫视频道",广东卫视
-https://gslbmgsplive.miguvideo.com/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=ce515b148e99d2b0c970c73fc632c836&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261222105059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=39.103.155.149&SecurityKey=20261222105059&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=eb9c4e68677409d4e9c705ea0454d34b&ddCalcu=be4bv39adca44a5e4608a6e7570470c99de4&sv=10004&ct=android
+https://gslbmgsplive.miguvideo.com/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=05433e854300715e243dc1344cb63ec6&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261222185049&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=39.103.155.149&SecurityKey=20261222185049&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8a6897a1aca7124b35f31350e096fa10&ddCalcu=081ava6af8a69a970ae10a5c3a1731f2543b&sv=10004&ct=android
 #EXTINF:-1 tvg-id="广东卫视" group-title="卫视频道",广东卫视
-https://gslbmgsplive.miguvideo.com/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=e0b78a1c2ed34ca79000af82e57d852c&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261221025048&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=39.103.155.149&SecurityKey=20261221025048&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=19a386577403b8f5b93feb96b9104986&ddCalcu=6189v9aa43a08a1695b76794b0e3fb389fb5&sv=10004&ct=android
+https://gslbmgsplive.miguvideo.com/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=ce515b148e99d2b0c970c73fc632c836&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261222105059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=39.103.155.149&SecurityKey=20261222105059&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=eb9c4e68677409d4e9c705ea0454d34b&ddCalcu=be4bv39adca44a5e4608a6e7570470c99de4&sv=10004&ct=android
 #EXTINF:-1 tvg-id="大湾区卫视" group-title="卫视频道",大湾区卫视
 https://gslbmgsplive.miguvideo.com/wd_r3/2018/nfmedia/nfws/1000/index.m3u8?msisdn=23a29ee7a0aa9e7336f562597d6b36c8&mdspid=&spid=699054&netType=0&sid=2200322852&pid=2028597139&timestamp=20261222185053&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608917627&ParentNodeID=-99&assertID=2200322852&client_ip=39.103.155.149&SecurityKey=20261222185053&promotionId=&mvid=2200322852&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a0661d3cc7ef92e7da6913f9f5b0d902&ddCalcu=2a00v96ad6w01abd53fc9cf73e1f9962aed7&sv=10004&ct=android
 #EXTINF:-1 tvg-id="大湾区卫视" group-title="卫视频道",大湾区卫视
 https://gslbmgsplive.miguvideo.com/wd_r3/2018/nfmedia/nfws/1000/index.m3u8?msisdn=855e30e5eaf6c1472ab9a2d43358c143&mdspid=&spid=699054&netType=0&sid=2200322852&pid=2028597139&timestamp=20261222105103&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608917627&ParentNodeID=-99&assertID=2200322852&client_ip=8.142.213.0&SecurityKey=20261222105103&promotionId=&mvid=2200322852&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=df379d93d29c4f835f95c6cca9e8fd89&ddCalcu=9d8fvd3af7w89aed99a3cdc269cc549ff853&sv=10004&ct=android
-#EXTINF:-1 tvg-id="大湾区卫视" group-title="卫视频道",大湾区卫视
-https://gslbmgsplive.miguvideo.com/wd_r3/2018/nfmedia/nfws/1000/index.m3u8?msisdn=8ccb88d80684bf2ca48ee5f80ea89432&mdspid=&spid=699054&netType=0&sid=2200322852&pid=2028597139&timestamp=20261221025050&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608917627&ParentNodeID=-99&assertID=2200322852&client_ip=39.103.155.149&SecurityKey=20261221025050&promotionId=&mvid=2200322852&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a17aa8725fdc3afa2ddd51397489ade0&ddCalcu=0ae1vd7aaaw9aa884772953f1d5cd3dadf2a&sv=10004&ct=android
-#EXTINF:-1 tvg-id="大湾区卫视" group-title="卫视频道",大湾区卫视
-https://gslbmgsplive.miguvideo.com/wd_r3/2018/nfmedia/nfws/1000/index.m3u8?msisdn=9b3dcad2d9255647c278a689873bd08e&mdspid=&spid=699054&netType=0&sid=2200322852&pid=2028597139&timestamp=20261220225055&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608917627&ParentNodeID=-99&assertID=2200322852&client_ip=8.142.213.0&SecurityKey=20261220225055&promotionId=&mvid=2200322852&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6ceec10716a0994fcaeb5197e75d5938&ddCalcu=863cv9ea5ewdca5170e771961a50b9e9a4cf&sv=10004&ct=android
+#EXTINF:-1 tvg-id="广西卫视" group-title="卫视频道",广西卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708864.m3u8
 #EXTINF:-1 tvg-id="广西卫视" group-title="卫视频道",广西卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
 #EXTINF:-1 tvg-id="广西卫视" group-title="卫视频道",广西卫视
@@ -292,25 +246,19 @@ https://hlscdn.liangtv.cn/live/de0f97348eb84f62aa6b7d8cf0430770/dd505d87880c478f
 #EXTINF:-1 tvg-id="广西卫视" group-title="卫视频道",广西卫视
 https://hlscdn.liangtv.cn/live/0c4ef3a44b934cacb8b47121dfada66c/d7e04258157b480dae53883cc6f8123b.m3u8
 #EXTINF:-1 tvg-id="海南卫视" group-title="卫视频道",海南卫视
-https://gslbmgsplive.miguvideo.com/envivo_x/SD/lvyou/711/index.m3u8?msisdn=57a6e0ddfa48c845a547f611e1462e2d&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261222185057&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=39.103.155.149&SecurityKey=20261222185057&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8237fc41dd3a9f2f5bc00ce4de190e60&ddCalcu=0862ve3a07z9fa1ce4d14dedc30a09cfb25f&sv=10004&ct=android
-#EXTINF:-1 tvg-id="海南卫视" group-title="卫视频道",海南卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
 #EXTINF:-1 tvg-id="海南卫视" group-title="卫视频道",海南卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708822.m3u8
 #EXTINF:-1 tvg-id="海南卫视" group-title="卫视频道",海南卫视
-https://gslbmgsplive.miguvideo.com/envivo_x/SD/lvyou/711/index.m3u8?msisdn=127a950b554ea73e783241d3f8e197a7&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261222105105&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=8.142.213.0&SecurityKey=20261222105105&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=747f3cdeeb26f7b1221b3da6e90d7470&ddCalcu=0774v47a7fzd3a0c9dee6eabd236bf172b21&sv=10004&ct=android
+https://gslbmgsplive.miguvideo.com/envivo_x/SD/lvyou/711/index.m3u8?msisdn=57a6e0ddfa48c845a547f611e1462e2d&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261222185057&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=39.103.155.149&SecurityKey=20261222185057&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8237fc41dd3a9f2f5bc00ce4de190e60&ddCalcu=0862ve3a07z9fa1ce4d14dedc30a09cfb25f&sv=10004&ct=android
 #EXTINF:-1 tvg-id="海南卫视" group-title="卫视频道",海南卫视
-https://gslbmgsplive.miguvideo.com/envivo_x/SD/lvyou/711/index.m3u8?msisdn=9c4f558e42f4dcb245261e3f403cd9ed&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261221025053&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=8.142.213.0&SecurityKey=20261221025053&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2b58493e2c803833dc4febc05f10fb89&ddCalcu=928bvb5af8z04a19f35e02ccb8e0f348c3d3&sv=10004&ct=android
-#EXTINF:-1 tvg-id="重庆卫视" group-title="卫视频道",重庆卫视
-https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=3a4ad85698c5526d6b3672ccd9ca9d87&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261222185059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=8.142.213.0&SecurityKey=20261222185059&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d7c0959bd73b688bbe627693cc5fe5c1&ddCalcu=1dc7v5cae0lf9a55c9cb3d97637b2668e8bb&sv=10004&ct=android
+https://gslbmgsplive.miguvideo.com/envivo_x/SD/lvyou/711/index.m3u8?msisdn=127a950b554ea73e783241d3f8e197a7&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261222105105&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=8.142.213.0&SecurityKey=20261222105105&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=747f3cdeeb26f7b1221b3da6e90d7470&ddCalcu=0774v47a7fzd3a0c9dee6eabd236bf172b21&sv=10004&ct=android
 #EXTINF:-1 tvg-id="重庆卫视" group-title="卫视频道",重庆卫视
 https://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=chongqing&videoTVChannel=chongqing&P2PChannelID=pd://cctv_p2p_hdchongqing&tai=chongqing&VideoName=chongqing&channelID=chongqing
 #EXTINF:-1 tvg-id="重庆卫视" group-title="卫视频道",重庆卫视
+https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=3a4ad85698c5526d6b3672ccd9ca9d87&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261222185059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=8.142.213.0&SecurityKey=20261222185059&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d7c0959bd73b688bbe627693cc5fe5c1&ddCalcu=1dc7v5cae0lf9a55c9cb3d97637b2668e8bb&sv=10004&ct=android
+#EXTINF:-1 tvg-id="重庆卫视" group-title="卫视频道",重庆卫视
 https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=85f0985f9f5cf9b319870cc1f108167b&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261222105107&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=39.103.155.149&SecurityKey=20261222105107&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f45607aaa4b15ee9bde8d725b8e85928&ddCalcu=8f24v95a56l80ae78aba5a247bd185eedeb9&sv=10004&ct=android
-#EXTINF:-1 tvg-id="重庆卫视" group-title="卫视频道",重庆卫视
-https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=b6c6a28ed876992b0378fece4fd674f4&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261221025055&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=8.142.213.0&SecurityKey=20261221025055&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=292bf8c92070605e0694e79a3026932c&ddCalcu=c229v32a9bl6fa280c39a29077e04690650e&sv=10004&ct=android
-#EXTINF:-1 tvg-id="重庆卫视" group-title="卫视频道",重庆卫视
-https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=7f5880e9507939fe6edb5eae0ea0d413&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261220225100&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=8.142.213.0&SecurityKey=20261220225100&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5a0cd88914b1c6683b041487a81c42e5&ddCalcu=55eav20a4clcda1888a971844b114c06b638&sv=10004&ct=android
 #EXTINF:-1 tvg-id="四川卫视" group-title="卫视频道",四川卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
 #EXTINF:-1 tvg-id="四川卫视" group-title="卫视频道",四川卫视
@@ -329,34 +277,22 @@ https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 https://gslbmgsplive.miguvideo.com/migu/kailu/shan3xiws/51/20220809/index.m3u8?msisdn=f590918152cf5eac1e5fd04416aa1513&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261222185055&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=8.142.213.0&SecurityKey=20261222185055&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=414d085f09176e5bf5067420d6899c50&ddCalcu=0451vc4a9dk90a8865df00294177660e55fb&sv=10004&ct=android
 #EXTINF:-1 tvg-id="陕西卫视" group-title="卫视频道",陕西卫视
 https://gslbmgsplive.miguvideo.com/migu/kailu/shan3xiws/51/20220809/index.m3u8?msisdn=3c6c7cbf8bd770be731320e68f7b705b&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261222105101&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=8.142.213.0&SecurityKey=20261222105101&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6d6b1da283ac2476899185a96e412614&ddCalcu=461dv66a2bk11a4dea6298a35a8c12949786&sv=10004&ct=android
-#EXTINF:-1 tvg-id="陕西卫视" group-title="卫视频道",陕西卫视
-https://gslbmgsplive.miguvideo.com/migu/kailu/shan3xiws/51/20220809/index.m3u8?msisdn=842e8665bb20bf3c2bba71ba86fa7fcb&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261221025050&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=39.103.155.149&SecurityKey=20261221025050&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=660d76e936f97c97d49b26e33f40029f&ddCalcu=f696v20a0dk07a46fe3933e66f29b79c49d7&sv=10004&ct=android
-#EXTINF:-1 tvg-id="陕西卫视" group-title="卫视频道",陕西卫视
-https://gslbmgsplive.miguvideo.com/migu/kailu/shan3xiws/51/20220809/index.m3u8?msisdn=1773548b3d9536249d20f5451af47ee3&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261220225055&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=8.142.213.0&SecurityKey=20261220225055&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3f399058491c5afd55ca348058ff9341&ddCalcu=134fv33a99kf9af085580489413ca5ca5f5d&sv=10004&ct=android
 #EXTINF:-1 tvg-id="甘肃卫视" group-title="卫视频道",甘肃卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8
 #EXTINF:-1 tvg-id="甘肃卫视" group-title="卫视频道",甘肃卫视
 https://live.gstv.com.cn/live/oxfhvoy.m3u8
 #EXTINF:-1 tvg-id="青海卫视" group-title="卫视频道",青海卫视
-https://gslbmgsplive.miguvideo.com/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=14eb354739be423f14f5b7f3b6d77f15&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261222185056&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=8.142.213.0&SecurityKey=20261222185056&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e196b932ffa530b1996e9095afd91072&ddCalcu=2e71v09a16z9bad9f3a25f9f0a95e3609b91&sv=10004&ct=android
-#EXTINF:-1 tvg-id="青海卫视" group-title="卫视频道",青海卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8
 #EXTINF:-1 tvg-id="青海卫视" group-title="卫视频道",青海卫视
+https://gslbmgsplive.miguvideo.com/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=14eb354739be423f14f5b7f3b6d77f15&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261222185056&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=8.142.213.0&SecurityKey=20261222185056&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e196b932ffa530b1996e9095afd91072&ddCalcu=2e71v09a16z9bad9f3a25f9f0a95e3609b91&sv=10004&ct=android
+#EXTINF:-1 tvg-id="青海卫视" group-title="卫视频道",青海卫视
 https://gslbmgsplive.miguvideo.com/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=adf3144f29a6dd64d634750af3e87776&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261222105105&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=8.142.213.0&SecurityKey=20261222105105&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=bcf9e07587ffddc439778cae0008f27d&ddCalcu=db7cv2faf9z8ea000705e8a7cf8f7d7d9c34&sv=10004&ct=android
-#EXTINF:-1 tvg-id="青海卫视" group-title="卫视频道",青海卫视
-https://gslbmgsplive.miguvideo.com/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=a83a1c132389f630306f86a2a4afbcf9&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261221025052&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=39.103.155.149&SecurityKey=20261221025052&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8e6130bae96735c2f6fcca8c86ef317f&ddCalcu=f87ev16a31zf3ae06b8ace89a6c7c3f56cf2&sv=10004&ct=android
-#EXTINF:-1 tvg-id="青海卫视" group-title="卫视频道",青海卫视
-https://gslbmgsplive.miguvideo.com/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=ea642693efda2a1aa232dc5a96a659a8&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261220225056&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=8.142.213.0&SecurityKey=20261220225056&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3fcd2880c0a18fa269bf7b1f26f5b9bb&ddCalcu=b3bfv9cabdz52af86820fc10ba71f8bf9a62&sv=10004&ct=android
-#EXTINF:-1 tvg-id="宁夏卫视" group-title="卫视频道",宁夏卫视
-https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=7d2d2e49c3d5d4ab19bfcf260e6a1dc1&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261222185058&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=39.103.155.149&SecurityKey=20261222185058&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=936b6ebe52148e278dd6fc7241610569&ddCalcu=9963v56a0bz16a6e1b4e2572c1f468ded287&sv=10004&ct=android
 #EXTINF:-1 tvg-id="宁夏卫视" group-title="卫视频道",宁夏卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8
 #EXTINF:-1 tvg-id="宁夏卫视" group-title="卫视频道",宁夏卫视
+https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=7d2d2e49c3d5d4ab19bfcf260e6a1dc1&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261222185058&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=39.103.155.149&SecurityKey=20261222185058&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=936b6ebe52148e278dd6fc7241610569&ddCalcu=9963v56a0bz16a6e1b4e2572c1f468ded287&sv=10004&ct=android
+#EXTINF:-1 tvg-id="宁夏卫视" group-title="卫视频道",宁夏卫视
 https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=3b3a25076caff172e37dec308af6fefb&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261222105107&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=39.103.155.149&SecurityKey=20261222105107&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b8a7e3af4a08fa3c05686bcc9febf979&ddCalcu=9b78v9aaf7zbeae3fa9fc4cab0688f6a530c&sv=10004&ct=android
-#EXTINF:-1 tvg-id="宁夏卫视" group-title="卫视频道",宁夏卫视
-https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=5d0967264f70f3dc6aafc9a1c7afbf61&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261221025054&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=39.103.155.149&SecurityKey=20261221025054&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f49b69a4fb9a9d94b605e937358d5784&ddCalcu=4f84v79a5bzd6a895a347f3b99ea590d69b4&sv=10004&ct=android
-#EXTINF:-1 tvg-id="宁夏卫视" group-title="卫视频道",宁夏卫视
-https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=897d05ce7dfc6f9ad32012c56f6cae7c&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261220225059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=39.103.155.149&SecurityKey=20261220225059&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=def29d535d70266fd1b20294fccb534d&ddCalcu=dd4ev3fa52zb9acdc5f3459d270022b616df&sv=10004&ct=android
 #EXTINF:-1 tvg-id="新疆卫视" group-title="卫视频道",新疆卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8
 #EXTINF:-1 tvg-id="新疆卫视" group-title="卫视频道",新疆卫视
@@ -379,10 +315,6 @@ https://epg.pw/stream/aa65dd411565991ace44f9e5934bd018fdd52122e052d471a363b6ee83
 https://gslbmgsplive.miguvideo.com/migu/kailu/ssws/50/20251127/index.m3u8?msisdn=fedfa9400bd1ecfeba93765e56b8b410&mdspid=&spid=600697&netType=0&sid=5910022307&pid=2028597139&timestamp=20261222185059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961023778&ParentNodeID=-99&assertID=5910022307&client_ip=39.103.155.149&SecurityKey=20261222185059&promotionId=&mvid=5900006777&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=21c85739c7a9aeaee613bf1e0fa12c94&ddCalcu=4291vcca28x15aa7f309ec17fab93a1e6aee&sv=10004&ct=android
 #EXTINF:-1 tvg-id="三沙卫视" group-title="卫视频道",三沙卫视
 https://gslbmgsplive.miguvideo.com/migu/kailu/ssws/50/20251127/index.m3u8?msisdn=220fd82d81996d3356101e34085cbf35&mdspid=&spid=600697&netType=0&sid=5910022307&pid=2028597139&timestamp=20261222105108&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961023778&ParentNodeID=-99&assertID=5910022307&client_ip=8.142.213.0&SecurityKey=20261222105108&promotionId=&mvid=5900006777&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=479cda0c7c348752be1d8f71c6fb6153&ddCalcu=3457v19a6cxbdafa60cc177cf384d817e5b2&sv=10004&ct=android
-#EXTINF:-1 tvg-id="三沙卫视" group-title="卫视频道",三沙卫视
-https://gslbmgsplive.miguvideo.com/migu/kailu/ssws/50/20251127/index.m3u8?msisdn=1877760c475c5b75bf813de00f7804c6&mdspid=&spid=600697&netType=0&sid=5910022307&pid=2028597139&timestamp=20261221025056&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961023778&ParentNodeID=-99&assertID=5910022307&client_ip=39.103.155.149&SecurityKey=20261221025056&promotionId=&mvid=5900006777&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=53e60105fd4ed8e8fa580385b1581028&ddCalcu=8523v0ea16x80a5110b55f8d340e8d58aef8&sv=10004&ct=android
-#EXTINF:-1 tvg-id="三沙卫视" group-title="卫视频道",三沙卫视
-https://gslbmgsplive.miguvideo.com/migu/kailu/ssws/50/20251127/index.m3u8?msisdn=b7d1481dd3e8450fac4e41941b474359&mdspid=&spid=600697&netType=0&sid=5910022307&pid=2028597139&timestamp=20261220225059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961023778&ParentNodeID=-99&assertID=5910022307&client_ip=39.103.155.149&SecurityKey=20261220225059&promotionId=&mvid=5900006777&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ef899f4f40ef5e770d36befd2d5f885a&ddCalcu=ae5fv88a89xf9a5fd42fd4f0eebf653ed707&sv=10004&ct=android
 #EXTINF:-1 tvg-id="延边卫视" group-title="卫视频道",延边卫视
 https://srs.iyb983.cn:443/video/CYS/index.m3u8
 #EXTINF:-1 tvg-id="延边卫视" group-title="卫视频道",延边卫视
@@ -395,10 +327,6 @@ https://stream2.jlntv.cn/jlyb/sd/live.m3u8
 https://gslbmgsplive.miguvideo.com/migu/kailu/btws/51/20250804/index.m3u8?msisdn=6780d8d045c2c567d0afaba75c5bc49f&mdspid=&spid=600697&netType=0&sid=5910022192&pid=2028597139&timestamp=20261222185058&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956923145&ParentNodeID=-99&assertID=5910022192&client_ip=39.103.155.149&SecurityKey=20261222185058&promotionId=&mvid=5900006716&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8fc5f965f6f84dee6774f359e2755556&ddCalcu=685fv5ca55d5fa7926e59f563ff8447d7e6e&sv=10004&ct=android
 #EXTINF:-1 tvg-id="兵团卫视" group-title="卫视频道",兵团卫视
 https://gslbmgsplive.miguvideo.com/migu/kailu/btws/51/20250804/index.m3u8?msisdn=570cc152e4d4ec97ee6e2bb2a140bc26&mdspid=&spid=600697&netType=0&sid=5910022192&pid=2028597139&timestamp=20261222105107&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956923145&ParentNodeID=-99&assertID=5910022192&client_ip=39.103.155.149&SecurityKey=20261222105107&promotionId=&mvid=5900006716&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c922f54b33ed3de88bd65eeb26a7dcba&ddCalcu=acb9vc2ad2d7faa5642bb3e3ee5d63ddbe88&sv=10004&ct=android
-#EXTINF:-1 tvg-id="兵团卫视" group-title="卫视频道",兵团卫视
-https://gslbmgsplive.miguvideo.com/migu/kailu/btws/51/20250804/index.m3u8?msisdn=762e86831faf6271a87a99f57c233ea8&mdspid=&spid=600697&netType=0&sid=5910022192&pid=2028597139&timestamp=20261221025054&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956923145&ParentNodeID=-99&assertID=5910022192&client_ip=39.103.155.149&SecurityKey=20261221025054&promotionId=&mvid=5900006716&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1cb69580f4f8d1811babe4138b7d2f45&ddCalcu=514cvfba26dd9a75b8803f144fe8bda1b811&sv=10004&ct=android
-#EXTINF:-1 tvg-id="兵团卫视" group-title="卫视频道",兵团卫视
-https://gslbmgsplive.miguvideo.com/migu/kailu/btws/51/20250804/index.m3u8?msisdn=26dfc70c5a893cb0edecd5ae5f4bd8f6&mdspid=&spid=600697&netType=0&sid=5910022192&pid=2028597139&timestamp=20261220225058&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956923145&ParentNodeID=-99&assertID=5910022192&client_ip=39.103.155.149&SecurityKey=20261220225058&promotionId=&mvid=5900006716&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d14031d7eed02d4de3619caf45c5424b&ddCalcu=bd41v24a40d53ac15d47feaecd90126d34ed&sv=10004&ct=android
 #EXTINF:-1 tvg-id="安多卫视" group-title="卫视频道",安多卫视
 https://play.kankanlive.com/live/1711956137852982.m3u8
 #EXTINF:-1 tvg-id="海峡卫视" group-title="卫视频道",海峡卫视
@@ -438,9 +366,9 @@ https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江经济生活" group-title="地方频道",浙江经济生活
 https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江经济生活" group-title="地方频道",浙江经济生活
-https://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8
-#EXTINF:-1 tvg-id="浙江经济生活" group-title="地方频道",浙江经济生活
 https://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8
+#EXTINF:-1 tvg-id="浙江经济生活" group-title="地方频道",浙江经济生活
+https://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江教科影院" group-title="地方频道",浙江教科影院
 https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江教科影院" group-title="地方频道",浙江教科影院
@@ -451,24 +379,14 @@ https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
 https://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8
 #EXTINF:-1 tvg-id="中国蓝新闻" group-title="地方频道",中国蓝新闻
 https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
-#EXTINF:-1 tvg-id="义乌新闻综合" group-title="地方频道",义乌新闻综合
-https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_1796.m3u8?auth_key=4830573978-0-0-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine
 #EXTINF:-1 tvg-id="上虞新闻综合" group-title="地方频道",上虞新闻综合
 https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
 #EXTINF:-1 tvg-id="上虞新闻综合" group-title="地方频道",上虞新闻综合
 https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
-#EXTINF:-1 tvg-id="萧山新闻综合" group-title="地方频道",萧山新闻综合
-https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
-#EXTINF:-1 tvg-id="萧山新闻综合" group-title="地方频道",萧山新闻综合
-https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-id="嘉兴新闻综合" group-title="地方频道",嘉兴新闻综合
 https://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 #EXTINF:-1 tvg-id="诸暨新闻综合" group-title="地方频道",诸暨新闻综合
-https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed
-#EXTINF:-1 tvg-id="诸暨新闻综合" group-title="地方频道",诸暨新闻综合
 https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
-#EXTINF:-1 tvg-id="嵊州新闻综合" group-title="地方频道",嵊州新闻综合
-https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-id="东莞新闻综合" group-title="地方频道",东莞新闻综合
 https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 #EXTINF:-1 tvg-id="东莞新闻综合" group-title="地方频道",东莞新闻综合
@@ -495,6 +413,8 @@ https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8
 https://cdn5.163189.xyz/163189/fhzx
 #EXTINF:-1 tvg-id="凤凰中文" group-title="港澳台频道",凤凰中文
 https://cdn5.163189.xyz/163189/fhzw
+#EXTINF:-1 tvg-id="香港电台 31" group-title="港澳台频道",香港电台 31
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-id="香港电台 32" group-title="港澳台频道",香港电台 32
 https://cdn5.163189.xyz/live/rthk32/stream.m3u8
 #EXTINF:-1 tvg-id="台湾公共电视" group-title="港澳台频道",台湾公共电视
@@ -837,6 +757,8 @@ https://vod.ffzy-bofang.com/20261208/5588_90415f9b/index.m3u8
 https://v.cdnlz18.com/20240110/9067_77e45156/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",爱的修学旅行第二季 第20261203期
 https://vod.ffzy-bofang.com/20261203/5405_ca6ab349/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱情保卫战 20240319
+https://v.cdnlz7.com/20240320/16359_5f80582a/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261127期抢鲜
 https://vod.ffzy-bofang.com/20261127/5220_29c4a0e4/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",喜人奇妙夜3 第20261211期纯享
@@ -921,6 +843,8 @@ https://vod.ffzy-bofang.com/20261124/5132_0ebb145b/index.m3u8
 https://v.cdnlz18.com/20240110/9066_8c1f6a2c/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",爱的修学旅行第二季 第20261111期下
 https://vod.ffzy-bofang.com/20261111/4726_f9ff6540/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱情保卫战 20240320
+https://v.cdnlz7.com/20240321/16420_e570489a/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261203期上
 https://vod.ffzy-bofang.com/20261203/5411_3bc71fae/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",喜人奇妙夜3 第20261212期
@@ -1001,6 +925,8 @@ https://vod.ffzy-bofang.com/20261201/5358_3a246af2/index.m3u8
 https://v.cdnlz18.com/20240111/9126_47abed2c/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",爱的修学旅行第二季 第20261209期上
 https://vod.ffzy-bofang.com/20261209/5604_2f4ccb0f/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱情保卫战 20240321
+https://v.cdnlz7.com/20240327/16684_205b7dff/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261203期下
 https://vod.ffzy-bofang.com/20261203/5412_56dc0997/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",喜人奇妙夜3 第20261217期
@@ -1077,6 +1003,8 @@ https://vod.ffzy-bofang.com/20261208/5580_a58337d1/index.m3u8
 https://v.cdnlz18.com/20240111/9125_5146ed4c/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",爱的修学旅行第二季 第20261209期下
 https://vod.ffzy-bofang.com/20261209/5605_7abdfbd1/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱情保卫战 20240326
+https://v.cdnlz7.com/20240327/16683_1aa10040/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261022期上
 https://vod.ffzy-bofang.com/20261023/4189_09e7655f/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",喜人奇妙夜3 第20261218期
@@ -1147,6 +1075,8 @@ https://vod.ffzy-bofang.com/20261119/4967_77d2afcb/index.m3u8
 https://vod.ffzy-bofang.com/20261019/4080_3b9be7e1/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",爱的修学旅行第二季 第20261210期
 https://vod.ffzy-bofang.com/20261210/5634_72bcba98/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱情保卫战 20240327
+https://v.cdnlz7.com/20240328/16753_5d81b3d8/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261022期下
 https://vod.ffzy-bofang.com/20261023/4190_77cdfc1e/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",喜人奇妙夜3 第20261218期特辑
@@ -1215,6 +1145,8 @@ https://vod.ffzy-bofang.com/20261123/5108_4eff0720/index.m3u8
 https://vod.ffzy-bofang.com/20261022/4154_bd22c2ef/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",爱的修学旅行第二季 第20261028期
 https://vod.ffzy-bofang.com/20261028/4318_3e6ad89f/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱情保卫战 20240328
+https://v.cdnlz7.com/20240329/16784_14220781/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261023期加更
 https://vod.ffzy-bofang.com/20261023/4191_331cc28f/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",喜人奇妙夜3 第20261219期
@@ -1279,6 +1211,8 @@ https://vod.ffzy-bofang.com/20261124/5131_8744cf92/index.m3u8
 https://vod.ffzy-bofang.com/20261026/4273_b1b0ef5b/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",爱的修学旅行第二季 第20261029期
 https://vod.ffzy-bofang.com/20261029/4337_583cf6a4/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱情保卫战 20240402
+https://v.cdnlz7.com/20240403/17015_09d2b8d2/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261023期抢鲜
 https://vod.ffzy-bofang.com/20261023/4192_cd474f63/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",喜人奇妙夜3 第20261219期纯享
@@ -1337,6 +1271,8 @@ https://vod.ffzy-bofang.com/20261202/5381_484a231d/index.m3u8
 https://vod.ffzy-bofang.com/20261123/5110_3f1656d9/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",爱的修学旅行第二季 第20261104期上
 https://vod.ffzy-bofang.com/20261104/4525_9f1f64b5/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱情保卫战 20240403
+https://v.cdnlz7.com/20240404/17085_28031afb/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261029期
 https://vod.ffzy-bofang.com/20261029/4334_da6cb383/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",我推的歌 第20261128期精编
@@ -1387,6 +1323,8 @@ https://vod.ffzy-bofang.com/20261203/5414_d3e2e8f6/index.m3u8
 https://vod.ffzy-bofang.com/20261123/5111_250b164d/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",爱的修学旅行第二季 第20261021期
 https://vod.ffzy-bofang.com/20261021/4131_0314c9b1/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱情保卫战 20240404
+https://v.cdnlz7.com/20240405/17114_9c416a58/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261030期加更
 https://vod.ffzy-bofang.com/20261030/4360_b74084f6/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",我推的歌 第20261211期
@@ -1431,6 +1369,8 @@ https://vod.ffzy-bofang.com/20261203/5415_3891b14b/index.m3u8
 https://vod.ffzy-bofang.com/20261130/5326_ac27b772/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",爱的修学旅行第二季 第20261022期
 https://vod.ffzy-bofang.com/20261022/4157_b837305e/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱情保卫战 20240409
+https://v.cdnlz7.com/20240410/17347_66a3c699/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261030期抢鲜
 https://vod.ffzy-bofang.com/20261030/4361_9c72e0c8/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",我推的歌 第20261211期纯享
@@ -1473,6 +1413,8 @@ https://vod.ffzy-bofang.com/20260805/1620_806beafe/index.m3u8
 https://vod.ffzy-bofang.com/20261125/5158_a6da680b/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",有你的恋歌第三季 第20261130期下
 https://vod.ffzy-bofang.com/20261130/5327_d693d554/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱情保卫战 20240410
+https://v.cdnlz7.com/20240411/17397_fac0994d/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261105期上
 https://vod.ffzy-bofang.com/20261105/4543_da974f5e/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",我推的歌 第20261211期精编
@@ -1513,6 +1455,8 @@ https://vod.ffzy-bofang.com/20260808/1751_b3bbccd6/index.m3u8
 https://vod.ffzy-bofang.com/20261125/5159_19d19f93/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",有你的恋歌第三季 第20261206期下
 https://vod.ffzy-bofang.com/20261207/5545_e4270771/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱情保卫战 20240411
+https://v.cdnlz7.com/20240412/17441_ad49864e/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261105期下
 https://vod.ffzy-bofang.com/20261105/4544_78f18936/index.m3u8
 #EXTINF:-1 group-title="大陆剧",夺契为妻 第20集
@@ -1543,6 +1487,8 @@ https://vod.ffzy-bofang.com/20260808/1752_11c484ea/index.m3u8
 https://vod.ffzy-bofang.com/20261203/5416_7fbe9c04/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",有你的恋歌第三季 第20261207期上
 https://vod.ffzy-bofang.com/20261207/5546_24646475/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱情保卫战 20240416
+https://v.cdnlz7.com/20240417/17667_a4a5114d/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261106期加更
 https://vod.ffzy-bofang.com/20261106/4571_bfd2308e/index.m3u8
 #EXTINF:-1 group-title="大陆剧",夺契为妻 第21集已完结
@@ -1571,6 +1517,8 @@ https://vod.ffzy-bofang.com/20261127/5234_5d78d182/index.m3u8
 https://vod.ffzy-bofang.com/20260811/1826_f442d33f/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",日落时分说爱你2 第20261207期
 https://vod.ffzy-bofang.com/20261207/5548_d10ddbe8/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱情保卫战 20240417
+https://v.cdnlz7.com/20240418/17711_3b0e8641/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261106期抢鲜
 https://vod.ffzy-bofang.com/20261106/4572_df6c9756/index.m3u8
 #EXTINF:-1 group-title="中国动漫",斗罗大陆5重生唐三 动态漫画 第23集
@@ -1595,6 +1543,8 @@ https://vod.ffzy-bofang.com/20261127/5235_923e325e/index.m3u8
 https://vod.ffzy-bofang.com/20260811/1827_fface838/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",日落时分说爱你2 第20261209期
 https://vod.ffzy-bofang.com/20261209/5615_da647c54/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱情保卫战 20240418
+https://v.cdnlz7.com/20240419/17734_df03cc84/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261112期上
 https://vod.ffzy-bofang.com/20261112/4753_dfc6aa24/index.m3u8
 #EXTINF:-1 group-title="中国动漫",斗罗大陆5重生唐三 动态漫画 第24集
@@ -1617,6 +1567,8 @@ https://vod.ffzy-bofang.com/20261127/5236_78289d91/index.m3u8
 https://vod.ffzy-bofang.com/20260812/1907_77369e37/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",日落时分说爱你2 第20261210期陪看
 https://vod.ffzy-bofang.com/20261210/5641_48fbab00/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱情保卫战 20240423
+https://v.cdnlz7.com/20240424/18006_04cf6799/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261112期下
 https://vod.ffzy-bofang.com/20261112/4754_84899ae7/index.m3u8
 #EXTINF:-1 group-title="中国动漫",斗罗大陆5重生唐三 动态漫画 第25集
@@ -1639,6 +1591,8 @@ https://vod.ffzy-bofang.com/20261211/5675_045752bc/index.m3u8
 https://vod.ffzy-bofang.com/20260815/2005_d47268e9/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",日落时分说爱你2 第20261210期特辑
 https://vod.ffzy-bofang.com/20261210/5642_754c32eb/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱情保卫战 20240424
+https://v.cdnlz7.com/20240425/18041_1b4b19f8/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261113期加更
 https://vod.ffzy-bofang.com/20261113/4791_b8751799/index.m3u8
 #EXTINF:-1 group-title="中国动漫",斗罗大陆5重生唐三 动态漫画 第26集
@@ -1647,6 +1601,8 @@ https://play.xluuss.com/play/vbmA5XGb/index.m3u8
 https://vod.ffzy-bofang.com/20261025/4236_70d5212d/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",打歌2026 第20261101期
 https://vod.ffzy-bofang.com/20261101/4426_125c0e94/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",我家那闺女2026 第20261018期上
+https://vod.ffzy-bofang.com/20261018/4047_e366d105/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",偏爱之恋2 第20261110期
 https://vod.ffzy-bofang.com/20261110/4687_fc152e73/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",音乐缘计划3 第20261201期
@@ -1655,6 +1611,8 @@ https://vod.ffzy-bofang.com/20261202/5383_c778a2d8/index.m3u8
 https://vod.ffzy-bofang.com/20261217/5937_15a50c8b/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",普法剧场 20260815期
 https://vod.ffzy-bofang.com/20260815/2037_23d2e157/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱情保卫战 20240425
+https://v.cdnlz7.com/20240426/18055_e41d148c/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261113期抢鲜
 https://vod.ffzy-bofang.com/20261113/4792_4ff3e350/index.m3u8
 #EXTINF:-1 group-title="中国动漫",斗罗大陆5重生唐三 动态漫画 第27集
@@ -1663,6 +1621,8 @@ https://play.xluuss.com/play/xe7jg1yd/index.m3u8
 https://vod.ffzy-bofang.com/20261027/4289_2b8f621e/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",打歌2026 第20261120期
 https://vod.ffzy-bofang.com/20261120/5017_0af78794/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",我家那闺女2026 第20261018期下
+https://vod.ffzy-bofang.com/20261018/4048_5901fe64/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",偏爱之恋2 第20261111期日记
 https://vod.ffzy-bofang.com/20261111/4730_13d7dc09/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",音乐缘计划3 第20261202期
@@ -1671,6 +1631,8 @@ https://vod.ffzy-bofang.com/20261202/5384_543bec10/index.m3u8
 https://vod.ffzy-bofang.com/20261217/5938_62e09734/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",普法剧场 20260816期
 https://vod.ffzy-bofang.com/20260817/2088_d3a7f48c/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",爱情保卫战 20240430
+https://v.cdnlz7.com/20240501/18270_441f17cd/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",后会友期 第20261119期上
 https://vod.ffzy-bofang.com/20261119/4957_78e8dffe/index.m3u8
 #EXTINF:-1 group-title="中国动漫",斗罗大陆5重生唐三 动态漫画 第28集
@@ -1679,6 +1641,8 @@ https://play.xluuss.com/play/mbky9ove/index.m3u8
 https://vod.ffzy-bofang.com/20261027/4290_27584e8c/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",打歌2026 第20261127期
 https://vod.ffzy-bofang.com/20261127/5245_435d6ab1/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",我家那闺女2026 第20261019期
+https://vod.ffzy-bofang.com/20261019/4075_e3b21256/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",偏爱之恋2 第20261112期岛民
 https://vod.ffzy-bofang.com/20261112/4757_d8012652/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",音乐缘计划3 第20261203期
@@ -1695,6 +1659,8 @@ https://play.xluuss.com/play/QdJLyWKa/index.m3u8
 https://vod.ffzy-bofang.com/20261029/4338_a5462039/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",打歌2026 第20261206期
 https://vod.ffzy-bofang.com/20261206/5516_16de63b2/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",我家那闺女2026 第20261024期
+https://vod.ffzy-bofang.com/20261024/4212_44b422a6/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",偏爱之恋2 第20261113期
 https://vod.ffzy-bofang.com/20261113/4789_6adbe8b2/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",音乐缘计划3 第20261204期上
@@ -1709,6 +1675,8 @@ https://play.xluuss.com/play/oeEDKyKd/index.m3u8
 https://vod.ffzy-bofang.com/20261031/4406_ae87a54e/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",打歌2026 第20261212期
 https://vod.ffzy-bofang.com/20261212/5771_d156d483/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",我家那闺女2026 第20261025期上
+https://vod.ffzy-bofang.com/20261025/4249_8c26d2fa/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",偏爱之恋2 第20261118期
 https://vod.ffzy-bofang.com/20261118/4933_db8419f4/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",音乐缘计划3 第20261208期
@@ -1721,6 +1689,8 @@ https://play.xluuss.com/play/PdRWBkKe/index.m3u8
 https://vod.ffzy-bofang.com/20261031/4407_0307fec2/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",打歌2026 第20261212期纯享
 https://vod.ffzy-bofang.com/20261212/5772_f6a8dd1c/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",我家那闺女2026 第20261025期下
+https://vod.ffzy-bofang.com/20261025/4242_fe7ecc4d/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",偏爱之恋2 第20261118期日记
 https://vod.ffzy-bofang.com/20261118/4934_4dc3ed26/index.m3u8
 #EXTINF:-1 group-title="大陆综艺",音乐缘计划3 第20261209期
@@ -1999,3 +1969,33 @@ https://vod.ffzy-bofang.com/20261030/4368_ae0909a3/index.m3u8
 https://vod.ffzy-bofang.com/20261009/3761_092cb13c/index.m3u8
 #EXTINF:-1 group-title="中国动漫",斗罗大陆5重生唐三 动态漫画 第61集
 https://play.xluuss.com/play/epYgGAya/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261123期
+https://vod.ffzy-bofang.com/20261123/5104_6a6610fe/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",普法剧场 20261009期
+https://vod.ffzy-bofang.com/20261010/3796_41c542df/index.m3u8
+#EXTINF:-1 group-title="中国动漫",斗罗大陆5重生唐三 动态漫画 第62集
+https://play.xluuss.com/play/dyPrw0Wb/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261127期
+https://vod.ffzy-bofang.com/20261127/5227_b91f4f4d/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",普法剧场 20261010期
+https://vod.ffzy-bofang.com/20261011/3822_0e57098d/index.m3u8
+#EXTINF:-1 group-title="中国动漫",斗罗大陆5重生唐三 动态漫画 第63集
+https://play.xluuss.com/play/b4xRVE0b/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261128期
+https://vod.ffzy-bofang.com/20261128/5268_02a3c7fb/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",普法剧场 20261011期
+https://vod.ffzy-bofang.com/20261012/3863_c4d2ce3f/index.m3u8
+#EXTINF:-1 group-title="中国动漫",斗罗大陆5重生唐三 动态漫画 番外1
+https://play.xluuss.com/play/aKrZx0ze/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261129期
+https://vod.ffzy-bofang.com/20261129/5297_bf5a1d90/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",普法剧场 20261012期
+https://vod.ffzy-bofang.com/20261013/3888_97250eb3/index.m3u8
+#EXTINF:-1 group-title="中国动漫",斗罗大陆5重生唐三 动态漫画 第64集
+https://play.xluuss.com/play/aADPkw1e/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",现在就出发第四季 第20261203期
+https://vod.ffzy-bofang.com/20261203/5410_4ff6fa96/index.m3u8
+#EXTINF:-1 group-title="大陆综艺",普法剧场 20261013期
+https://vod.ffzy-bofang.com/20261014/3915_39539f63/index.m3u8
+#EXTINF:-1 group-title="中国动漫",斗罗大陆5重生唐三 动态漫画 番外2
+https://play.xluuss.com/play/dwpmGqRe/index.m3u8
