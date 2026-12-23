@@ -368,7 +368,19 @@
     },
     {
       "name": "河北卫视",
-      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8",
+      "url": "https://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "河北卫视"
+    },
+    {
+      "name": "河北卫视",
+      "url": "https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1854721069&k=ca557faf4d869ca5959ee951a3da2817",
+      "group": "卫视频道",
+      "tvg_id": "河北卫视"
+    },
+    {
+      "name": "河北卫视",
+      "url": "https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8",
       "group": "卫视频道",
       "tvg_id": "河北卫视"
     },
@@ -381,18 +393,6 @@
     {
       "name": "河北卫视",
       "url": "https://event.pull.hebtv.com/live/live101.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "河北卫视"
-    },
-    {
-      "name": "河北卫视",
-      "url": "https://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "河北卫视"
-    },
-    {
-      "name": "河北卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/hbws/51/20251225/index.m3u8?msisdn=f7691ddcb5b732eee7c08635775d3360&mdspid=&spid=600725&netType=0&sid=5910022316&pid=2028597139&timestamp=20261222185053&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=962042070&ParentNodeID=-99&assertID=5910022316&client_ip=8.142.213.0&SecurityKey=20261222185053&promotionId=&mvid=5900006782&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=562f58fbd6325cf97bc988f8f53f5772&ddCalcu=2576v72a5fcf5a385ffb8df6838295ccbf79&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "河北卫视"
     },
@@ -554,7 +554,7 @@
     },
     {
       "name": "浙江卫视",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
@@ -572,7 +572,7 @@
     },
     {
       "name": "浙江卫视",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
@@ -626,6 +626,18 @@
     },
     {
       "name": "河南卫视",
+      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=7a3cd34d2347322ffa529de1171a656a&wsTime=1798013079",
+      "group": "卫视频道",
+      "tvg_id": "河南卫视"
+    },
+    {
+      "name": "河南卫视",
+      "url": "https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=985ebb910dd1e9ad9603ffd7670bd155&wsTime=1791183481",
+      "group": "卫视频道",
+      "tvg_id": "河南卫视"
+    },
+    {
+      "name": "河南卫视",
       "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=5d7c65676730107a04843f1f5f16e5ad&wsTime=1797991399",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
@@ -639,18 +651,6 @@
     {
       "name": "河南卫视",
       "url": "https://gslbmgsplive.miguvideo.com/wd-henanwssd-600/index.m3u8?msisdn=e389dd0078d968c0bc69f6a94d4f0e4c&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261222185053&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=39.103.155.149&SecurityKey=20261222185053&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=67a6a76c5fe7be4702983f53e6119d01&ddCalcu=1607vdaa96a1aa1766ec355ffe378b9e2407&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "河南卫视"
-    },
-    {
-      "name": "河南卫视",
-      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=4d04b20ceffda712d7df2eb55684310d&wsTime=1797959003",
-      "group": "卫视频道",
-      "tvg_id": "河南卫视"
-    },
-    {
-      "name": "河南卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/wd-henanwssd-600/index.m3u8?msisdn=4850c00bf6f28dd4a4c2167306b42911&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261222105102&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=8.142.213.0&SecurityKey=20261222105102&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=10a5cca46604e64e1a7c04cb03472ea7&ddCalcu=71a0veaa25a7ca4c3a04b6c64004ce76a41e&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
     },
@@ -1064,13 +1064,13 @@
     },
     {
       "name": "浙江国际",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江国际"
     },
     {
       "name": "浙江国际",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江国际"
     },
@@ -1100,13 +1100,13 @@
     },
     {
       "name": "浙江经济生活",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江经济生活"
     },
     {
       "name": "浙江经济生活",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江经济生活"
     },
@@ -1153,6 +1153,18 @@
       "tvg_id": "上虞新闻综合"
     },
     {
+      "name": "萧山新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "萧山新闻综合"
+    },
+    {
+      "name": "萧山新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed",
+      "group": "地方频道",
+      "tvg_id": "萧山新闻综合"
+    },
+    {
       "name": "嘉兴新闻综合",
       "url": "https://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
       "group": "地方频道",
@@ -1160,9 +1172,21 @@
     },
     {
       "name": "诸暨新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed",
+      "group": "地方频道",
+      "tvg_id": "诸暨新闻综合"
+    },
+    {
+      "name": "诸暨新闻综合",
       "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
       "group": "地方频道",
       "tvg_id": "诸暨新闻综合"
+    },
+    {
+      "name": "嵊州新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
+      "group": "地方频道",
+      "tvg_id": "嵊州新闻综合"
     },
     {
       "name": "东莞新闻综合",
@@ -1243,22 +1267,10 @@
       "tvg_id": "凤凰中文"
     },
     {
-      "name": "香港电台 31",
-      "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
-      "group": "港澳台频道",
-      "tvg_id": "香港电台 31"
-    },
-    {
       "name": "香港电台 32",
       "url": "https://cdn5.163189.xyz/live/rthk32/stream.m3u8",
       "group": "港澳台频道",
       "tvg_id": "香港电台 32"
-    },
-    {
-      "name": "台湾公共电视",
-      "url": "https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8",
-      "group": "港澳台频道",
-      "tvg_id": "台湾公共电视"
     },
     {
       "name": "人间卫视",
@@ -5988,18 +6000,6 @@
       "name": "现在就出发第四季 第20261203期",
       "url": "https://vod.ffzy-bofang.com/20261203/5410_4ff6fa96/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "普法剧场 20261013期",
-      "url": "https://vod.ffzy-bofang.com/20261014/3915_39539f63/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 番外2",
-      "url": "https://play.xluuss.com/play/dwpmGqRe/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     }
   ]
