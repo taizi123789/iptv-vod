@@ -19,12 +19,6 @@
       "tvg_id": "CCTV-1"
     },
     {
-      "name": "CCTV-1",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/1200/index.m3u8?msisdn=3f43a0dac2fd2e55045622eb5251232b&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261225105039&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=8.142.213.0&SecurityKey=20261225105039&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=23841631080acea2f3a7727f573abe45&ddCalcu=5243ve8ab4ya1a367351f078207a7cae3af2&sv=10004&ct=android",
-      "group": "央视频道",
-      "tvg_id": "CCTV-1"
-    },
-    {
       "name": "CCTV-2",
       "url": "https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8",
       "group": "央视频道",
@@ -79,12 +73,6 @@
       "tvg_id": "CCTV-5"
     },
     {
-      "name": "CCTV-5",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=9215cdc28a9c2d7588c5abde9920d297&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261225105049&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=8.142.213.0&SecurityKey=20261225105049&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1c134e396ce30f1d3f2095644de89d4b&ddCalcu=b14cvd1a93w84aeed349466c5e93002ff13d&sv=10004&ct=android",
-      "group": "央视频道",
-      "tvg_id": "CCTV-5"
-    },
-    {
       "name": "CCTV-6",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8",
       "group": "央视频道",
@@ -93,12 +81,6 @@
     {
       "name": "CCTV-6",
       "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv6hd/2000/index.m3u8?msisdn=b21aab6ef562cc2f8f015795aee9745c&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261226105036&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=8.142.213.0&SecurityKey=20261226105036&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=716c3fbb64429521480741f642e24e3f&ddCalcu=f731ve6a4cb23aef2b4b66f4144279058241&sv=10004&ct=android",
-      "group": "央视频道",
-      "tvg_id": "CCTV-6"
-    },
-    {
-      "name": "CCTV-6",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv6hd/2000/index.m3u8?msisdn=bb57e6fcaa4a8dcb9751e67bb6bf8369&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261225105040&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=8.142.213.0&SecurityKey=20261225105040&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=77fcfe7b732075f6f9b8d7da39893336&ddCalcu=6737v3fa3cb9fa8e973ba7d372d087b59ff6&sv=10004&ct=android",
       "group": "央视频道",
       "tvg_id": "CCTV-6"
     },
@@ -117,12 +99,6 @@
     {
       "name": "CCTV-8",
       "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv8hd/2000/index.m3u8?msisdn=163138dfce7b3c80d2dc24e597a3e1e1&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261226105037&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=8.142.213.0&SecurityKey=20261226105037&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=dc018f233c705335038baea4fa14ccb0&ddCalcu=0dbcvc0ac1b48a1fa2f343ace7a0b5833305&sv=10004&ct=android",
-      "group": "央视频道",
-      "tvg_id": "CCTV-8"
-    },
-    {
-      "name": "CCTV-8",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv8hd/2000/index.m3u8?msisdn=4b6899fda2f9b700be97de62431dd399&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261225105053&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=8.142.213.0&SecurityKey=20261225105053&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8e7dcaaf093bf9daa339a587393e1058&ddCalcu=885ev07a1dbeca3a9a3f708953ab9f393daa&sv=10004&ct=android",
       "group": "央视频道",
       "tvg_id": "CCTV-8"
     },
@@ -157,12 +133,6 @@
       "tvg_id": "CCTV-10"
     },
     {
-      "name": "CCTV-10",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv10hd/2000/index.m3u8?msisdn=bb12e4e5d935f56f4fedb7d5df23be8e&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261225105333&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=8.142.213.0&SecurityKey=20261225105333&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e97d6fceb73e5c0469730d9bdde69a61&ddCalcu=1e69va7a9dy66aefdcdebb97d30e357c9064&sv=10004&ct=android",
-      "group": "央视频道",
-      "tvg_id": "CCTV-10"
-    },
-    {
       "name": "CCTV-11",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
       "group": "央视频道",
@@ -171,12 +141,6 @@
     {
       "name": "CCTV-12",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8",
-      "group": "央视频道",
-      "tvg_id": "CCTV-12"
-    },
-    {
-      "name": "CCTV-12",
-      "url": "https://cdn5.163189.xyz/163189/cctv12",
       "group": "央视频道",
       "tvg_id": "CCTV-12"
     },
@@ -200,13 +164,13 @@
     },
     {
       "name": "CCTV-13",
-      "url": "https://10.fast.hidns.vip/163189/cctv13/",
+      "url": "https://epg.pw/stream/5d3d047c64e44d0a24dc33e5700e579457201d2960036b43819bd930a0bb76a7.m3u8",
       "group": "央视频道",
       "tvg_id": "CCTV-13"
     },
     {
       "name": "CCTV-13",
-      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8",
+      "url": "https://10.fast.hidns.vip/163189/cctv13/",
       "group": "央视频道",
       "tvg_id": "CCTV-13"
     },
@@ -241,10 +205,10 @@
       "tvg_id": "CCTV-15"
     },
     {
-      "name": "CCTV-15",
-      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv15hd/51/index.m3u8?msisdn=ebd952b9ccb9966ede6f33f12f05305b&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261225105059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=8.142.213.0&SecurityKey=20261225105059&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a18966672c313f79b8d89dbb39f6420e&ddCalcu=ea01v28a49a66af69637b2bcd39183df87b9&sv=10004&ct=android",
+      "name": "CCTV-16",
+      "url": "https://cdn5.163189.xyz/163189/cctv16-2",
       "group": "央视频道",
-      "tvg_id": "CCTV-15"
+      "tvg_id": "CCTV-16"
     },
     {
       "name": "CCTV-17",
@@ -343,12 +307,6 @@
       "tvg_id": "CGTN 阿语"
     },
     {
-      "name": "北京卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/bjws/51/20251127/index.m3u8?msisdn=1e80f010f1469e7a5bd9458d359b5d1e&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261225105117&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=8.142.213.0&SecurityKey=20261225105117&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=53fed3d3f1087b77c66877257ed444c4&ddCalcu=45c3v4fa4ew4dad3ed735f217078876b67c7&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "北京卫视"
-    },
-    {
       "name": "天津卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8",
       "group": "卫视频道",
@@ -421,12 +379,6 @@
       "tvg_id": "辽宁卫视"
     },
     {
-      "name": "辽宁卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/liaoningwshd/2000/index.m3u8?msisdn=ae4698ab5c22f8b51bf29a0a11c1c8c8&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261225105128&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=8.142.213.0&SecurityKey=20261225105128&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=03a70cf89578081213dcd157c734a122&ddCalcu=2023v1aaa7x40a3c7fc8795517d8c0d83112&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "辽宁卫视"
-    },
-    {
       "name": "吉林卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8",
       "group": "卫视频道",
@@ -451,12 +403,6 @@
       "tvg_id": "吉林卫视"
     },
     {
-      "name": "吉林卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=97a45dcb2970174756b33c6a93cf8b56&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261225105136&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=8.142.213.0&SecurityKey=20261225105136&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=dd38015c9b360de5aa76be729b068570&ddCalcu=0d7dv53a88z60a01b59c297be3b6607daea5&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "吉林卫视"
-    },
-    {
       "name": "黑龙江卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8",
       "group": "卫视频道",
@@ -471,12 +417,6 @@
     {
       "name": "黑龙江卫视",
       "url": "https://epg.pw/stream/c6c1262d0b35e59eac22bf513395f00f8b60cc5eab41f598412cdf8269312f32.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "黑龙江卫视"
-    },
-    {
-      "name": "黑龙江卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/nxjj/51/20251225/index.m3u8?msisdn=ab793f459027946bc7030f0005d98256&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20261225105138&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=8.142.213.0&SecurityKey=20261225105138&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b0f75e9769a9644ef05b4b345eebff2a&ddCalcu=ab20vffaf7lb5aeee9574639ba49b65404fe&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "黑龙江卫视"
     },
@@ -499,12 +439,6 @@
       "tvg_id": "东方卫视"
     },
     {
-      "name": "东方卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r4/dfl/dongfangwshd/1200/index.m3u8?msisdn=2ff7ab0ba2084f85a975a8a57ee50b21&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261225105122&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=8.142.213.0&SecurityKey=20261225105122&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2443a13614ad7d99c38b07c0e2567235&ddCalcu=5234v24a73w6aa5123e601c47a0db78d39c9&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "东方卫视"
-    },
-    {
       "name": "江苏卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8",
       "group": "卫视频道",
@@ -517,20 +451,14 @@
       "tvg_id": "江苏卫视"
     },
     {
-      "name": "江苏卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=a513a648e64d5612d7cf198a35b1d524&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261225105128&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=8.142.213.0&SecurityKey=20261225105128&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=edd0658741e2d9251bf643702bc0149c&ddCalcu=ce9dv4da10b06ac5b82704713e426df9b215&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "江苏卫视"
-    },
-    {
       "name": "浙江卫视",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
     {
       "name": "浙江卫视",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
@@ -542,13 +470,13 @@
     },
     {
       "name": "浙江卫视",
-      "url": "https://ali-xwl.cztv.com/live/channel4k2160p.m3u8",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
     {
       "name": "浙江卫视",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
+      "url": "https://ali-xwl.cztv.com/live/channel4k2160p.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
@@ -567,12 +495,6 @@
     {
       "name": "江西卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "江西卫视"
-    },
-    {
-      "name": "江西卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/jxwshd/51/20190820/index.m3u8?msisdn=a2c9b6925548ebc89f36c5e3048ace02&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261225105131&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=8.142.213.0&SecurityKey=20261225105131&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=61e90a0c745ab3ca19be17b6cf2d968c&ddCalcu=c681v6ea99yd0a2af0cc67b4751aebb39c1a&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "江西卫视"
     },
@@ -596,13 +518,19 @@
     },
     {
       "name": "河南卫视",
-      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=dfe396b3d1d420db6382abbd933c430b&wsTime=1798355057",
+      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=a43361ea80b7ac62b140c2680c0f5c22&wsTime=1798387449",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
     },
     {
       "name": "河南卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "河南卫视"
+    },
+    {
+      "name": "河南卫视",
+      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=dfe396b3d1d420db6382abbd933c430b&wsTime=1798355057",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
     },
@@ -617,18 +545,6 @@
       "url": "https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=985ebb910dd1e9ad9603ffd7670bd155&wsTime=1791183481",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
-    },
-    {
-      "name": "河南卫视",
-      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=c9e66ad3e210b88c775a6370f9dcb48b&wsTime=1798301037",
-      "group": "卫视频道",
-      "tvg_id": "河南卫视"
-    },
-    {
-      "name": "湖北卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/hubeiwshd/2000/index.m3u8?msisdn=70692331b59ef60ce8852f4df2e69030&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261225105130&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=8.142.213.0&SecurityKey=20261225105130&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ccf0f40ddbece4871bad3f181f879656&ddCalcu=6c5cv6fa90y7fa84f01d8d1bfe3cdea4b817&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "湖北卫视"
     },
     {
       "name": "湖南卫视",
@@ -653,12 +569,6 @@
       "url": "https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4",
       "group": "卫视频道",
       "tvg_id": "广东卫视"
-    },
-    {
-      "name": "大湾区卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r3/2018/nfmedia/nfws/1000/index.m3u8?msisdn=83ca568c99e33704fdf40c4be340ff55&mdspid=&spid=699054&netType=0&sid=2200322852&pid=2028597139&timestamp=20261225105135&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608917627&ParentNodeID=-99&assertID=2200322852&client_ip=8.142.213.0&SecurityKey=20261225105135&promotionId=&mvid=2200322852&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9a520ec9a18b34b826e26a719dcc0b02&ddCalcu=290avb5a02wc0acedc991a71a86b23e46b28&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "大湾区卫视"
     },
     {
       "name": "广西卫视",
@@ -692,12 +602,6 @@
     },
     {
       "name": "海南卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/SD/lvyou/711/index.m3u8?msisdn=858288cd4d4fe3d6ed9b62584a4b17b6&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261225105135&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=8.142.213.0&SecurityKey=20261225105135&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=654812fe2bba076c6ab44e2d1f5805c2&ddCalcu=26c5v54a08z81a52ff1ed22beb4a40b7a66c&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "海南卫视"
-    },
-    {
-      "name": "海南卫视",
       "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708822.m3u8",
       "group": "卫视频道",
       "tvg_id": "海南卫视"
@@ -705,12 +609,6 @@
     {
       "name": "重庆卫视",
       "url": "https://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=chongqing&videoTVChannel=chongqing&P2PChannelID=pd://cctv_p2p_hdchongqing&tai=chongqing&VideoName=chongqing&channelID=chongqing",
-      "group": "卫视频道",
-      "tvg_id": "重庆卫视"
-    },
-    {
-      "name": "重庆卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=18f44ad47e14a0e4a3d4b1c21eeed61c&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261225105137&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=8.142.213.0&SecurityKey=20261225105137&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5633fd709259b996726dc171e1ff4ed3&ddCalcu=35d6ve3a43lffafd17e0197215c9db692976&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "重庆卫视"
     },
@@ -763,12 +661,6 @@
       "tvg_id": "西藏卫视"
     },
     {
-      "name": "陕西卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/shan3xiws/51/20220809/index.m3u8?msisdn=0091377106038785acb389edda434cf8&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261225105134&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=8.142.213.0&SecurityKey=20261225105134&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=828793e69a79d88000bd96f54a268e58&ddCalcu=8852ve8a87k69a23ae4659fa6799ddb80800&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "陕西卫视"
-    },
-    {
       "name": "甘肃卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8",
       "group": "卫视频道",
@@ -787,20 +679,8 @@
       "tvg_id": "青海卫视"
     },
     {
-      "name": "青海卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=c7bb3ea5927d3d4c5b6396d957fd3780&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261225105132&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=8.142.213.0&SecurityKey=20261225105132&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=05ff3d59c0510b3dffda0f309af6f9a9&ddCalcu=90a5v9faffz63afda5990c30f501a0dbf3fd&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "青海卫视"
-    },
-    {
       "name": "宁夏卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "宁夏卫视"
-    },
-    {
-      "name": "宁夏卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=65404d798cf4d058419bda3a539ef0c7&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261225105141&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=8.142.213.0&SecurityKey=20261225105141&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=66a31679aba3eb84474608c265a8a106&ddCalcu=6606v1aaa3z81aa657692acb8a036e4b7844&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "宁夏卫视"
     },
@@ -883,12 +763,6 @@
       "tvg_id": "延边卫视"
     },
     {
-      "name": "兵团卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/btws/51/20250804/index.m3u8?msisdn=2217ca1c38ff03ba88b01a4293200caf&mdspid=&spid=600697&netType=0&sid=5910022192&pid=2028597139&timestamp=20261225105136&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956923145&ParentNodeID=-99&assertID=5910022192&client_ip=8.142.213.0&SecurityKey=20261225105136&promotionId=&mvid=5900006716&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7664d311d361d559db81a585d77bee1e&ddCalcu=e716ve6ae4dbda7371d15d8356a11d85b5d9&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "兵团卫视"
-    },
-    {
       "name": "安多卫视",
       "url": "https://play.kankanlive.com/live/1711956137852982.m3u8",
       "group": "卫视频道",
@@ -937,8 +811,20 @@
       "tvg_id": "浙江新闻"
     },
     {
+      "name": "浙江新闻",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "浙江新闻"
+    },
+    {
       "name": "浙江少儿",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "浙江少儿"
+    },
+    {
+      "name": "浙江少儿",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江少儿"
     },
@@ -951,6 +837,12 @@
     {
       "name": "浙江国际",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "浙江国际"
+    },
+    {
+      "name": "浙江国际",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江国际"
     },
@@ -985,6 +877,12 @@
       "tvg_id": "浙江经济生活"
     },
     {
+      "name": "浙江经济生活",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "浙江经济生活"
+    },
+    {
       "name": "浙江教科影院",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
       "group": "地方频道",
@@ -995,6 +893,12 @@
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8?zzhed",
       "group": "地方频道",
       "tvg_id": "浙江教科影院"
+    },
+    {
+      "name": "浙江民生休闲",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "浙江民生休闲"
     },
     {
       "name": "浙江民生休闲",
@@ -1009,6 +913,36 @@
       "tvg_id": "中国蓝新闻"
     },
     {
+      "name": "义乌新闻综合",
+      "url": "https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_1796.m3u8?auth_key=4830573978-0-0-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine",
+      "group": "地方频道",
+      "tvg_id": "义乌新闻综合"
+    },
+    {
+      "name": "上虞新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "上虞新闻综合"
+    },
+    {
+      "name": "上虞新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed",
+      "group": "地方频道",
+      "tvg_id": "上虞新闻综合"
+    },
+    {
+      "name": "萧山新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "萧山新闻综合"
+    },
+    {
+      "name": "萧山新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed",
+      "group": "地方频道",
+      "tvg_id": "萧山新闻综合"
+    },
+    {
       "name": "嘉兴新闻综合",
       "url": "https://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
       "group": "地方频道",
@@ -1016,9 +950,21 @@
     },
     {
       "name": "诸暨新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed",
+      "group": "地方频道",
+      "tvg_id": "诸暨新闻综合"
+    },
+    {
+      "name": "诸暨新闻综合",
       "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
       "group": "地方频道",
       "tvg_id": "诸暨新闻综合"
+    },
+    {
+      "name": "嵊州新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
+      "group": "地方频道",
+      "tvg_id": "嵊州新闻综合"
     },
     {
       "name": "东莞新闻综合",
@@ -1527,8 +1473,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第40集",
-      "url": "https://play.xluuss.com/play/negB3lld/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第75集",
+      "url": "https://play.xluuss.com/play/bDkqy9ya/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -1809,8 +1755,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第41集",
-      "url": "https://play.xluuss.com/play/negBBA3d/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第76集",
+      "url": "https://play.xluuss.com/play/eZ6zYNRe/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -2055,8 +2001,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第42集",
-      "url": "https://play.xluuss.com/play/7axOlOBe/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第77集",
+      "url": "https://play.xluuss.com/play/aOYP5qYd/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -2295,8 +2241,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第43集",
-      "url": "https://play.xluuss.com/play/xe7NzEAd/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第78集",
+      "url": "https://play.xluuss.com/play/b4xz3v6b/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -2523,8 +2469,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第44集",
-      "url": "https://play.xluuss.com/play/9b6Lp07e/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第79集",
+      "url": "https://play.xluuss.com/play/ejR03Qze/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -2727,8 +2673,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第45集",
-      "url": "https://play.xluuss.com/play/QbYokoYe/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第80集",
+      "url": "https://play.xluuss.com/play/dG6M1m0b/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -2919,8 +2865,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第46集",
-      "url": "https://play.xluuss.com/play/Pe9RxnYa/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第81集",
+      "url": "https://play.xluuss.com/play/av2ZlWma/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -3093,8 +3039,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第47集",
-      "url": "https://play.xluuss.com/play/bW6OW8Xa/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第82集",
+      "url": "https://play.xluuss.com/play/e1w4E9Zb/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -3243,8 +3189,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第48集",
-      "url": "https://play.xluuss.com/play/elYQPMMa/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第83集",
+      "url": "https://play.xluuss.com/play/bkR7L3xa/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -3387,8 +3333,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第49集",
-      "url": "https://play.xluuss.com/play/egJY0EGd/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第84集",
+      "url": "https://play.xluuss.com/play/eERxjr4a/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -3525,8 +3471,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第50集",
-      "url": "https://play.xluuss.com/play/b2k4jMJd/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第85集",
+      "url": "https://play.xluuss.com/play/egJ2v6Yd/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -3651,8 +3597,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第51集",
-      "url": "https://play.xluuss.com/play/aKrr83Re/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第86集",
+      "url": "https://play.xluuss.com/play/bYEMy52b/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -3759,8 +3705,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第52集",
-      "url": "https://play.xluuss.com/play/dyPPMRRb/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第87集",
+      "url": "https://play.xluuss.com/play/bkRoMA6a/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -3849,8 +3795,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第53集",
-      "url": "https://play.xluuss.com/play/aOYYR4Nd/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第88集",
+      "url": "https://play.xluuss.com/play/e319mopb/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -3933,8 +3879,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第54集",
-      "url": "https://play.xluuss.com/play/b2kk0A1d/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第89集",
+      "url": "https://play.xluuss.com/play/bo2OG3La/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4011,8 +3957,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第55集",
-      "url": "https://play.xluuss.com/play/dwppXQMe/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第90集",
+      "url": "https://play.xluuss.com/play/av2YQ0ga/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4077,8 +4023,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第56集",
-      "url": "https://play.xluuss.com/play/aM8jQJGe/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第91集",
+      "url": "https://play.xluuss.com/play/e31jrjOb/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4143,8 +4089,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第57集",
-      "url": "https://play.xluuss.com/play/ejR2OpRe/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第92集",
+      "url": "https://play.xluuss.com/play/bo2vWNja/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4197,8 +4143,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第58集",
-      "url": "https://play.xluuss.com/play/e0Rgm9Lb/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第93集",
+      "url": "https://play.xluuss.com/play/bkRwpLva/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4251,8 +4197,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第59集",
-      "url": "https://play.xluuss.com/play/en5ZAD5d/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第97集",
+      "url": "https://play.xluuss.com/play/aQWAEx0d/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4305,8 +4251,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第60集",
-      "url": "https://play.xluuss.com/play/ejR2l84e/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第94集",
+      "url": "https://play.xluuss.com/play/dNk7D6ve/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4353,8 +4299,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第61集",
-      "url": "https://play.xluuss.com/play/epYgGAya/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第98集",
+      "url": "https://play.xluuss.com/play/en5G2yWd/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4395,8 +4341,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第62集",
-      "url": "https://play.xluuss.com/play/dyPrw0Wb/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第95集",
+      "url": "https://play.xluuss.com/play/e73DD9Be/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4437,8 +4383,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第63集",
-      "url": "https://play.xluuss.com/play/b4xRVE0b/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第96集",
+      "url": "https://play.xluuss.com/play/b2kGAlJd/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4473,8 +4419,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 番外1",
-      "url": "https://play.xluuss.com/play/aKrZx0ze/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第99集",
+      "url": "https://play.xluuss.com/play/aKr585Je/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4509,12 +4455,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第64集",
-      "url": "https://play.xluuss.com/play/aADPkw1e/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261106期",
       "url": "https://vod.ffzy-bofang.com/20261106/4582_f1298750/index.m3u8",
       "group": "大陆综艺",
@@ -4542,12 +4482,6 @@
       "name": "普法剧场 20260825期",
       "url": "https://vod.ffzy-bofang.com/20260826/2426_c65d7bd7/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 番外2",
-      "url": "https://play.xluuss.com/play/dwpmGqRe/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -4581,12 +4515,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第65集",
-      "url": "https://play.xluuss.com/play/axknqQBe/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261108期",
       "url": "https://vod.ffzy-bofang.com/20261108/4626_d3f93e77/index.m3u8",
       "group": "大陆综艺",
@@ -4614,12 +4542,6 @@
       "name": "普法剧场 20260827期",
       "url": "https://vod.ffzy-bofang.com/20260828/2502_696b35cc/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 番外小剧场3",
-      "url": "https://play.xluuss.com/play/bYEW57Ab/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -4653,12 +4575,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第66集",
-      "url": "https://play.xluuss.com/play/azpv4xyd/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261108期纯享下",
       "url": "https://vod.ffzy-bofang.com/20261108/4628_73634c1d/index.m3u8",
       "group": "大陆综艺",
@@ -4680,12 +4596,6 @@
       "name": "普法剧场 20260829期",
       "url": "https://vod.ffzy-bofang.com/20260830/2581_309a8e73/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第67集",
-      "url": "https://play.xluuss.com/play/bqx7W1Ra/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -4713,12 +4623,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第68集",
-      "url": "https://play.xluuss.com/play/elYx3Rja/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261110期",
       "url": "https://vod.ffzy-bofang.com/20261110/4685_5265d33c/index.m3u8",
       "group": "大陆综艺",
@@ -4740,12 +4644,6 @@
       "name": "普法剧场 20260831期",
       "url": "https://vod.ffzy-bofang.com/20260901/2648_eb06b9db/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第69集",
-      "url": "https://play.xluuss.com/play/aOYMWjYd/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -4773,12 +4671,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第70集",
-      "url": "https://play.xluuss.com/play/e0R8RjGb/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261102期",
       "url": "https://vod.ffzy-bofang.com/20261102/4473_f8151fdd/index.m3u8",
       "group": "大陆综艺",
@@ -4800,12 +4692,6 @@
       "name": "普法剧场 20260902期",
       "url": "https://vod.ffzy-bofang.com/20260903/2726_b1c00bcd/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第71集",
-      "url": "https://play.xluuss.com/play/b68W0NNe/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -4833,12 +4719,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第72集",
-      "url": "https://play.xluuss.com/play/bDkqE9na/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261105期",
       "url": "https://vod.ffzy-bofang.com/20261105/4549_3eb2f1a0/index.m3u8",
       "group": "大陆综艺",
@@ -4860,12 +4740,6 @@
       "name": "普法剧场 20260904期",
       "url": "https://vod.ffzy-bofang.com/20260905/2809_b4fd1d2c/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第73集",
-      "url": "https://play.xluuss.com/play/erk2lgwa/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -4893,12 +4767,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第74集",
-      "url": "https://play.xluuss.com/play/eZ68Mo6e/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261114期",
       "url": "https://vod.ffzy-bofang.com/20261114/4826_a34e1ddb/index.m3u8",
       "group": "大陆综艺",
@@ -4920,12 +4788,6 @@
       "name": "普法剧场 20260906期",
       "url": "https://vod.ffzy-bofang.com/20260907/2870_327708dd/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第75集",
-      "url": "https://play.xluuss.com/play/bDkqy9ya/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -4953,12 +4815,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第76集",
-      "url": "https://play.xluuss.com/play/eZ6zYNRe/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261116期",
       "url": "https://vod.ffzy-bofang.com/20261116/4873_945e01e4/index.m3u8",
       "group": "大陆综艺",
@@ -4980,12 +4836,6 @@
       "name": "普法剧场 20260909期",
       "url": "https://vod.ffzy-bofang.com/20260910/2979_2d71b2ae/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第77集",
-      "url": "https://play.xluuss.com/play/aOYP5qYd/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5013,12 +4863,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第78集",
-      "url": "https://play.xluuss.com/play/b4xz3v6b/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261119期",
       "url": "https://vod.ffzy-bofang.com/20261119/4959_0e64a7b0/index.m3u8",
       "group": "大陆综艺",
@@ -5043,12 +4887,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第79集",
-      "url": "https://play.xluuss.com/play/ejR03Qze/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261120期",
       "url": "https://vod.ffzy-bofang.com/20261120/4990_1f8fe28e/index.m3u8",
       "group": "大陆综艺",
@@ -5064,12 +4902,6 @@
       "name": "普法剧场 20260913期",
       "url": "https://vod.ffzy-bofang.com/20260914/3113_532b7cbe/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第80集",
-      "url": "https://play.xluuss.com/play/dG6M1m0b/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5091,12 +4923,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第81集",
-      "url": "https://play.xluuss.com/play/av2ZlWma/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261122期",
       "url": "https://vod.ffzy-bofang.com/20261122/5082_fe663a72/index.m3u8",
       "group": "大陆综艺",
@@ -5112,12 +4938,6 @@
       "name": "普法剧场 20260915期",
       "url": "https://vod.ffzy-bofang.com/20260916/3159_99ef04eb/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第82集",
-      "url": "https://play.xluuss.com/play/e1w4E9Zb/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5139,12 +4959,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第83集",
-      "url": "https://play.xluuss.com/play/bkR7L3xa/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261124期",
       "url": "https://vod.ffzy-bofang.com/20261124/5133_99064ba6/index.m3u8",
       "group": "大陆综艺",
@@ -5160,12 +4974,6 @@
       "name": "普法剧场 20260917期",
       "url": "https://vod.ffzy-bofang.com/20260918/3217_52edc4a5/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第84集",
-      "url": "https://play.xluuss.com/play/eERxjr4a/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5187,12 +4995,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第85集",
-      "url": "https://play.xluuss.com/play/egJ2v6Yd/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261130期",
       "url": "https://vod.ffzy-bofang.com/20261130/5329_00003e3b/index.m3u8",
       "group": "大陆综艺",
@@ -5208,12 +5010,6 @@
       "name": "普法剧场 20260919期",
       "url": "https://vod.ffzy-bofang.com/20260920/3280_cc965788/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第86集",
-      "url": "https://play.xluuss.com/play/bYEMy52b/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5235,12 +5031,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第87集",
-      "url": "https://play.xluuss.com/play/bkRoMA6a/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261025期",
       "url": "https://vod.ffzy-bofang.com/20261025/4247_f40ee694/index.m3u8",
       "group": "大陆综艺",
@@ -5259,12 +5049,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第88集",
-      "url": "https://play.xluuss.com/play/e319mopb/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261030期",
       "url": "https://vod.ffzy-bofang.com/20261030/4368_ae0909a3/index.m3u8",
       "group": "大陆综艺",
@@ -5274,12 +5058,6 @@
       "name": "普法剧场 20261008期",
       "url": "https://vod.ffzy-bofang.com/20261009/3761_092cb13c/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第89集",
-      "url": "https://play.xluuss.com/play/bo2OG3La/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5295,12 +5073,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第90集",
-      "url": "https://play.xluuss.com/play/av2YQ0ga/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261127期",
       "url": "https://vod.ffzy-bofang.com/20261127/5227_b91f4f4d/index.m3u8",
       "group": "大陆综艺",
@@ -5310,12 +5082,6 @@
       "name": "普法剧场 20261010期",
       "url": "https://vod.ffzy-bofang.com/20261011/3822_0e57098d/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第91集",
-      "url": "https://play.xluuss.com/play/e31jrjOb/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5331,12 +5097,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第92集",
-      "url": "https://play.xluuss.com/play/bo2vWNja/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261129期",
       "url": "https://vod.ffzy-bofang.com/20261129/5297_bf5a1d90/index.m3u8",
       "group": "大陆综艺",
@@ -5346,12 +5106,6 @@
       "name": "普法剧场 20261012期",
       "url": "https://vod.ffzy-bofang.com/20261013/3888_97250eb3/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第93集",
-      "url": "https://play.xluuss.com/play/bkRwpLva/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5367,12 +5121,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第97集",
-      "url": "https://play.xluuss.com/play/aQWAEx0d/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261204期",
       "url": "https://vod.ffzy-bofang.com/20261204/5464_b426b300/index.m3u8",
       "group": "大陆综艺",
@@ -5382,12 +5130,6 @@
       "name": "普法剧场 20261014期",
       "url": "https://vod.ffzy-bofang.com/20261015/3941_29e1c59b/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第94集",
-      "url": "https://play.xluuss.com/play/dNk7D6ve/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5403,12 +5145,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第98集",
-      "url": "https://play.xluuss.com/play/en5G2yWd/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261206期",
       "url": "https://vod.ffzy-bofang.com/20261206/5518_add5aebf/index.m3u8",
       "group": "大陆综艺",
@@ -5418,12 +5154,6 @@
       "name": "普法剧场 20261016期",
       "url": "https://vod.ffzy-bofang.com/20261017/4006_671d8d05/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第95集",
-      "url": "https://play.xluuss.com/play/e73DD9Be/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5439,12 +5169,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第96集",
-      "url": "https://play.xluuss.com/play/b2kGAlJd/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261206期纯享下",
       "url": "https://vod.ffzy-bofang.com/20261206/5520_3557a86d/index.m3u8",
       "group": "大陆综艺",
@@ -5454,12 +5178,6 @@
       "name": "普法剧场 20261018期",
       "url": "https://vod.ffzy-bofang.com/20261019/4071_fa8dbbcb/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第99集",
-      "url": "https://play.xluuss.com/play/aKr585Je/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
