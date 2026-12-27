@@ -200,13 +200,13 @@
     },
     {
       "name": "CCTV-13",
-      "url": "https://epg.pw/stream/5d3d047c64e44d0a24dc33e5700e579457201d2960036b43819bd930a0bb76a7.m3u8",
+      "url": "https://10.fast.hidns.vip/163189/cctv13/",
       "group": "央视频道",
       "tvg_id": "CCTV-13"
     },
     {
       "name": "CCTV-13",
-      "url": "https://10.fast.hidns.vip/163189/cctv13/",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8",
       "group": "央视频道",
       "tvg_id": "CCTV-13"
     },
@@ -245,12 +245,6 @@
       "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv15hd/51/index.m3u8?msisdn=ebd952b9ccb9966ede6f33f12f05305b&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261225105059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=8.142.213.0&SecurityKey=20261225105059&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a18966672c313f79b8d89dbb39f6420e&ddCalcu=ea01v28a49a66af69637b2bcd39183df87b9&sv=10004&ct=android",
       "group": "央视频道",
       "tvg_id": "CCTV-15"
-    },
-    {
-      "name": "CCTV-16",
-      "url": "https://cdn5.163189.xyz/163189/cctv16-2",
-      "group": "央视频道",
-      "tvg_id": "CCTV-16"
     },
     {
       "name": "CCTV-17",
@@ -374,6 +368,12 @@
     },
     {
       "name": "河北卫视",
+      "url": "https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "河北卫视"
+    },
+    {
+      "name": "河北卫视",
       "url": "https://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=hebei&videoTVChannel=hebei&P2PChannelID=pd://cctv_p2p_hebei&tai=hebei&VideoName=hebei&channelID=hebei",
       "group": "卫视频道",
       "tvg_id": "河北卫视"
@@ -387,12 +387,6 @@
     {
       "name": "河北卫视",
       "url": "https://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "河北卫视"
-    },
-    {
-      "name": "河北卫视",
-      "url": "https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8",
       "group": "卫视频道",
       "tvg_id": "河北卫视"
     },
@@ -434,13 +428,13 @@
     },
     {
       "name": "吉林卫视",
-      "url": "https://live-master.jlntv.cn/jlwshd/sd/live.m3u8",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8",
       "group": "卫视频道",
       "tvg_id": "吉林卫视"
     },
     {
       "name": "吉林卫视",
-      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8",
+      "url": "https://live-master.jlntv.cn/jlwshd/sd/live.m3u8",
       "group": "卫视频道",
       "tvg_id": "吉林卫视"
     },
@@ -518,25 +512,25 @@
     },
     {
       "name": "江苏卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=a513a648e64d5612d7cf198a35b1d524&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261225105128&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=8.142.213.0&SecurityKey=20261225105128&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=edd0658741e2d9251bf643702bc0149c&ddCalcu=ce9dv4da10b06ac5b82704713e426df9b215&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "江苏卫视"
-    },
-    {
-      "name": "江苏卫视",
       "url": "https://stream2.jlntv.cn/sytv/sd/live.m3u8",
       "group": "卫视频道",
       "tvg_id": "江苏卫视"
     },
     {
+      "name": "江苏卫视",
+      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=a513a648e64d5612d7cf198a35b1d524&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261225105128&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=8.142.213.0&SecurityKey=20261225105128&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=edd0658741e2d9251bf643702bc0149c&ddCalcu=ce9dv4da10b06ac5b82704713e426df9b215&sv=10004&ct=android",
+      "group": "卫视频道",
+      "tvg_id": "江苏卫视"
+    },
+    {
       "name": "浙江卫视",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
     {
       "name": "浙江卫视",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
@@ -554,7 +548,7 @@
     },
     {
       "name": "浙江卫视",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
@@ -602,13 +596,19 @@
     },
     {
       "name": "河南卫视",
-      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=c55f4f6d1fe1022b5daa65f4f32c1b64&wsTime=1798333476",
+      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=dfe396b3d1d420db6382abbd933c430b&wsTime=1798355057",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
     },
     {
       "name": "河南卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "河南卫视"
+    },
+    {
+      "name": "河南卫视",
+      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=c55f4f6d1fe1022b5daa65f4f32c1b64&wsTime=1798333476",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
     },
@@ -621,12 +621,6 @@
     {
       "name": "河南卫视",
       "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=c9e66ad3e210b88c775a6370f9dcb48b&wsTime=1798301037",
-      "group": "卫视频道",
-      "tvg_id": "河南卫视"
-    },
-    {
-      "name": "河南卫视",
-      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=60cb37a0c4b00387e6b380183d6d7175&wsTime=1798268654",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
     },
@@ -943,20 +937,8 @@
       "tvg_id": "浙江新闻"
     },
     {
-      "name": "浙江新闻",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江新闻"
-    },
-    {
       "name": "浙江少儿",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江少儿"
-    },
-    {
-      "name": "浙江少儿",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江少儿"
     },
@@ -969,12 +951,6 @@
     {
       "name": "浙江国际",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江国际"
-    },
-    {
-      "name": "浙江国际",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江国际"
     },
@@ -1004,12 +980,6 @@
     },
     {
       "name": "浙江经济生活",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江经济生活"
-    },
-    {
-      "name": "浙江经济生活",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江经济生活"
@@ -1028,12 +998,6 @@
     },
     {
       "name": "浙江民生休闲",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "浙江民生休闲"
-    },
-    {
-      "name": "浙江民生休闲",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江民生休闲"
@@ -1045,36 +1009,6 @@
       "tvg_id": "中国蓝新闻"
     },
     {
-      "name": "义乌新闻综合",
-      "url": "https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_1796.m3u8?auth_key=4830573978-0-0-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine",
-      "group": "地方频道",
-      "tvg_id": "义乌新闻综合"
-    },
-    {
-      "name": "上虞新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "上虞新闻综合"
-    },
-    {
-      "name": "上虞新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed",
-      "group": "地方频道",
-      "tvg_id": "上虞新闻综合"
-    },
-    {
-      "name": "萧山新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
-      "group": "地方频道",
-      "tvg_id": "萧山新闻综合"
-    },
-    {
-      "name": "萧山新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed",
-      "group": "地方频道",
-      "tvg_id": "萧山新闻综合"
-    },
-    {
       "name": "嘉兴新闻综合",
       "url": "https://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
       "group": "地方频道",
@@ -1082,21 +1016,9 @@
     },
     {
       "name": "诸暨新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed",
-      "group": "地方频道",
-      "tvg_id": "诸暨新闻综合"
-    },
-    {
-      "name": "诸暨新闻综合",
       "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
       "group": "地方频道",
       "tvg_id": "诸暨新闻综合"
-    },
-    {
-      "name": "嵊州新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
-      "group": "地方频道",
-      "tvg_id": "嵊州新闻综合"
     },
     {
       "name": "东莞新闻综合",
@@ -1605,15 +1527,9 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第11集",
-      "url": "https://play.xluuss.com/play/NbWxzXJd/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第40集",
+      "url": "https://play.xluuss.com/play/negB3lld/index.m3u8",
       "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "奇异志聊斋 第11集",
-      "url": "https://play.xluuss.com/play/axkoo1le/index.m3u8",
-      "group": "纪录片",
       "tvg_id": ""
     },
     {
@@ -1887,27 +1803,15 @@
       "tvg_id": ""
     },
     {
-      "name": "夺契为妻 第12集",
-      "url": "https://play.xluuss.com/play/erkM2MBa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
       "name": "光阴之外 第44集",
       "url": "https://vod.ffzy-bofang.com/20261017/3997_abec16f4/index.m3u8",
       "group": "国产动漫",
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第12集",
-      "url": "https://play.xluuss.com/play/ZdPnoW6a/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第41集",
+      "url": "https://play.xluuss.com/play/negBBA3d/index.m3u8",
       "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "奇异志聊斋 第12集",
-      "url": "https://play.xluuss.com/play/e0RAyNGb/index.m3u8",
-      "group": "纪录片",
       "tvg_id": ""
     },
     {
@@ -2151,21 +2055,9 @@
       "tvg_id": ""
     },
     {
-      "name": "夺契为妻 第13集",
-      "url": "https://play.xluuss.com/play/bDkJqwAa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第13集",
-      "url": "https://play.xluuss.com/play/Qe10KzVd/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第42集",
+      "url": "https://play.xluuss.com/play/7axOlOBe/index.m3u8",
       "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "奇异志聊斋 第13集",
-      "url": "https://play.xluuss.com/play/eXDYOlge/index.m3u8",
-      "group": "纪录片",
       "tvg_id": ""
     },
     {
@@ -2403,21 +2295,9 @@
       "tvg_id": ""
     },
     {
-      "name": "夺契为妻 第14集",
-      "url": "https://play.xluuss.com/play/dyPJw6zb/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第14集",
-      "url": "https://play.xluuss.com/play/oeEYr5ge/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第43集",
+      "url": "https://play.xluuss.com/play/xe7NzEAd/index.m3u8",
       "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "奇异志聊斋 第14集",
-      "url": "https://play.xluuss.com/play/epY945pa/index.m3u8",
-      "group": "纪录片",
       "tvg_id": ""
     },
     {
@@ -2643,21 +2523,9 @@
       "tvg_id": ""
     },
     {
-      "name": "夺契为妻 第15集",
-      "url": "https://play.xluuss.com/play/b82B3B2e/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第15集",
-      "url": "https://play.xluuss.com/play/vbmKYlne/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第44集",
+      "url": "https://play.xluuss.com/play/9b6Lp07e/index.m3u8",
       "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "奇异志聊斋 第15集",
-      "url": "https://play.xluuss.com/play/dyPpqgEb/index.m3u8",
-      "group": "纪录片",
       "tvg_id": ""
     },
     {
@@ -2859,21 +2727,9 @@
       "tvg_id": ""
     },
     {
-      "name": "夺契为妻 第16集",
-      "url": "https://play.xluuss.com/play/aOY5gEBd/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第16集",
-      "url": "https://play.xluuss.com/play/ZdP0WOld/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第45集",
+      "url": "https://play.xluuss.com/play/QbYokoYe/index.m3u8",
       "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
-      "name": "奇异志聊斋 第16集已完结",
-      "url": "https://play.xluuss.com/play/eXDkQrke/index.m3u8",
-      "group": "纪录片",
       "tvg_id": ""
     },
     {
@@ -3063,14 +2919,8 @@
       "tvg_id": ""
     },
     {
-      "name": "夺契为妻 第17集",
-      "url": "https://play.xluuss.com/play/elYMRMVa/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第17集",
-      "url": "https://play.xluuss.com/play/kaz1yNqe/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第46集",
+      "url": "https://play.xluuss.com/play/Pe9RxnYa/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -3243,14 +3093,8 @@
       "tvg_id": ""
     },
     {
-      "name": "夺契为妻 第18集",
-      "url": "https://play.xluuss.com/play/dG6QRYrb/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第18集",
-      "url": "https://play.xluuss.com/play/Le3kDMAe/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第47集",
+      "url": "https://play.xluuss.com/play/bW6OW8Xa/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -3399,14 +3243,8 @@
       "tvg_id": ""
     },
     {
-      "name": "夺契为妻 第19集",
-      "url": "https://play.xluuss.com/play/ejROYvYe/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第19集",
-      "url": "https://play.xluuss.com/play/mepNx42b/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第48集",
+      "url": "https://play.xluuss.com/play/elYQPMMa/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -3549,14 +3387,8 @@
       "tvg_id": ""
     },
     {
-      "name": "夺契为妻 第20集",
-      "url": "https://play.xluuss.com/play/elYMRM7a/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第20集",
-      "url": "https://play.xluuss.com/play/mepEwgQa/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第49集",
+      "url": "https://play.xluuss.com/play/egJY0EGd/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -3693,14 +3525,8 @@
       "tvg_id": ""
     },
     {
-      "name": "夺契为妻 第21集已完结",
-      "url": "https://play.xluuss.com/play/aM85Z7Pe/index.m3u8",
-      "group": "大陆剧",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第21集",
-      "url": "https://play.xluuss.com/play/penBgRYe/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第50集",
+      "url": "https://play.xluuss.com/play/b2k4jMJd/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -3825,8 +3651,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第22集",
-      "url": "https://play.xluuss.com/play/vbmAMg9b/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第51集",
+      "url": "https://play.xluuss.com/play/aKrr83Re/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -3933,8 +3759,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第23集",
-      "url": "https://play.xluuss.com/play/PdRRKj0d/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第52集",
+      "url": "https://play.xluuss.com/play/dyPPMRRb/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4023,8 +3849,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第24集",
-      "url": "https://play.xluuss.com/play/ZdPP8ZAd/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第53集",
+      "url": "https://play.xluuss.com/play/aOYYR4Nd/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4107,8 +3933,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第25集",
-      "url": "https://play.xluuss.com/play/zbqGE27e/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第54集",
+      "url": "https://play.xluuss.com/play/b2kk0A1d/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4185,8 +4011,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第26集",
-      "url": "https://play.xluuss.com/play/vbmA5XGb/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第55集",
+      "url": "https://play.xluuss.com/play/dwppXQMe/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4251,8 +4077,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第27集",
-      "url": "https://play.xluuss.com/play/xe7jg1yd/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第56集",
+      "url": "https://play.xluuss.com/play/aM8jQJGe/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4317,8 +4143,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第28集",
-      "url": "https://play.xluuss.com/play/mbky9ove/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第57集",
+      "url": "https://play.xluuss.com/play/ejR2OpRe/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4371,8 +4197,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第29集",
-      "url": "https://play.xluuss.com/play/QdJLyWKa/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第58集",
+      "url": "https://play.xluuss.com/play/e0Rgm9Lb/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4425,8 +4251,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第30集",
-      "url": "https://play.xluuss.com/play/oeEDKyKd/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第59集",
+      "url": "https://play.xluuss.com/play/en5ZAD5d/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4479,8 +4305,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第31集",
-      "url": "https://play.xluuss.com/play/PdRWBkKe/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第60集",
+      "url": "https://play.xluuss.com/play/ejR2l84e/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4527,8 +4353,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第32集",
-      "url": "https://play.xluuss.com/play/lejyNyYd/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第61集",
+      "url": "https://play.xluuss.com/play/epYgGAya/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4569,8 +4395,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第33集",
-      "url": "https://play.xluuss.com/play/1aM0lNOe/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第62集",
+      "url": "https://play.xluuss.com/play/dyPrw0Wb/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4611,8 +4437,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第34集",
-      "url": "https://play.xluuss.com/play/DdwPB3ge/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第63集",
+      "url": "https://play.xluuss.com/play/b4xRVE0b/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4647,8 +4473,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第35集",
-      "url": "https://play.xluuss.com/play/penD2Bpb/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 番外1",
+      "url": "https://play.xluuss.com/play/aKrZx0ze/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4683,8 +4509,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第36集",
-      "url": "https://play.xluuss.com/play/9aAyjw1a/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第64集",
+      "url": "https://play.xluuss.com/play/aADPkw1e/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4719,8 +4545,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第37集",
-      "url": "https://play.xluuss.com/play/7e5qL9ve/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 番外2",
+      "url": "https://play.xluuss.com/play/dwpmGqRe/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4755,8 +4581,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第38集",
-      "url": "https://play.xluuss.com/play/xboNX8Ya/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第65集",
+      "url": "https://play.xluuss.com/play/axknqQBe/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4791,8 +4617,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第39集",
-      "url": "https://play.xluuss.com/play/NbWg9yQb/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 番外小剧场3",
+      "url": "https://play.xluuss.com/play/bYEW57Ab/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4827,8 +4653,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第40集",
-      "url": "https://play.xluuss.com/play/negB3lld/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第66集",
+      "url": "https://play.xluuss.com/play/azpv4xyd/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4857,8 +4683,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第41集",
-      "url": "https://play.xluuss.com/play/negBBA3d/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第67集",
+      "url": "https://play.xluuss.com/play/bqx7W1Ra/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4887,8 +4713,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第42集",
-      "url": "https://play.xluuss.com/play/7axOlOBe/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第68集",
+      "url": "https://play.xluuss.com/play/elYx3Rja/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4917,8 +4743,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第43集",
-      "url": "https://play.xluuss.com/play/xe7NzEAd/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第69集",
+      "url": "https://play.xluuss.com/play/aOYMWjYd/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4947,8 +4773,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第44集",
-      "url": "https://play.xluuss.com/play/9b6Lp07e/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第70集",
+      "url": "https://play.xluuss.com/play/e0R8RjGb/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -4977,8 +4803,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第45集",
-      "url": "https://play.xluuss.com/play/QbYokoYe/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第71集",
+      "url": "https://play.xluuss.com/play/b68W0NNe/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5007,8 +4833,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第46集",
-      "url": "https://play.xluuss.com/play/Pe9RxnYa/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第72集",
+      "url": "https://play.xluuss.com/play/bDkqE9na/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5037,8 +4863,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第47集",
-      "url": "https://play.xluuss.com/play/bW6OW8Xa/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第73集",
+      "url": "https://play.xluuss.com/play/erk2lgwa/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5067,8 +4893,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第48集",
-      "url": "https://play.xluuss.com/play/elYQPMMa/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第74集",
+      "url": "https://play.xluuss.com/play/eZ68Mo6e/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5097,8 +4923,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第49集",
-      "url": "https://play.xluuss.com/play/egJY0EGd/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第75集",
+      "url": "https://play.xluuss.com/play/bDkqy9ya/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5127,8 +4953,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第50集",
-      "url": "https://play.xluuss.com/play/b2k4jMJd/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第76集",
+      "url": "https://play.xluuss.com/play/eZ6zYNRe/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5157,8 +4983,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第51集",
-      "url": "https://play.xluuss.com/play/aKrr83Re/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第77集",
+      "url": "https://play.xluuss.com/play/aOYP5qYd/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5187,8 +5013,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第52集",
-      "url": "https://play.xluuss.com/play/dyPPMRRb/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第78集",
+      "url": "https://play.xluuss.com/play/b4xz3v6b/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5217,8 +5043,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第53集",
-      "url": "https://play.xluuss.com/play/aOYYR4Nd/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第79集",
+      "url": "https://play.xluuss.com/play/ejR03Qze/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5241,8 +5067,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第54集",
-      "url": "https://play.xluuss.com/play/b2kk0A1d/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第80集",
+      "url": "https://play.xluuss.com/play/dG6M1m0b/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5265,8 +5091,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第55集",
-      "url": "https://play.xluuss.com/play/dwppXQMe/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第81集",
+      "url": "https://play.xluuss.com/play/av2ZlWma/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5289,8 +5115,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第56集",
-      "url": "https://play.xluuss.com/play/aM8jQJGe/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第82集",
+      "url": "https://play.xluuss.com/play/e1w4E9Zb/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5313,8 +5139,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第57集",
-      "url": "https://play.xluuss.com/play/ejR2OpRe/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第83集",
+      "url": "https://play.xluuss.com/play/bkR7L3xa/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5337,8 +5163,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第58集",
-      "url": "https://play.xluuss.com/play/e0Rgm9Lb/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第84集",
+      "url": "https://play.xluuss.com/play/eERxjr4a/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5361,8 +5187,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第59集",
-      "url": "https://play.xluuss.com/play/en5ZAD5d/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第85集",
+      "url": "https://play.xluuss.com/play/egJ2v6Yd/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5385,8 +5211,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第60集",
-      "url": "https://play.xluuss.com/play/ejR2l84e/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第86集",
+      "url": "https://play.xluuss.com/play/bYEMy52b/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5409,8 +5235,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第61集",
-      "url": "https://play.xluuss.com/play/epYgGAya/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第87集",
+      "url": "https://play.xluuss.com/play/bkRoMA6a/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5433,8 +5259,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第62集",
-      "url": "https://play.xluuss.com/play/dyPrw0Wb/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第88集",
+      "url": "https://play.xluuss.com/play/e319mopb/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5451,8 +5277,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第63集",
-      "url": "https://play.xluuss.com/play/b4xRVE0b/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第89集",
+      "url": "https://play.xluuss.com/play/bo2OG3La/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5469,8 +5295,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 番外1",
-      "url": "https://play.xluuss.com/play/aKrZx0ze/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第90集",
+      "url": "https://play.xluuss.com/play/av2YQ0ga/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5487,8 +5313,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第64集",
-      "url": "https://play.xluuss.com/play/aADPkw1e/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第91集",
+      "url": "https://play.xluuss.com/play/e31jrjOb/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5505,8 +5331,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 番外2",
-      "url": "https://play.xluuss.com/play/dwpmGqRe/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第92集",
+      "url": "https://play.xluuss.com/play/bo2vWNja/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5523,8 +5349,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第65集",
-      "url": "https://play.xluuss.com/play/axknqQBe/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第93集",
+      "url": "https://play.xluuss.com/play/bkRwpLva/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5541,8 +5367,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 番外小剧场3",
-      "url": "https://play.xluuss.com/play/bYEW57Ab/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第97集",
+      "url": "https://play.xluuss.com/play/aQWAEx0d/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5559,8 +5385,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第66集",
-      "url": "https://play.xluuss.com/play/azpv4xyd/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第94集",
+      "url": "https://play.xluuss.com/play/dNk7D6ve/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5577,8 +5403,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第67集",
-      "url": "https://play.xluuss.com/play/bqx7W1Ra/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第98集",
+      "url": "https://play.xluuss.com/play/en5G2yWd/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5595,8 +5421,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第68集",
-      "url": "https://play.xluuss.com/play/elYx3Rja/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第95集",
+      "url": "https://play.xluuss.com/play/e73DD9Be/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5613,8 +5439,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第69集",
-      "url": "https://play.xluuss.com/play/aOYMWjYd/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第96集",
+      "url": "https://play.xluuss.com/play/b2kGAlJd/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5631,8 +5457,8 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第70集",
-      "url": "https://play.xluuss.com/play/e0R8RjGb/index.m3u8",
+      "name": "斗罗大陆5重生唐三 动态漫画 第99集",
+      "url": "https://play.xluuss.com/play/aKr585Je/index.m3u8",
       "group": "中国动漫",
       "tvg_id": ""
     },
@@ -5649,12 +5475,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第71集",
-      "url": "https://play.xluuss.com/play/b68W0NNe/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261208期",
       "url": "https://vod.ffzy-bofang.com/20261208/5574_6fe6a8a6/index.m3u8",
       "group": "大陆综艺",
@@ -5664,12 +5484,6 @@
       "name": "普法剧场 20261020期",
       "url": "https://vod.ffzy-bofang.com/20261021/4116_1e8ca836/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第72集",
-      "url": "https://play.xluuss.com/play/bDkqE9na/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5685,12 +5499,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第73集",
-      "url": "https://play.xluuss.com/play/erk2lgwa/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261211期",
       "url": "https://vod.ffzy-bofang.com/20261211/5705_af87f7cd/index.m3u8",
       "group": "大陆综艺",
@@ -5700,12 +5508,6 @@
       "name": "普法剧场 20261022期",
       "url": "https://vod.ffzy-bofang.com/20261023/4177_13b91943/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第74集",
-      "url": "https://play.xluuss.com/play/eZ68Mo6e/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5721,12 +5523,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第75集",
-      "url": "https://play.xluuss.com/play/bDkqy9ya/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261213期",
       "url": "https://vod.ffzy-bofang.com/20261213/5814_f93486bf/index.m3u8",
       "group": "大陆综艺",
@@ -5736,12 +5532,6 @@
       "name": "普法剧场 20261024期",
       "url": "https://vod.ffzy-bofang.com/20261025/4233_47257279/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第76集",
-      "url": "https://play.xluuss.com/play/eZ6zYNRe/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5757,12 +5547,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第77集",
-      "url": "https://play.xluuss.com/play/aOYP5qYd/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261213期纯享下",
       "url": "https://vod.ffzy-bofang.com/20261213/5816_ff1ced30/index.m3u8",
       "group": "大陆综艺",
@@ -5772,12 +5556,6 @@
       "name": "普法剧场 20261026期",
       "url": "https://vod.ffzy-bofang.com/20261027/4285_63cb524a/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第78集",
-      "url": "https://play.xluuss.com/play/b4xz3v6b/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5793,12 +5571,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第79集",
-      "url": "https://play.xluuss.com/play/ejR03Qze/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261215期",
       "url": "https://vod.ffzy-bofang.com/20261215/5887_7cfd5df4/index.m3u8",
       "group": "大陆综艺",
@@ -5808,12 +5580,6 @@
       "name": "普法剧场 20261222期",
       "url": "https://vod.ffzy-bofang.com/20261223/6145_d785bf90/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第80集",
-      "url": "https://play.xluuss.com/play/dG6M1m0b/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5829,12 +5595,6 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第81集",
-      "url": "https://play.xluuss.com/play/av2ZlWma/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261219期",
       "url": "https://vod.ffzy-bofang.com/20261219/6052_d2a10b0b/index.m3u8",
       "group": "大陆综艺",
@@ -5847,21 +5607,9 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第82集",
-      "url": "https://play.xluuss.com/play/e1w4E9Zb/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20261118期",
       "url": "https://vod.ffzy-bofang.com/20261119/4954_87ba276e/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第83集",
-      "url": "https://play.xluuss.com/play/bkR7L3xa/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5871,21 +5619,9 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第84集",
-      "url": "https://play.xluuss.com/play/eERxjr4a/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20261120期",
       "url": "https://vod.ffzy-bofang.com/20261121/5041_c7502c55/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第85集",
-      "url": "https://play.xluuss.com/play/egJ2v6Yd/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5895,21 +5631,9 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第86集",
-      "url": "https://play.xluuss.com/play/bYEMy52b/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20261031期",
       "url": "https://vod.ffzy-bofang.com/20261101/4425_a4d41b83/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第87集",
-      "url": "https://play.xluuss.com/play/bkRoMA6a/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5919,21 +5643,9 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第88集",
-      "url": "https://play.xluuss.com/play/e319mopb/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20261102期",
       "url": "https://vod.ffzy-bofang.com/20261103/4488_c4819d06/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第89集",
-      "url": "https://play.xluuss.com/play/bo2OG3La/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5943,21 +5655,9 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第90集",
-      "url": "https://play.xluuss.com/play/av2YQ0ga/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20261104期",
       "url": "https://vod.ffzy-bofang.com/20261105/4542_7c33e57e/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第91集",
-      "url": "https://play.xluuss.com/play/e31jrjOb/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5967,21 +5667,9 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第92集",
-      "url": "https://play.xluuss.com/play/bo2vWNja/index.m3u8",
-      "group": "中国动漫",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20261218期",
       "url": "https://vod.ffzy-bofang.com/20261219/6027_30f48cd3/index.m3u8",
       "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "斗罗大陆5重生唐三 动态漫画 第93集",
-      "url": "https://play.xluuss.com/play/bkRwpLva/index.m3u8",
-      "group": "中国动漫",
       "tvg_id": ""
     },
     {
@@ -5991,14 +5679,62 @@
       "tvg_id": ""
     },
     {
-      "name": "斗罗大陆5重生唐三 动态漫画 第97集",
-      "url": "https://play.xluuss.com/play/aQWAEx0d/index.m3u8",
-      "group": "中国动漫",
+      "name": "普法剧场 20261220期",
+      "url": "https://vod.ffzy-bofang.com/20261221/6097_afb79a9b/index.m3u8",
+      "group": "大陆综艺",
       "tvg_id": ""
     },
     {
-      "name": "普法剧场 20261220期",
-      "url": "https://vod.ffzy-bofang.com/20261221/6097_afb79a9b/index.m3u8",
+      "name": "普法剧场 20261224期",
+      "url": "https://vod.ffzy-bofang.com/20261225/6213_e275193b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20261225期",
+      "url": "https://vod.ffzy-bofang.com/20261226/6274_d0353558/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20261211期",
+      "url": "https://vod.ffzy-bofang.com/20261212/5748_1db3fa8e/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20261212期",
+      "url": "https://vod.ffzy-bofang.com/20261213/5809_e68a8337/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20261213期",
+      "url": "https://vod.ffzy-bofang.com/20261214/5836_6fd9a99a/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20261214期",
+      "url": "https://vod.ffzy-bofang.com/20261215/5871_07bba581/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20261215期",
+      "url": "https://vod.ffzy-bofang.com/20261216/5904_05ae14d7/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20261216期",
+      "url": "https://vod.ffzy-bofang.com/20261217/5934_7b852316/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20261217期",
+      "url": "https://vod.ffzy-bofang.com/20261218/5972_d8a3a3c3/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     }
