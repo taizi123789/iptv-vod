@@ -6,6 +6,10 @@ on:
       timezone: Asia/Shanghai
   workflow_dispatch:
     inputs:
+      tivplay_only:
+        description: Refresh only the TivPlay import files
+        type: boolean
+        default: false
       publish:
         description: Push refreshed subscriptions to the default branch
         type: boolean
@@ -22,6 +26,8 @@ jobs:
   refresh:
     runs-on: windows-latest
     timeout-minutes: 20
+    env:
+      TIVPLAY_ONLY: ${{ inputs.tivplay_only || false }}
     steps:
       - uses: actions/checkout@v7.0.1
         with:
@@ -34,7 +40,9 @@ jobs:
 
       - uses: actions/cache@v6.1.0
         with:
-          path: .state/feed-cache-v2.json
+          path: |
+            .state/feed-cache-v2.json
+            .state/zentv-channels.json
           key: feeds-${{ hashFiles('sources.json') }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: feeds-${{ hashFiles('sources.json') }}-
 
@@ -45,7 +53,9 @@ jobs:
         shell: pwsh
         run: |
           $previous = Get-Content catalog.json -Raw -Encoding utf8 | ConvertFrom-Json
-          python -X utf8 refresh.py
+          $options = @()
+          if ($env:TIVPLAY_ONLY -eq 'true') { $options += '--tivplay-only' }
+          python -X utf8 refresh.py @options
           $result = $LASTEXITCODE
           $report = Get-Content .state/latest.json -Raw -Encoding utf8 | ConvertFrom-Json
           $report.counts | ConvertTo-Json -Depth 4
@@ -60,6 +70,11 @@ jobs:
             "- Verified live routes: $($report.published_counts.live)"
             "- Verified VOD entries: $($report.published_counts.vod)"
             "- TivPlay channels: $($report.tivplay_live_channel_count)"
+            "- ZenTV channel manifest: $($report.zentv_version)"
+            "- ZenTV channels matched to playable URLs: $($report.zentv_matched)"
+            "- Unavailable ZenTV channels: $($report.zentv_missing -join ', ')"
+            "- TivPlay HTTPS routes checked: $($report.tivplay_candidates)"
+            "- Reason for keeping previous TivPlay files (if any): $($report.tivplay_skipped)"
             "- TivPlay satellite channels: $($report.tivplay_satellite_count)"
             "- Missing satellite channels: $($report.tivplay_missing_satellite -join ', ')"
             "- TivPlay live routes: $($report.tivplay_counts.live)"
@@ -68,6 +83,9 @@ jobs:
           ) | Tee-Object -FilePath $env:GITHUB_STEP_SUMMARY
           if ($result -ne 0 -or $report.tivplay_counts.live -lt 1 -or $report.tivplay_counts.vod -lt 1) {
             throw 'The refresh must produce both live and VOD entries for TivPlay.'
+          }
+          if ($report.tivplay_counts.live -ne $report.tivplay_live_channel_count) {
+            throw 'TivPlay contains duplicate channels.'
           }
           $catalogue = Get-Content catalog.json -Raw -Encoding utf8 | ConvertFrom-Json
           $catalogue.vod | Group-Object source | Format-Table Count, Name
@@ -79,4 +97,4 @@ jobs:
           $PSNativeCommandUseErrorActionPreference = $true
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          python -X utf8 -c "import refresh; refresh.publish()"
+          python -X utf8 -c "import os, refresh; refresh.publish(os.environ['TIVPLAY_ONLY'].lower() == 'true')"

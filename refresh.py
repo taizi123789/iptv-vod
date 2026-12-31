@@ -5,6 +5,8 @@ from contextlib import contextmanager
 from dataclasses import asdict, dataclass, replace
 from datetime import datetime, timedelta, timezone
 from html import unescape
+from hashlib import sha256
+from http.client import HTTPException
 import ipaddress
 from itertools import islice, zip_longest
 import json
@@ -14,7 +16,7 @@ from pathlib import Path
 import re
 import subprocess
 import sys
-from time import sleep
+from time import monotonic, sleep
 import unicodedata
 from urllib.error import HTTPError
 from urllib.parse import parse_qsl, quote, unquote, urlencode, urljoin, urlsplit
@@ -34,6 +36,14 @@ FEED_CACHE_MAX_AGE = timedelta(days=7)
 VOD_VERIFICATION_MAX_AGE = timedelta(days=7)
 LIVE_VERIFICATION_MAX_AGE = timedelta(hours=48)
 TIVPLAY_IMPORT_LIMIT = 1_000
+TIVPLAY_OUTPUTS = ("tivplay.m3u", "tivplay.json")
+ZENTV_CHANNELS = "https://raw.githubusercontent.com/27Aaron/ZenTV/HEAD/app/src/main/assets/channels.json"
+ZENTV_ALIASES = {
+    "CGTN法语频道": "CGTN 法语", "CGTN俄语频道": "CGTN 俄语",
+    "CGTN阿拉伯语频道": "CGTN 阿语", "CGTN西班牙语频道": "CGTN 西语",
+    "CGTN外语纪录频道": "CGTN 纪录", "中国教育电视台1频道": "CETV-1",
+    "CCTV8K": "CCTV-8K",
+}
 SATELLITE_GROUP = "卫视频道"
 MAINLAND_GROUPS = {
     "国产剧", "大陆剧", "国产电视剧", "中国大陆剧", "大陆综艺", "中国综艺", "国产综艺",
@@ -95,12 +105,12 @@ def channel_rules():
     return aliases, order
 
 
-def approved_stream(stream, aliases):
+def approved_stream(stream, aliases, key=channel_key):
     if is_adult(stream.name, stream.tvg_id, stream.tvg_name, stream.group, stream.source, stream.url):
         return None
     if stream.kind == "vod":
         return stream
-    match = aliases.get(channel_key(stream.name)) or aliases.get(channel_key(stream.tvg_id))
+    match = aliases.get(key(stream.name)) or aliases.get(key(stream.tvg_id))
     if match is None:
         return None
     group, name = match
@@ -421,27 +431,219 @@ def write_m3u(filename, streams):
     write_atomic(ROOT / filename, "\n".join(lines) + "\n")
 
 
-def tivplay_entries(catalogue):
-    live = [stream for stream in catalogue["live"] if tivplay_compatible(stream)]
-    # Give every visible program one slot before including backup links.
+def tivplay_key(label):
+    # Preserve the standalone 8K service while still merging CCTV16(4K).
+    return "cctv8k" if re.fullmatch(r"cctv[\s_-]*8k", label.strip(), re.I) else channel_key(label)
+
+
+def zentv_rules(aliases, order):
+    # ZenTV ships [name, pid, cnlid], not durable media URLs.
+    cache = STATE / "zentv-channels.json"
+    for origin in ("upstream", "cache"):
+        try:
+            body = read_feed(ZENTV_CHANNELS)[1] if origin == "upstream" else cache.read_text(encoding="utf-8")
+            data = json.loads(body)
+            if not all(isinstance(data[group], list) and data[group] for group in ("央视", "卫视")):
+                raise ValueError("unexpected ZenTV channel groups")
+            targets = {}
+            for group in ("央视", "卫视"):
+                for row in data[group]:
+                    if not isinstance(row, list) or len(row) < 3:
+                        raise ValueError("unexpected ZenTV channel record")
+                    label, pid, cnlid = map(str, row[:3])
+                    if not pid.isdecimal() or not cnlid.isdecimal() or is_adult(label):
+                        continue
+                    name = ZENTV_ALIASES.get(label, label)
+                    match = aliases.get(tivplay_key(name))
+                    if name in {"CCTV-8K", "CETV-1", "国学频道"}:
+                        match = ("央视频道" if name == "CCTV-8K" else "地方频道", name)
+                    if match:
+                        targets.setdefault(match, set()).update({tivplay_key(label), tivplay_key(name), pid, cnlid})
+            if not targets:
+                raise ValueError("empty ZenTV channel mapping")
+        except (OSError, HTTPException, ValueError, KeyError, TypeError):
+            continue
+        if origin == "upstream":
+            write_atomic(cache, body)
+        for match, keys in targets.items():
+            order.setdefault(match[1], len(order))
+            for key in keys:
+                aliases.setdefault(key, match)
+        return {name for _, name in targets}, f"{origin} {sha256(body.encode()).hexdigest()[:12]}"
+    return set(), "unavailable"
+
+
+def tivplay_channel(entry, aliases):
+    if not tivplay_compatible(entry) or not public_http_url(entry.url):
+        return None
+    stream = approved_stream(entry, aliases, tivplay_key)
+    if not stream:
+        return None
+    parts = urlsplit(stream.url)
+    host = parts.hostname
+    if any(k.lower() in {"msisdn", "securitykey", "client_ip"} for k, _ in parse_qsl(parts.query)):
+        return None
+    if host == "espanol-liveali.cgtn.com" and stream.name != "CGTN 西语":
+        return None
+    # These upstream labels have been checked against the actual station logos.
+    if host == "shangyan-livod-cdn.cmsrict.com" and parts.path.startswith("/gitv_live/G_SHANXI-HQ/"):
+        return replace(stream, name="陕西卫视", tvg_id="陕西卫视", group=SATELLITE_GROUP)
+    if host in {"www.yangshipin.cn", "player.cntv.cn", "m1b2.worldcast.tv"}:
+        return None
+    if host == "event.pull.hebtv.com" and parts.path.startswith("/jishi/cp"):
+        return None
+    if stream.name == "CCTV-2" and host == "p2.bdstatic.com":
+        return None
+    if stream.name == "CETV-1" and parts.path == "/hls/wcetv318.m3u8":
+        return None
+    if stream.group == SATELLITE_GROUP:
+        if host == "l.cztvcloud.com" and stream.name != "浙江卫视":
+            return None
+        if host == "stream2.jlntv.cn" and stream.name not in {"吉林卫视", "延边卫视"}:
+            return None
+    return stream
+
+
+def tivplay_probe(stream, ffmpeg, timeout):
+    # The APK resolves the URL before playback and rejects HTTP redirects.
+    started = monotonic()
+    try:
+        with urlopen(Request(stream.url, headers={"User-Agent": "okhttp/4.12.0"}), timeout=6) as response:
+            if not response.url.startswith("https://") or not public_http_url(response.url):
+                return None
+            prefix = response.read(64).lstrip().lower()
+            if not prefix or prefix.startswith((b"<!doctype", b"<html", b"{")):
+                return None
+    except (OSError, HTTPException, ValueError):
+        return None
+    if probe(stream, ffmpeg, timeout) != "ok":
+        return None
+    return monotonic() - started
+
+
+def tivplay_live(catalogue, config, feeds, executor, ffmpeg):
+    aliases, order = channel_rules()
+    targets, version = zentv_rules(aliases, order)
+    hosts = set(config["live_https_upgrade_hosts"]) | {"go.kdsvip.top", "k.061899.xyz"}
+    candidates = {}
+    previous = ROOT / "tivplay.json"
+    saved = json.loads(previous.read_text(encoding="utf-8"))["live"] if previous.exists() else []
+    for entry in [*catalogue["live"], *(Stream("live", source="TivPlay", **s) for s in saved)]:
+        stream = tivplay_channel(entry, aliases)
+        if stream:
+            candidates.setdefault(stream.url, stream)
+    # Look beyond the general per-feed limits for channels in the ZenTV asset.
+    extra = Counter()
+    for entries in feeds:
+        for entry in live_candidates(entries, hosts):
+            parts = urlsplit(entry.url)
+            if entry.url in candidates:
+                continue
+            stream = tivplay_channel(entry, aliases)
+            if not stream or (stream.name not in targets and stream.group != SATELLITE_GROUP):
+                continue
+            if extra[stream.name] >= 4 and parts.hostname not in {"shangyan-livod-cdn.cmsrict.com", "k.061899.xyz", "cdn6.bkpcp.top"}:
+                continue
+            candidates[stream.url] = stream
+            extra[stream.name] += 1
+
+    checks = [(s, executor.submit(tivplay_probe, s, ffmpeg, config["timeout_seconds"]))
+              for s in candidates.values()]
+    best = {}
+    for stream, check in checks:
+        elapsed = check.result()
+        if elapsed is None:
+            continue
+        # Avoid short-lived signed links when an unsigned stream plays.
+        query = {key.lower() for key, _ in parse_qsl(urlsplit(stream.url).query)}
+        temporary = bool(query & {"authtoken", "auth_token", "auth_key", "sign", "wssecret", "txtime", "timestamp"})
+        # Prefer the direct HLS provider verified on the TV over indirect redirects.
+        direct = urlsplit(stream.url).hostname == "shangyan-livod-cdn.cmsrict.com"
+        priority = (temporary, not direct, elapsed)
+        if stream.name not in best or priority < best[stream.name][0]:
+            best[stream.name] = priority, stream
+    groups = {"央视频道": 0, SATELLITE_GROUP: 1, "地方频道": 2, "港澳台频道": 3}
+    live = sorted((s for _, s in best.values()), key=lambda s: (groups[s.group], order[s.name]))
+    return live, {
+        "zentv_version": version,
+        "zentv_matched": len(targets.intersection(best)),
+        "zentv_missing": sorted(targets.difference(best)),
+        "tivplay_candidates": len(checks),
+    }
+
+
+def tivplay_vod(streams, limit, config, executor, ffmpeg):
+    # Fill the import window with distinct episodes. Otherwise TivPlay continues
+    # scanning the multi-route lists linked after tivplay.m3u in the README.
+    names = set()
+    urls = set()
     programs = {}
-    for stream in catalogue["vod"]:
-        if tivplay_compatible(stream):
-            title = stream.title or re.sub(r" 第[\d一二三四五六七八九十百零两]+[集期话話].*$", "", stream.name)
-            programs.setdefault(title, {}).setdefault(stream.name, []).append(stream)
-    titles = [
-        [stream for batch in zip_longest(*episodes.values()) for stream in batch if stream is not None]
-        for episodes in programs.values()
-    ]
-    vod = (stream for batch in zip_longest(*titles) for stream in batch if stream is not None)
-    return {"live": live, "vod": list(islice(vod, max(0, TIVPLAY_IMPORT_LIMIT - len(live))))}
+
+    def add(stream):
+        names.add(stream.name)
+        urls.add(stream.url)
+        title = stream.title or re.sub(r" 第[\d一二三四五六七八九十百零两]+[集期话話].*$", "", stream.name)
+        programs.setdefault(title, []).append(stream)
+
+    # Recheck a sample of each VOD host. Region-specific failures can affect a
+    # whole host even when the last catalogue refresh succeeded elsewhere.
+    samples = {}
+    for stream in streams:
+        if tivplay_compatible(stream) and public_http_url(stream.url):
+            sample = samples.setdefault(urlsplit(stream.url).hostname, [])
+            if len(sample) < 3:
+                sample.append((stream.url, executor.submit(probe, stream, ffmpeg, config["timeout_seconds"])))
+    failed = {url for checks in samples.values() for url, check in checks if check.result() != "ok"}
+    available = {host for host, checks in samples.items() if any(url not in failed for url, _ in checks)}
+    for stream in streams:
+        if (stream.name in names or stream.url in urls or stream.url in failed or not tivplay_compatible(stream)
+                or not public_http_url(stream.url) or not mainland_vod(stream.area, stream.group)
+                or urlsplit(stream.url).hostname not in available
+                or stream.checked_at != stream.verified_at or approved_stream(stream, {}) is None):
+            continue
+        add(stream)
+
+    if len(names) < limit:
+        # Use the same CMS filters and working hosts, without advancing the full catalogue.
+        hosts = Counter(urlsplit(url).hostname for url in urls)
+        sources = [s for s in config["sources"] if s["kind"] == "vod" and s.get("categories")]
+        pages = [executor.submit(cms_page, source, page, source["categories"][key])
+                 for source in sources for key in ("series", "variety", "animation") if key in source["categories"]
+                 for page in (1, 5)]
+        extras = {}
+        for page in pages:
+            try:
+                items, _ = page.result()
+            except (OSError, HTTPException, ValueError, TypeError):
+                continue
+            for stream in items:
+                if stream.name not in names and stream.url not in urls and hosts[urlsplit(stream.url).hostname]:
+                    extras.setdefault(stream.name, stream)
+        candidates = iter(sorted(extras.values(), key=lambda s: -hosts[urlsplit(s.url).hostname]))
+        budget = min(500, 2 * (limit - len(names)) + 32)
+        while len(names) < limit and budget:
+            batch = list(islice(candidates, min(budget, limit - len(names) + 4)))
+            if not batch:
+                break
+            budget -= len(batch)
+            checks = [executor.submit(probe, s, ffmpeg, config["timeout_seconds"]) for s in batch]
+            for stream, check in zip(batch, checks):
+                if check.result() == "ok" and stream.url not in urls:
+                    add(stream)
+    vod = (s for batch in zip_longest(*programs.values()) for s in batch if s is not None)
+    return list(islice(vod, limit))
+
+
+def tivplay_entries(catalogue, config, feeds, ffmpeg):
+    with ThreadPoolExecutor(max_workers=config["workers"]) as executor:
+        live, report = tivplay_live(catalogue, config, feeds, executor, ffmpeg)
+        vod = tivplay_vod(catalogue["vod"], max(0, TIVPLAY_IMPORT_LIMIT - len(live)), config, executor, ffmpeg)
+    return {"live": live, "vod": vod}, report
 
 
 def write_catalogue(catalogue):
     for kind in KINDS:
         write_m3u(f"{kind}.m3u", catalogue[kind])
-    tivplay = tivplay_entries(catalogue)
-    write_m3u("tivplay.m3u", tivplay["live"] + tivplay["vod"])
     lines = []
     group = None
     for stream in catalogue["live"]:
@@ -454,6 +656,10 @@ def write_catalogue(catalogue):
         ROOT / "catalog.json",
         json_text({kind: [asdict(stream) for stream in catalogue[kind]] for kind in KINDS}),
     )
+
+
+def write_tivplay(tivplay):
+    write_m3u("tivplay.m3u", tivplay["live"] + tivplay["vod"])
     write_atomic(ROOT / "tivplay.json", json_text({
         kind: [
             {"name": stream.name, "url": stream.url, "group": stream.group, "tvg_id": stream.tvg_id}
@@ -463,7 +669,25 @@ def write_catalogue(catalogue):
     }))
 
 
-def refresh():
+def tivplay_feeds(config, current_feeds, errors):
+    sources = [s for s in config["sources"] if s["kind"] == "live" and s.get("channels")
+               and s["format"] != "direct"]
+    with ThreadPoolExecutor(max_workers=config["workers"]) as executor:
+        downloads = {}
+        for source in sources:
+            key = json.dumps(source, ensure_ascii=False, sort_keys=True)
+            if current_feeds is None:
+                downloads[source["name"]] = executor.submit(collect, source)
+            elif key in current_feeds:
+                yield [Stream(**entry) for entry in current_feeds[key]["entries"]]
+        for name, download in downloads.items():
+            try:
+                yield download.result()
+            except (OSError, HTTPException, ValueError, KeyError, TypeError) as error:
+                errors.append({"source": name, "error": str(error), "used_cache": False})
+
+
+def refresh(tivplay_only=False):
     config = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
     ffmpeg = get_ffmpeg_exe()
     aliases, order = channel_rules()
@@ -480,6 +704,9 @@ def refresh():
     progress_path = ROOT / "vod-progress.json"
     progress = json.loads(progress_path.read_text(encoding="utf-8")) if progress_path.exists() else {}
     previous = json.loads(catalogue_path.read_text(encoding="utf-8")) if catalogue_path.exists() else {"live": [], "vod": []}
+    if tivplay_only:
+        catalogue = {kind: [Stream(**entry) for entry in previous[kind]] for kind in KINDS}
+        return finish_refresh(catalogue, config, None, ffmpeg, feed_errors, [], 0, None)
     live_sources = {source["name"]: source for source in sources if source["kind"] == "live"}
     recent_live = {
         stream.url: stream for stream in map(lambda entry: Stream(**entry), previous["live"])
@@ -595,20 +822,51 @@ def refresh():
         catalogue[stream.kind].append(stream)
     catalogue["live"].sort(key=lambda stream: order[stream.name])
     catalogue["vod"] = list(archive.values())
-    tivplay = tivplay_entries(catalogue)
+    return finish_refresh(catalogue, config, current_feeds, ffmpeg, feed_errors, checked, retained_vod, progress)
+
+
+def tivplay_problem(tivplay):
+    live = {s.name for s in tivplay["live"]}
+    if len(live) != len(tivplay["live"]):
+        return "duplicate live channels"
+    if len({s.url for group in tivplay.values() for s in group}) != TIVPLAY_IMPORT_LIMIT:
+        return "incomplete import would expose backup playlists"
+    path = ROOT / "tivplay.json"
+    if path.exists():
+        previous = {s["name"] for s in json.loads(path.read_text(encoding="utf-8"))["live"]}
+        core = {f"CCTV-{n}" for n in range(1, 18)} | {"CCTV-5+", "辽宁卫视", "黑龙江卫视"}
+        missing = (core & previous) - live
+        if missing:
+            return "missing previously playable channels: " + ", ".join(sorted(missing))
+        if len(live) < 0.9 * len(previous):
+            return "over 10% of live channels lost"
+    return ""
+
+
+def finish_refresh(catalogue, config, current_feeds, ffmpeg, feed_errors, checked, retained_vod, progress):
+    aliases, order = channel_rules()
+    feeds = tivplay_feeds(config, current_feeds, feed_errors)
+    tivplay, tivplay_report = tivplay_entries(catalogue, config, feeds, ffmpeg)
     tivplay_counts = {kind: len(streams) for kind, streams in tivplay.items()}
     tivplay_satellite = {stream.name for stream in tivplay["live"] if stream.group == SATELLITE_GROUP}
     missing_satellite = sorted({
         name for group, name in aliases.values() if group == SATELLITE_GROUP
     } - tivplay_satellite, key=order.__getitem__)
-    ready = all(tivplay_counts.values())
-    if ready:
+    problem = tivplay_problem(tivplay)
+    if problem:
+        print(f"::warning::Keeping previous TivPlay files: {problem}")
+    ready = all(tivplay_counts.values()) and (not problem or progress is not None)
+    if ready and progress is not None:
         write_catalogue(catalogue)
-        write_atomic(progress_path, json_text(progress))
+        write_atomic(ROOT / "vod-progress.json", json_text(progress))
+    if ready and not problem:
+        write_tivplay(tivplay)
     finished_at = datetime.now().astimezone()
-    if ready:
+    if ready and progress is not None:
         update_readme(finished_at)
     report = {
+        **tivplay_report,
+        "tivplay_skipped": problem,
         "finished_at": finished_at.isoformat(timespec="seconds"),
         "outputs_updated": ready,
         "feed_errors": feed_errors,
@@ -620,7 +878,7 @@ def refresh():
         "tivplay_live_channel_count": len({
             stream.name for stream in tivplay["live"]
         }),
-        "live_channel_count": len(per_channel),
+        "live_channel_count": len({s.name for s in catalogue["live"]}),
         "counts": {
             kind: dict(Counter(status for stream, status in checked if stream.kind == kind))
             for kind in KINDS
@@ -631,13 +889,15 @@ def refresh():
         ],
     }
     write_atomic(STATE / "latest.json", json_text(report))
+    print(json.dumps(tivplay_report | {"tivplay_counts": tivplay_counts}, ensure_ascii=False))
     print(json.dumps(report["counts"], ensure_ascii=False))
     if not ready:
         print("Refresh incomplete. See .state/latest.json.", file=sys.stderr)
     return ready
 
 
-def publish():
+def publish(tivplay_only=False):
+    outputs = TIVPLAY_OUTPUTS if tivplay_only else OUTPUTS
     env = os.environ | {"GIT_TERMINAL_PROMPT": "0", "GCM_INTERACTIVE": "never"}
 
     def git(*args, **kwargs):
@@ -648,10 +908,10 @@ def publish():
     git("remote", "get-url", "origin", check=True, capture_output=True)
     branch = git("symbolic-ref", "--short", "HEAD", check=True, capture_output=True).stdout.strip()
     git("rev-parse", "--verify", "HEAD", check=True, capture_output=True)
-    git("add", "-A", "--", *OUTPUTS, check=True)
-    diff = git("diff", "--cached", "--quiet", "--", *OUTPUTS)
+    git("add", "-A", "--", *outputs, check=True)
+    diff = git("diff", "--cached", "--quiet", "--", *outputs)
     if diff.returncode == 1:
-        git("commit", "--only", "-m", "Update verified stream playlists", "--", *OUTPUTS, check=True)
+        git("commit", "--only", "-m", "Update verified stream playlists", "--", *outputs, check=True)
     else:
         diff.check_returncode()
     for attempt in range(3):
@@ -680,13 +940,14 @@ def run_lock():
 def main():
     parser = argparse.ArgumentParser(description="Refresh local stream playlists.")
     parser.add_argument("--publish", action="store_true", help="Commit and push generated playlists.")
+    parser.add_argument("--tivplay-only", action="store_true", help="Rebuild only the TivPlay imports.")
     args = parser.parse_args()
     try:
         with run_lock():
-            if not refresh():
+            if not refresh(args.tivplay_only):
                 return 1
             if args.publish:
-                publish()
+                publish(args.tivplay_only)
     except (OSError, ValueError, subprocess.SubprocessError) as error:
         print(f"Refresh failed: {error}", file=sys.stderr)
         return 1
