@@ -97,4 +97,23 @@ jobs:
           $PSNativeCommandUseErrorActionPreference = $true
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          $before = git rev-parse HEAD:tivplay.m3u
           python -X utf8 -c "import os, refresh; refresh.publish(os.environ['TIVPLAY_ONLY'].lower() == 'true')"
+          if ((git rev-parse HEAD:tivplay.m3u) -ne $before) {
+            # TivPlay's OkHttp request can hit a different cached variant from the desktop.
+            $path = "/gh/$env:GITHUB_REPOSITORY@main/tivplay.m3u"
+            try {
+              $purge = Invoke-RestMethod -Uri "https://purge.jsdelivr.net$path" -TimeoutSec 20
+              if ($purge.paths.$path.providers.FY -ne $true) {
+                Write-Warning 'TivPlay mirror refresh not confirmed. The CDN may still serve an earlier playlist.'
+              }
+              $mirror = Invoke-WebRequest -Uri "https://fastly.jsdelivr.net$path" -UserAgent 'okhttp/4.12.0' -Headers @{ 'Accept-Encoding' = 'gzip' } -TimeoutSec 20
+              $text = [Text.Encoding]::UTF8.GetString($mirror.RawContentStream.ToArray())
+              $expected = Get-Content tivplay.m3u -Raw -Encoding utf8
+              if ($text.Replace("`r`n", "`n") -cne $expected.Replace("`r`n", "`n")) {
+                Write-Warning 'The checked TivPlay CDN node is still serving a different playlist.'
+              }
+            } catch {
+              Write-Warning "TivPlay was published but its CDN cache refresh failed: $_"
+            }
+          }
