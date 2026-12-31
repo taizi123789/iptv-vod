@@ -13,12 +13,6 @@
       "tvg_id": "CCTV-1"
     },
     {
-      "name": "CCTV-1",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/1200/index.m3u8?msisdn=520ef0344420328de33b9171b907ee1e&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261229085033&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=39.103.155.149&SecurityKey=20261229085033&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0b1d4bbda455164ea5e2a93521e42f02&ddCalcu=200bvf1a2dy44aeb1b2d5a3495a521e654ae&sv=10004&ct=android",
-      "group": "央视频道",
-      "tvg_id": "CCTV-1"
-    },
-    {
       "name": "CCTV-2",
       "url": "https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8",
       "group": "央视频道",
@@ -73,20 +67,8 @@
       "tvg_id": "CCTV-5"
     },
     {
-      "name": "CCTV-5",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=7ec67db27837d6e1b1b4bbd1f3a2626d&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261229085032&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=8.142.213.0&SecurityKey=20261229085032&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9173ca4948586b4cfb1602f0c451e89b&ddCalcu=b991v87ae3w1ca5a44c904f82508661bb4fc&sv=10004&ct=android",
-      "group": "央视频道",
-      "tvg_id": "CCTV-5"
-    },
-    {
       "name": "CCTV-6",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8",
-      "group": "央视频道",
-      "tvg_id": "CCTV-6"
-    },
-    {
-      "name": "CCTV-6",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv6hd/2000/index.m3u8?msisdn=a62762f305e8a35a76d3850be0a5febc&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261229085034&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=39.103.155.149&SecurityKey=20261229085034&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d6360f52c5dd3d7c077aa3a16c588c43&ddCalcu=3d46vc3a86b80a5fc5621ca53dada37d770c&sv=10004&ct=android",
       "group": "央视频道",
       "tvg_id": "CCTV-6"
     },
@@ -99,12 +81,6 @@
     {
       "name": "CCTV-8",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8",
-      "group": "央视频道",
-      "tvg_id": "CCTV-8"
-    },
-    {
-      "name": "CCTV-8",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv8hd/2000/index.m3u8?msisdn=0942ca9ab9231ed197b13410f333e524&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261229085034&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=39.103.155.149&SecurityKey=20261229085034&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d702d9155b3644dc8e7af2a09f4c4e35&ddCalcu=5d37ve0a42bcda49f19505ab23f6a474ed8c&sv=10004&ct=android",
       "group": "央视频道",
       "tvg_id": "CCTV-8"
     },
@@ -129,12 +105,6 @@
     {
       "name": "CCTV-10",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8",
-      "group": "央视频道",
-      "tvg_id": "CCTV-10"
-    },
-    {
-      "name": "CCTV-10",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv10hd/2000/index.m3u8?msisdn=1461d02eb4fe5e117929a8af585ed0ac&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261229085036&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=39.103.155.149&SecurityKey=20261229085036&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f8cd25151a7b4649981f3946ed597e2e&ddCalcu=ef28veca7dy92a55d1e5614a973bf4168499&sv=10004&ct=android",
       "group": "央视频道",
       "tvg_id": "CCTV-10"
     },
@@ -207,12 +177,6 @@
     {
       "name": "CCTV-15",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8",
-      "group": "央视频道",
-      "tvg_id": "CCTV-15"
-    },
-    {
-      "name": "CCTV-15",
-      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv15hd/51/index.m3u8?msisdn=893f8fe9d3c1f226bce1de4f4e5d527e&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261229085037&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=39.103.155.149&SecurityKey=20261229085037&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9aad3870dbe47034fbed6cd8ca84d7e9&ddCalcu=99eav7aadda43a88a7c08ddbce64d7e0b3f4&sv=10004&ct=android",
       "group": "央视频道",
       "tvg_id": "CCTV-15"
     },
@@ -325,12 +289,6 @@
       "tvg_id": "CGTN 阿语"
     },
     {
-      "name": "北京卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/bjws/51/20251127/index.m3u8?msisdn=7c023906e288c921b3312cc81058e178&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261229085043&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=8.142.213.0&SecurityKey=20261229085043&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f4f7aed706f0f7706e0b5f30e0dc8009&ddCalcu=9f04v0fa87wcaade0de70036ff50bf07e760&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "北京卫视"
-    },
-    {
       "name": "天津卫视",
       "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8",
       "group": "卫视频道",
@@ -367,12 +325,6 @@
       "tvg_id": "河北卫视"
     },
     {
-      "name": "河北卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/hbws/51/20251225/index.m3u8?msisdn=63a9cd161bb80e93df1fc249bd66e4ab&mdspid=&spid=600725&netType=0&sid=5910022316&pid=2028597139&timestamp=20261229085044&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=962042070&ParentNodeID=-99&assertID=5910022316&client_ip=39.103.155.149&SecurityKey=20261229085044&promotionId=&mvid=5900006782&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=11a842cee900304bedf68266c81ec5ed&ddCalcu=d1e1v5aac8ce4a128cce6e69208063f0d4eb&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "河北卫视"
-    },
-    {
       "name": "山西卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8",
       "group": "卫视频道",
@@ -403,12 +355,6 @@
       "tvg_id": "辽宁卫视"
     },
     {
-      "name": "辽宁卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/liaoningwshd/2000/index.m3u8?msisdn=b6ee07f535ecd76d7e50c3b5cea780c2&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261229085043&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=39.103.155.149&SecurityKey=20261229085043&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=419c5eb1f906a36426054ee7ff821ba3&ddCalcu=34a1vb9a1cx25a8efbf17fe9e0465a036624&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "辽宁卫视"
-    },
-    {
       "name": "吉林卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8",
       "group": "卫视频道",
@@ -433,12 +379,6 @@
       "tvg_id": "吉林卫视"
     },
     {
-      "name": "吉林卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=b65096004506c914a4f3c4a962e7df22&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261229085046&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=8.142.213.0&SecurityKey=20261229085046&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c1992207b0cf32c91779f43e1634ee6e&ddCalcu=ec61ve9ae9z42a326017eb304cff93727c19&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "吉林卫视"
-    },
-    {
       "name": "黑龙江卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8",
       "group": "卫视频道",
@@ -457,12 +397,6 @@
       "tvg_id": "黑龙江卫视"
     },
     {
-      "name": "黑龙江卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/nxjj/51/20251225/index.m3u8?msisdn=b26f50e7639d4f85b86ce66b8002429b&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20261229085049&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=8.142.213.0&SecurityKey=20261229085049&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c301931292965966508d4e98aeaa24f1&ddCalcu=1cf3v40a21la9aa3e1a28992e946d5890656&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "黑龙江卫视"
-    },
-    {
       "name": "东方卫视",
       "url": "https://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
       "group": "卫视频道",
@@ -475,20 +409,8 @@
       "tvg_id": "东方卫视"
     },
     {
-      "name": "东方卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r4/dfl/dongfangwshd/1200/index.m3u8?msisdn=e00e79ff2b67d30dfd77d8dacd29a791&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261229085043&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=8.142.213.0&SecurityKey=20261229085043&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e265f3821d06bc8329ef69dd254c67be&ddCalcu=eeb2v76a65wcfa435822d1dd9066fbec9823&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "东方卫视"
-    },
-    {
       "name": "江苏卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "江苏卫视"
-    },
-    {
-      "name": "江苏卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=9477df9e21ead3345f460e3e08ad4168&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261229085043&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=39.103.155.149&SecurityKey=20261229085043&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=835c57ad69921591dc5e468dd2d3ab10&ddCalcu=0813vb5aacb35ad72addd6896942e155c9d1&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "江苏卫视"
     },
@@ -506,13 +428,13 @@
     },
     {
       "name": "浙江卫视",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
     {
       "name": "浙江卫视",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
+      "url": "https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
@@ -524,7 +446,7 @@
     },
     {
       "name": "浙江卫视",
-      "url": "https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
       "group": "卫视频道",
       "tvg_id": "浙江卫视"
     },
@@ -543,12 +465,6 @@
     {
       "name": "江西卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "江西卫视"
-    },
-    {
-      "name": "江西卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/jxwshd/51/20190820/index.m3u8?msisdn=7a972a79284a1fbe3a7c3a41e36c605f&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261229085044&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=39.103.155.149&SecurityKey=20261229085044&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=97518071439407c7454a0d89034345eb&ddCalcu=b9e7v55a41y38a4037019483d904a0475c47&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "江西卫视"
     },
@@ -572,13 +488,19 @@
     },
     {
       "name": "河南卫视",
-      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=e569782d86d307135bf64f58488d78cf&wsTime=1798686209",
+      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=beeb900040612378a903c8359b086a25&wsTime=1798704268",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
     },
     {
       "name": "河南卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8",
+      "group": "卫视频道",
+      "tvg_id": "河南卫视"
+    },
+    {
+      "name": "河南卫视",
+      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=e569782d86d307135bf64f58488d78cf&wsTime=1798686209",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
     },
@@ -593,18 +515,6 @@
       "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=1f7052be88ce95426997ad3e80cdabca&wsTime=1798617866",
       "group": "卫视频道",
       "tvg_id": "河南卫视"
-    },
-    {
-      "name": "河南卫视",
-      "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=0f20fe2630ccaeb6e23c71d693bf4320&wsTime=1798596187",
-      "group": "卫视频道",
-      "tvg_id": "河南卫视"
-    },
-    {
-      "name": "湖北卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/hubeiwshd/2000/index.m3u8?msisdn=a54f7629685ae2779896bfd2611d7d15&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261229085046&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=39.103.155.149&SecurityKey=20261229085046&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d4e2ce041e47c90d118f5ae41fd8bfb9&ddCalcu=9db4vfeab2y8cadef01441eea457fc89101d&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "湖北卫视"
     },
     {
       "name": "湖南卫视",
@@ -629,18 +539,6 @@
       "url": "https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4",
       "group": "卫视频道",
       "tvg_id": "广东卫视"
-    },
-    {
-      "name": "广东卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=7c023906e288c921b3312cc81058e178&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261229085043&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=39.103.155.149&SecurityKey=20261229085043&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2d236241586368bb9cc7124d0dd2926e&ddCalcu=e26dv22a93a26ad2d401d548261376c8cb9b&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "广东卫视"
-    },
-    {
-      "name": "大湾区卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/wd_r3/2018/nfmedia/nfws/1000/index.m3u8?msisdn=78a846393b36b49c02c00ad25a530e7b&mdspid=&spid=699054&netType=0&sid=2200322852&pid=2028597139&timestamp=20261229085044&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608917627&ParentNodeID=-99&assertID=2200322852&client_ip=8.142.213.0&SecurityKey=20261229085044&promotionId=&mvid=2200322852&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0d0c967a9fa71b12a1e52defaaa35833&ddCalcu=303dv80a5cw39aa6a7aaf9efda2751eb11a2&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "大湾区卫视"
     },
     {
       "name": "广西卫视",
@@ -674,12 +572,6 @@
     },
     {
       "name": "海南卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/SD/lvyou/711/index.m3u8?msisdn=fa0ca2fde3e198a09b3281c3c6dc5077&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261229085046&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=39.103.155.149&SecurityKey=20261229085046&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5614860409cfaac682817903f2b328b9&ddCalcu=95b6v81a24z38ab620f430099c7f1a8a2c86&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "海南卫视"
-    },
-    {
-      "name": "海南卫视",
       "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708822.m3u8",
       "group": "卫视频道",
       "tvg_id": "海南卫视"
@@ -687,12 +579,6 @@
     {
       "name": "重庆卫视",
       "url": "https://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=chongqing&videoTVChannel=chongqing&P2PChannelID=pd://cctv_p2p_hdchongqing&tai=chongqing&VideoName=chongqing&channelID=chongqing",
-      "group": "卫视频道",
-      "tvg_id": "重庆卫视"
-    },
-    {
-      "name": "重庆卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=2262476701314b5ee52357d228f39b37&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261229085048&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=39.103.155.149&SecurityKey=20261229085048&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a3b3dce0bbd9677e0adb1134128378c4&ddCalcu=4ac3v8ba73l3da8c2e104b3b1d19b6d7a70e&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "重庆卫视"
     },
@@ -745,12 +631,6 @@
       "tvg_id": "西藏卫视"
     },
     {
-      "name": "陕西卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/shan3xiws/51/20220809/index.m3u8?msisdn=4917d7237b8754a3213fc5c87a50e555&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261229085044&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=8.142.213.0&SecurityKey=20261229085044&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=01af3ac6a3c01edd53aca97591d8c338&ddCalcu=8031v3aacfk83ada1c965a739ca0c1ae3d5d&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "陕西卫视"
-    },
-    {
       "name": "甘肃卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8",
       "group": "卫视频道",
@@ -769,20 +649,8 @@
       "tvg_id": "青海卫视"
     },
     {
-      "name": "青海卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=9e7c89783eb284bc390fcf08b2748c63&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261229085046&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=8.142.213.0&SecurityKey=20261229085046&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=560f97fd5fdbd9bb7eab1f6cac036d28&ddCalcu=8526vd0a6fz39a07cfadc56ffd1bbda9eb7b&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "青海卫视"
-    },
-    {
       "name": "宁夏卫视",
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8",
-      "group": "卫视频道",
-      "tvg_id": "宁夏卫视"
-    },
-    {
-      "name": "宁夏卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=8366c72ae8617d460b91ed88598262e9&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261229085048&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=39.103.155.149&SecurityKey=20261229085048&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=88199b15c3b9ad6fa52170e8ecaa6e1b&ddCalcu=b818ve1a69za9aabc1e58ce30b791a2d56af&sv=10004&ct=android",
       "group": "卫视频道",
       "tvg_id": "宁夏卫视"
     },
@@ -841,12 +709,6 @@
       "tvg_id": "厦门卫视"
     },
     {
-      "name": "三沙卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/ssws/50/20251127/index.m3u8?msisdn=018ce22a85b09d764af3448dad7c1e5e&mdspid=&spid=600697&netType=0&sid=5910022307&pid=2028597139&timestamp=20261229085049&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961023778&ParentNodeID=-99&assertID=5910022307&client_ip=8.142.213.0&SecurityKey=20261229085049&promotionId=&mvid=5900006777&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=bc45fad5ae313286df0768454c292ba5&ddCalcu=5bacvb4a25x9fa2acd455a4e83617302f8d6&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "三沙卫视"
-    },
-    {
       "name": "延边卫视",
       "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
       "group": "卫视频道",
@@ -869,12 +731,6 @@
       "url": "https://stream2.jlntv.cn/jlyb/sd/live.m3u8",
       "group": "卫视频道",
       "tvg_id": "延边卫视"
-    },
-    {
-      "name": "兵团卫视",
-      "url": "https://gslbmgsplive.miguvideo.com/migu/kailu/btws/51/20250804/index.m3u8?msisdn=28aca69efe6b46416ca8c4453c567d88&mdspid=&spid=600697&netType=0&sid=5910022192&pid=2028597139&timestamp=20261229085047&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956923145&ParentNodeID=-99&assertID=5910022192&client_ip=8.142.213.0&SecurityKey=20261229085047&promotionId=&mvid=5900006716&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1bdfac293f0e9bde114706cb9377e295&ddCalcu=519bv2daefd7aa7c3299b3cf600e794b1d1e&sv=10004&ct=android",
-      "group": "卫视频道",
-      "tvg_id": "兵团卫视"
     },
     {
       "name": "安多卫视",
@@ -902,19 +758,25 @@
     },
     {
       "name": "浙江新闻",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江新闻"
     },
     {
       "name": "浙江新闻",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江新闻"
     },
     {
       "name": "浙江少儿",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "浙江少儿"
+    },
+    {
+      "name": "浙江少儿",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江少儿"
     },
@@ -927,6 +789,12 @@
     {
       "name": "浙江国际",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "浙江国际"
+    },
+    {
+      "name": "浙江国际",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江国际"
     },
@@ -961,6 +829,12 @@
       "tvg_id": "浙江经济生活"
     },
     {
+      "name": "浙江经济生活",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "浙江经济生活"
+    },
+    {
       "name": "浙江教科影院",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
       "group": "地方频道",
@@ -975,6 +849,12 @@
     {
       "name": "浙江民生休闲",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
+      "group": "地方频道",
+      "tvg_id": "浙江民生休闲"
+    },
+    {
+      "name": "浙江民生休闲",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江民生休闲"
     },
@@ -1058,7 +938,7 @@
     },
     {
       "name": "广东体育",
-      "url": "https://epg.pw/stream/7b470f9fc5c305db0c8622117b7b25ca00eb35ba3e93e865cf0ff9df5c736681.m3u8",
+      "url": "https://cdn5.163189.xyz/163189/gdty",
       "group": "地方频道",
       "tvg_id": "广东体育"
     },
@@ -1425,6 +1305,72 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第01集",
+      "url": "https://v.cdnlz14.com/20231222/32964_d925c16c/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "我们生活在南京 第01集",
+      "url": "https://v.lzcdn27.com/20261231/25153_56d40ae4/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "请原地结婚 20261227先导片",
+      "url": "https://v.cdnlz28.com/20261227/19980_020d7c49/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "今天好好吃 20261223先导片",
+      "url": "https://v.cdnlz28.com/20261223/19788_dbf55404/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "紫色大丽花 第01集",
+      "url": "https://v.lzcdn27.com/20261224/24608_55501d17/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "山村怪谈 第01集",
+      "url": "https://v.lzcdn27.com/20261227/24818_62248814/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "听银 第01集",
+      "url": "https://v.lzcdn27.com/20261230/25056_a5dae947/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "北派笔记第二季 第01集",
+      "url": "https://v.lzcdn27.com/20261215/23872_096456cc/index.m3u8",
+      "group": "AI漫剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "帝心难藏 第01集",
+      "url": "https://v.lzcdn27.com/20261224/24610_94252a6b/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "渡君成凰 第01集",
+      "url": "https://v.lzcdn27.com/20261228/24870_f026157e/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "和平精英：加油特种兵 第01集",
+      "url": "https://v.lzcdn27.com/20261225/24680_2da5e850/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
       "name": "听，谁在唱歌2 第20261014期",
       "url": "https://vod.ffzy-bofang.com/20261014/3930_679d8bbd/index.m3u8",
       "group": "大陆综艺",
@@ -1653,6 +1599,12 @@
       "tvg_id": ""
     },
     {
+      "name": "女子推理社第三季 20261222案件引入",
+      "url": "https://v.cdnlz28.com/20261222/19759_49980e8f/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "非诚勿扰2023 第174期",
       "url": "https://vod.ffzy-bofang.com/20260706/485_218a0aef/index.m3u8",
       "group": "大陆综艺",
@@ -1668,6 +1620,66 @@
       "name": "周游记第四季 第20261205期",
       "url": "https://vod.ffzy-bofang.com/20261220/6079_b1b20d09/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第02集",
+      "url": "https://v.cdnlz14.com/20231222/32965_7eab9b72/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "请原地结婚 20261227上",
+      "url": "https://v.cdnlz28.com/20261227/19979_2a8a39a6/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "今天好好吃 20261230上",
+      "url": "https://v.cdnlz28.com/20261230/20101_2f95d692/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "紫色大丽花 第02集",
+      "url": "https://v.lzcdn27.com/20261224/24640_f19faa08/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "山村怪谈 第02集",
+      "url": "https://v.lzcdn27.com/20261227/24817_d140a38a/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "听银 第02集",
+      "url": "https://v.lzcdn27.com/20261230/25061_16ff9d4d/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "北派笔记第二季 第02集",
+      "url": "https://v.lzcdn27.com/20261215/23871_2237b525/index.m3u8",
+      "group": "AI漫剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "帝心难藏 第02集",
+      "url": "https://v.lzcdn27.com/20261224/24611_21034189/index.m3u8",
+      "group": "短剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "渡君成凰 第02集",
+      "url": "https://v.lzcdn27.com/20261228/24868_ba44779a/index.m3u8",
+      "group": "国产剧",
+      "tvg_id": ""
+    },
+    {
+      "name": "和平精英：加油特种兵 第02集",
+      "url": "https://v.lzcdn27.com/20261225/24682_bac8bd77/index.m3u8",
+      "group": "短剧",
       "tvg_id": ""
     },
     {
@@ -1881,6 +1893,12 @@
       "tvg_id": ""
     },
     {
+      "name": "女子推理社第三季 20261223见面礼",
+      "url": "https://v.cdnlz28.com/20261223/19792_15f488c3/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "非诚勿扰2023 第175期",
       "url": "https://vod.ffzy-bofang.com/20260713/745_5f0f5e5f/index.m3u8",
       "group": "大陆综艺",
@@ -1896,6 +1914,12 @@
       "name": "周游记第四季 第20261212期",
       "url": "https://vod.ffzy-bofang.com/20261220/6080_940392f5/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第03集",
+      "url": "https://v.cdnlz14.com/20231222/32966_a44833de/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -2103,6 +2127,12 @@
       "tvg_id": ""
     },
     {
+      "name": "女子推理社第三季 20261229上",
+      "url": "https://v.cdnlz28.com/20261229/20058_22e5bb30/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "非诚勿扰2023 第176期",
       "url": "https://vod.ffzy-bofang.com/20260720/1026_24146db4/index.m3u8",
       "group": "大陆综艺",
@@ -2118,6 +2148,12 @@
       "name": "周游记第四季 第20261219期",
       "url": "https://vod.ffzy-bofang.com/20261220/6081_adf854f4/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第04集",
+      "url": "https://v.cdnlz14.com/20231222/32967_7f1d36e3/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -2325,6 +2361,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第05集",
+      "url": "https://v.cdnlz14.com/20231229/33249_53f97e2f/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "听，谁在唱歌2 第20261028期",
       "url": "https://vod.ffzy-bofang.com/20261028/4320_e0640c93/index.m3u8",
       "group": "大陆综艺",
@@ -2505,6 +2547,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第06集",
+      "url": "https://v.cdnlz14.com/20231229/33248_4852bf86/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "听，谁在唱歌2 第20261101期",
       "url": "https://vod.ffzy-bofang.com/20261108/4647_250dd568/index.m3u8",
       "group": "大陆综艺",
@@ -2625,6 +2673,12 @@
       "tvg_id": ""
     },
     {
+      "name": "夏日的星星 第01集",
+      "url": "https://v.cdnlz28.com/20261110/18054_91fd082b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "爱的修学旅行第二季 第20261028期",
       "url": "https://vod.ffzy-bofang.com/20261028/4318_3e6ad89f/index.m3u8",
       "group": "大陆综艺",
@@ -2676,6 +2730,12 @@
       "name": "非诚勿扰2023 第179期",
       "url": "https://vod.ffzy-bofang.com/20260810/1795_0731460a/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第07集",
+      "url": "https://v.cdnlz14.com/20240102/33369_c63ca91a/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -2787,6 +2847,12 @@
       "tvg_id": ""
     },
     {
+      "name": "夏日的星星 第02集",
+      "url": "https://v.cdnlz28.com/20261117/18315_bd4d8a26/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "爱的修学旅行第二季 第20261029期",
       "url": "https://vod.ffzy-bofang.com/20261029/4337_583cf6a4/index.m3u8",
       "group": "大陆综艺",
@@ -2838,6 +2904,12 @@
       "name": "非诚勿扰2023 第180期",
       "url": "https://vod.ffzy-bofang.com/20260817/2089_bf424cb7/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第08集",
+      "url": "https://v.cdnlz14.com/20240105/33452_8b4c57b0/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -2937,6 +3009,12 @@
       "tvg_id": ""
     },
     {
+      "name": "夏日的星星 第03集",
+      "url": "https://v.cdnlz28.com/20261124/18607_9a62a7a2/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "爱的修学旅行第二季 第20261104期上",
       "url": "https://vod.ffzy-bofang.com/20261104/4525_9f1f64b5/index.m3u8",
       "group": "大陆综艺",
@@ -2945,6 +3023,12 @@
     {
       "name": "后会友期 第20261029期",
       "url": "https://vod.ffzy-bofang.com/20261029/4334_da6cb383/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "喜人奇妙夜3 20261204先导片",
+      "url": "https://v.cdnlz28.com/20261205/19050_ef403562/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -2982,6 +3066,12 @@
       "name": "非诚勿扰2023 第181期",
       "url": "https://vod.ffzy-bofang.com/20260824/2383_3baa271b/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第09集",
+      "url": "https://v.cdnlz14.com/20240109/33574_b0ee1e7f/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -3093,6 +3183,12 @@
       "tvg_id": ""
     },
     {
+      "name": "喜人奇妙夜3 20261208花絮特辑",
+      "url": "https://v.cdnlz28.com/20261208/19158_6f62c7e7/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "我推的歌 第20261211期",
       "url": "https://vod.ffzy-bofang.com/20261211/5729_024677ef/index.m3u8",
       "group": "大陆综艺",
@@ -3117,9 +3213,21 @@
       "tvg_id": ""
     },
     {
+      "name": "趁热打铁 第20261118期",
+      "url": "https://vod.ffzy-bofang.com/20261118/4935_991327d6/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "非诚勿扰2023 第182期",
       "url": "https://vod.ffzy-bofang.com/20260831/2624_f1748d6b/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第10集",
+      "url": "https://v.cdnlz14.com/20240112/33656_f0f66a73/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -3231,6 +3339,12 @@
       "tvg_id": ""
     },
     {
+      "name": "喜人奇妙夜3 20261211上",
+      "url": "https://v.cdnlz28.com/20261211/19275_fd23238a/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "我推的歌 第20261211期纯享",
       "url": "https://vod.ffzy-bofang.com/20261211/5730_3ce257b3/index.m3u8",
       "group": "大陆综艺",
@@ -3249,9 +3363,21 @@
       "tvg_id": ""
     },
     {
+      "name": "趁热打铁 20261111",
+      "url": "https://v.cdnlz28.com/20261111/18097_2e234fac/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "非诚勿扰2023 第192期",
       "url": "https://vod.ffzy-bofang.com/20261123/5100_91bc333f/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第11集",
+      "url": "https://v.cdnlz14.com/20240116/33773_3c2f2d15/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -3381,9 +3507,21 @@
       "tvg_id": ""
     },
     {
+      "name": "趁热打铁 20261112",
+      "url": "https://v.cdnlz28.com/20261112/18137_37eeaa96/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "非诚勿扰2023 第193期",
       "url": "https://vod.ffzy-bofang.com/20261130/5318_820a8f5c/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第12集",
+      "url": "https://v.cdnlz14.com/20240119/33871_f3b31b67/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -3477,6 +3615,12 @@
       "tvg_id": ""
     },
     {
+      "name": "爱的修学旅行第二季 20261021",
+      "url": "https://v.cdnlz28.com/20261021/17236_859f0a1d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "后会友期 第20261105期下",
       "url": "https://vod.ffzy-bofang.com/20261105/4544_78f18936/index.m3u8",
       "group": "大陆综艺",
@@ -3492,6 +3636,12 @@
       "name": "非诚勿扰2023 第194期",
       "url": "https://vod.ffzy-bofang.com/20261207/5543_a10a2663/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第13集",
+      "url": "https://v.cdnlz14.com/20240123/34019_98463377/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -3567,6 +3717,12 @@
       "tvg_id": ""
     },
     {
+      "name": "爱的修学旅行第二季 20261022特别企划",
+      "url": "https://v.cdnlz28.com/20261022/17280_23a5ee11/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "后会友期 第20261106期加更",
       "url": "https://vod.ffzy-bofang.com/20261106/4571_bfd2308e/index.m3u8",
       "group": "大陆综艺",
@@ -3582,6 +3738,12 @@
       "name": "非诚勿扰2023 第195期",
       "url": "https://vod.ffzy-bofang.com/20261221/6107_29586cb4/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第14集",
+      "url": "https://v.cdnlz14.com/20240126/34108_8bb34976/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -3651,6 +3813,12 @@
       "tvg_id": ""
     },
     {
+      "name": "爱的修学旅行第二季 20261023特别企划",
+      "url": "https://v.cdnlz28.com/20261023/17335_0df1fa0d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "后会友期 第20261106期抢鲜",
       "url": "https://vod.ffzy-bofang.com/20261106/4572_df6c9756/index.m3u8",
       "group": "大陆综艺",
@@ -3666,6 +3834,12 @@
       "name": "非诚勿扰2023 第196期",
       "url": "https://vod.ffzy-bofang.com/20261228/6350_3c69ccff/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第15集",
+      "url": "https://v.cdnlz14.com/20240130/34240_b5a0a7e8/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -3695,6 +3869,12 @@
     {
       "name": "我家那闺女2026 第20260909期",
       "url": "https://vod.ffzy-bofang.com/20260909/2934_5dc126b5/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "声生不息·天涯共此时 20261120上",
+      "url": "https://v.cdnlz28.com/20261120/18455_df36bed6/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3741,6 +3921,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第16集",
+      "url": "https://v.cdnlz14.com/20240202/34320_3dbb0c75/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "家乡美食大赛 第20261129期",
       "url": "https://vod.ffzy-bofang.com/20261129/5304_ce059ef4/index.m3u8",
       "group": "大陆综艺",
@@ -3761,6 +3947,12 @@
     {
       "name": "我家那闺女2026 第20260910期",
       "url": "https://vod.ffzy-bofang.com/20260910/2980_aa6b7ad9/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "声生不息·天涯共此时 20261120下",
+      "url": "https://v.cdnlz28.com/20261120/18453_ebedfec3/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3801,6 +3993,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第17集",
+      "url": "https://v.cdnlz14.com/20240206/34506_04dcec15/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "家乡美食大赛 第20261206期",
       "url": "https://vod.ffzy-bofang.com/20261206/5522_132d6c14/index.m3u8",
       "group": "大陆综艺",
@@ -3821,6 +4019,12 @@
     {
       "name": "我家那闺女2026 第20260912期",
       "url": "https://vod.ffzy-bofang.com/20260912/3061_4aa0e93b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "声生不息·天涯共此时 20261121加更版",
+      "url": "https://v.cdnlz28.com/20261121/18495_8fba0c92/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3858,6 +4062,12 @@
       "name": "后会友期 第20261113期加更",
       "url": "https://vod.ffzy-bofang.com/20261113/4791_b8751799/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第18集",
+      "url": "https://v.cdnlz14.com/20240209/34618_62fdb605/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -3903,9 +4113,21 @@
       "tvg_id": ""
     },
     {
+      "name": "日落时分说爱你2 20261113先导片",
+      "url": "https://v.cdnlz28.com/20261115/18261_2c44639e/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "后会友期 第20261113期抢鲜",
       "url": "https://vod.ffzy-bofang.com/20261113/4792_4ff3e350/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第19集",
+      "url": "https://v.cdnlz14.com/20240213/34757_0ed39955/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -3951,9 +4173,21 @@
       "tvg_id": ""
     },
     {
+      "name": "日落时分说爱你2 20261116上",
+      "url": "https://v.cdnlz28.com/20261116/18299_e9f9d950/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "后会友期 第20261119期上",
       "url": "https://vod.ffzy-bofang.com/20261119/4957_78e8dffe/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第20集",
+      "url": "https://v.cdnlz14.com/20240216/34852_0535748b/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -3999,9 +4233,21 @@
       "tvg_id": ""
     },
     {
+      "name": "日落时分说爱你2 20261117下",
+      "url": "https://v.cdnlz28.com/20261117/18314_c731f32a/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "后会友期 第20261204期加更",
       "url": "https://vod.ffzy-bofang.com/20261204/5456_a89b71bb/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第21集",
+      "url": "https://v.cdnlz14.com/20240220/34976_eb602754/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4047,6 +4293,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第22集",
+      "url": "https://v.cdnlz14.com/20240223/35117_038407e0/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261031期",
       "url": "https://vod.ffzy-bofang.com/20261031/4406_ae87a54e/index.m3u8",
       "group": "大陆综艺",
@@ -4080,6 +4332,18 @@
       "name": "普法剧场 20260821期",
       "url": "https://vod.ffzy-bofang.com/20260823/2322_228bbc2f/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "后会友期 20261022-01",
+      "url": "https://v.cdnlz28.com/20261022/17275_270e00b0/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第23集",
+      "url": "https://v.cdnlz14.com/20240227/35244_9aceefd3/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4119,6 +4383,18 @@
       "tvg_id": ""
     },
     {
+      "name": "后会友期 20261022-02",
+      "url": "https://v.cdnlz28.com/20261022/17276_07c496c5/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第24集",
+      "url": "https://v.cdnlz14.com/20240301/35326_a97035db/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261031期纯享下",
       "url": "https://vod.ffzy-bofang.com/20261031/4408_c793b3be/index.m3u8",
       "group": "大陆综艺",
@@ -4146,6 +4422,12 @@
       "name": "普法剧场 20260823期",
       "url": "https://vod.ffzy-bofang.com/20260824/2361_794288f2/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第25集",
+      "url": "https://v.cdnlz14.com/20240305/35517_869b17aa/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4179,6 +4461,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第26集",
+      "url": "https://v.cdnlz14.com/20240308/35606_b545611d/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261106期",
       "url": "https://vod.ffzy-bofang.com/20261106/4582_f1298750/index.m3u8",
       "group": "大陆综艺",
@@ -4206,6 +4494,12 @@
       "name": "普法剧场 20260825期",
       "url": "https://vod.ffzy-bofang.com/20260826/2426_c65d7bd7/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第27集",
+      "url": "https://v.cdnlz14.com/20240312/35737_eecd6838/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4239,6 +4533,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第28集",
+      "url": "https://v.cdnlz14.com/20240315/35853_8cdfe198/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261108期",
       "url": "https://vod.ffzy-bofang.com/20261108/4626_d3f93e77/index.m3u8",
       "group": "大陆综艺",
@@ -4266,6 +4566,12 @@
       "name": "普法剧场 20260827期",
       "url": "https://vod.ffzy-bofang.com/20260828/2502_696b35cc/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第29集",
+      "url": "https://v.cdnlz14.com/20240319/36040_4d2f9102/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4299,6 +4605,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第30集",
+      "url": "https://v.cdnlz14.com/20240322/36189_a4c38157/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261108期纯享下",
       "url": "https://vod.ffzy-bofang.com/20261108/4628_73634c1d/index.m3u8",
       "group": "大陆综艺",
@@ -4320,6 +4632,12 @@
       "name": "普法剧场 20260829期",
       "url": "https://vod.ffzy-bofang.com/20260830/2581_309a8e73/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第31集",
+      "url": "https://v.cdnlz14.com/20240326/36336_774b55ab/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4347,6 +4665,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第32集",
+      "url": "https://v.cdnlz14.com/20240329/36397_86b5130b/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261110期",
       "url": "https://vod.ffzy-bofang.com/20261110/4685_5265d33c/index.m3u8",
       "group": "大陆综艺",
@@ -4368,6 +4692,12 @@
       "name": "普法剧场 20260831期",
       "url": "https://vod.ffzy-bofang.com/20260901/2648_eb06b9db/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第33集",
+      "url": "https://v.cdnlz14.com/20240402/36515_128a3517/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4395,6 +4725,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第34集",
+      "url": "https://v.cdnlz14.com/20240405/36576_29e1dea3/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261102期",
       "url": "https://vod.ffzy-bofang.com/20261102/4473_f8151fdd/index.m3u8",
       "group": "大陆综艺",
@@ -4416,6 +4752,12 @@
       "name": "普法剧场 20260902期",
       "url": "https://vod.ffzy-bofang.com/20260903/2726_b1c00bcd/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第35集",
+      "url": "https://v.cdnlz14.com/20240409/36691_59f5b3a0/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4443,6 +4785,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第36集",
+      "url": "https://v.cdnlz14.com/20240412/36770_9d7d5885/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261105期",
       "url": "https://vod.ffzy-bofang.com/20261105/4549_3eb2f1a0/index.m3u8",
       "group": "大陆综艺",
@@ -4464,6 +4812,12 @@
       "name": "普法剧场 20260904期",
       "url": "https://vod.ffzy-bofang.com/20260905/2809_b4fd1d2c/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第37集",
+      "url": "https://v.cdnlz9.com/20240416/22997_418b922c/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4491,6 +4845,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第38集",
+      "url": "https://v.cdnlz9.com/20240419/23132_6068e6f5/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261114期",
       "url": "https://vod.ffzy-bofang.com/20261114/4826_a34e1ddb/index.m3u8",
       "group": "大陆综艺",
@@ -4512,6 +4872,12 @@
       "name": "普法剧场 20260906期",
       "url": "https://vod.ffzy-bofang.com/20260907/2870_327708dd/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第39集",
+      "url": "https://v.cdnlz9.com/20240423/23406_2fb828b4/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4539,6 +4905,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第40集",
+      "url": "https://v.cdnlz9.com/20240426/23563_2c12acaf/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261116期",
       "url": "https://vod.ffzy-bofang.com/20261116/4873_945e01e4/index.m3u8",
       "group": "大陆综艺",
@@ -4560,6 +4932,12 @@
       "name": "普法剧场 20260909期",
       "url": "https://vod.ffzy-bofang.com/20260910/2979_2d71b2ae/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第41集",
+      "url": "https://v.cdnlz9.com/20240430/23789_e23bfca0/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4587,6 +4965,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第42集",
+      "url": "https://v.cdnlz9.com/20240503/23964_9b2e643f/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261119期",
       "url": "https://vod.ffzy-bofang.com/20261119/4959_0e64a7b0/index.m3u8",
       "group": "大陆综艺",
@@ -4611,6 +4995,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第43集",
+      "url": "https://v.cdnlz9.com/20240507/24196_710cd8d5/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261120期",
       "url": "https://vod.ffzy-bofang.com/20261120/4990_1f8fe28e/index.m3u8",
       "group": "大陆综艺",
@@ -4623,9 +5013,21 @@
       "tvg_id": ""
     },
     {
+      "name": "音乐缘计划3 20261030先导片",
+      "url": "https://v.cdnlz28.com/20261030/17659_5fa67f8e/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "普法剧场 20260913期",
       "url": "https://vod.ffzy-bofang.com/20260914/3113_532b7cbe/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第44集",
+      "url": "https://v.cdnlz9.com/20240510/24346_2e66e9aa/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4641,9 +5043,21 @@
       "tvg_id": ""
     },
     {
+      "name": "音乐缘计划3 20261106上",
+      "url": "https://v.cdnlz28.com/20261106/17917_5fd5f1e2/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "普法剧场 20260914期",
       "url": "https://vod.ffzy-bofang.com/20260915/3131_54fda78a/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第45集",
+      "url": "https://v.cdnlz9.com/20240514/24554_9b9d7c08/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4659,9 +5073,21 @@
       "tvg_id": ""
     },
     {
+      "name": "音乐缘计划3 20261106中",
+      "url": "https://v.cdnlz28.com/20261106/17919_4f0ca19a/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "普法剧场 20260915期",
       "url": "https://vod.ffzy-bofang.com/20260916/3159_99ef04eb/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第46集",
+      "url": "https://v.cdnlz9.com/20240517/24736_4fd34b6a/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4683,6 +5109,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第47集",
+      "url": "https://v.cdnlz9.com/20240521/24920_4a3c91da/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261124期",
       "url": "https://vod.ffzy-bofang.com/20261124/5133_99064ba6/index.m3u8",
       "group": "大陆综艺",
@@ -4698,6 +5130,12 @@
       "name": "普法剧场 20260917期",
       "url": "https://vod.ffzy-bofang.com/20260918/3217_52edc4a5/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第48集",
+      "url": "https://v.lzv22.com/20240524/75_b79df9b8/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4719,6 +5157,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第49集",
+      "url": "https://v.lzv22.com/20240607/731_48be0647/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261130期",
       "url": "https://vod.ffzy-bofang.com/20261130/5329_00003e3b/index.m3u8",
       "group": "大陆综艺",
@@ -4734,6 +5178,12 @@
       "name": "普法剧场 20260919期",
       "url": "https://vod.ffzy-bofang.com/20260920/3280_cc965788/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第50集",
+      "url": "https://v.lzv22.com/20240611/920_696a0f6d/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4755,6 +5205,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第51集",
+      "url": "https://v.lzv22.com/20240614/1055_5cdf80c4/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261025期",
       "url": "https://vod.ffzy-bofang.com/20261025/4247_f40ee694/index.m3u8",
       "group": "大陆综艺",
@@ -4773,8 +5229,20 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第52集",
+      "url": "https://v.lzv22.com/20240618/1228_9d8d22c8/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261030期",
       "url": "https://vod.ffzy-bofang.com/20261030/4368_ae0909a3/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 20261020",
+      "url": "https://v.cdnlz28.com/20261020/17194_631b9b39/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -4785,8 +5253,20 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第53集",
+      "url": "https://v.lzv22.com/20240621/1359_2c3366cb/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261123期",
       "url": "https://vod.ffzy-bofang.com/20261123/5104_6a6610fe/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 20261021下",
+      "url": "https://v.cdnlz28.com/20261021/17231_fcce0df0/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -4797,8 +5277,20 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第54集",
+      "url": "https://v.lzv22.com/20240625/1541_7dbe1d30/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261127期",
       "url": "https://vod.ffzy-bofang.com/20261127/5227_b91f4f4d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "偏爱之恋2 20261021偏爱日记",
+      "url": "https://v.cdnlz28.com/20261021/17230_c5812d3d/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -4806,6 +5298,12 @@
       "name": "普法剧场 20261010期",
       "url": "https://vod.ffzy-bofang.com/20261011/3822_0e57098d/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第55集",
+      "url": "https://v.lzv22.com/20240628/1682_1e74bb08/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4821,6 +5319,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第56集",
+      "url": "https://v.lzv22.com/20240702/1837_0fdf3fdc/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261129期",
       "url": "https://vod.ffzy-bofang.com/20261129/5297_bf5a1d90/index.m3u8",
       "group": "大陆综艺",
@@ -4830,6 +5334,12 @@
       "name": "普法剧场 20261012期",
       "url": "https://vod.ffzy-bofang.com/20261013/3888_97250eb3/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第57集",
+      "url": "https://v.lzv22.com/20240705/1959_43d5a178/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4845,6 +5355,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第58集",
+      "url": "https://v.cdnlz9.com/20240709/25287_0bb3e4f3/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261204期",
       "url": "https://vod.ffzy-bofang.com/20261204/5464_b426b300/index.m3u8",
       "group": "大陆综艺",
@@ -4854,6 +5370,12 @@
       "name": "普法剧场 20261014期",
       "url": "https://vod.ffzy-bofang.com/20261015/3941_29e1c59b/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第59集",
+      "url": "https://v.lzv22.com/20240712/2213_33debe65/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4869,6 +5391,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第60集",
+      "url": "https://v.lzv22.com/20240716/2367_336e1fe8/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261206期",
       "url": "https://vod.ffzy-bofang.com/20261206/5518_add5aebf/index.m3u8",
       "group": "大陆综艺",
@@ -4878,6 +5406,12 @@
       "name": "普法剧场 20261016期",
       "url": "https://vod.ffzy-bofang.com/20261017/4006_671d8d05/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第61集",
+      "url": "https://v.lzv22.com/20240719/2510_fd9c08c9/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4893,6 +5427,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第62集",
+      "url": "https://v.lzv22.com/20240723/2705_dd819878/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261206期纯享下",
       "url": "https://vod.ffzy-bofang.com/20261206/5520_3557a86d/index.m3u8",
       "group": "大陆综艺",
@@ -4902,6 +5442,12 @@
       "name": "普法剧场 20261018期",
       "url": "https://vod.ffzy-bofang.com/20261019/4071_fa8dbbcb/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第63集",
+      "url": "https://v.lzv22.com/20240726/2853_9ee4f8e0/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4917,6 +5463,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第64集",
+      "url": "https://v.lzv22.com/20240730/3025_c5d48012/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261208期",
       "url": "https://vod.ffzy-bofang.com/20261208/5574_6fe6a8a6/index.m3u8",
       "group": "大陆综艺",
@@ -4926,6 +5478,12 @@
       "name": "普法剧场 20261020期",
       "url": "https://vod.ffzy-bofang.com/20261021/4116_1e8ca836/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第65集",
+      "url": "https://v.lzv22.com/20240802/3156_84bd5c95/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4941,6 +5499,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第66集",
+      "url": "https://v.lzv22.com/20240806/3313_e0eeeb4e/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261211期",
       "url": "https://vod.ffzy-bofang.com/20261211/5705_af87f7cd/index.m3u8",
       "group": "大陆综艺",
@@ -4950,6 +5514,12 @@
       "name": "普法剧场 20261022期",
       "url": "https://vod.ffzy-bofang.com/20261023/4177_13b91943/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第67集",
+      "url": "https://v.lzv22.com/20240809/3455_85e86cf2/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4965,6 +5535,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第68集",
+      "url": "https://v.lzv22.com/20240813/3606_4a284441/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261213期",
       "url": "https://vod.ffzy-bofang.com/20261213/5814_f93486bf/index.m3u8",
       "group": "大陆综艺",
@@ -4974,6 +5550,12 @@
       "name": "普法剧场 20261024期",
       "url": "https://vod.ffzy-bofang.com/20261025/4233_47257279/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第69集",
+      "url": "https://v.lzv22.com/20240816/3775_11630f9c/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -4989,6 +5571,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第70集",
+      "url": "https://v.lzv22.com/20240820/3954_9026d3d4/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261213期纯享下",
       "url": "https://vod.ffzy-bofang.com/20261213/5816_ff1ced30/index.m3u8",
       "group": "大陆综艺",
@@ -4998,6 +5586,12 @@
       "name": "普法剧场 20261026期",
       "url": "https://vod.ffzy-bofang.com/20261027/4285_63cb524a/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第71集",
+      "url": "https://v.lzv22.com/20240823/4094_657b1e44/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -5013,6 +5607,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第72集",
+      "url": "https://v.lzv22.com/20240827/4263_d01f1033/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261215期",
       "url": "https://vod.ffzy-bofang.com/20261215/5887_7cfd5df4/index.m3u8",
       "group": "大陆综艺",
@@ -5022,6 +5622,12 @@
       "name": "普法剧场 20261222期",
       "url": "https://vod.ffzy-bofang.com/20261223/6145_d785bf90/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第73集",
+      "url": "https://v.lzv22.com/20240830/4399_479c8814/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -5037,6 +5643,12 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第74集",
+      "url": "https://v.lzv22.com/20240903/4576_68e3861a/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "现在就出发第四季 第20261219期",
       "url": "https://vod.ffzy-bofang.com/20261219/6052_d2a10b0b/index.m3u8",
       "group": "大陆综艺",
@@ -5049,9 +5661,21 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第75集",
+      "url": "https://v.lzv22.com/20240906/4719_da14e126/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "普法剧场 20261118期",
       "url": "https://vod.ffzy-bofang.com/20261119/4954_87ba276e/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第76集",
+      "url": "https://v.lzv22.com/20240910/4886_4dc3e03f/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -5061,9 +5685,21 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第77集",
+      "url": "https://v.lzv22.com/20240913/5023_c02ee531/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "普法剧场 20261120期",
       "url": "https://vod.ffzy-bofang.com/20261121/5041_c7502c55/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第78集",
+      "url": "https://v.lzv22.com/20240917/5192_890f319c/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -5073,9 +5709,21 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第79集",
+      "url": "https://v.lzv22.com/20240920/5319_5418d2e5/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "普法剧场 20261031期",
       "url": "https://vod.ffzy-bofang.com/20261101/4425_a4d41b83/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第80集",
+      "url": "https://v.lzv22.com/20240924/5504_7a9de411/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -5085,9 +5733,21 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第81集",
+      "url": "https://v.lzv22.com/20240927/5637_a6c4b815/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "普法剧场 20261102期",
       "url": "https://vod.ffzy-bofang.com/20261103/4488_c4819d06/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第82集",
+      "url": "https://v.lzv22.com/20241001/5793_6f7360dd/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -5097,9 +5757,21 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第83集",
+      "url": "https://v.lzv22.com/20241004/5906_e4fca9ae/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "普法剧场 20261104期",
       "url": "https://vod.ffzy-bofang.com/20261105/4542_7c33e57e/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第84集",
+      "url": "https://v.lzv22.com/20241008/6074_4ec656a9/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -5109,9 +5781,21 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第85集",
+      "url": "https://v.lzv22.com/20241011/6231_da104950/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "普法剧场 20261218期",
       "url": "https://vod.ffzy-bofang.com/20261219/6027_30f48cd3/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第86集",
+      "url": "https://v.lzv22.com/20241015/6437_d14461e7/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -5121,9 +5805,21 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第87集",
+      "url": "https://v.lzv22.com/20241018/6587_2aaaddcc/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "普法剧场 20261220期",
       "url": "https://vod.ffzy-bofang.com/20261221/6097_afb79a9b/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第88集",
+      "url": "https://v.lzv22.com/20241022/6805_fe39c480/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -5133,9 +5829,21 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第89集",
+      "url": "https://v.lzv22.com/20241025/6945_c94b479a/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "普法剧场 20261225期",
       "url": "https://vod.ffzy-bofang.com/20261226/6274_d0353558/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第90集",
+      "url": "https://v.lzv22.com/20241029/7143_51c1c5ef/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -5145,9 +5853,21 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第91集",
+      "url": "https://v.lzv22.com/20241101/7318_ce88e0e3/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "普法剧场 20261212期",
       "url": "https://vod.ffzy-bofang.com/20261213/5809_e68a8337/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第92集",
+      "url": "https://v.lzv22.com/20241105/7499_015c0481/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -5157,9 +5877,21 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第93集",
+      "url": "https://v.lzv22.com/20241108/7684_5e37addb/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "普法剧场 20261214期",
       "url": "https://vod.ffzy-bofang.com/20261215/5871_07bba581/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第94集",
+      "url": "https://v.lzv22.com/20241112/7886_2d407419/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -5169,9 +5901,21 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第95集",
+      "url": "https://v.lzv22.com/20241115/8063_fac1c826/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "普法剧场 20261216期",
       "url": "https://vod.ffzy-bofang.com/20261217/5934_7b852316/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第96集",
+      "url": "https://v.lzv22.com/20241119/8344_52d9ab19/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     },
     {
@@ -5181,9 +5925,81 @@
       "tvg_id": ""
     },
     {
+      "name": "丹道至尊 第97集",
+      "url": "https://v.lzv22.com/20241122/8525_3947bc4a/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
       "name": "普法剧场 20261227期",
       "url": "https://vod.ffzy-bofang.com/20261228/6335_50285433/index.m3u8",
       "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第98集",
+      "url": "https://v.lzv22.com/20241126/8728_2d48fe1c/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第99集",
+      "url": "https://v.lzv22.com/20241210/9464_465a7d40/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第100集",
+      "url": "https://v.lzv22.com/20241213/9599_0fa026a1/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第101集",
+      "url": "https://v.lzv22.com/20241217/9800_b2752571/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第102集",
+      "url": "https://v.lzv22.com/20241220/9963_675292b3/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第103集",
+      "url": "https://v.lzv22.com/20241224/10170_b34185e1/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第104集",
+      "url": "https://v.lzv22.com/20241227/10281_8d1a9f0f/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第105集",
+      "url": "https://v.lzv22.com/20241231/10450_9b05e9c6/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第106集",
+      "url": "https://v.lzv22.com/20250103/10545_c3912cad/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第107集",
+      "url": "https://v.lzv22.com/20250107/10712_85576e86/index.m3u8",
+      "group": "国产动漫",
+      "tvg_id": ""
+    },
+    {
+      "name": "丹道至尊 第108集",
+      "url": "https://v.lzv22.com/20250110/10873_210b0aad/index.m3u8",
+      "group": "国产动漫",
       "tvg_id": ""
     }
   ]
