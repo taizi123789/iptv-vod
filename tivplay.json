@@ -116,7 +116,7 @@
     },
     {
       "name": "CGTN 纪录",
-      "url": "https://0472.org/hls/cgtnd.m3u8",
+      "url": "https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8",
       "group": "央视频道",
       "tvg_id": "CGTN 纪录"
     },
@@ -332,7 +332,7 @@
     },
     {
       "name": "延边卫视",
-      "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
+      "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
       "group": "卫视频道",
       "tvg_id": "延边卫视"
     },
@@ -350,13 +350,13 @@
     },
     {
       "name": "海峡卫视",
-      "url": "https://cdn5.163189.xyz/163189/hxws",
+      "url": "https://r.jdshipin.com/WtYt3",
       "group": "卫视频道",
       "tvg_id": "海峡卫视"
     },
     {
       "name": "浙江新闻",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江新闻"
     },
@@ -368,7 +368,7 @@
     },
     {
       "name": "浙江国际",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江国际"
     },
@@ -392,7 +392,7 @@
     },
     {
       "name": "浙江民生休闲",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
+      "url": "https://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江民生休闲"
     },
@@ -410,7 +410,7 @@
     },
     {
       "name": "萧山新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed",
       "group": "地方频道",
       "tvg_id": "萧山新闻综合"
     },
@@ -443,12 +443,6 @@
       "url": "https://cdn5.163189.xyz/163189/gdzj",
       "group": "地方频道",
       "tvg_id": "广东珠江"
-    },
-    {
-      "name": "广东体育",
-      "url": "https://epg.pw/stream/7b470f9fc5c305db0c8622117b7b25ca00eb35ba3e93e865cf0ff9df5c736681.m3u8",
-      "group": "地方频道",
-      "tvg_id": "广东体育"
     },
     {
       "name": "广州新闻",
@@ -488,7 +482,7 @@
     },
     {
       "name": "国学频道",
-      "url": "https://tvcdn.stream3.hndt.com/tv/647f9277018410008cf925e200000000_transios/playlist.m3u8?wsSecret=9b6da9e03c581434d91fd3f398bd6c35&wsTime=1798768984",
+      "url": "https://tvcdn.stream3.hndt.com/tv/647f9277018410008cf925e200000000_transios/playlist.m3u8?wsSecret=75789d3b5a5db106224248753e1b5038&wsTime=1798790657",
       "group": "地方频道",
       "tvg_id": "国学频道"
     },
@@ -503,6 +497,12 @@
       "url": "https://cdn5.163189.xyz/163189/fhzw",
       "group": "港澳台频道",
       "tvg_id": "凤凰中文"
+    },
+    {
+      "name": "台湾公共电视",
+      "url": "https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8",
+      "group": "港澳台频道",
+      "tvg_id": "台湾公共电视"
     },
     {
       "name": "人间卫视",
@@ -819,14 +819,44 @@
       "tvg_id": ""
     },
     {
-      "name": "地球之极·侣行第十一季 第20261208期",
-      "url": "https://vod.ffzy-bofang.com/20261209/5614_3a09a524/index.m3u8",
+      "name": "浙江卫视2027跨年晚会 HD国语",
+      "url": "https://vod.ffzy-bofang.com/20270101/6485_263fc48a/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
     {
-      "name": "马栏花花便利店第三季 第20261230期上",
-      "url": "https://vod.ffzy-bofang.com/20261230/6418_0f0ee331/index.m3u8",
+      "name": "江苏卫视2027跨年晚会 HD国语",
+      "url": "https://vod.ffzy-bofang.com/20270101/6484_cfa45151/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "梦圆东方·2027东方卫视跨年盛典 HD国语",
+      "url": "https://vod.ffzy-bofang.com/20270101/6483_4559912e/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "北京卫视2027跨年晚会 HD国语",
+      "url": "https://vod.ffzy-bofang.com/20270101/6482_889091ff/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "2026-2027爱奇艺跨年晚会 HD国语",
+      "url": "https://vod.ffzy-bofang.com/20270101/6480_62da5a6d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "2026长春冰雪之夜 HD国语",
+      "url": "https://vod.ffzy-bofang.com/20270101/6481_959ab9a0/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20260626期",
+      "url": "https://vod.ffzy-bofang.com/20260626/114_5fd0b37c/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -1053,12 +1083,6 @@
       "tvg_id": ""
     },
     {
-      "name": "老有意思群友会 第20261223期",
-      "url": "https://vod.ffzy-bofang.com/20261223/6151_761b42cf/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "非去不可的喀纳斯 第20261208期",
       "url": "https://vod.ffzy-bofang.com/20261215/5890_fc95fa57/index.m3u8",
       "group": "大陆综艺",
@@ -1073,6 +1097,12 @@
     {
       "name": "非诚勿扰2023 第174期",
       "url": "https://vod.ffzy-bofang.com/20260706/485_218a0aef/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "一年一度笑声大会 第20261225期纯享",
+      "url": "https://vod.ffzy-bofang.com/20261225/6225_9a0684d9/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -1101,14 +1131,8 @@
       "tvg_id": ""
     },
     {
-      "name": "地球之极·侣行第十一季 第20261215期",
-      "url": "https://vod.ffzy-bofang.com/20261218/5979_6d7d394c/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "马栏花花便利店第三季 第20261230期下",
-      "url": "https://vod.ffzy-bofang.com/20261230/6420_49562478/index.m3u8",
+      "name": "你好星期六 第20260627期",
+      "url": "https://vod.ffzy-bofang.com/20260627/177_96da2f59/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -1317,12 +1341,6 @@
       "tvg_id": ""
     },
     {
-      "name": "老有意思群友会 第20261230期",
-      "url": "https://vod.ffzy-bofang.com/20261230/6417_8830c97a/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "非去不可的喀纳斯 第20261215期",
       "url": "https://vod.ffzy-bofang.com/20261215/5891_3d9dabe5/index.m3u8",
       "group": "大陆综艺",
@@ -1337,6 +1355,12 @@
     {
       "name": "非诚勿扰2023 第175期",
       "url": "https://vod.ffzy-bofang.com/20260713/745_5f0f5e5f/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "一年一度笑声大会 第20261225期上",
+      "url": "https://vod.ffzy-bofang.com/20261225/6222_1a260649/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -1365,8 +1389,8 @@
       "tvg_id": ""
     },
     {
-      "name": "地球之极·侣行第十一季 第20261222期",
-      "url": "https://vod.ffzy-bofang.com/20261223/6155_a4707217/index.m3u8",
+      "name": "你好星期六 第20260627期加更",
+      "url": "https://vod.ffzy-bofang.com/20260627/178_8f855179/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -1587,6 +1611,12 @@
       "tvg_id": ""
     },
     {
+      "name": "一年一度笑声大会 第20261225期中",
+      "url": "https://vod.ffzy-bofang.com/20261225/6224_69783ee7/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "先出发再说 第20261211期",
       "url": "https://vod.ffzy-bofang.com/20261226/6266_f0f25433/index.m3u8",
       "group": "大陆综艺",
@@ -1611,8 +1641,8 @@
       "tvg_id": ""
     },
     {
-      "name": "地球之极·侣行第十一季 第20261229期",
-      "url": "https://vod.ffzy-bofang.com/20261230/6409_0b7a9d54/index.m3u8",
+      "name": "你好星期六 第20260628期",
+      "url": "https://vod.ffzy-bofang.com/20260628/211_eb163727/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -1667,6 +1697,12 @@
     {
       "name": "当家爸爸的聚会2 第20261108期",
       "url": "https://vod.ffzy-bofang.com/20261108/4635_1013c8b9/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "笑有新生2026 第20261212期",
+      "url": "https://vod.ffzy-bofang.com/20261213/5801_1ce4fe04/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -1815,6 +1851,12 @@
       "tvg_id": ""
     },
     {
+      "name": "一年一度笑声大会 第20261225期下",
+      "url": "https://vod.ffzy-bofang.com/20261225/6223_0e141831/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "先出发再说 第20261211期加码",
       "url": "https://vod.ffzy-bofang.com/20261226/6267_193510e3/index.m3u8",
       "group": "大陆综艺",
@@ -1835,6 +1877,12 @@
     {
       "name": "请原地结婚 第20261228期纯享2",
       "url": "https://vod.ffzy-bofang.com/20261228/6354_7792a050/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20260629期",
+      "url": "https://vod.ffzy-bofang.com/20260629/245_0266e33d/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -2025,8 +2073,20 @@
       "tvg_id": ""
     },
     {
+      "name": "一年一度笑声大会 第20261226期",
+      "url": "https://vod.ffzy-bofang.com/20261226/6280_9b10a919/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "请原地结婚 第20261228期纯享3",
       "url": "https://vod.ffzy-bofang.com/20261228/6355_d20f6cbf/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20260703期",
+      "url": "https://vod.ffzy-bofang.com/20260703/384_0584ce56/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -2211,8 +2271,20 @@
       "tvg_id": ""
     },
     {
+      "name": "一年一度笑声大会 第20261227期",
+      "url": "https://vod.ffzy-bofang.com/20261228/6361_38eb982e/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "请原地结婚 第20261228期纯享4",
       "url": "https://vod.ffzy-bofang.com/20261228/6356_495360cb/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20260704期",
+      "url": "https://vod.ffzy-bofang.com/20260704/453_49ae49a2/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -2385,8 +2457,20 @@
       "tvg_id": ""
     },
     {
+      "name": "一年一度笑声大会 第20261228期",
+      "url": "https://vod.ffzy-bofang.com/20261228/6344_db5f9f42/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "请原地结婚 第20261229期",
       "url": "https://vod.ffzy-bofang.com/20261229/6386_816a6db4/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20260704期企划",
+      "url": "https://vod.ffzy-bofang.com/20260704/454_e44fea3b/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -2547,8 +2631,20 @@
       "tvg_id": ""
     },
     {
+      "name": "一年一度笑声大会 第20261229期",
+      "url": "https://vod.ffzy-bofang.com/20261229/6379_92c3b916/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "请原地结婚 第20261230期上",
       "url": "https://vod.ffzy-bofang.com/20261230/6421_ebbdfea2/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20260705期",
+      "url": "https://vod.ffzy-bofang.com/20260705/469_dc6a6489/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -2709,8 +2805,20 @@
       "tvg_id": ""
     },
     {
+      "name": "一年一度笑声大会 第20270101期下",
+      "url": "https://vod.ffzy-bofang.com/20270101/6496_4d7a968b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "请原地结婚 第20261230期下",
       "url": "https://vod.ffzy-bofang.com/20261230/6422_ee0c1616/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20260711期",
+      "url": "https://vod.ffzy-bofang.com/20260711/704_f64eac11/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -2847,12 +2955,6 @@
       "tvg_id": ""
     },
     {
-      "name": "趁热打铁 第20261209期",
-      "url": "https://vod.ffzy-bofang.com/20261209/5606_e6385d39/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "非诚勿扰2023 第192期",
       "url": "https://vod.ffzy-bofang.com/20261123/5100_91bc333f/index.m3u8",
       "group": "大陆综艺",
@@ -2861,6 +2963,12 @@
     {
       "name": "请原地结婚 第20261231期",
       "url": "https://vod.ffzy-bofang.com/20261231/6460_5fd0245f/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20260712期",
+      "url": "https://vod.ffzy-bofang.com/20260712/723_08419be8/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -2997,14 +3105,20 @@
       "tvg_id": ""
     },
     {
-      "name": "趁热打铁 第20261210期",
-      "url": "https://vod.ffzy-bofang.com/20261210/5644_8db1d4a6/index.m3u8",
+      "name": "非诚勿扰2023 第193期",
+      "url": "https://vod.ffzy-bofang.com/20261130/5318_820a8f5c/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
     {
-      "name": "非诚勿扰2023 第193期",
-      "url": "https://vod.ffzy-bofang.com/20261130/5318_820a8f5c/index.m3u8",
+      "name": "请原地结婚 第20270101期",
+      "url": "https://vod.ffzy-bofang.com/20270101/6492_aa8fdbb7/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20260713期",
+      "url": "https://vod.ffzy-bofang.com/20260713/760_2ca65f58/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3099,12 +3213,6 @@
       "tvg_id": ""
     },
     {
-      "name": "爱的修学旅行第二季 第20261023期",
-      "url": "https://vod.ffzy-bofang.com/20261023/4183_217f5e77/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "后会友期 第20261105期下",
       "url": "https://vod.ffzy-bofang.com/20261105/4544_78f18936/index.m3u8",
       "group": "大陆综艺",
@@ -3135,14 +3243,14 @@
       "tvg_id": ""
     },
     {
-      "name": "趁热打铁 第20261216期",
-      "url": "https://vod.ffzy-bofang.com/20261216/5913_941c377c/index.m3u8",
+      "name": "非诚勿扰2023 第194期",
+      "url": "https://vod.ffzy-bofang.com/20261207/5543_a10a2663/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
     {
-      "name": "非诚勿扰2023 第194期",
-      "url": "https://vod.ffzy-bofang.com/20261207/5543_a10a2663/index.m3u8",
+      "name": "你好星期六 第20260717期",
+      "url": "https://vod.ffzy-bofang.com/20260717/904_f47d0ad3/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3173,12 +3281,6 @@
     {
       "name": "我家那闺女2026 第20260906期下",
       "url": "https://vod.ffzy-bofang.com/20260906/2859_a226e450/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "快乐老家2 第20261220期",
-      "url": "https://vod.ffzy-bofang.com/20261220/6064_fb5c2bc1/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3225,12 +3327,6 @@
       "tvg_id": ""
     },
     {
-      "name": "爱的修学旅行第二季 第20261024期",
-      "url": "https://vod.ffzy-bofang.com/20261024/4214_76c53812/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "后会友期 第20261106期加更",
       "url": "https://vod.ffzy-bofang.com/20261106/4571_bfd2308e/index.m3u8",
       "group": "大陆综艺",
@@ -3261,14 +3357,14 @@
       "tvg_id": ""
     },
     {
-      "name": "趁热打铁 第20261224期",
-      "url": "https://vod.ffzy-bofang.com/20261224/6185_22eda830/index.m3u8",
+      "name": "非诚勿扰2023 第195期",
+      "url": "https://vod.ffzy-bofang.com/20261221/6107_29586cb4/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
     {
-      "name": "非诚勿扰2023 第195期",
-      "url": "https://vod.ffzy-bofang.com/20261221/6107_29586cb4/index.m3u8",
+      "name": "你好星期六 第20260718期",
+      "url": "https://vod.ffzy-bofang.com/20260718/974_4311359e/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3299,12 +3395,6 @@
     {
       "name": "我家那闺女2026 第20260907期",
       "url": "https://vod.ffzy-bofang.com/20260907/2886_15cf7646/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "快乐老家2 第20261221期",
-      "url": "https://vod.ffzy-bofang.com/20261221/6106_6933b564/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3345,12 +3435,6 @@
       "tvg_id": ""
     },
     {
-      "name": "爱的修学旅行第二季 第20261026期",
-      "url": "https://vod.ffzy-bofang.com/20261026/4272_34609bdc/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "后会友期 第20261106期抢鲜",
       "url": "https://vod.ffzy-bofang.com/20261106/4572_df6c9756/index.m3u8",
       "group": "大陆综艺",
@@ -3375,14 +3459,14 @@
       "tvg_id": ""
     },
     {
-      "name": "趁热打铁 第20261230期",
-      "url": "https://vod.ffzy-bofang.com/20261230/6416_8e77b376/index.m3u8",
+      "name": "非诚勿扰2023 第196期",
+      "url": "https://vod.ffzy-bofang.com/20261228/6350_3c69ccff/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
     {
-      "name": "非诚勿扰2023 第196期",
-      "url": "https://vod.ffzy-bofang.com/20261228/6350_3c69ccff/index.m3u8",
+      "name": "你好星期六 第20260719期",
+      "url": "https://vod.ffzy-bofang.com/20260719/995_2bcab9d9/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3413,12 +3497,6 @@
     {
       "name": "我家那闺女2026 第20260909期",
       "url": "https://vod.ffzy-bofang.com/20260909/2934_5dc126b5/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "快乐老家2 第20261222期",
-      "url": "https://vod.ffzy-bofang.com/20261222/6127_9570efef/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3459,12 +3537,6 @@
       "tvg_id": ""
     },
     {
-      "name": "爱的修学旅行第二季 第20261104期下",
-      "url": "https://vod.ffzy-bofang.com/20261104/4526_1dfcb07c/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "后会友期 第20261112期上",
       "url": "https://vod.ffzy-bofang.com/20261112/4753_dfc6aa24/index.m3u8",
       "group": "大陆综艺",
@@ -3483,14 +3555,8 @@
       "tvg_id": ""
     },
     {
-      "name": "趁热打铁 第20261231期",
-      "url": "https://vod.ffzy-bofang.com/20261231/6450_67ed9474/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "听，谁在唱歌2 第20261209期",
-      "url": "https://vod.ffzy-bofang.com/20261209/5610_049671e2/index.m3u8",
+      "name": "你好星期六 第20260724期",
+      "url": "https://vod.ffzy-bofang.com/20260724/1160_884d7996/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3515,12 +3581,6 @@
     {
       "name": "我家那闺女2026 第20260910期",
       "url": "https://vod.ffzy-bofang.com/20260910/2980_aa6b7ad9/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "快乐老家2 第20261227期",
-      "url": "https://vod.ffzy-bofang.com/20261227/6311_c00193e7/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3561,12 +3621,6 @@
       "tvg_id": ""
     },
     {
-      "name": "爱的修学旅行第二季 第20261105期",
-      "url": "https://vod.ffzy-bofang.com/20261105/4546_09def3eb/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "后会友期 第20261112期下",
       "url": "https://vod.ffzy-bofang.com/20261112/4754_84899ae7/index.m3u8",
       "group": "大陆综艺",
@@ -3579,8 +3633,8 @@
       "tvg_id": ""
     },
     {
-      "name": "听，谁在唱歌2 第20261213期",
-      "url": "https://vod.ffzy-bofang.com/20261214/5841_5fc34ed3/index.m3u8",
+      "name": "你好星期六 第20260725期精选",
+      "url": "https://vod.ffzy-bofang.com/20260725/1212_a0161022/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3605,12 +3659,6 @@
     {
       "name": "我家那闺女2026 第20260912期",
       "url": "https://vod.ffzy-bofang.com/20260912/3061_4aa0e93b/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "快乐老家2 第20261228期",
-      "url": "https://vod.ffzy-bofang.com/20261228/6351_c6862d63/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3651,12 +3699,6 @@
       "tvg_id": ""
     },
     {
-      "name": "爱的修学旅行第二季 第20261111期上",
-      "url": "https://vod.ffzy-bofang.com/20261111/4725_102b905d/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "后会友期 第20261113期加更",
       "url": "https://vod.ffzy-bofang.com/20261113/4791_b8751799/index.m3u8",
       "group": "大陆综艺",
@@ -3669,8 +3711,8 @@
       "tvg_id": ""
     },
     {
-      "name": "听，谁在唱歌2 第20261220期",
-      "url": "https://vod.ffzy-bofang.com/20261221/6103_56880339/index.m3u8",
+      "name": "你好星期六 第20260725期",
+      "url": "https://vod.ffzy-bofang.com/20260725/1222_3a029f04/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3689,12 +3731,6 @@
     {
       "name": "我家那闺女2026 第20261018期上",
       "url": "https://vod.ffzy-bofang.com/20261018/4047_e366d105/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "快乐老家2 第20261229期",
-      "url": "https://vod.ffzy-bofang.com/20261229/6376_a6869a35/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3735,12 +3771,6 @@
       "tvg_id": ""
     },
     {
-      "name": "爱的修学旅行第二季 第20261118期上",
-      "url": "https://vod.ffzy-bofang.com/20261118/4936_64a7157c/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "后会友期 第20261113期抢鲜",
       "url": "https://vod.ffzy-bofang.com/20261113/4792_4ff3e350/index.m3u8",
       "group": "大陆综艺",
@@ -3753,8 +3783,8 @@
       "tvg_id": ""
     },
     {
-      "name": "听，谁在唱歌2 第20261223期",
-      "url": "https://vod.ffzy-bofang.com/20261228/6357_df3aebc6/index.m3u8",
+      "name": "你好星期六 第20260726期",
+      "url": "https://vod.ffzy-bofang.com/20260726/1236_7bccfde7/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3773,12 +3803,6 @@
     {
       "name": "我家那闺女2026 第20261018期下",
       "url": "https://vod.ffzy-bofang.com/20261018/4048_5901fe64/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "快乐老家2 第20261230期",
-      "url": "https://vod.ffzy-bofang.com/20261230/6410_713fd63d/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3819,12 +3843,6 @@
       "tvg_id": ""
     },
     {
-      "name": "爱的修学旅行第二季 第20261118期下",
-      "url": "https://vod.ffzy-bofang.com/20261118/4937_57cd30d9/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "后会友期 第20261119期上",
       "url": "https://vod.ffzy-bofang.com/20261119/4957_78e8dffe/index.m3u8",
       "group": "大陆综艺",
@@ -3837,8 +3855,8 @@
       "tvg_id": ""
     },
     {
-      "name": "听，谁在唱歌2 第20261227期",
-      "url": "https://vod.ffzy-bofang.com/20261228/6358_a822554e/index.m3u8",
+      "name": "你好星期六 第20260731期",
+      "url": "https://vod.ffzy-bofang.com/20260731/1427_970af30e/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3897,12 +3915,6 @@
       "tvg_id": ""
     },
     {
-      "name": "爱的修学旅行第二季 第20261119期",
-      "url": "https://vod.ffzy-bofang.com/20261119/4955_60ce3672/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "后会友期 第20261204期加更",
       "url": "https://vod.ffzy-bofang.com/20261204/5456_a89b71bb/index.m3u8",
       "group": "大陆综艺",
@@ -3915,8 +3927,8 @@
       "tvg_id": ""
     },
     {
-      "name": "听，谁在唱歌2 第20261230期",
-      "url": "https://vod.ffzy-bofang.com/20261230/6423_972ededf/index.m3u8",
+      "name": "你好星期六 第20260801期",
+      "url": "https://vod.ffzy-bofang.com/20260801/1482_ab541d87/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3969,12 +3981,6 @@
       "tvg_id": ""
     },
     {
-      "name": "爱的修学旅行第二季 第20261125期上",
-      "url": "https://vod.ffzy-bofang.com/20261125/5160_cb8a08a2/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "后会友期 第20261210期上",
       "url": "https://vod.ffzy-bofang.com/20261210/5639_f4f0edb0/index.m3u8",
       "group": "大陆综艺",
@@ -3983,6 +3989,12 @@
     {
       "name": "宇宙闪烁请注意第2季 第20261226期上",
       "url": "https://vod.ffzy-bofang.com/20261226/6284_7a7c6a5b/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20260802期",
+      "url": "https://vod.ffzy-bofang.com/20260802/1499_6490791e/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -4035,12 +4047,6 @@
       "tvg_id": ""
     },
     {
-      "name": "爱的修学旅行第二季 第20261125期下",
-      "url": "https://vod.ffzy-bofang.com/20261125/5161_8452a95c/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "后会友期 第20261119期下",
       "url": "https://vod.ffzy-bofang.com/20261119/4958_09a8a897/index.m3u8",
       "group": "大陆综艺",
@@ -4049,6 +4055,12 @@
     {
       "name": "宇宙闪烁请注意第2季 第20261226期中",
       "url": "https://vod.ffzy-bofang.com/20261226/6286_caa14554/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20260807期",
+      "url": "https://vod.ffzy-bofang.com/20260807/1667_158fc2dd/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -4101,12 +4113,6 @@
       "tvg_id": ""
     },
     {
-      "name": "爱的修学旅行第二季 第20261126期",
-      "url": "https://vod.ffzy-bofang.com/20261126/5190_47698c15/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "后会友期 第20261120期",
       "url": "https://vod.ffzy-bofang.com/20261120/4986_43b9787b/index.m3u8",
       "group": "大陆综艺",
@@ -4115,6 +4121,12 @@
     {
       "name": "宇宙闪烁请注意第2季 第20261226期下",
       "url": "https://vod.ffzy-bofang.com/20261226/6285_b7ae8fec/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20260808期",
+      "url": "https://vod.ffzy-bofang.com/20260808/1745_97d98119/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -4161,12 +4173,6 @@
       "tvg_id": ""
     },
     {
-      "name": "爱的修学旅行第二季 第20261202期上",
-      "url": "https://vod.ffzy-bofang.com/20261202/5373_04a1bf2d/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "后会友期 第20261126期上",
       "url": "https://vod.ffzy-bofang.com/20261126/5196_22508552/index.m3u8",
       "group": "大陆综艺",
@@ -4175,6 +4181,12 @@
     {
       "name": "宇宙闪烁请注意第2季 第20261228期",
       "url": "https://vod.ffzy-bofang.com/20261228/6349_8c514936/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20260809期",
+      "url": "https://vod.ffzy-bofang.com/20260809/1770_e5a4d6bf/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -4215,12 +4227,6 @@
       "tvg_id": ""
     },
     {
-      "name": "爱的修学旅行第二季 第20261216期上",
-      "url": "https://vod.ffzy-bofang.com/20261216/5911_84a955d5/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "后会友期 第20261126期下",
       "url": "https://vod.ffzy-bofang.com/20261126/5197_ea06ed6e/index.m3u8",
       "group": "大陆综艺",
@@ -4229,6 +4235,12 @@
     {
       "name": "宇宙闪烁请注意第2季 第20261229期纯享上",
       "url": "https://vod.ffzy-bofang.com/20261229/6380_2f635a9f/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20260814期",
+      "url": "https://vod.ffzy-bofang.com/20260814/1980_f80bf055/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -4269,12 +4281,6 @@
       "tvg_id": ""
     },
     {
-      "name": "爱的修学旅行第二季 第20261216期下",
-      "url": "https://vod.ffzy-bofang.com/20261216/5912_eddeb82d/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "后会友期 第20261204期抢鲜",
       "url": "https://vod.ffzy-bofang.com/20261204/5457_618b0fff/index.m3u8",
       "group": "大陆综艺",
@@ -4283,6 +4289,12 @@
     {
       "name": "宇宙闪烁请注意第2季 第20261229期纯享下",
       "url": "https://vod.ffzy-bofang.com/20261229/6381_bd430257/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20260815期",
+      "url": "https://vod.ffzy-bofang.com/20260815/2027_9f62b862/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -4323,12 +4335,6 @@
       "tvg_id": ""
     },
     {
-      "name": "爱的修学旅行第二季 第20261217期",
-      "url": "https://vod.ffzy-bofang.com/20261217/5935_234dd9e5/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "后会友期 第20261210期下",
       "url": "https://vod.ffzy-bofang.com/20261210/5640_d0f5722f/index.m3u8",
       "group": "大陆综艺",
@@ -4337,6 +4343,12 @@
     {
       "name": "宇宙闪烁请注意第2季 第20261230期",
       "url": "https://vod.ffzy-bofang.com/20261230/6429_33b3214d/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "你好星期六 第20260816期",
+      "url": "https://vod.ffzy-bofang.com/20260816/2060_f8c0c968/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -4377,14 +4389,14 @@
       "tvg_id": ""
     },
     {
-      "name": "爱的修学旅行第二季 第20261223期上",
-      "url": "https://vod.ffzy-bofang.com/20261223/6157_26d4b431/index.m3u8",
+      "name": "后会友期 第20261211期加更",
+      "url": "https://vod.ffzy-bofang.com/20261211/5676_3a01fc08/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
     {
-      "name": "后会友期 第20261211期加更",
-      "url": "https://vod.ffzy-bofang.com/20261211/5676_3a01fc08/index.m3u8",
+      "name": "你好星期六 第20260821期",
+      "url": "https://vod.ffzy-bofang.com/20260821/2271_a376033f/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -4425,12 +4437,6 @@
       "tvg_id": ""
     },
     {
-      "name": "爱的修学旅行第二季 第20261223期下",
-      "url": "https://vod.ffzy-bofang.com/20261223/6158_08ad21c6/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "后会友期 第20261211期抢鲜",
       "url": "https://vod.ffzy-bofang.com/20261211/5702_ba500f04/index.m3u8",
       "group": "大陆综艺",
@@ -4463,12 +4469,6 @@
     {
       "name": "日落时分说爱你2 第20261222期",
       "url": "https://vod.ffzy-bofang.com/20261222/6129_acc21473/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "爱的修学旅行第二季 第20261224期",
-      "url": "https://vod.ffzy-bofang.com/20261224/6184_08425b88/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -4509,12 +4509,6 @@
       "tvg_id": ""
     },
     {
-      "name": "爱的修学旅行第二季 第20261230期上",
-      "url": "https://vod.ffzy-bofang.com/20261230/6412_cdf66a6a/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "后会友期 第20261215期下",
       "url": "https://vod.ffzy-bofang.com/20261215/5876_fdc0eb41/index.m3u8",
       "group": "大陆综艺",
@@ -4551,12 +4545,6 @@
       "tvg_id": ""
     },
     {
-      "name": "爱的修学旅行第二季 第20261230期下",
-      "url": "https://vod.ffzy-bofang.com/20261230/6413_a543c921/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "后会友期 第20261217期上",
       "url": "https://vod.ffzy-bofang.com/20261217/5939_8a88d5f4/index.m3u8",
       "group": "大陆综艺",
@@ -4589,12 +4577,6 @@
     {
       "name": "日落时分说爱你2 第20261224期陪看",
       "url": "https://vod.ffzy-bofang.com/20261224/6191_9d4c0363/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "爱的修学旅行第二季 第20261231期",
-      "url": "https://vod.ffzy-bofang.com/20261231/6459_1ce83e5d/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -4935,12 +4917,6 @@
       "tvg_id": ""
     },
     {
-      "name": "音乐缘计划3 第20261219期",
-      "url": "https://vod.ffzy-bofang.com/20261219/6045_f449d27f/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20260913期",
       "url": "https://vod.ffzy-bofang.com/20260914/3113_532b7cbe/index.m3u8",
       "group": "大陆综艺",
@@ -4961,12 +4937,6 @@
     {
       "name": "偏爱之恋2 第20261211期",
       "url": "https://vod.ffzy-bofang.com/20261212/5749_0e98aeeb/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "音乐缘计划3 第20261222期",
-      "url": "https://vod.ffzy-bofang.com/20261223/6147_310614fc/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -4995,14 +4965,14 @@
       "tvg_id": ""
     },
     {
-      "name": "音乐缘计划3 第20261223期",
-      "url": "https://vod.ffzy-bofang.com/20261224/6188_30893a5e/index.m3u8",
+      "name": "普法剧场 20260915期",
+      "url": "https://vod.ffzy-bofang.com/20260916/3159_99ef04eb/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
     {
-      "name": "普法剧场 20260915期",
-      "url": "https://vod.ffzy-bofang.com/20260916/3159_99ef04eb/index.m3u8",
+      "name": "后会友期 第20270101期",
+      "url": "https://vod.ffzy-bofang.com/20270101/6491_cd17d3ce/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -5015,12 +4985,6 @@
     {
       "name": "偏爱之恋2 第20261215期",
       "url": "https://vod.ffzy-bofang.com/20261215/5874_85d6e9c8/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "音乐缘计划3 第20261225期上",
-      "url": "https://vod.ffzy-bofang.com/20261225/6250_94701864/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -5043,12 +5007,6 @@
       "tvg_id": ""
     },
     {
-      "name": "音乐缘计划3 第20261225期中",
-      "url": "https://vod.ffzy-bofang.com/20261225/6252_fe740745/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20260917期",
       "url": "https://vod.ffzy-bofang.com/20260918/3217_52edc4a5/index.m3u8",
       "group": "大陆综艺",
@@ -5063,12 +5021,6 @@
     {
       "name": "偏爱之恋2 第20261216期日记",
       "url": "https://vod.ffzy-bofang.com/20261216/5917_78e092e6/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "音乐缘计划3 第20261225期下",
-      "url": "https://vod.ffzy-bofang.com/20261225/6251_9ac1382f/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -5091,12 +5043,6 @@
       "tvg_id": ""
     },
     {
-      "name": "音乐缘计划3 第20261226期",
-      "url": "https://vod.ffzy-bofang.com/20261226/6297_32c47400/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20260919期",
       "url": "https://vod.ffzy-bofang.com/20260920/3280_cc965788/index.m3u8",
       "group": "大陆综艺",
@@ -5111,12 +5057,6 @@
     {
       "name": "偏爱之恋2 第20261217期岛民",
       "url": "https://vod.ffzy-bofang.com/20261218/5977_7eb532ae/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "音乐缘计划3 第20261229期",
-      "url": "https://vod.ffzy-bofang.com/20261229/6390_7298332f/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -5139,12 +5079,6 @@
       "tvg_id": ""
     },
     {
-      "name": "音乐缘计划3 第20261230期",
-      "url": "https://vod.ffzy-bofang.com/20261230/6424_80e888e0/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "普法剧场 20261007期",
       "url": "https://vod.ffzy-bofang.com/20261008/3732_ee23e7ad/index.m3u8",
       "group": "大陆综艺",
@@ -5159,12 +5093,6 @@
     {
       "name": "偏爱之恋2 第20261029期岛民",
       "url": "https://vod.ffzy-bofang.com/20261029/4336_672d30ab/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "音乐缘计划3 第20261231期",
-      "url": "https://vod.ffzy-bofang.com/20261231/6454_595373f0/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -5595,6 +5523,12 @@
       "tvg_id": ""
     },
     {
+      "name": "偏爱之恋2 第20270101期",
+      "url": "https://vod.ffzy-bofang.com/20270101/6489_685bfde0/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "普法剧场 20261120期",
       "url": "https://vod.ffzy-bofang.com/20261121/5041_c7502c55/index.m3u8",
       "group": "大陆综艺",
@@ -5999,6 +5933,72 @@
     {
       "name": "普法剧场 20261130期",
       "url": "https://vod.ffzy-bofang.com/20261201/5352_72619259/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20261201期",
+      "url": "https://vod.ffzy-bofang.com/20261202/5372_e7a0ac72/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20261202期",
+      "url": "https://vod.ffzy-bofang.com/20261203/5403_bb1443cc/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20261203期",
+      "url": "https://vod.ffzy-bofang.com/20261204/5454_107030ca/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20261204期",
+      "url": "https://vod.ffzy-bofang.com/20261205/5478_23712318/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20261205期",
+      "url": "https://vod.ffzy-bofang.com/20261206/5510_170f6aa3/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20261206期",
+      "url": "https://vod.ffzy-bofang.com/20261207/5542_bd4d08cd/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20261207期",
+      "url": "https://vod.ffzy-bofang.com/20261208/5573_80f24ef4/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20261208期",
+      "url": "https://vod.ffzy-bofang.com/20261209/5603_2b0aa0d9/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20261209期",
+      "url": "https://vod.ffzy-bofang.com/20261210/5633_cb41f167/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20261210期",
+      "url": "https://vod.ffzy-bofang.com/20261211/5671_63a8f9e3/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "普法剧场 20261226期",
+      "url": "https://vod.ffzy-bofang.com/20261227/6310_9381fc93/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     }
