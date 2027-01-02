@@ -92,7 +92,7 @@
     },
     {
       "name": "CCTV-16",
-      "url": "https://cdn5.163189.xyz/163189/cctv16",
+      "url": "https://epg.pw/stream/c1beb2abcba5aef09c2f58efc3ca84b76de2c7b9cf60762b0d79772d9e70d454.m3u8",
       "group": "央视频道",
       "tvg_id": "CCTV-16"
     },
@@ -149,12 +149,6 @@
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8",
       "group": "卫视频道",
       "tvg_id": "河北卫视"
-    },
-    {
-      "name": "山西卫视",
-      "url": "https://go.kdsvip.top/ysp/sxiws",
-      "group": "卫视频道",
-      "tvg_id": "山西卫视"
     },
     {
       "name": "内蒙古卫视",
@@ -356,7 +350,7 @@
     },
     {
       "name": "浙江新闻",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江新闻"
     },
@@ -374,7 +368,7 @@
     },
     {
       "name": "浙江钱江都市",
-      "url": "https://ali-xwl.cztv.com/live/channel02720Plxw.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江钱江都市"
     },
@@ -386,13 +380,13 @@
     },
     {
       "name": "浙江教科影院",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8?zzhed",
       "group": "地方频道",
       "tvg_id": "浙江教科影院"
     },
     {
       "name": "浙江民生休闲",
-      "url": "https://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
       "group": "地方频道",
       "tvg_id": "浙江民生休闲"
     },
@@ -422,13 +416,13 @@
     },
     {
       "name": "诸暨新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
       "group": "地方频道",
       "tvg_id": "诸暨新闻综合"
     },
     {
       "name": "嵊州新闻综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
       "group": "地方频道",
       "tvg_id": "嵊州新闻综合"
     },
@@ -488,7 +482,7 @@
     },
     {
       "name": "国学频道",
-      "url": "https://tvcdn.stream3.hndt.com/tv/647f9277018410008cf925e200000000_transios/playlist.m3u8?wsSecret=15c0c72c4128c7a9234f90ca34effbc5&wsTime=1798855380",
+      "url": "https://tvcdn.stream3.hndt.com/tv/647f9277018410008cf925e200000000_transios/playlist.m3u8?wsSecret=65f02fe61f1f1e9dd3eec396beec30ed&wsTime=1798877049",
       "group": "地方频道",
       "tvg_id": "国学频道"
     },
@@ -503,6 +497,12 @@
       "url": "https://cdn5.163189.xyz/163189/fhzw",
       "group": "港澳台频道",
       "tvg_id": "凤凰中文"
+    },
+    {
+      "name": "台湾公共电视",
+      "url": "https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8",
+      "group": "港澳台频道",
+      "tvg_id": "台湾公共电视"
     },
     {
       "name": "人间卫视",
@@ -2067,6 +2067,12 @@
       "tvg_id": ""
     },
     {
+      "name": "先出发再说 第20261225期",
+      "url": "https://vod.ffzy-bofang.com/20261226/6271_a1b63b36/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "今天好好吃 第20270101期好好玩",
       "url": "https://vod.ffzy-bofang.com/20270101/6507_f3adde26/index.m3u8",
       "group": "大陆综艺",
@@ -2271,6 +2277,12 @@
       "tvg_id": ""
     },
     {
+      "name": "先出发再说 第20261225期加码",
+      "url": "https://vod.ffzy-bofang.com/20261226/6272_146389f1/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "今天好好吃 第20270101期开小灶",
       "url": "https://vod.ffzy-bofang.com/20270101/6508_58d2d622/index.m3u8",
       "group": "大陆综艺",
@@ -2309,6 +2321,12 @@
     {
       "name": "现在就出发第四季 第20261015期",
       "url": "https://vod.ffzy-bofang.com/20261015/3944_f9fe83f1/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "好好生活 第20261220期",
+      "url": "https://vod.ffzy-bofang.com/20261220/6071_7fa1575c/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -2499,6 +2517,12 @@
       "tvg_id": ""
     },
     {
+      "name": "好好生活 第20261226期",
+      "url": "https://vod.ffzy-bofang.com/20261226/6281_f8689009/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "打歌2026 第20261003期",
       "url": "https://vod.ffzy-bofang.com/20261003/3615_d8c9d05e/index.m3u8",
       "group": "大陆综艺",
@@ -2513,6 +2537,12 @@
     {
       "name": "快乐老家2 第20261208期",
       "url": "https://vod.ffzy-bofang.com/20261208/5579_36f4d832/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "名侦探学院第十季 第20261212期",
+      "url": "https://vod.ffzy-bofang.com/20261212/5754_0dbcf39d/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -2667,6 +2697,12 @@
       "tvg_id": ""
     },
     {
+      "name": "好好生活 第20261227期",
+      "url": "https://vod.ffzy-bofang.com/20261227/6312_6467c327/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
       "name": "打歌2026 第20261004期",
       "url": "https://vod.ffzy-bofang.com/20261004/3637_cae82d43/index.m3u8",
       "group": "大陆综艺",
@@ -2681,6 +2717,12 @@
     {
       "name": "快乐老家2 第20261213期",
       "url": "https://vod.ffzy-bofang.com/20261213/5818_ed23fbf1/index.m3u8",
+      "group": "大陆综艺",
+      "tvg_id": ""
+    },
+    {
+      "name": "名侦探学院第十季 第20261213期",
+      "url": "https://vod.ffzy-bofang.com/20261213/5812_b1bc40d0/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3795,12 +3837,6 @@
       "tvg_id": ""
     },
     {
-      "name": "你好星期六 第20260726期",
-      "url": "https://vod.ffzy-bofang.com/20260726/1236_7bccfde7/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261026期",
       "url": "https://vod.ffzy-bofang.com/20261027/4289_2b8f621e/index.m3u8",
       "group": "大陆综艺",
@@ -3857,12 +3893,6 @@
     {
       "name": "宇宙闪烁请注意第2季 第20261224期",
       "url": "https://vod.ffzy-bofang.com/20261224/6183_c14a2a57/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "你好星期六 第20260731期",
-      "url": "https://vod.ffzy-bofang.com/20260731/1427_970af30e/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -3927,12 +3957,6 @@
       "tvg_id": ""
     },
     {
-      "name": "你好星期六 第20260801期",
-      "url": "https://vod.ffzy-bofang.com/20260801/1482_ab541d87/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261029期",
       "url": "https://vod.ffzy-bofang.com/20261029/4338_a5462039/index.m3u8",
       "group": "大陆综艺",
@@ -3983,12 +4007,6 @@
     {
       "name": "宇宙闪烁请注意第2季 第20261226期上",
       "url": "https://vod.ffzy-bofang.com/20261226/6284_7a7c6a5b/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "你好星期六 第20260802期",
-      "url": "https://vod.ffzy-bofang.com/20260802/1499_6490791e/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
@@ -4047,12 +4065,6 @@
       "tvg_id": ""
     },
     {
-      "name": "你好星期六 第20260807期",
-      "url": "https://vod.ffzy-bofang.com/20260807/1667_158fc2dd/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261031期纯享上",
       "url": "https://vod.ffzy-bofang.com/20261031/4407_0307fec2/index.m3u8",
       "group": "大陆综艺",
@@ -4107,12 +4119,6 @@
       "tvg_id": ""
     },
     {
-      "name": "你好星期六 第20260808期",
-      "url": "https://vod.ffzy-bofang.com/20260808/1745_97d98119/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
       "name": "现在就出发第四季 第20261031期纯享下",
       "url": "https://vod.ffzy-bofang.com/20261031/4408_c793b3be/index.m3u8",
       "group": "大陆综艺",
@@ -4157,12 +4163,6 @@
     {
       "name": "宇宙闪烁请注意第2季 第20261228期",
       "url": "https://vod.ffzy-bofang.com/20261228/6349_8c514936/index.m3u8",
-      "group": "大陆综艺",
-      "tvg_id": ""
-    },
-    {
-      "name": "你好星期六 第20260809期",
-      "url": "https://vod.ffzy-bofang.com/20260809/1770_e5a4d6bf/index.m3u8",
       "group": "大陆综艺",
       "tvg_id": ""
     },
